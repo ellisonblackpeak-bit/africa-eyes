@@ -2,7 +2,14 @@
  "success": true,
  "results": [
   {
-   "title": "Europe’s deadly deadlines",
+   "title": "Google halts construction of Belgian data centre on authorities’ order",
+   "url": "https://www.rapporteur.com/news/google-halts-construction-of-belgian-data-centre-on-authorities-order/",
+   "content": "A row over water use has dogged the project amid local drought fears.",
+   "published_date": "Sat, 28 Nov 2026 14:47:07 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Economy Brief: Europe’s deadly deadlines",
    "url": "https://www.rapporteur.com/news/europes-deadly-deadlines/",
    "content": "EU leaders are racing to approve a host of deals before January. Whence the rush?",
    "published_date": "Sat, 28 Nov 2026 07:00:55 +0000",
@@ -202,13 +209,6 @@
    "url": "https://www.rapporteur.com/news/spain-election-candidates-clash-over-economy-migration-and-corruption/",
    "content": "The main four candidates brought their differences to bear three days before the elections",
    "published_date": "Fri, 27 Nov 2026 03:00:02 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Costa’s carefully crafted budget flop",
-   "url": "https://www.rapporteur.com/news/costas-carefully-crafted-budget-flop/",
-   "content": "'Frugal' countries are keeping up the pressure for more cuts, teeing up a marathon summit in December",
-   "published_date": "Fri, 27 Nov 2026 01:16:58 +0000",
    "score": 0.6
   }
  ],

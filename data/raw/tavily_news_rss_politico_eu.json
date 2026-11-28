@@ -2,6 +2,34 @@
  "success": true,
  "results": [
   {
+   "title": "Albania’s Independence Day rocked by violent protests over corruption",
+   "url": "https://www.politico.eu/article/albania-independence-day-rocked-by-violent-protests-over-corruption/",
+   "content": "Several protesters and journalists have been injured, as well as police officers.",
+   "published_date": "Sat, 28 Nov 2026 17:23:47 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Spanish PM candidate Feijóo visits Ceuta during election blackout day",
+   "url": "https://www.politico.eu/article/spanish-pm-candidate-alberto-nunez-feijoo-visits-ceuta-during-election-blackout-day/",
+   "content": "The center-right front-runner said he was \"fulfilling a personal commitment\" to the enclave and its mayor on a day when campaigning is forbidden.",
+   "published_date": "Sat, 28 Nov 2026 15:49:49 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Greek junior minister resigns amid public contracts controversy",
+   "url": "https://www.politico.eu/article/greek-junior-minister-vangelis-liakos-forced-to-resign-over-corruption-allegations/",
+   "content": "Vangelis Liakos was put in post two weeks ago after another scandal led to a minister resigning from Kyriakos Mitsotakis's government.",
+   "published_date": "Sat, 28 Nov 2026 13:08:02 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Santiago Abascal: Spain’s far-right kingmaker",
+   "url": "https://www.politico.eu/article/santiago-abascal-spain-election-2026-far-right-kingmaker/",
+   "content": "The man who built Vox into Spain’s most successful far-right force now faces his biggest test: translating electoral gains into a lasting role in government.",
+   "published_date": "Sat, 28 Nov 2026 10:45:17 +0000",
+   "score": 0.6
+  },
+  {
    "title": "Ein Spaziergang mit Markus Frohnmaier",
    "url": "https://www.politico.eu/podcast/berlin-playbook-podcast/ein-spaziergang-mit-markus-frohnmaier/",
    "content": "Präsentiert von YouTube.",
@@ -41,34 +69,6 @@
    "url": "https://www.politico.eu/article/asia-pacific-trade-accession-talks-uae-philippines-indonesia/",
    "content": "It could mark the start of the CPTPP alliance’s biggest expansion to date.",
    "published_date": "Fri, 27 Nov 2026 11:19:47 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "The man who coined ‘Brexit’ likes the sound of ‘Breturn’ and ‘Brejoin’",
-   "url": "https://www.politico.eu/article/the-man-who-coined-brexit-likes-the-sound-of-breturn-and-brejoin-peter-wilding/",
-   "content": "Peter Wilding - credited by Oxford English Dictionary with first using the term Brexit - says having a snappy new shorthand will bring the arguments into the present.",
-   "published_date": "Fri, 27 Nov 2026 10:32:43 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Dépendance aux Big Tech américaines : où en est la France par rapport à ses voisins européens ?",
-   "url": "https://www.politico.eu/article/ue-tech-americaine-dependance-souverainete-ia-cloud/",
-   "content": "Plus de 78% des sites des services publics maltais reposent sur de la technologie américaine, contre moins de 3% en Allemagne. Qu'en est-il en France ?",
-   "published_date": "Fri, 27 Nov 2026 09:41:42 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "‘Islam is Sharia’: Germany’s far-right leader attacks Le Pen on Muslims and Europe",
-   "url": "https://www.politico.eu/article/islam-sharia-germany-far-right-leader-alice-weidel-attacks-marine-le-pen-muslims-europe/",
-   "content": "AfD’s Alice Weidel talks mass deportations, the right to Israel’s existence and peace with Russia.",
-   "published_date": "Fri, 27 Nov 2026 08:59:14 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "EU dithering on packaging law threatens to hammer Christmas sales, businesses warn",
-   "url": "https://www.politico.eu/article/eu-indecision-on-packaging-law-threatens-to-hammer-christmas-sales-businesses-warn/",
-   "content": "Laws designed to clean up Europe's packaging waste are ruining the festive season for some small vendors.",
-   "published_date": "Fri, 27 Nov 2026 05:00:00 +0000",
    "score": 0.6
   }
  ],

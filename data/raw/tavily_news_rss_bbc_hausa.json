@@ -2,24 +2,31 @@
  "success": true,
  "results": [
   {
-   "title": "Hanyoyi 5 da ake iya sa EFCC ta ƙaddamar da bincike kan mutum",
-   "url": "https://www.bbc.com/hausa/articles/cw8r7ynken00o?at_medium=RSS&at_campaign=rss",
-   "content": "Hukumar EFCC mai zaman kanta ce, wadda aka sha ganin tana gayyatar manyan mutane a Najeriya, kuma da dama daga cikin 'yan ƙasar na fargabar amsa gayyatarta.",
-   "published_date": "Sat, 28 Nov 2026 03:57:24 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Abubuwan da ke faruwa a Najeriya da sauran sassan duniya",
+   "title": "Mun shirya gudanar da sahihin zaɓe a 2027 - Amupitan",
    "url": "https://www.bbc.co.uk/hausa/live/cm0qj71pd807t?at_medium=RSS&at_campaign=rss",
    "content": "Wannan shafi ne da ke kawo muku labaran abubuwan da ke faruwa a Najeriya da sauran sassan duniya a ranar Juma'a 28/11/2026",
    "published_date": "",
    "score": 0.6
   },
   {
-   "title": "Manchester United ka iya rasa ɗaukar Nico Paz,Liverpool na zawarcin Camara.",
-   "url": "https://www.bbc.com/hausa/articles/ckx28927x531o?at_medium=RSS&at_campaign=rss",
-   "content": "Manchester United na ci gaba da kasancewa ɗaya daga cikin ƙungiyoyin da ke sahun gaba wajen neman ɗan wasan tsakiya na Como, Nico Paz, mai shekara 22. Sai dai Manchester United na iya fuskantar ƙalubale daga Arsenal.",
-   "published_date": "Sat, 28 Nov 2026 03:57:58 GMT",
+   "title": "Ana kyautata zaton an gano abin da zai magance kansar da ke da wuyar warkewa",
+   "url": "https://www.bbc.com/hausa/articles/cqx2x4ed8pexo?at_medium=RSS&at_campaign=rss",
+   "content": "Masana sun bayyana wannan a matsayin babban cigaba mafi muhimmanci da aka samu cikin shekaru da dama wajen magance cutar kansar ƙoda wato pancreatic cancer.",
+   "published_date": "Sat, 28 Nov 2026 16:21:56 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Fitattun ƴan ƙwallo da ba su taɓa samun jan kati ba",
+   "url": "https://www.bbc.com/hausa/articles/crx27g1p1x4wo?at_medium=RSS&at_campaign=rss",
+   "content": "A duniyar ƙwallon ƙafa, samun katin gargaɗi ko jan kati abu ne da ya zama ruwan dare, musamman ga ƴan wasan da suka yi dogon lokaci suna buga wasa a manyan mataki.",
+   "published_date": "Sat, 28 Nov 2026 13:37:28 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Hanyoyi 5 da ake iya sa EFCC ta ƙaddamar da bincike kan mutum",
+   "url": "https://www.bbc.com/hausa/articles/cw8r7ynken00o?at_medium=RSS&at_campaign=rss",
+   "content": "Hukumar EFCC mai zaman kanta ce, wadda aka sha ganin tana gayyatar manyan mutane a Najeriya, kuma da dama daga cikin 'yan ƙasar na fargabar amsa gayyatarta.",
+   "published_date": "Sat, 28 Nov 2026 03:57:24 GMT",
    "score": 0.6
   },
   {
@@ -58,17 +65,17 @@
    "score": 0.6
   },
   {
-   "title": "Faston da ke ƙoƙarin ganin an hana mata zaɓe a Amurka",
-   "url": "https://www.bbc.com/hausa/articles/c65y1prvjp1mo?at_medium=RSS&at_campaign=rss",
-   "content": "Yunkurin soke ƴancin mata na kaɗa ƙuri'a ya samu karɓuwa a tsakanin wasu Kiristoci masu ra'ayin mazan jiya.",
-   "published_date": "Fri, 27 Nov 2026 16:32:07 GMT",
-   "score": 0.6
-  },
-  {
    "title": "Sauke manhaja",
    "url": "https://www.bbc.com/hausa/articles/c68xkyvg0n81o?at_medium=RSS&at_campaign=rss",
    "content": "Mahnajar BBC World News za ta ba ku damar samun labaran duniya da na cikin gida da ɗumi-ɗumi.",
    "published_date": "Tue, 29 Sep 2026 13:46:57 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Manchester United ka iya rasa ɗaukar Nico Paz,Liverpool na zawarcin Camara",
+   "url": "https://www.bbc.com/hausa/articles/ckx28927x531o?at_medium=RSS&at_campaign=rss",
+   "content": "Manchester United na ci gaba da kasancewa ɗaya daga cikin ƙungiyoyin da ke sahun gaba wajen neman ɗan wasan tsakiya na Como, Nico Paz, mai shekara 22. Sai dai Manchester United na iya fuskantar ƙalubale daga Arsenal.",
+   "published_date": "Sat, 28 Nov 2026 03:57:58 GMT",
    "score": 0.6
   },
   {
@@ -111,6 +118,13 @@
    "url": "https://www.bbc.com/hausa/articles/ck053ed21m16o?at_medium=RSS&at_campaign=rss",
    "content": "A ranar 26 ga watan Nuwamban 2025 ne Allah ya yi wa fitaccen malamin addinin Musulunci, Sheikh Dahiru Usman Bauchi, rasuwa, bayan shafe kusan shekara ɗari yana rayuwa, koyarwa da yaɗa ilimin addinin Musulunci.",
    "published_date": "Fri, 27 Nov 2026 11:11:59 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Faston da ke ƙoƙarin ganin an hana mata zaɓe a Amurka",
+   "url": "https://www.bbc.com/hausa/articles/c65y1prvjp1mo?at_medium=RSS&at_campaign=rss",
+   "content": "Yunkurin soke ƴancin mata na kaɗa ƙuri'a ya samu karɓuwa a tsakanin wasu Kiristoci masu ra'ayin mazan jiya.",
+   "published_date": "Fri, 27 Nov 2026 16:32:07 GMT",
    "score": 0.6
   },
   {
@@ -195,20 +209,6 @@
    "url": "https://www.bbc.com/hausa/articles/cxr5g8qll483o?at_medium=RSS&at_campaign=rss",
    "content": "A rahoton da StatiSense ta fitar kwanan nan, ƙungiyar ta bayyana sunayen sanatoci takwas tare da mazaɓun da suke wakilta.",
    "published_date": "Tue, 24 Nov 2026 04:04:04 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Ɗan wasan fim Pete Edochie ya rasu",
-   "url": "https://www.bbc.com/hausa/articles/cq98xweyw86xo?at_medium=RSS&at_campaign=rss",
-   "content": "Iyalan shahararren ɗan fim ɗin ne suka fitar da sanarwar rasuwarsa yana da shekara 79 a duniya bayan ya yi fama da cutas kansar bakin mafitsara.",
-   "published_date": "Wed, 25 Nov 2026 07:35:00 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Yadda adadin Musulmin Indiya zai ƙaru nan da ƴan shekaru",
-   "url": "https://www.bbc.com/hausa/articles/cxzd9015z0d0o?at_medium=RSS&at_campaign=rss",
-   "content": "Indiya za ta ci gaba da kasancewa ƙasa mai mafi yawan mabiya addinin Hindu, duk da cewa ana hasashen yawan Musulminta zai ƙaru da sauri, a cewar wani sabon bincike.",
-   "published_date": "Thu, 26 Nov 2026 12:05:39 GMT",
    "score": 0.6
   }
  ],
