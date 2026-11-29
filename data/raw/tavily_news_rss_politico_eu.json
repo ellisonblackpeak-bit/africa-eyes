@@ -2,6 +2,41 @@
  "success": true,
  "results": [
   {
+   "title": "Police shoot Albanian MP with rubber bullet during anti-government protest",
+   "url": "https://www.politico.eu/article/police-shoot-albanian-mp-kliti-hoti-with-rubber-bullet-during-anti-government-protest/",
+   "content": "Opposition lawmaker Kliti Hoti is in stable condition.",
+   "published_date": "Sun, 29 Nov 2026 18:11:10 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Spanish election turnout hits record high — live updates",
+   "url": "https://www.politico.eu/article/spanish-election-2026-live-updates-spain-goes-to-polls/",
+   "content": "The center-right People's Party is out to dethrone Socialist Prime Minister Pedro Sánchez, but may well need to form a coalition with the far right.",
+   "published_date": "Sun, 29 Nov 2026 15:18:33 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Record turnout in pivotal Spanish election",
+   "url": "https://www.politico.eu/article/record-turnout-marks-pivotal-spanish-election-2026/",
+   "content": "Prime Minister Pedro Sánchez has argued his Socialist party would benefit from high turnout in the election.",
+   "published_date": "Sun, 29 Nov 2026 14:27:07 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Google halts Belgian data center construction amid permit dispute",
+   "url": "https://www.politico.eu/article/google-halts-belgian-data-center-construction-amid-permit-dispute/",
+   "content": "Regional authorities have accused the U.S. tech giant of illegal construction on its Walloon data center.",
+   "published_date": "Sun, 29 Nov 2026 14:08:17 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Expect more frequent cyberattacks, warns minister after UK government hack",
+   "url": "https://www.politico.eu/article/expect-more-frequent-cyberattacks-warns-minister-after-uk-government-hack/",
+   "content": "A cyberattack on the Department for Work and Pensions has taken several services offline.",
+   "published_date": "Sun, 29 Nov 2026 12:47:18 +0000",
+   "score": 0.6
+  },
+  {
    "title": "Security Sunday: Europas Milliardenproblem bei der Verteidigung – mit Moritz Schularick",
    "url": "https://www.politico.eu/podcast/berlin-playbook-podcast/security-sunday-europas-milliardenproblem-bei-der-verteidigung-mit-moritz-schularick/",
    "content": "Präsentiert von YouTube.",
@@ -34,41 +69,6 @@
    "url": "https://www.politico.eu/article/santiago-abascal-spain-election-2026-far-right-kingmaker/",
    "content": "The man who built Vox into Spain’s most successful far-right force now faces his biggest test: translating electoral gains into a lasting role in government.",
    "published_date": "Sat, 28 Nov 2026 10:45:17 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Ein Spaziergang mit Markus Frohnmaier",
-   "url": "https://www.politico.eu/podcast/berlin-playbook-podcast/ein-spaziergang-mit-markus-frohnmaier/",
-   "content": "Präsentiert von YouTube.",
-   "published_date": "Sat, 28 Nov 2026 04:00:00 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "9 things you need to read ahead of the Spanish election",
-   "url": "https://www.politico.eu/article/nine-things-you-need-to-read-spanish-election/",
-   "content": "From understanding the key players to watching Sunday’s results like a pro, here’s everything you need to know.",
-   "published_date": "Sat, 28 Nov 2026 03:00:00 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "‘An advocate for Russia’: Kushner’s Putin comments spark outrage in Europe",
-   "url": "https://www.politico.eu/article/an-advocate-for-russia-jared-kushner-vladimir-putin-comments-spark-outrage-europe/",
-   "content": "A lawmaker in Kyiv called for the U.S. president's son-in-law to be replaced as peace envoy, while a German MEP said he is repeating \"pure Kremlin propaganda.\"",
-   "published_date": "Fri, 27 Nov 2026 20:10:58 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "We’d be ‘stupid’ not to: Poland defends $300M military AI deal with Palantir",
-   "url": "https://www.politico.eu/article/wed-be-stupid-not-to-poland-defends-300m-military-ai-deal-with-palantir/",
-   "content": "Poland's defense minister said it would be “wrong” not to use the software, despite concerns over reliance on American technology.",
-   "published_date": "Fri, 27 Nov 2026 14:41:55 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Meta’s UK rollout for Muse AI agent exposes it to more liability",
-   "url": "https://www.politico.eu/article/metas-uk-rollout-for-muse-ai-agent-exposes-it-to-more-liability/",
-   "content": "The U.K. terms of service for Muse give consumers far more protection than in the U.S.",
-   "published_date": "Fri, 27 Nov 2026 11:25:07 +0000",
    "score": 0.6
   }
  ],

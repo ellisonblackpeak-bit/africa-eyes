@@ -2,6 +2,13 @@
  "success": true,
  "results": [
   {
+   "title": "Ukraine Claims Strike on Chemical Plant in Samara Region",
+   "url": "https://www.themoscowtimes.com/2026/11/29/ukraine-claims-strike-on-chemical-plant-in-samara-region-a812403",
+   "content": "Meanwhile, Kremlin-appointed authorities reported 2 deaths from Ukrainian attacks in Luhansk and the Russian military said it captured a Dnipropetrovsk region village.",
+   "published_date": "Sun, 29 Nov 2026 12:54:46 GMT",
+   "score": 0.6
+  },
+  {
    "title": "Russian Army Intercepts Over 1.2K Ukrainian Drones in Latest Nighttime Air Barrage",
    "url": "https://www.themoscowtimes.com/2026/11/28/russian-army-intercepts-over-1-2k-ukrainian-drones-in-latest-nighttime-air-a812401",
    "content": "Regional authorities said at least three people were killed in strikes across the country over the past day.",
@@ -202,13 +209,6 @@
    "url": "https://www.themoscowtimes.com/2026/11/23/new-analysis-of-rosstat-leak-puts-russian-military-death-toll-at-490k-or-more-a94355",
    "content": "The actual military death toll could exceed 720,000 once delays in registering deaths are taken into account, Meduza and Mediazona estimated.",
    "published_date": "Mon, 23 Nov 2026 20:01:00 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Murmansk Governor Arrested in Corruption Probe",
-   "url": "https://www.themoscowtimes.com/2026/11/23/murmansk-governor-arrested-in-corruption-probe-a94354",
-   "content": "Andrei Chibis is the first sitting Russian governor to be arrested since Russia launched its full-scale invasion of Ukraine in February 2022.",
-   "published_date": "Mon, 23 Nov 2026 17:04:00 GMT",
    "score": 0.6
   }
  ],

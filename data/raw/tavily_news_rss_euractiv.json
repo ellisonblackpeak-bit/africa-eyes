@@ -2,6 +2,20 @@
  "success": true,
  "results": [
   {
+   "title": "Swiss referendum backs easing weapons exports",
+   "url": "https://www.rapporteur.com/news/swiss-referendum-backs-easing-weapons-exports/",
+   "content": "The wealthy landlocked country does not export to nations involved in armed conflicts",
+   "published_date": "Sun, 29 Nov 2026 14:30:33 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Berlin reckons US oil blockade is working in Iran",
+   "url": "https://www.rapporteur.com/news/berlin-reckons-us-oil-blockade-is-working-in-iran/",
+   "content": "Tehran is increasingly unable to export its oil, according to German government assessments",
+   "published_date": "Sun, 29 Nov 2026 14:20:05 +0000",
+   "score": 0.6
+  },
+  {
    "title": "Sánchez fights for survival as Spain eyes rightward turn",
    "url": "https://www.rapporteur.com/news/sanchez-fights-for-survival-as-spain-eyes-a-rightward-turn/",
    "content": "Sunday's elections could give far-right Vox a share of power",
@@ -195,20 +209,6 @@
    "url": "https://www.rapporteur.com/news/ecb-shake-up-is-good-news-for-phil-hogan/",
    "content": "Ireland's 'Big Phil' is one step closer to becoming the EU's candidate for a top UN job",
    "published_date": "Fri, 27 Nov 2026 03:00:42 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "EXCLUSIVE: EU scaleup fund lacking fully European firms to invest in",
-   "url": "https://www.rapporteur.com/news/exclusive-eu-scaleup-fund-struggles-to-find-fully-european-companies-to-invest-in/",
-   "content": "More candidates than expected are incorporated in the US state of Delaware, document says",
-   "published_date": "Fri, 27 Nov 2026 03:00:26 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Open-source platform ARTEX adds to AI-boosted cyber threat",
-   "url": "https://www.rapporteur.com/news/open-source-platform-artex-adds-to-ai-boosted-cyber-threat/",
-   "content": "The AI agent orchestration tool was reportedly used to hack into EU systems",
-   "published_date": "Fri, 27 Nov 2026 03:00:11 +0000",
    "score": 0.6
   }
  ],

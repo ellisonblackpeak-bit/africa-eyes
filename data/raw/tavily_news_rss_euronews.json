@@ -2,6 +2,41 @@
  "success": true,
  "results": [
   {
+   "title": "Latest news bulletin | November 29th, 2026 – Evening",
+   "url": "https://www.euronews.com/video/2026/11/29/latest-news-bulletin-november-29th-2026-evening",
+   "content": "Catch up with the most important stories from around Europe and beyond this November 29th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+   "published_date": "Sun, 29 Nov 2026 18:00:26 +0100",
+   "score": 0.6
+  },
+  {
+   "title": "Netanyahu-Eisenkot meeting ends without deal on formation of new government",
+   "url": "https://www.euronews.com/2026/11/29/netanyahu-eisenkot-meeting-ends-without-deal-on-formation-of-new-government",
+   "content": "Gadi Eisenkot, who was tasked with forming a government, met with caretaker PM Benjamin Netanyahu to try and find an agreement on a possible coalition, without apparent success, according to media reports.",
+   "published_date": "Sun, 29 Nov 2026 16:36:40 +0100",
+   "score": 0.6
+  },
+  {
+   "title": "Pakistan sends its troops to help defend Saudi Arabia as Houthis ramp up attacks",
+   "url": "https://www.euronews.com/2026/11/29/pakistan-sends-its-troops-to-help-defend-saudi-arabia-as-houthis-ramp-up-attacks",
+   "content": "Pakistan decides to send its troops to defend Saudi Arabia in a major evolution of the regional security architecture, as Houthis increase pressure on Riyadh with multiple attacks on its key sites.",
+   "published_date": "Sun, 29 Nov 2026 12:34:50 +0100",
+   "score": 0.6
+  },
+  {
+   "title": "Latest news bulletin | November 29th, 2026 – Midday",
+   "url": "https://www.euronews.com/video/2026/11/29/latest-news-bulletin-november-29th-2026-midday",
+   "content": "Catch up with the most important stories from around Europe and beyond this November 29th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+   "published_date": "Sun, 29 Nov 2026 12:00:15 +0100",
+   "score": 0.6
+  },
+  {
+   "title": "South Sudan registers voters for its first-ever election",
+   "url": "https://www.euronews.com/2026/11/29/south-sudan-registers-voters-for-its-first-ever-election",
+   "content": "The world's youngest country, plagued by corruption and instability, has extended the voter registration period for a third week, in the wake of the nation's first-ever election.",
+   "published_date": "Sun, 29 Nov 2026 11:44:29 +0100",
+   "score": 0.6
+  },
+  {
    "title": "Beach Boys co-founder and lead singer on 'Surfin USA' and other hits, Mike Love dies at 85",
    "url": "https://www.euronews.com/2026/11/29/beach-boys-co-founder-and-lead-singer-on-surfin-usa-mike-love-dies-at-85",
    "content": "The forever voice and face of the Beach Boys, Mike Love, died at 85.",
@@ -174,41 +209,6 @@
    "url": "https://www.euronews.com/2026/11/27/north-korea-halts-russia-military-aid-over-seoul-row-kyiv-says",
    "content": "Ukraine's military intelligence said Kim Jong-un personally ordered the suspension after Russia's deputy foreign minister said it would help ease tensions between Seoul and Pyongyang.",
    "published_date": "Fri, 27 Nov 2026 13:53:58 +0100",
-   "score": 0.6
-  },
-  {
-   "title": "Son of Myanmar's Suu Kyi 'relieved' by first call in five years, questions military's motives",
-   "url": "https://www.euronews.com/2026/11/27/son-of-myanmars-suu-kyi-relieved-by-first-call-in-five-years-questions-militarys-motives",
-   "content": "Speaking to Euronews’ The World Conversation, Kim Aris described his relief at hearing his mother’s voice after five years, called for tougher sanctions enforcement and defended her record on the Rohingya genocide ruling.",
-   "published_date": "Fri, 27 Nov 2026 13:29:26 +0100",
-   "score": 0.6
-  },
-  {
-   "title": "Video captures king tide sweeping man and dog into the sea",
-   "url": "https://www.euronews.com/2026/11/27/video-captures-king-tide-sweeping-man-and-dog-into-the-sea",
-   "content": "A man and his dog were swept into the surf by a powerful incoming wave at Cannon Beach, Oregon, after he had earlier been warned by police about the dangers of King Tides. Both managed to escape the water without injury.",
-   "published_date": "Fri, 27 Nov 2026 13:14:04 +0100",
-   "score": 0.6
-  },
-  {
-   "title": "Latest news bulletin | November 27th, 2026 – Midday",
-   "url": "https://www.euronews.com/video/2026/11/27/latest-news-bulletin-november-27th-2026-midday",
-   "content": "Catch up with the most important stories from around Europe and beyond this November 27th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-   "published_date": "Fri, 27 Nov 2026 12:00:15 +0100",
-   "score": 0.6
-  },
-  {
-   "title": "NATO jets scrambled after drone briefly enters Latvian airspace",
-   "url": "https://www.euronews.com/2026/11/27/nato-jets-scrambled-after-drone-briefly-enters-latvian-airspace",
-   "content": "Latvia's army hasn't said where the drone came from, and it warns more incursions are likely.",
-   "published_date": "Fri, 27 Nov 2026 11:41:24 +0100",
-   "score": 0.6
-  },
-  {
-   "title": "Iran denies responsibility for Kuwait drone strike that killed two Italians",
-   "url": "https://www.euronews.com/2026/11/27/iran-denies-responsibility-for-kuwait-drone-strike-that-killed-two-italians",
-   "content": "Iran's Foreign Minister Abbas Araghchi called the accusations baseless and the incident \"suspicious\" and offered to cooperate on a joint investigation. Kuwait called it \"a heinous Iranian aggression\". Saudi Arabia, Bahrain, Qatar and the UAE condemned the attack.",
-   "published_date": "Fri, 27 Nov 2026 11:20:33 +0100",
    "score": 0.6
   }
  ],
