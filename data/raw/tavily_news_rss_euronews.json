@@ -2,7 +2,14 @@
  "success": true,
  "results": [
   {
-   "title": "Netanyahu willing to let Eisenkot serve first as PM in unity government",
+   "title": "Floods hit Peru and Ecuador as powerful El Niño brings torrential rain",
+   "url": "https://www.euronews.com/2026/11/28/floods-hit-peru-and-ecuador-as-powerful-el-nino-brings-torrential-rain",
+   "content": "Overflowing rivers have forced hundreds of people from their homes, damaged roads and disrupted preparations for Ecuador’s local elections, with forecasters warning of further heavy rainfall.",
+   "published_date": "Sat, 28 Nov 2026 22:42:17 +0100",
+   "score": 0.6
+  },
+  {
+   "title": "Netanyahu and Eisenkot agree to meet for coalition talks on Sunday",
    "url": "https://www.euronews.com/2026/11/28/netanyahu-willing-to-let-eisenkot-serve-first-as-pm-in-unity-government",
    "content": "The proposed power-sharing deal comes as Israel struggles to form a new government following October’s inconclusive election, with coalition negotiations approaching a crucial deadline.",
    "published_date": "Sat, 28 Nov 2026 19:02:22 +0100",
@@ -202,13 +209,6 @@
    "url": "https://www.euronews.com/2026/11/27/footage-shows-skidding-truck-end-up-hanging-between-highway-ramps",
    "content": "A container truck lost control on in Toledo, Ohio, skidding across a gap between two elevated roadways and becoming stranded over the edge.",
    "published_date": "Fri, 27 Nov 2026 10:40:42 +0100",
-   "score": 0.6
-  },
-  {
-   "title": "Estonia prepares to close all five road border crossings with Russia",
-   "url": "https://www.euronews.com/video/2026/11/27/estonia-prepares-to-close-all-five-road-border-crossings-with-russia",
-   "content": "Long queues have formed at Estonia's border with Russia ahead of its planned closure on 1 December. The decision, prompted by security concerns, threatens to separate families and disrupt local businesses.",
-   "published_date": "Fri, 27 Nov 2026 09:57:16 +0100",
    "score": 0.6
   }
  ],
