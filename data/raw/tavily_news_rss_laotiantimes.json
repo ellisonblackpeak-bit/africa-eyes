@@ -1,6 +1,21 @@
 {
  "success": true,
- "results": [],
+ "results": [
+  {
+   "title": "Laos, WWF Advances to Protect Vientiane’ Nong Kham Saen Wetland",
+   "url": "https://laotiantimes.com/2026/11/30/laos-wwf-advances-to-protect-vientiane-nong-kham-saen-wetland/",
+   "content": "On 27 November, Vientiane authorities and conservationists signed a new agreement to protect the cultural heritage and ecosystem of Vientiane’s Nong Kham Saen Wetland. The project will run through December 2028 in Hadxayfong District, where nearly 2,000 households rely on the reserve for their livelihoods. Locals treat the wetland as sacred because of ancient beliefs […]",
+   "published_date": "Mon, 30 Nov 2026 07:14:48 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "ADB Approves USD 30 Million to Develop Sustainable Tourism in Laos",
+   "url": "https://laotiantimes.com/2026/11/30/adb-approves-usd-30-million-to-develop-sustainable-tourism-in-laos/",
+   "content": "On 26 November, the Asian Development Bank (ADB) approved a USD 30 million financing package to improve tourism facilities, environmental services and destination management in Laos. ADB said the project will focus on Feuang district in Vientiane Province, where it will upgrade the road to Nam Lik 2 Reservoir and build a boat landing, cycling […]",
+   "published_date": "Mon, 30 Nov 2026 05:24:51 +0000",
+   "score": 0.6
+  }
+ ],
  "engine": "rss",
  "_tag": "rss_laotiantimes",
  "_query": "https://laotiantimes.com/feed/",

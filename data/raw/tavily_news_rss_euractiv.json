@@ -2,6 +2,146 @@
  "success": true,
  "results": [
   {
+   "title": "London strikes deal with investment firm to boost defence capital",
+   "url": "https://www.rapporteur.com/news/london-strikes-deal-with-investment-firm-to-boost-defence-capital/",
+   "content": "The aim is to mobilise at least €599 million in private capital for defence companies",
+   "published_date": "Mon, 30 Nov 2026 10:31:13 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "FIREPOWER: Deadline for SAFE leftover requests",
+   "url": "https://www.rapporteur.com/news/firepower-deadline-for-safe-leftover-requests/",
+   "content": "In today's edition: military mobility, NATO ministerial, Black Sea hub",
+   "published_date": "Mon, 30 Nov 2026 09:43:00 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "THE HACK: It’s Snabe’s industrial AI blueprint day",
+   "url": "https://www.rapporteur.com/news/the-hack-its-snabes-industrial-ai-blueprint-day/",
+   "content": "In today's edition: CAIDA, gigafactory woes, open-source funding",
+   "published_date": "Mon, 30 Nov 2026 09:29:46 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "VOLTAGE: ETS gets ready for Council",
+   "url": "https://www.rapporteur.com/news/voltage-ets-gets-ready-for-council/",
+   "content": "In today's edition: shipping, wolves, power trading",
+   "published_date": "Mon, 30 Nov 2026 09:24:58 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "FIRST AID: HIV prevention still puzzles EU",
+   "url": "https://www.rapporteur.com/news/first-aid-hiv-prevention-still-puzzles-eu/",
+   "content": "In today's edition: week ahead, scabies, obesity drugs",
+   "published_date": "Mon, 30 Nov 2026 09:19:57 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "HARVEST: Climate and trade shocks arrive at the checkout",
+   "url": "https://www.rapporteur.com/news/harvest-climate-and-trade-shocks-arrive-at-the-checkout/",
+   "content": "In today's edition: animal transport, EU-UK food deal, week ahead",
+   "published_date": "Mon, 30 Nov 2026 09:15:16 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Misinformation Is Costing Europe More Than Just Health [Promoted Content]",
+   "url": "https://www.rapporteur.com/opinion/misinformation-is-costing-europe-more-than-just-health/",
+   "content": "Declining pediatric immunization rates threaten Europe’s health and future innovation. To protect the region, policymakers must treat vaccination as a strategic pillar of economic competitiveness and societal resilience.",
+   "published_date": "Mon, 30 Nov 2026 09:00:04 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Beyond the buzzword: why EU industries need ecosystems to scale-up [Partner Content]",
+   "url": "https://www.rapporteur.com/news/beyond-the-buzzword-why-eu-industries-need-ecosystems-to-scale-up/",
+   "content": "Linking Europe's innovators, researchers, and ideas can help firms scale without turning to US investors; in urban mobility, innovation ecosystems are already doing it, buzzword or not",
+   "published_date": "Mon, 30 Nov 2026 08:55:29 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Drones, doctors and dealmakers: can Europe fund the new way of war? [Partner Content]",
+   "url": "https://www.rapporteur.com/news/drones-doctors-and-dealmakers-can-europe-fund-the-new-way-of-war/",
+   "content": "Four years into Russia's full-scale invasion, Ukraine has become the world's drone-warfare laboratory, with lessons that go far beyond tactics",
+   "published_date": "Mon, 30 Nov 2026 08:45:09 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Greek pharma leaders urge PM to take immediate action on medicines policy [Partner Content]",
+   "url": "https://www.rapporteur.com/news/greek-pharma-leaders-urge-pm-to-take-immediate-action-on-medicines-policy/",
+   "content": "Only one in five new medicines reaches patients through standard reimbursement, while industry leaders warn of declining investment and potential treatment withdrawals",
+   "published_date": "Mon, 30 Nov 2026 08:30:21 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Adiós, Sánchez",
+   "url": "https://www.rapporteur.com/news/rapporteur-am-adios-sanchez/",
+   "content": "Also, in Monday's edition: the real winners of Spain’s national elections",
+   "published_date": "Mon, 30 Nov 2026 06:24:45 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Europe misses target for HIV prevention drug uptake",
+   "url": "https://www.rapporteur.com/news/europe-misses-target-for-hiv-prevention-drug-uptake/",
+   "content": "The HIV diagnosis rate in Europe fell 14.8% from 2016 to 2025",
+   "published_date": "Mon, 30 Nov 2026 05:01:11 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "INTERVIEW: Key cloud lawmaker recognises sovereign audit ‘loophole’ risk",
+   "url": "https://www.rapporteur.com/news/interview-key-cloud-lawmaker-recognises-sovereign-audit-loophole-risk/",
+   "content": "CAIDA co-rapporteur also slams Ireland and Germany for being too pro-American",
+   "published_date": "Mon, 30 Nov 2026 03:02:13 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "EU gigafactory blueprint struggling to win industry confidence",
+   "url": "https://www.rapporteur.com/news/is-industry-falling-out-of-love-with-the-eus-ai-gigafactories/",
+   "content": "Enthusiasism for von der Leyen flagship AI training initiative is fading as deadlines slip",
+   "published_date": "Mon, 30 Nov 2026 03:01:35 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "EU countries close in on carbon market overhaul by Christmas",
+   "url": "https://www.rapporteur.com/news/eu-countries-eye-deal-on-small-firms-in-carbon-market-overhaul/",
+   "content": "Pushback against the EU's fuel CO2 price will be divisive, among both diplomats and MEPs",
+   "published_date": "Mon, 30 Nov 2026 03:00:41 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Europe in ‘desperate need’ of scabies data, researcher says",
+   "url": "https://www.rapporteur.com/news/europe-in-desperate-need-of-scabies-data-researcher-says/",
+   "content": "Scabies cases are rising in parts of Europe, but reporting remains voluntary in most countries",
+   "published_date": "Mon, 30 Nov 2026 03:00:18 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "INTERVIEW: Time to pull the plug on power trading monopolies",
+   "url": "https://www.rapporteur.com/news/interview-time-to-pull-the-plug-on-power-trading-monopolies/",
+   "content": "EPEX SPOT’s Lukas Gresnigt imagines the future of European electricity market coupling",
+   "published_date": "Mon, 30 Nov 2026 03:00:18 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Europe’s next budget: The price of a December deal",
+   "url": "https://www.rapporteur.com/opinion/europes-next-budget-the-price-of-a-december-deal/",
+   "content": "The cost of a deal could land heavily on budget areas that have no national constituency: instruments for competitiveness, defence and external action",
+   "published_date": "Mon, 30 Nov 2026 03:00:15 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "How El Niño is heating up the EU fish market",
+   "url": "https://www.rapporteur.com/news/how-el-nino-is-heating-up-the-eu-fish-market/",
+   "content": "After a failed fishing season in Peru, aquaculture producers in Europe are facing higher costs",
+   "published_date": "Mon, 30 Nov 2026 03:00:05 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "EU-Israel relations poised for a reset",
+   "url": "https://www.rapporteur.com/news/eu-israel-relations-poised-for-a-reset/",
+   "content": "A thaw is on the way if Yair Lapid becomes foreign minister",
+   "published_date": "Mon, 30 Nov 2026 03:00:04 +0000",
+   "score": 0.6
+  },
+  {
    "title": "Spain elections: Conservatives and far-right Vox win parliamentary majority",
    "url": "https://www.rapporteur.com/news/conservatives-lead-in-spanish-elections-early-results-show/",
    "content": "The conservative People’s Party secured the most seats in Sunday’s snap elections",
@@ -69,146 +209,6 @@
    "url": "https://www.rapporteur.com/news/eu-uk-food-deal-vulnerable-to-collapse-of-linked-pacts/",
    "content": "A separate youth mobility scheme and tuition fee talks could determine the deal’s fate",
    "published_date": "Fri, 27 Nov 2026 16:03:05 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "EXCLUSIVE: US sent delegation to Brussels to target EU space law",
-   "url": "https://www.rapporteur.com/news/exclusive-us-sent-delegation-to-brussels-to-target-eu-space-law/",
-   "content": "American space officials lectured EU colleagues, according to diplomats with knowledge of the meeting",
-   "published_date": "Fri, 27 Nov 2026 15:55:45 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Ireland to test AI-powered satellites to monitor maritime threats",
-   "url": "https://www.rapporteur.com/news/ireland-to-test-ai-powered-satellites-to-monitor-maritime-threats/",
-   "content": "Irish Defence Forces join forces with Dublin-based space technology company Ubotica",
-   "published_date": "Fri, 27 Nov 2026 15:36:34 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Radev’s government fails to deliver meaningful reforms in first healthcare budget [Partner Content]",
-   "url": "https://www.rapporteur.com/news/radevs-government-fails-to-deliver-meaningful-reforms-in-first-healthcare-budget/",
-   "content": "Despite pledges to bring healthcare spending closer to EU levels, the 2027 budget maintains a hospital-centred funding model",
-   "published_date": "Fri, 27 Nov 2026 13:06:48 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Greece urged to back dedicated EU health and cancer funding [Partner Content]",
-   "url": "https://www.rapporteur.com/news/greece-urged-to-back-dedicated-eu-health-and-cancer-funding/",
-   "content": "Greek cancer patient advocate warns that without dedicated resources and health-specific governance, initiatives launched under Europe’s Beating Cancer Plan risk gradually fading away",
-   "published_date": "Fri, 27 Nov 2026 13:00:01 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "French farmers warn against unlimited pesticide approvals",
-   "url": "https://www.rapporteur.com/news/french-farmers-warn-against-unlimited-pesticide-approvals/",
-   "content": "This could be the last nail in the coffin of the controversial measure proposed by the Commission",
-   "published_date": "Fri, 27 Nov 2026 12:57:16 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Poland acquires military AI system from Palantir",
-   "url": "https://www.rapporteur.com/news/poland-acquires-military-ai-system-from-palantir/",
-   "content": "Warsaw is acquiring Palantir's Maven System",
-   "published_date": "Fri, 27 Nov 2026 12:22:25 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Commission asked to improve transparency of bloc’s standards-writing",
-   "url": "https://www.rapporteur.com/news/commission-asked-to-improve-transparency-of-blocs-standards-writing/",
-   "content": "Ombudswoman's request follows complaints about industry-led process for AI Act",
-   "published_date": "Fri, 27 Nov 2026 11:37:35 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Ireland eyes longer journey times in animal transport rules update",
-   "url": "https://www.rapporteur.com/news/ireland-eyes-longer-journey-times-in-animal-transport-rules-update/",
-   "content": "The text also allows younger calves to be transported",
-   "published_date": "Fri, 27 Nov 2026 11:16:04 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "MEPs threaten fresh scrutiny of Slovakia’s EU funds in January",
-   "url": "https://www.rapporteur.com/news/meps-threaten-fresh-scrutiny-of-slovakias-eu-funds-in-january/",
-   "content": "Since returning to power in 2023, Robert Fico's government has faced widespread criticism",
-   "published_date": "Fri, 27 Nov 2026 10:45:19 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "FIREPOWER: Meet the EU’s Friends of Defence",
-   "url": "https://www.rapporteur.com/news/firepower-meet-the-eus-friends-of-defence/",
-   "content": "In today's edition: Drone Alliance, military pipelines, EUMC chair",
-   "published_date": "Fri, 27 Nov 2026 09:10:43 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "THE HACK: AI-hacker-agents take hold",
-   "url": "https://www.rapporteur.com/news/the-hack-ai-hacker-agents-take-hold/",
-   "content": "In today's edition: Black Friday, scale-up fund, digital tax",
-   "published_date": "Fri, 27 Nov 2026 09:02:28 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Swiss vote on easing arms export rules ignites fears for neutrality",
-   "url": "https://www.rapporteur.com/news/swiss-vote-on-easing-arms-export-rules-ignites-fears-for-neutrality/",
-   "content": "Sunday's contest is projected to be very close",
-   "published_date": "Fri, 27 Nov 2026 08:56:54 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "VOLTAGE: Cold snap, cool markets",
-   "url": "https://www.rapporteur.com/news/voltage-cold-snap-cool-markets/",
-   "content": "In today's edition: methane, waste exports, military pipelines",
-   "published_date": "Fri, 27 Nov 2026 08:53:01 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "FIRST AID: How Spain’s vote could shift EU nicotine talks",
-   "url": "https://www.rapporteur.com/news/first-aid-how-spains-vote-could-shift-eu-nicotine-talks/",
-   "content": "In today's edition: MFN, noise pollution, paracetamol",
-   "published_date": "Fri, 27 Nov 2026 08:44:14 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "HARVEST: The march is over. The budget battle isn’t",
-   "url": "https://www.rapporteur.com/news/harvest-the-march-is-over-the-budget-battle-isnt/",
-   "content": "In today's edition: US tariffs, FAO race, EU-UK food deal",
-   "published_date": "Fri, 27 Nov 2026 08:34:56 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Not a finished job: why Europe can’t take childhood vaccines for granted [Partner Content]",
-   "url": "https://www.rapporteur.com/news/not-a-finished-job-why-europe-cant-take-childhood-vaccines-for-granted/",
-   "content": "Childhood immunisation is one of the great achievements of modern medicine. Its success is also why it is so easy to take for granted.",
-   "published_date": "Fri, 27 Nov 2026 08:00:15 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Macron: budget hero or villain?",
-   "url": "https://www.rapporteur.com/news/rapporteur-am-macron-budget-hero-or-villain/",
-   "content": "Also, in Friday's edition: Phil Hogan takes a step towards Rome",
-   "published_date": "Fri, 27 Nov 2026 06:09:42 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Air and Missile Defense Coverage to Meet Modern Threats [Promoted Content]",
-   "url": "https://www.rapporteur.com/opinion/air-and-missile-defense-coverage-to-meet-modern-threats/",
-   "content": "Transformative technology to secure European skies",
-   "published_date": "Fri, 27 Nov 2026 06:00:25 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Europe’s noise pollution problem won’t go quietly",
-   "url": "https://www.rapporteur.com/news/europes-noise-pollution-problem-wont-go-quietly/",
-   "content": "More than one in five Europeans are exposed to transport noise at levels linked to disrupted sleep and heart disease",
-   "published_date": "Fri, 27 Nov 2026 05:00:08 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "EXCLUSIVE: EU-Ukraine drone alliance poised for major expansion",
-   "url": "https://www.rapporteur.com/news/exclusive-eu-ukraine-drone-alliance-poised-for-major-expansion/",
-   "content": "The EU wants its companies to benefit from Kyiv's military drone expertise on the battlefield",
-   "published_date": "Fri, 27 Nov 2026 03:00:46 +0000",
    "score": 0.6
   }
  ],
