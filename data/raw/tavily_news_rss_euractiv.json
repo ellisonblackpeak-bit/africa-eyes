@@ -2,6 +2,20 @@
  "success": true,
  "results": [
   {
+   "title": "Spain elections: Conservatives and far-right Vox win parliamentary majority",
+   "url": "https://www.rapporteur.com/news/conservatives-lead-in-spanish-elections-early-results-show/",
+   "content": "The conservative People’s Party secured the most seats in Sunday’s snap elections",
+   "published_date": "Sun, 29 Nov 2026 20:31:10 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Spaniards turn out en masse for key election",
+   "url": "https://www.rapporteur.com/news/spaniards-turn-out-en-masse-for-key-election/",
+   "content": "Turnout at 6 pm was the highest in history of Spanish democracy",
+   "published_date": "Sun, 29 Nov 2026 18:30:22 +0000",
+   "score": 0.6
+  },
+  {
    "title": "Swiss referendum backs easing weapons exports",
    "url": "https://www.rapporteur.com/news/swiss-referendum-backs-easing-weapons-exports/",
    "content": "The wealthy landlocked country does not export to nations involved in armed conflicts",
@@ -195,20 +209,6 @@
    "url": "https://www.rapporteur.com/news/exclusive-eu-ukraine-drone-alliance-poised-for-major-expansion/",
    "content": "The EU wants its companies to benefit from Kyiv's military drone expertise on the battlefield",
    "published_date": "Fri, 27 Nov 2026 03:00:46 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "How Spain’s election could reshape EU nicotine talks",
-   "url": "https://www.rapporteur.com/news/how-spains-election-could-reshape-eu-nicotine-talks/",
-   "content": "If Madrid changes course, countries opposed to tighter nicotine rules could form a blocking minority in the Council",
-   "published_date": "Fri, 27 Nov 2026 03:00:45 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "ECB shake-up is good news for Phil Hogan",
-   "url": "https://www.rapporteur.com/news/ecb-shake-up-is-good-news-for-phil-hogan/",
-   "content": "Ireland's 'Big Phil' is one step closer to becoming the EU's candidate for a top UN job",
-   "published_date": "Fri, 27 Nov 2026 03:00:42 +0000",
    "score": 0.6
   }
  ],

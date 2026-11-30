@@ -1,6 +1,14 @@
 {
  "success": true,
- "results": [],
+ "results": [
+  {
+   "title": "Running Man Vietnam không thể lật đổ 'Trại giam hạnh phúc'",
+   "url": "https://tuoitre.vn/running-man-vietnam-khong-the-lat-do-trai-giam-hanh-phuc-100261129214840058.htm",
+   "content": "Phòng vé cuối tháng 11 chưa có nhiều biến động khi 'Trại giam hạnh phúc' tiếp tục áp đảo các đối thủ, trong khi Running Man Vietnam 2026: Về nhà gây chú ý với màn chào sân ở vị trí thứ hai.",
+   "published_date": "11/30/2026 6:05:00 AM",
+   "score": 0.6
+  }
+ ],
  "engine": "rss",
  "_tag": "rss_tuoitre",
  "_query": "https://tuoitre.vn/rss/tin-moi-nhat.rss",

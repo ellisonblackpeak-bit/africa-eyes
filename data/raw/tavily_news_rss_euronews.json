@@ -2,6 +2,27 @@
  "success": true,
  "results": [
   {
+   "title": "Albania: Clashes erupt for second day as protesters demand PM's resignation",
+   "url": "https://www.euronews.com/video/2026/11/29/albania-clashes-erupt-for-second-day-as-protesters-demand-pms-resignation",
+   "content": "Clashes erupted between police and anti-government protesters in Albania's capital for a second consecutive day, on Sunday 29 November 2026. Demonstrators are demanding the resignation of Prime Minister Edi Rama.",
+   "published_date": "Sun, 29 Nov 2026 22:18:28 +0100",
+   "score": 0.6
+  },
+  {
+   "title": "Ukraine: Deadly attacks hit residential buildings in Zaporizhzhia and Odesa",
+   "url": "https://www.euronews.com/video/2026/11/29/ukraine-deadly-attacks-hit-residential-buildings-in-zaporizhzhia-and-odesa",
+   "content": "Two people were killed and eight others injured in overnight Russian attacks on Ukraine’s Zaporizhzhia and Odesa regions. Among the injured was a 14-year-old girl rescued from the rubble in Zaporizhzhia, whose mother was killed.",
+   "published_date": "Sun, 29 Nov 2026 21:19:01 +0100",
+   "score": 0.6
+  },
+  {
+   "title": "Duterte on ICC trial over Philippines drug war killings",
+   "url": "https://www.euronews.com/2026/11/29/duterte-on-icc-trial-over-philippines-drug-war-killings",
+   "content": "Rodrigo Duterte goes on trial at the International Criminal Court on Monday, accused of overseeing a campaign of extrajudicial executions in his anti-drug crackdown, which prosecutors say amount to crimes against humanity.",
+   "published_date": "Sun, 29 Nov 2026 20:40:26 +0100",
+   "score": 0.6
+  },
+  {
    "title": "Latest news bulletin | November 29th, 2026 – Evening",
    "url": "https://www.euronews.com/video/2026/11/29/latest-news-bulletin-november-29th-2026-evening",
    "content": "Catch up with the most important stories from around Europe and beyond this November 29th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
@@ -188,27 +209,6 @@
    "url": "https://www.euronews.com/video/2026/11/27/uk-londons-cake-and-bake-show-honours-david-attenboroughs-centenary",
    "content": "From lifelike gorillas to miniature sugar sculptures of David Attenborough, bakers in London are celebrating the legendary broadcaster's centenary with spectacular creations inspired by nature.",
    "published_date": "Fri, 27 Nov 2026 15:48:42 +0100",
-   "score": 0.6
-  },
-  {
-   "title": "Watch: Police officer chases wild turkey on New Jersey highway",
-   "url": "https://www.euronews.com/2026/11/27/watch-police-officer-chases-wild-turkey-on-new-jersey-highway",
-   "content": "A wild turkey caused an unusual scene on the Garden State Parkway in New Jersey, prompting a police officer to chase the bird along the highway.",
-   "published_date": "Fri, 27 Nov 2026 14:55:00 +0100",
-   "score": 0.6
-  },
-  {
-   "title": "EU budget summit collapses as row over money exposes clash over Europe's strategic tasks",
-   "url": "https://www.euronews.com/2026/11/27/eu-budget-summit-collapses-as-row-over-money-exposes-clash-over-europes-strategic-tasks",
-   "content": "The EU summit on the Union's common budget for 2028-2034 has initially failed. Some want to protect established spending, others to cut costs and mainly finance new strategic tasks, warns foreign policy expert Alexander Wolf of the Hanns Seidel Foundation in Berlin.",
-   "published_date": "Fri, 27 Nov 2026 14:33:03 +0100",
-   "score": 0.6
-  },
-  {
-   "title": "North Korea halts Russia military aid over Seoul row, Kyiv says",
-   "url": "https://www.euronews.com/2026/11/27/north-korea-halts-russia-military-aid-over-seoul-row-kyiv-says",
-   "content": "Ukraine's military intelligence said Kim Jong-un personally ordered the suspension after Russia's deputy foreign minister said it would help ease tensions between Seoul and Pyongyang.",
-   "published_date": "Fri, 27 Nov 2026 13:53:58 +0100",
    "score": 0.6
   }
  ],
