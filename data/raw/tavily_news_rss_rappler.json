@@ -1,21 +1,6 @@
 {
  "success": true,
- "results": [
-  {
-   "title": "ICC deputy prosecutor: Duterte was central to drug war killings",
-   "url": "https://www.rappler.com/philippines/icc-deputy-prosecutor-rodrigo-duterte-central-drug-war-killings/",
-   "content": "'Evidence will show that Mr. Duterte, former mayor, president, but also prosecutor and qualified lawyer, was clear and unapologetic about his objective to neutralize, including through murder, alleged criminals in the Philippines,' ICC Deputy Prosecutor Nazhat Shameem Khan says",
-   "published_date": "Mon, 30 Nov 2026 18:31:18 +0800",
-   "score": 0.6
-  },
-  {
-   "title": "SM’s ‘leap of faith’",
-   "url": "https://www.rappler.com/business/sm-henry-sy-leap-of-faith-philippines/",
-   "content": "There’s one overlooked narrative in Henry Sy’s life story—his belief in the Philippines’ potential.",
-   "published_date": "Mon, 30 Nov 2026 16:50:51 +0800",
-   "score": 0.6
-  }
- ],
+ "results": [],
  "engine": "rss",
  "_tag": "rss_rappler",
  "_query": "https://www.rappler.com/feed/",

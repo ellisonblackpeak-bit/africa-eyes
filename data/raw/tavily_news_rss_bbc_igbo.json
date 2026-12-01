@@ -2,10 +2,24 @@
  "success": true,
  "results": [
   {
-   "title": "Pati ndị na-anọghị n'ọchịchị a ga-ewepụta otu onye ga-azọrọ ha ọkwa onyeisiala?",
+   "title": "Obi, Atiku, Makinde: Ihe na-eme n'ọgbakọ patị ndị anọghị n'ọchịchị ugbua n'Abuja",
    "url": "https://www.bbc.com/igbo/articles/cm8x0rxjj40ko?at_medium=RSS&at_campaign=rss",
    "content": "N'ụbọchị Mọnde 30 Nọvemba 2026, ndịisi pati na-ama gọọmenti aka ga-ezukọ ọzọ iji hazie njikọ aka maka ịnapụ pati APC ọchịchị n'afọ 2027.",
-   "published_date": "Mon, 30 Nov 2026 06:20:29 GMT",
+   "published_date": "Mon, 30 Nov 2026 15:48:44 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "WES delist Futo, IMSU, ESUT: Gịnị bụ mpụtara ngụpụ ụfọdụ ụlọọrụ mba ofesi gụpụrụ mahadụm ụfọdụ dị na Nigeria?",
+   "url": "https://www.bbc.com/igbo/articles/cm4gnp785dwyo?at_medium=RSS&at_campaign=rss",
+   "content": "Ọtụtụ akụkọ ụgha na-efegharị n'ihi mwepụ ụlọọrụ WES na ICAS wepụrụ mahadum anọ na Nigeria n'ọbaozi ha, mana kedụ nke bụ eziokwu banyere ọnọdụ a?",
+   "published_date": "Mon, 30 Nov 2026 14:22:34 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "'Anaghị m alaghachị - ọ fọrọ obere ihe ka m nwụọ': Ndị gbanarịrị ọnwụ oge ha chọrọ ịgafe Canary Islands akọwaala ihe ha gabigara",
+   "url": "https://www.bbc.com/igbo/articles/c9x2e7jy73ngo?at_medium=RSS&at_campaign=rss",
+   "content": "Ndị ntorobịa West Africa na-eme njem ịgafe osimiri Atlantic nke nwereike inwe ha ọtụtụ izuụka",
+   "published_date": "Mon, 30 Nov 2026 12:32:16 GMT",
    "score": 0.6
   },
   {
@@ -23,10 +37,10 @@
    "score": 0.6
   },
   {
-   "title": "Mock election: A malitela ịgụkọ vootu na mpaghara ụfọdụ dịka ntuliaka kwụsịrị",
-   "url": "https://www.bbc.co.uk/igbo/live/cvn0d2jkrj28t?at_medium=RSS&at_campaign=rss",
-   "content": "Ụlọọrụ Independent National Electoral Comission na-eme nnwale ntuliaka ọkwa onyeisiala iji maara ma ha adịla njikere nke ọma maka ntuliaka 2027.",
-   "published_date": "",
+   "title": "Akụkọ dị Mkpa - Nọvemba 30, 2026",
+   "url": "https://www.bbc.com/igbo/articles/c5yk0k4y23qo?at_medium=RSS&at_campaign=rss",
+   "content": "Akụkọ ndị kachasị mkpa n'ụwa taa bụ Monde, Nọvemba 30, 2026.",
+   "published_date": "Mon, 30 Nov 2026 13:46:01 GMT",
    "score": 0.6
   },
   {
@@ -37,10 +51,10 @@
    "score": 0.6
   },
   {
-   "title": "Akụkọ dị Mkpa - Nọvemba 27, 2026",
-   "url": "https://www.bbc.com/igbo/articles/c5yk0k4y23qo?at_medium=RSS&at_campaign=rss",
-   "content": "Akụkọ ndị kachasị mkpa n'ụwa taa bụ Monde, Nọvemba 27, 2026.",
-   "published_date": "Fri, 27 Nov 2026 13:56:28 GMT",
+   "title": "Mock election: A malitela ịgụkọ vootu na mpaghara ụfọdụ dịka ntuliaka kwụsịrị",
+   "url": "https://www.bbc.co.uk/igbo/live/cvn0d2jkrj28t?at_medium=RSS&at_campaign=rss",
+   "content": "Ụlọọrụ Independent National Electoral Comission na-eme nnwale ntuliaka ọkwa onyeisiala iji maara ma ha adịla njikere nke ọma maka ntuliaka 2027.",
+   "published_date": "",
    "score": 0.6
   },
   {
