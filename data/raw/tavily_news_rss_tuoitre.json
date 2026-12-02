@@ -1,6 +1,14 @@
 {
  "success": true,
- "results": [],
+ "results": [
+  {
+   "title": "Khởi động chương trình khuyến mại tập trung quốc gia, nhiều chương trình giảm giá tới 100%",
+   "url": "https://tuoitre.vn/khoi-dong-chuong-trinh-khuyen-mai-tap-trung-quoc-gia-nhieu-chuong-trinh-giam-gia-toi-100-100261201192529998.htm",
+   "content": "Ngày 1-12, Cục Xúc tiến thương mại (Bộ Công Thương) tổ chức Lễ phát động Chương trình Khuyến mại tập trung quốc gia 2026 - Vietnam Grand Sale 2026.",
+   "published_date": "12/1/2026 8:52:00 PM",
+   "score": 0.6
+  }
+ ],
  "engine": "rss",
  "_tag": "rss_tuoitre",
  "_query": "https://tuoitre.vn/rss/tin-moi-nhat.rss",

@@ -2,17 +2,45 @@
  "success": true,
  "results": [
   {
-   "title": "Me ya sa ƴan siyasar Najeriya ke kalaman barazana a yaƙin neman zaɓe",
+   "title": "Zaɓi uku da ya rage wa ƴan adawar Najeriya",
+   "url": "https://www.bbc.com/hausa/articles/cvj6ln6kg1nxo?at_medium=RSS&at_campaign=rss",
+   "content": "A ranar Litinin manyan ƴan takarar shugaban ƙasa a jam'iyyun hamayya na Najeriya suka yi wata ganawa a Abuja, babban birnin ƙasar da niyyar samun matsaya kan yadda za su tunkari babban zaɓen ƙasar na 2027.",
+   "published_date": "Tue, 01 Dec 2026 17:23:02 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Ba za mu bari ƴan bindiga su hargitsa zaɓen Najeriya ba - Sojoji",
+   "url": "https://www.bbc.co.uk/hausa/live/c95y1p184d12t?at_medium=RSS&at_campaign=rss",
+   "content": "Lieutenant General Waidi Shaibu",
+   "published_date": "",
+   "score": 0.6
+  },
+  {
+   "title": "Yadda jam'iyyun hamayya 16 suka haɗa kai don kawar da Abba daga mulkin Kano",
+   "url": "https://www.bbc.com/hausa/articles/cqze783n64p8o?at_medium=RSS&at_campaign=rss",
+   "content": "Jam'iyyun siyasa 16 na hamayya a jihar Kano sun haɗa kai a ƙarƙashin wata ƙungiya domin ƙarfafa matsayarsu da kuma ƙalubalantar jam'iyyar APC mai mulki a zaɓen gwamnan jihar na 2027, inda suka kuma yi alƙawarin gudanar da siyasa cikin lumana.",
+   "published_date": "Tue, 01 Dec 2026 14:03:49 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Yadda Pakistan ta tura sojoji Saudiyya, yayin da hare-haren Houthi ke tsananta",
+   "url": "https://www.bbc.com/hausa/articles/cmx27e53qzgzo?at_medium=RSS&at_campaign=rss",
+   "content": "Dirista ciidankan ayaa ku soo beegantay ayada oo Xuutiyiinta Yemen ay duqaymo ku bar tilmaameedsadeen ilaha dhaqaalaha iyo saliidda ee Sacuudiga.",
+   "published_date": "Tue, 01 Dec 2026 15:15:22 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Me ya sa ƴan siyasar Najeriya ke kalaman barazana a yaƙin neman zaɓe?",
    "url": "https://www.bbc.com/hausa/articles/cq9vw1m8dn49o?at_medium=RSS&at_campaign=rss",
    "content": "Yayin da babban zaɓen shekarar 2027 a Najeriya ke ƙara ƙaratowa, an fara samun kalamai daga wasu ƴan siyasa da magoya bayansu da suka jawo ce-ce-ku-ce tare da tayar da fargaba kan yiwuwar tashin hankali a lokacin zaɓe.",
    "published_date": "Tue, 01 Dec 2026 03:58:38 GMT",
    "score": 0.6
   },
   {
-   "title": "Tottenham ta gindaya fam miliyan 10 kan Richarlison.City ta rufe kofar sayar da Gvardiol",
-   "url": "https://www.bbc.com/hausa/articles/c5742jrgd04ko?at_medium=RSS&at_campaign=rss",
-   "content": "Tottenham ta fada wa Man U cewa dole ta biya fam miliyan 10 idan tana son ɗaukar Richarlison. Ita kuwa Manchester City ta fadawa wa Barcelona cewa ba ta da niyyar sayar da Josko Gvardiol.",
-   "published_date": "Tue, 01 Dec 2026 03:58:53 GMT",
+   "title": "Manyan abubuwa 5 da ƴan takarar hamayyar Najeriya suka cimma",
+   "url": "https://www.bbc.com/hausa/articles/cq1j689617gzo?at_medium=RSS&at_campaign=rss",
+   "content": "Manyan abubuwa 5 da ƴan takarar hamayyar Najeriya suka cimma",
+   "published_date": "Mon, 30 Nov 2026 16:19:03 GMT",
    "score": 0.6
   },
   {
@@ -30,13 +58,6 @@
    "score": 0.6
   },
   {
-   "title": "Manyan abubuwa 5 da ƴan takarar hamayyar Najeriya suka cimma",
-   "url": "https://www.bbc.com/hausa/articles/cq1j689617gzo?at_medium=RSS&at_campaign=rss",
-   "content": "Manyan abubuwa 5 da ƴan takarar hamayyar Najeriya suka cimma",
-   "published_date": "Mon, 30 Nov 2026 16:19:03 GMT",
-   "score": 0.6
-  },
-  {
    "title": "INEC ta yi Allah wadai da kalaman ɓatanci da ta ce Peter Obi ya yi wa shugabanta",
    "url": "https://www.bbc.co.uk/hausa/live/cmkgdyj1nye8t?at_medium=RSS&at_campaign=rss",
    "content": "Wannan shafi ne da ke kawo muku labaran abubuwan da ke faruwa a Najeriya da sauran sassan duniya na ranar Litini 30/11/2026",
@@ -44,31 +65,17 @@
    "score": 0.6
   },
   {
-   "title": "Mutumin da ya shafe shekara 16 yana yi wa mata fyaɗe a ƙasashe 5",
-   "url": "https://www.bbc.com/hausa/articles/cmx209v2v7pqo?at_medium=RSS&at_campaign=rss",
-   "content": "An samu Aaron Stewart da laifin aikata laifukan jima'i na tsawon shekaru 16.",
-   "published_date": "Mon, 30 Nov 2026 19:20:38 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Me ya sa Shettima da Atiku suke sukar juna?",
-   "url": "https://www.bbc.com/hausa/articles/c6jre001ndxzo?at_medium=RSS&at_campaign=rss",
-   "content": "Abin da ya fara a matsayin jawabin yaƙin neman zaɓe a Enugu ya rikiɗe zuwa ɗaya daga cikin musayar kalamai mafi ƙarfi a yaƙin neman zaɓen shugaban ƙasa na 2027.",
-   "published_date": "Mon, 30 Nov 2026 13:51:59 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Yadda Lagos da wasu birane ke nutsewa cikin hanzari",
-   "url": "https://www.bbc.com/hausa/articles/cv1j6z374kj0o?at_medium=RSS&at_campaign=rss",
-   "content": "Wani bincike ya gano yadda wasu birane ciki harda Lagos da Alexandria ke nutsewa cikin nsauri, fiye da hasashen da aka yi a baya.",
-   "published_date": "Mon, 30 Nov 2026 03:55:01 GMT",
-   "score": 0.6
-  },
-  {
    "title": "Sauke manhaja",
    "url": "https://www.bbc.com/hausa/articles/c68xkyvg0n81o?at_medium=RSS&at_campaign=rss",
    "content": "Mahnajar BBC World News za ta ba ku damar samun labaran duniya da na cikin gida da ɗumi-ɗumi.",
    "published_date": "Tue, 29 Sep 2026 13:46:57 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Tottenham ta lafta farashin fam miliyan 10 kan Richarlison, City ta rufe kofar sayar da Gvardiol",
+   "url": "https://www.bbc.com/hausa/articles/c5742jrgd04ko?at_medium=RSS&at_campaign=rss",
+   "content": "Tottenham ta fada wa Man U cewa dole ta biya fam miliyan 10 idan tana son ɗaukar Richarlison. Ita kuwa Manchester City ta fadawa wa Barcelona cewa ba ta da niyyar sayar da Josko Gvardiol.",
+   "published_date": "Tue, 01 Dec 2026 03:58:53 GMT",
    "score": 0.6
   },
   {
@@ -111,6 +118,27 @@
    "url": "https://www.bbc.com/hausa/articles/ck9q8ynlql29o?at_medium=RSS&at_campaign=rss",
    "content": "Erling Haaland na duba yiuwar barin Manchester City exit, yayin da Liverpool ke harin Jamal Musiala, sai Manchester United da ke zawarcin Maxi Araujo, da arin wasu rahotannin.",
    "published_date": "Fri, 27 Nov 2026 03:51:46 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Mutumin da ya shafe shekara 16 yana yi wa mata fyaɗe a ƙasashe 5",
+   "url": "https://www.bbc.com/hausa/articles/cmx209v2v7pqo?at_medium=RSS&at_campaign=rss",
+   "content": "An samu Aaron Stewart da laifin aikata laifukan jima'i na tsawon shekaru 16.",
+   "published_date": "Mon, 30 Nov 2026 19:20:38 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Me ya sa Shettima da Atiku suke sukar juna?",
+   "url": "https://www.bbc.com/hausa/articles/c6jre001ndxzo?at_medium=RSS&at_campaign=rss",
+   "content": "Abin da ya fara a matsayin jawabin yaƙin neman zaɓe a Enugu ya rikiɗe zuwa ɗaya daga cikin musayar kalamai mafi ƙarfi a yaƙin neman zaɓen shugaban ƙasa na 2027.",
+   "published_date": "Mon, 30 Nov 2026 13:51:59 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Yadda Lagos da wasu birane ke nutsewa cikin hanzari",
+   "url": "https://www.bbc.com/hausa/articles/cv1j6z374kj0o?at_medium=RSS&at_campaign=rss",
+   "content": "Wani bincike ya gano yadda wasu birane ciki harda Lagos da Alexandria ke nutsewa cikin nsauri, fiye da hasashen da aka yi a baya.",
+   "published_date": "Mon, 30 Nov 2026 03:55:01 GMT",
    "score": 0.6
   },
   {
@@ -181,34 +209,6 @@
    "url": "https://www.bbc.com/hausa/articles/cqx2x4ed8pexo?at_medium=RSS&at_campaign=rss",
    "content": "Masana sun bayyana wannan a matsayin babban cigaba mafi muhimmanci da aka samu cikin shekaru da dama wajen magance cutar kansar ƙoda wato pancreatic cancer.",
    "published_date": "Sat, 28 Nov 2026 16:21:56 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Abin murna - Yadda riga-kafin cutar HIV ta fara isa ƙasashen Afirka",
-   "url": "https://www.bbc.com/hausa/articles/cv2d9jd2242jo?at_medium=RSS&at_campaign=rss",
-   "content": "Lenacapavir, wanda ake yi a matsayin allura sau biyu a shekara, yana da tasiri kusan 100% wajen hana kamuwa da cutar HIV.",
-   "published_date": "Sat, 28 Nov 2026 03:57:42 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Yadda za a gudanar da zaɓen gwaji a Najeriya",
-   "url": "https://www.bbc.com/hausa/articles/cqvg2vmr0ekno?at_medium=RSS&at_campaign=rss",
-   "content": "Hukumar Zaɓe Mai Zaman Kanta ta Najeriya (INEC) ta ce za ta gudanar da wani zaɓen gwaji domin tantance ingancin na'urar BVAS da kuma gano matsalolin da ka iya tasowa kafin babban zaɓen shekarar 2027.",
-   "published_date": "Sat, 28 Nov 2026 06:27:22 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Gwamna Abba na ƙoƙarin amfani da EFCC don tozarta ni - Kwankwaso",
-   "url": "https://www.bbc.com/hausa/articles/c61wr84jj84po?at_medium=RSS&at_campaign=rss",
-   "content": "Sanata Rabiu Kwankwaso ya kuma yi zargin cewa gwamna Abba da wasu daga cikin mambobin majalisar zartarwarsa na amfani da kafafen yaɗa labarai da nufin ɓata masa suna.",
-   "published_date": "Fri, 27 Nov 2026 13:54:09 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Ƙasashe 7 da ma'aurata suka fi samun gamsuwa",
-   "url": "https://www.bbc.com/hausa/articles/cmwy40qqljj4o?at_medium=RSS&at_campaign=rss",
-   "content": "Yin jima'i akai-akai ba lallai yana nufin cewa mutum ya fi gamsuwa da rayuwarsa ta jima'i ba. Wani bincike da aka gudanar a ƙasashe daban-daban na duniya, ƙarƙashin jagorancin cibiyar binciken ra'ayin jama'a ta Ipsos, ya nuna cewa akwai babban bambanci tsakanin ƙasashe wajen yawan mutanen da ke gamsuwa da rayuwarsu ta soyayya da kuma jima'i.",
-   "published_date": "Sat, 28 Nov 2026 03:56:58 GMT",
    "score": 0.6
   }
  ],

@@ -2,10 +2,52 @@
  "success": true,
  "results": [
   {
-   "title": "Obi, Atiku, Makinde: Ihe na-eme n'ọgbakọ patị ndị anọghị n'ọchịchị ugbua n'Abuja",
+   "title": "New Ghana cedi: Ihe a na-atụ anya dịka ha malitere iji ha eme ihe",
+   "url": "https://www.bbc.com/igbo/articles/cqj3k80yxv5mo?at_medium=RSS&at_campaign=rss",
+   "content": "Ụlọakụ etiti mba Ghana bụ 'Bank of Ghana', amalitela ikesa ego ọhụrụ mba ahụ taa bụ Tuzde, abalị mbụ n'ọnwa Disemba 2026 maka ndị mba ha iji ya eme ihe.",
+   "published_date": "Tue, 01 Dec 2026 17:08:11 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Gịnị mere ndị mmepụta ejije na soshal midịa ji aga mba Burkina Faso?",
+   "url": "https://www.bbc.com/igbo/articles/crx27e54601go?at_medium=RSS&at_campaign=rss",
+   "content": "N'agbanyeghị ịdọ aka na ntị gbasara njem, ndị na-emepụta ejije na soshal midịa si gburugburu ụwa achọpụtala ụzọ ha ga-esi gaa Burkina Faso.",
+   "published_date": "Tue, 01 Dec 2026 18:11:02 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Lee etu iwu ọhụrụ Gọọmentị Nigeria tinyere maka ibutu ụtụisi ga-esi metụta ndị mmadụ",
+   "url": "https://www.bbc.com/igbo/articles/c5vg2k277r22o?at_medium=RSS&at_campaign=rss",
+   "content": "Mịnịsta na-ahụ maka nhazi ego bụ Taiwo Oyedele ewepụtala iwu ọhụrụ atọ maka nhazi ụtụisi bụ nke gọọmentị kwuru na ọ ga-ebutu ọnụahịa ihe karịa na Nigeria.",
+   "published_date": "Tue, 01 Dec 2026 08:33:11 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Jamb 2027: Ụbọchị ndị dị mkpa maka ule afọ ọzọ na ihe ndị gbanwerela kemgbe ule ikpeazụ",
+   "url": "https://www.bbc.com/igbo/articles/ckp80zn8q7p8o?at_medium=RSS&at_campaign=rss",
+   "content": "Ụlọọrụ Jamb ewepụtala usoro ihe ga-esi aga maka ule ịbanye Mahadum n'afọ 2027.",
+   "published_date": "Tue, 01 Dec 2026 15:01:15 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Lee ihe asatọ gbara ọkpụrụkpụ Atiku, Obi, Makinde na ndị ọzọ kpebiri",
    "url": "https://www.bbc.com/igbo/articles/cm8x0rxjj40ko?at_medium=RSS&at_campaign=rss",
-   "content": "N'ụbọchị Mọnde 30 Nọvemba 2026, ndịisi pati na-ama gọọmenti aka ga-ezukọ ọzọ iji hazie njikọ aka maka ịnapụ pati APC ọchịchị n'afọ 2027.",
-   "published_date": "Mon, 30 Nov 2026 15:48:44 GMT",
+   "content": "Lee ihe asatọ gbara ọkpụrụ ndị pati anọghị na gọọmentị kpebiri na nzukọ ha nwere ụbọchị Mọnde, abalị 30 nke Nọvemba 2026.",
+   "published_date": "Tue, 01 Dec 2026 11:10:42 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Akụkọ dị Mkpa - Disemba 1, 2026",
+   "url": "https://www.bbc.com/igbo/articles/c5yk0k4y23qo?at_medium=RSS&at_campaign=rss",
+   "content": "Akụkọ ndị kachasị mkpa n'ụwa taa bụ Tuzde, Disemba 1, 2026.",
+   "published_date": "Tue, 01 Dec 2026 15:09:18 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Morocco na Senegal ga-achịpụ ya ọzọ n'emume nturuugo 'Caf awards'",
+   "url": "https://www.bbc.com/igbo/articles/c6vg2vgdqexpo?at_medium=RSS&at_campaign=rss",
+   "content": "Morocco na Senegal bụ ndị pụtara ihe n'onyinye 2026 Confederation of African Football awards, nke ga-akpọtụ na Lagos n'ụbọchị Wenezde.",
+   "published_date": "Tue, 01 Dec 2026 13:14:06 GMT",
    "score": 0.6
   },
   {
@@ -20,69 +62,6 @@
    "url": "https://www.bbc.com/igbo/articles/c9x2e7jy73ngo?at_medium=RSS&at_campaign=rss",
    "content": "Ndị ntorobịa West Africa na-eme njem ịgafe osimiri Atlantic nke nwereike inwe ha ọtụtụ izuụka",
    "published_date": "Mon, 30 Nov 2026 12:32:16 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Ihe ise dị mkpa Inec kwesịrị ịmụta site na nnwale ntuliaka 'mock election'",
-   "url": "https://www.bbc.com/igbo/articles/c6879y2z8474o?at_medium=RSS&at_campaign=rss",
-   "content": "Cheta na ụlọọụ Inec haziri ntuliaka ahụ iji nwalee akụrụngwa Inec bụ 'BVAS' na usoro e si ezipụ mpụtara ntuliaka n'ịntanetị bụ (IReV), iji hụ na ha na-arụ ọrụ nke ọma tupu oge ntuliaka nke afo 2027.",
-   "published_date": "Sun, 29 Nov 2026 07:59:06 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Prank Videos: Ọghọm dị na iji ụmụaka eme ejije egwuregwu 'prank'",
-   "url": "https://www.bbc.com/igbo/articles/ck4gne645d70o?at_medium=RSS&at_campaign=rss",
-   "content": "Ọtụtụ nne na nna na-eji ụmụ ha eme ejije egwuregwu a na-akpọ 'prank' ma na-etinye n'ịntaneetị, mana ndị ọkachamara ekwuola ọghọm dị n'ime nke a. Ị ma ha?",
-   "published_date": "Sun, 29 Nov 2026 06:00:22 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Akụkọ dị Mkpa - Nọvemba 30, 2026",
-   "url": "https://www.bbc.com/igbo/articles/c5yk0k4y23qo?at_medium=RSS&at_campaign=rss",
-   "content": "Akụkọ ndị kachasị mkpa n'ụwa taa bụ Monde, Nọvemba 30, 2026.",
-   "published_date": "Mon, 30 Nov 2026 13:46:01 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Ihe mere m ji nye Akwa Okuko mgbaghara 'pardon' ma mee ya Ambassador - Governor Soludo",
-   "url": "https://www.bbc.com/igbo/articles/c6n9024e89jyo?at_medium=RSS&at_campaign=rss",
-   "content": "Aka na-achị Anambra state bụ Charles Chukwma Soludo agwala BBC News ihe mere o jiri nye nwaamadị gọọmenti ya nwụchiri maka ebubo ime ọgwụ okeite, tụọ ya mkpọrọ mgbaghara 'pardon' ma mee ya Ambasaador na state ya.",
-   "published_date": "Fri, 27 Nov 2026 14:46:52 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Mock election: A malitela ịgụkọ vootu na mpaghara ụfọdụ dịka ntuliaka kwụsịrị",
-   "url": "https://www.bbc.co.uk/igbo/live/cvn0d2jkrj28t?at_medium=RSS&at_campaign=rss",
-   "content": "Ụlọọrụ Independent National Electoral Comission na-eme nnwale ntuliaka ọkwa onyeisiala iji maara ma ha adịla njikere nke ọma maka ntuliaka 2027.",
-   "published_date": "",
-   "score": 0.6
-  },
-  {
-   "title": "Pete Edochie nna m nwere ihe ọ kuziri anyị agaghị echefu - Leo Edochie",
-   "url": "https://www.bbc.com/igbo/articles/cxm2mvr8g94eo?at_medium=RSS&at_campaign=rss",
-   "content": "Akụkọ banyere ihe Leo Edochie kwuru maka nna ya bụ Pete Edochie laala mmụọ.",
-   "published_date": "Fri, 27 Nov 2026 08:53:56 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Mock Election: Lee etu ị ga-esi sonye na nnwale ntuliaka INEC na-eme taa",
-   "url": "https://www.bbc.com/igbo/articles/cmvg2vygdd1zo?at_medium=RSS&at_campaign=rss",
-   "content": "Ụlọọrụ Inec kọwara na ebumnuche ya bụ ịchọpụta nsogbu teknụzụ na ihe ịma aka ndị nwere ike imetụta ntuliaka 2027, ka ha nwee ike idozi ha tupu ụbọchị ntuliaka e ruo.",
-   "published_date": "Sat, 28 Nov 2026 05:46:41 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Ihe i kwesịrị ịma maka nkwado gọọmentị etiti ga-enye ụmụafọ Nigeria 600 na-akwa akwa",
-   "url": "https://www.bbc.com/igbo/articles/cxg5r032pd3vo?at_medium=RSS&at_campaign=rss",
-   "content": "Ebumnuche emume a bụ iji nyere ndị mụtara ọrụ ịkwa akwa aka ka ha nwee ike iji ya wulite azụmahịa ga-adịgide ma nwee ike inye ndị ọzọ ọrụ.",
-   "published_date": "Fri, 27 Nov 2026 13:39:10 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Nyesom Wike vs Hope Uzodimma: Ugboro ole Mịnịsta FCT na Gọvanọ Imo Steeti kwakọtarala isi",
-   "url": "https://www.bbc.com/igbo/articles/cmwy5p6w92zqo?at_medium=RSS&at_campaign=rss",
-   "content": "Hope Uzodimma na Nyesom Wike bụ ndị ndọrọndọrọ ọchịchị a ma ama na Nigeria, ha abụọ na-akwado onyeisiala Tinubu, mana gịnị na-esere ha okwu oge nille?",
-   "published_date": "Fri, 27 Nov 2026 10:33:26 GMT",
    "score": 0.6
   }
  ],

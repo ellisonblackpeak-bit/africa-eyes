@@ -1,6 +1,28 @@
 {
  "success": true,
- "results": [],
+ "results": [
+  {
+   "title": "Winner’s dozen: Creamline dominates young Farm Fresh for PVL title No. 12",
+   "url": "https://www.rappler.com/sports/volleyball/creamline-dominates-farm-fresh-pvl-12-titles/",
+   "content": "The Creamline dynasty leaves little doubt in its 2026 PVL All-Filipino Siklab Series title run, claiming first-time finalist Farm Fresh as its latest victim for a record-extending 12th championship",
+   "published_date": "Tue, 01 Dec 2026 23:47:57 +0800",
+   "score": 0.6
+  },
+  {
+   "title": "Maria Ressa is first witness in Rodrigo Duterte’s ICC trial | The wRap",
+   "url": "https://www.rappler.com/video/daily-wrap/december-1-2026/",
+   "content": "Here are today’s headlines – the latest news in the Philippines and around the world: Nobel Peace Prize laureate and",
+   "published_date": "Tue, 01 Dec 2026 22:00:00 +0800",
+   "score": 0.6
+  },
+  {
+   "title": "DOH eyes more HIV testing through expanded PhilHealth package",
+   "url": "https://www.rappler.com/philippines/doh-eyes-more-hiv-testing-philhealth-package-other-reforms/",
+   "content": "The Philippine National AIDS Council acknowledges that it’s difficult for the country to end AIDS as a public threat by 2030 amid stigma and limited HIV testing",
+   "published_date": "Tue, 01 Dec 2026 19:31:55 +0800",
+   "score": 0.6
+  }
+ ],
  "engine": "rss",
  "_tag": "rss_rappler",
  "_query": "https://www.rappler.com/feed/",
