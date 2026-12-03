@@ -9,20 +9,6 @@
    "score": 0.6
   },
   {
-   "title": "Maritime nuclear project awarded Norwegian public funds",
-   "url": "https://www.world-nuclear-news.org/articles/maritime-nuclear-project-awarded-norwegian-public-funds",
-   "content": "The Research Council of Norway has awarded NOK20 million (USD2 million) in initial funding to the Marine Nuclear Propulsion System project as it prepares to move maritime nuclear propulsion from system development towards physical integration and testing.",
-   "published_date": "Wed, 18 Nov 2026 12:55:18 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Prototype aseismic bearing completed for Rolls-Royce SMR",
-   "url": "https://www.world-nuclear-news.org/articles/prototype-aseismic-bearing-completed-for-rolls-royce-smr",
-   "content": "Construction company Skanska has completed an aseismic bearing pedestal demonstrator for Rolls-Royce SMR. These structural isolation devices are a key part of the factory-built nuclear power plant's design.",
-   "published_date": "Wed, 18 Nov 2026 14:34:13 GMT",
-   "score": 0.6
-  },
-  {
    "title": "New nuclear projects offer economic advantages for Ontario",
    "url": "https://www.world-nuclear-news.org/articles/new-nuclear-projects-offer-economic-advantages-for-ontario",
    "content": "Four major nuclear projects could bring billions of dollars of economic benefits to Ontario and to Canada - but government and industry need to act now to turn the nuclear buildout into a lasting industrial advantage, according to a report from the national body representing Canada's manufacturing sector.",
@@ -163,17 +149,24 @@
    "score": 0.6
   },
   {
-   "title": "Russian regulator considers licence for Zaporizhzhia unit 3",
-   "url": "https://www.world-nuclear-news.org/articles/russian-regulator-considers-licence-for-zaporizhzhia-unit-3",
-   "content": "A Rostekhnadzor commission has begun work at the Zaporizhzhia Nuclear Power Plant to review material submitted in support of an operating licence application for unit 3.",
-   "published_date": "Wed, 18 Nov 2026 04:39:36 GMT",
+   "title": "Concreting completed for Paks II unit's foundation",
+   "url": "https://www.world-nuclear-news.org/articles/concreting-completed-for-paks-ii-units-foundation",
+   "content": "The concreting of the foundation slab for the first new unit at the Paks II nuclear power plant in Hungary has been completed. It comes as the Hungarian government continues to review the project.",
+   "published_date": "Wed, 02 Dec 2026 09:16:40 GMT",
    "score": 0.6
   },
   {
-   "title": "IAEA mission sees commitment to safety at Shin Kori 2",
-   "url": "https://www.world-nuclear-news.org/articles/iaea-mission-sees-commitment-to-safety-at-shin-kori-2",
-   "content": "There is a clear commitment to operational safety and continuous improvement at unit 2 of Korea Hydro and Nuclear Power's Shin Kori nuclear power plant, an International Atomic Energy Agency mission has found.",
-   "published_date": "Wed, 18 Nov 2026 10:26:57 GMT",
+   "title": "Main control room ready for use at Xudabao 1",
+   "url": "https://www.world-nuclear-news.org/articles/main-control-room-ready-for-use-at-xudabao-1",
+   "content": "The main control room and its auxiliary facilities at unit 1 of the Xudabao nuclear power plant in Liaoning Province have been fully installed, and related equipment is functioning normally and operating well, China National Nuclear Corporation announced.",
+   "published_date": "Wed, 02 Dec 2026 09:57:21 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "KHNP aims to cut SMR construction time with composite structure",
+   "url": "https://www.world-nuclear-news.org/articles/khnp-aims-to-cut-smr-construction-time-with-composite-structure",
+   "content": "Korea Hydro & Nuclear Power has completed construction of a full-scale steel-plate composite structure mock-up. It says the composite could reduce the construction period of small modular reactors by 40%.",
+   "published_date": "Wed, 02 Dec 2026 11:15:27 GMT",
    "score": 0.6
   },
   {
@@ -209,6 +202,13 @@
    "url": "https://www.world-nuclear-news.org/articles/new-york-unveils-advanced-nuclear-master-plan",
    "content": "Governor Kathy Hochul has announced the completion of the Master Plan for Responsible Advanced Nuclear Development in New York, which sets out a roadmap for the state to achieve its target of creating 5 GW of new nuclear power capacity.",
    "published_date": "Mon, 23 Nov 2026 15:55:07 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Taiwan votes in favour of return to nuclear energy",
+   "url": "https://www.world-nuclear-news.org/articles/taiwan-votes-in-favour-of-return-to-nuclear-energy",
+   "content": "Taiwanese voters have backed the use of nuclear power and an end to the government's nuclear phase-out policy, preliminary results of a national referendum indicate.",
+   "published_date": "Mon, 30 Nov 2026 16:27:06 GMT",
    "score": 0.6
   }
  ],

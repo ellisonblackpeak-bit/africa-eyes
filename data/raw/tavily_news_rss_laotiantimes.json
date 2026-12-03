@@ -1,21 +1,6 @@
 {
  "success": true,
- "results": [
-  {
-   "title": "Laos Orders Action Against Mining Companies Over Nam Song Pollution",
-   "url": "https://laotiantimes.com/2026/12/01/laos-orders-action-against-mining-companies-over-nam-song-pollution/",
-   "content": "Laos has ordered action against mining and construction companies linked to muddy water in the Nam Song River, including the confiscation of machinery and a ban on field activities at sites where authorities found unauthorised mineral extraction. The Office of the Prime Minister issued the instructions on 30 November, following inspections of mineral projects along […]",
-   "published_date": "Tue, 01 Dec 2026 07:06:02 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Global Hotel Brand Enters Luang Prabang Amid Push to Protect Local Heritage",
-   "url": "https://laotiantimes.com/2026/12/01/global-hotel-brand-enters-luang-prabang-amid-push-to-protect-local-heritage/",
-   "content": "Marriott International has opened its first hotel in Laos, bringing another major international brand to Luang Prabang as the UNESCO-listed town faces the challenge of growing tourism while protecting its historic character. La Résidence Phou Vao, a 36-room hilltop property overlooking the former royal capital, reopened on 1 November under Marriott’s The Luxury Collection brand. […]",
-   "published_date": "Tue, 01 Dec 2026 04:37:25 +0000",
-   "score": 0.6
-  }
- ],
+ "results": [],
  "engine": "rss",
  "_tag": "rss_laotiantimes",
  "_query": "https://laotiantimes.com/feed/",

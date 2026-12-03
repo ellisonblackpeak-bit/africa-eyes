@@ -1,0 +1,116 @@
+{
+ "query": "Ghana China Chinese company investment mining embassy",
+ "_tag": "soc_cn_gh",
+ "platforms": [
+  {
+   "name": "x",
+   "label": "X",
+   "kind": "social",
+   "fulltext": true,
+   "engine": "xai-xsearch",
+   "model": "grok-4.7",
+   "results": [
+    {
+     "url": "https://x.com/ADFmagazine/status/2128036564236202464",
+     "title": "New reporting examines Ghana’s mining regulations and diplomatic engagement with China as it seeks to strengthen natural resource management",
+     "description": "New reporting examines Ghana’s mining regulations and diplomatic engagement with China as it seeks to strengthen natural resource management and environmental protections - https://adf-magazine.com/2026/12/ghana-calls-out-china-over-illegal-mining/",
+     "snippet": "New reporting examines Ghana’s mining regulations and diplomatic engagement with China as it seeks to strengthen natural resource management and environmental protections - https://adf-magazine.com/2026/12/ghana-calls-out-china-over-illegal-mining/",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "ADF Magazine",
+     "handle": "@ADFmagazine"
+    },
+    {
+     "url": "https://x.com/holufunwa/status/2128055137755091030",
+     "title": "Tragically true. In Ghana, locals caught doing galamsey (illegal mining) are prosecuted while their Chinese collaborators are escorted to th",
+     "description": "Tragically true.\nIn Ghana, locals caught doing galamsey (illegal mining) are prosecuted while their Chinese collaborators are escorted to the airport!\n😏😏😏",
+     "snippet": "Tragically true.\nIn Ghana, locals caught doing galamsey (illegal mining) are prosecuted while their Chinese collaborators are escorted to the airport!\n😏😏😏",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Harry Olufunwa",
+     "handle": "@holufunwa"
+    },
+    {
+     "url": "https://x.com/freespeech_gh/status/2127624829448712485",
+     "title": "You forgot to talk about the role of China in illegal gold mining.",
+     "description": "You forgot to talk about the role of China in illegal gold mining. Their equipments being shipped to Ghana to support illegal gold mining. Changfang machines trommel washing plant , industrial water pumps",
+     "snippet": "You forgot to talk about the role of China in illegal gold mining. Their equipments being shipped to Ghana to support illegal gold mining. Changfang machines trommel washing plant , industrial water pumps",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Freespeech",
+     "handle": "@freespeech_gh"
+    },
+    {
+     "url": "https://x.com/CitizenMilla/status/2127715107958366359",
+     "title": "The Chinese government is even a big sponsor of galamsey in Ghana.",
+     "description": "The Chinese government is even a big sponsor of galamsey in Ghana.\n\nThey give loans to their people to come to Ghana and engage in illegal mining.",
+     "snippet": "The Chinese government is even a big sponsor of galamsey in Ghana.\n\nThey give loans to their people to come to Ghana and engage in illegal mining.",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Mr. Adams",
+     "handle": "@CitizenMilla"
+    },
+    {
+     "url": "https://x.com/AkosuaBragger/status/2127328371764019347",
+     "title": "Who asked you to report this story? You always seem to look for negative stories about Ghana.",
+     "description": "Who asked you to report this story? You always seem to look for negative stories about Ghana. Anyway, since you're reporting it, let me make it clear: Chinese nationals and our own political leaders are behind these illegal mining activities.",
+     "snippet": "Who asked you to report this story? You always seem to look for negative stories about Ghana. Anyway, since you're reporting it, let me make it clear: Chinese nationals and our own political leaders are behind these illegal mining activities.",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Stephanie",
+     "handle": "@AkosuaBragger"
+    },
+    {
+     "url": "https://x.com/kwesi_eb/status/2127731026025754905",
+     "title": "I'm not avoiding accountability but the Chinese invested millions into it , local Ghanaian citizens didn't.",
+     "description": "I'm not avoiding accountability but the Chinese invested millions into it , local Ghanaian citizens didn't. The Chinese bought the land & employed Ghanaians just like the mining corporations do, are the big mining corporations responsible for land degradation or the locals?",
+     "snippet": "I'm not avoiding accountability but the Chinese invested millions into it , local Ghanaian citizens didn't. The Chinese bought the land & employed Ghanaians just like the mining corporations do, are the big mining corporations responsible for land degradation or the locals?",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "kwesi💜",
+     "handle": "@kwesi_eb"
+    },
+    {
+     "url": "https://x.com/theboahen/status/2127578970522599431",
+     "title": "Show me one documented case of a British national arrested for galamsey in Ghana.",
+     "description": "Show me one documented case of a British national arrested for galamsey in Ghana. Chinese involvement in destroying our lands and rivers is well documented. Calling established facts a conspiracy doesn’t make you informed; it exposes your ignorance. A decade of local and international media investigations is available online. They didn’t start now and will never stop exposing our greed.",
+     "snippet": "Show me one documented case of a British national arrested for galamsey in Ghana. Chinese involvement in destroying our lands and rivers is well documented. Calling established facts a conspiracy doesn’t make you informed; it exposes your ignorance. A decade of local and international media investigations is available online. They didn’t start now and will never stop exposing our greed.",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "🔱Boahen",
+     "handle": "@theboahen"
+    },
+    {
+     "url": "https://x.com/theboahen/status/2127370194511380493",
+     "title": "It's China. Just search foreigners' involvement in galamsey-Ghana. All documented arrests involve Chinese nationals.",
+     "description": "It's China. Just search foreigners' involvement in galamsey-Ghana. All documented arrests involve Chinese nationals.",
+     "snippet": "It's China. Just search foreigners' involvement in galamsey-Ghana. All documented arrests involve Chinese nationals.",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "🔱Boahen",
+     "handle": "@theboahen"
+    },
+    {
+     "url": "https://x.com/PascalDpilot/status/2127511599372288336",
+     "title": "Your arguments against dis ppl r so weak !",
+     "description": "Your arguments against dis ppl r so weak ! D truth is naija cannot invest what China has put into their land but then d Chinese are d reason why galamsey will last forever. Ghana is a neo-colonial outpost of Beijing. Take naija out of it",
+     "snippet": "Your arguments against dis ppl r so weak ! D truth is naija cannot invest what China has put into their land but then d Chinese are d reason why galamsey will last forever. Ghana is a neo-colonial outpost of Beijing. Take naija out of it",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "2️⃣2️⃣",
+     "handle": "@PascalDpilot"
+    },
+    {
+     "url": "https://x.com/onua_zionfelix/status/2128140402389651526",
+     "title": "How I Became CEO of “China EV” Car Company In Ghana - Yaw Dabo Tours Showroom & His New Jetour Car",
+     "description": "How I Became CEO of “China EV” Car Company In Ghana - Yaw Dabo Tours Showroom & His New Jetour Car",
+     "snippet": "How I Became CEO of “China EV” Car Company In Ghana - Yaw Dabo Tours Showroom & His New Jetour Car",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Zionfelix",
+     "handle": "@onua_zionfelix"
+    }
+   ]
+  }
+ ]
+}

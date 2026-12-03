@@ -1,0 +1,116 @@
+{
+ "query": "Mali China Chinese company agreement Bamako",
+ "_tag": "soc_cn_ml",
+ "platforms": [
+  {
+   "name": "x",
+   "label": "X",
+   "kind": "social",
+   "fulltext": true,
+   "engine": "xai-xsearch",
+   "model": "grok-4.7",
+   "results": [
+    {
+     "url": "https://x.com/beyondB_DAG/status/2127383083263393894",
+     "title": "🇲🇱🇨🇳Trade between Mali and China reached US$2.052 billion between January and September 2026, a 79.53% increase compared to the same period",
+     "description": "🇲🇱🇨🇳Trade between Mali and China reached US$2.052 billion between January and September 2026, a 79.53% increase compared to the same period in 2025. The announcement was made on November 26 in Bamako by the Chinese Ambassador to Mali, Li Xiang. This growth is accompanied by a dramatic 508.26% increase in Malian exports to China. According to the diplomat, this momentum is driven in particular by the Economic Partnership Agreement for Shared Development signed in 2026 and China's zero-tariff policy on certain products. Lithium is among the sectors illustrating this trade cooperation. By 2025, Malian exports to China had already increased by 235%, largely thanks to the first shipments of lithium spodumene from the Goulamina mine, which totaled 338,773 tons and were valued at 284.272 billion CFA francs. Beyond trade, Beijing and Bamako are continuing their cooperation in the areas of solar energy, digital technology, vocational training, health, and social infrastructure. This announcement coincides with the 66th anniversary of diplomatic relations between Mali and China. Source:\n\n APAnews",
+     "snippet": "🇲🇱🇨🇳Trade between Mali and China reached US$2.052 billion between January and September 2026, a 79.53% increase compared to the same period in 2025. The announcement was made on November 26 in Bamako by the Chinese Ambassador to Mali, Li Xiang. This growth is accompanied by a dramatic 508.26% increase in Malian exports to China. According to the diplomat, this momentum is driven in particular by the Economic Partnership Agreement for Shared Development signed in 2026 and China's zero-tariff policy on certain products. Lithium is among the sectors illustrating this trade cooperation. By 2025, Malian exports to China had already increased by 235%, largely thanks to the first shipments of lithium spodumene from the Goulamina mine, which totaled 338,773 tons and were valued at 284.272 billion CFA francs. Beyond trade, Beijing and Bamako are continuing their cooperation in the areas of solar energy, digital technology, vocational training, health, and social infrastructure. This announcement coincides with the 66th anniversary of diplomatic relations between Mali and China. Source:\n\n APAnews",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Sahel Revolutionary Soldier",
+     "handle": "@beyondB_DAG"
+    },
+    {
+     "url": "https://x.com/codiallo/status/2127798864094605577",
+     "title": "2,052 milliards de dollars d'échanges entre la Chine et le Mali en neuf mois, et des exportations maliennes vers la Chine multipliées par si",
+     "description": "2,052 milliards de dollars d'échanges entre la Chine et le Mali en neuf mois, et des exportations maliennes vers la Chine multipliées par six. C'est le chiffre annoncé fin novembre par l'ambassadeur de Chine à Bamako, S.E.M. Li Xiang.\n\nC'est une bonne nouvelle pour nos relations économiques. Mais derrière ce chiffre, il y a surtout une mine : Goulamina. Le lithium y est extrait et concentré au Mali, puis converti en Chine. L'État malien détient 35 % de la société d'exploitation ; la valeur ajoutée industrielle, elle, reste pour le moment en Chine.\n\nPour une entreprise malienne, les vraies questions sont devant nous: \n- l'usine de transformation du spodumène annoncée à l'inauguration de la mine verra-t-elle le jour ?\n- quelles mesures concrètes suivront les échanges sur l'orpaillage illégal, abordé par l'ambassadeur ?\n- la raffinerie d'or nationale sera-t-elle au rendez-vous de juin 2027 ?\n\nAvec l'équipe Bitrun, nous avons consacré à ce sujet notre fiche thématique de décembre : chiffres vérifiés, sources, et points de vigilance par secteur. Exceptionnellement, nous l'offrons à tous : elle est à lire gratuitement sur le site.\n\n👉 https://t.co/IN4oibKFG9\n\n#Mali #Chine #Lithium #Mines #Sahel #IntelligenceÉconomique",
+     "snippet": "2,052 milliards de dollars d'échanges entre la Chine et le Mali en neuf mois, et des exportations maliennes vers la Chine multipliées par six. C'est le chiffre annoncé fin novembre par l'ambassadeur de Chine à Bamako, S.E.M. Li Xiang.\n\nC'est une bonne nouvelle pour nos relations économiques. Mais derrière ce chiffre, il y a surtout une mine : Goulamina. Le lithium y est extrait et concentré au Mali, puis converti en Chine. L'État malien détient 35 % de la société d'exploitation ; la valeur ajoutée industrielle, elle, reste pour le moment en Chine.\n\nPour une entreprise malienne, les vraies questions sont devant nous: \n- l'usine de transformation du spodumène annoncée à l'inauguration de la mine verra-t-elle le jour ?\n- quelles mesures concrètes suivront les échanges sur l'orpaillage illégal, abordé par l'ambassadeur ?\n- la raffinerie d'or nationale sera-t-elle au rendez-vous de juin 2027 ?\n\nAvec l'équipe Bitrun, nous avons consacré à ce sujet notre fiche thématique de décembre : chiffres vérifiés, sources, et points de vigilance par secteur. Exceptionnellement, nous l'offrons à tous : elle est à lire gratuitement sur le site.\n\n👉 https://t.co/IN4oibKFG9\n\n#Mali #Chine #Lithium #Mines #Sahel #IntelligenceÉconomique",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Cheick Oumar Diallo",
+     "handle": "@codiallo"
+    },
+    {
+     "url": "https://x.com/RFIAfrique/status/2127739774546895050",
+     "title": "Les relations économiques entre le Mali et la Chine s’accélèrent.",
+     "description": "Les relations économiques entre le Mali et la Chine s’accélèrent. Sur les neuf premiers mois de l’année, les échanges commerciaux entre les deux pays ont augmenté de près de 80 %, selon les chiffres dévoilés le 26 novembre 2026 par l’ambassadeur chinois à Bamako. Une progression spectaculaire, sur fond d'exploitation croissante d'un minerai stratégique pour Pékin : le lithium.",
+     "snippet": "Les relations économiques entre le Mali et la Chine s’accélèrent. Sur les neuf premiers mois de l’année, les échanges commerciaux entre les deux pays ont augmenté de près de 80 %, selon les chiffres dévoilés le 26 novembre 2026 par l’ambassadeur chinois à Bamako. Une progression spectaculaire, sur fond d'exploitation croissante d'un minerai stratégique pour Pékin : le lithium.",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "RFI Afrique",
+     "handle": "@RFIAfrique"
+    },
+    {
+     "url": "https://x.com/BitrunAfrica/status/2127799604343079078",
+     "title": "📌 Fiche thématique de décembre : Chine–Mali, des échanges dopés par le lithium, une valeur ajoutée qui reste, pour le moment, en Chine.",
+     "description": "📌 Fiche thématique de décembre : Chine–Mali, des échanges dopés par le lithium, une valeur ajoutée qui reste, pour le moment, en Chine.\n\nLe 25 novembre, l'ambassade de Chine a annoncé 2,052 milliards de dollars d'échanges avec le Mali sur janvier-septembre 2026 (+79,5 %) et des exportations maliennes vers la Chine en hausse de 508 %.\n\nCe que nous en retenons : \n✅ Le bond suit l'entrée en production du lithium de Goulamina (Ganfeng 65 %, État malien 35 %). \n✅ Le spodumène est concentré au Mali, exporté par Abidjan et converti en Chine. \n✅ L'orpaillage illégal a été abordé par l'ambassadeur ; les mesures concrètes restent à suivre. \n✅ 4 dossiers à suivre en 2027 : usine de transformation du spodumène, raffinerie d'or, centrale solaire de Safo, statistiques détaillées du commerce.\n\n📖 La fiche complète (2 pages, sources et actions par secteur) est offerte : à lire gratuitement ici : https://t.co/T9sKCWPmUF\n\nChaque mois, une nouvelle fiche thématique est réservée aux abonnés de la formule Organisation, avec la note de veille mensuelle, la question du mois et un échange de 30 minutes avec nos analystes.\n\n🎁 Jusqu'au 31 janvier 2027 : un mois offert pour tout abonnement de trois mois ou d'un an. 👉 Formules : https://t.co/RBiKYbk1Tf 💬 WhatsApp +223 78 08 10 10\n\n#Mali #Chine #Lithium #Goulamina #Mines #AES #VeilleStratégique",
+     "snippet": "📌 Fiche thématique de décembre : Chine–Mali, des échanges dopés par le lithium, une valeur ajoutée qui reste, pour le moment, en Chine.\n\nLe 25 novembre, l'ambassade de Chine a annoncé 2,052 milliards de dollars d'échanges avec le Mali sur janvier-septembre 2026 (+79,5 %) et des exportations maliennes vers la Chine en hausse de 508 %.\n\nCe que nous en retenons : \n✅ Le bond suit l'entrée en production du lithium de Goulamina (Ganfeng 65 %, État malien 35 %). \n✅ Le spodumène est concentré au Mali, exporté par Abidjan et converti en Chine. \n✅ L'orpaillage illégal a été abordé par l'ambassadeur ; les mesures concrètes restent à suivre. \n✅ 4 dossiers à suivre en 2027 : usine de transformation du spodumène, raffinerie d'or, centrale solaire de Safo, statistiques détaillées du commerce.\n\n📖 La fiche complète (2 pages, sources et actions par secteur) est offerte : à lire gratuitement ici : https://t.co/T9sKCWPmUF\n\nChaque mois, une nouvelle fiche thématique est réservée aux abonnés de la formule Organisation, avec la note de veille mensuelle, la question du mois et un échange de 30 minutes avec nos analystes.\n\n🎁 Jusqu'au 31 janvier 2027 : un mois offert pour tout abonnement de trois mois ou d'un an. 👉 Formules : https://t.co/RBiKYbk1Tf 💬 WhatsApp +223 78 08 10 10\n\n#Mali #Chine #Lithium #Goulamina #Mines #AES #VeilleStratégique",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "₿itrun",
+     "handle": "@BitrunAfrica"
+    },
+    {
+     "url": "https://x.com/CapIvoire_Info/status/2128059618832306494",
+     "title": "1/6 🇲🇱🇨🇳 +508 % en neuf mois : le boom des exportations maliennes vers la Chine.",
+     "description": "1/6 🇲🇱🇨🇳 +508 % en neuf mois : le boom des exportations maliennes vers la Chine.\n\nSelon l’ambassadeur chinois à Bamako, les ventes du Mali vers la Chine auraient été multipliées par six entre janvier et septembre 2026.\n\nMais où se crée la valeur ajoutée ?",
+     "snippet": "1/6 🇲🇱🇨🇳 +508 % en neuf mois : le boom des exportations maliennes vers la Chine.\n\nSelon l’ambassadeur chinois à Bamako, les ventes du Mali vers la Chine auraient été multipliées par six entre janvier et septembre 2026.\n\nMais où se crée la valeur ajoutée ?",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Cap’Ivoire Info",
+     "handle": "@CapIvoire_Info"
+    },
+    {
+     "url": "https://x.com/CapIvoire_Info/status/2128059624074961162",
+     "title": "2/6 ⛏️ Le lithium au cœur des échanges.",
+     "description": "2/6 ⛏️ Le lithium au cœur des échanges.\n\nSelon l’APEX-Mali, le pays aurait exporté vers la Chine 338 773 tonnes de concentré de lithium en 2025, pour 284,272 milliards FCFA.\n\nÀ Goulamina, Ganfeng détient 65 % du capital, contre 35 % pour la partie malienne.",
+     "snippet": "2/6 ⛏️ Le lithium au cœur des échanges.\n\nSelon l’APEX-Mali, le pays aurait exporté vers la Chine 338 773 tonnes de concentré de lithium en 2025, pour 284,272 milliards FCFA.\n\nÀ Goulamina, Ganfeng détient 65 % du capital, contre 35 % pour la partie malienne.",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Cap’Ivoire Info",
+     "handle": "@CapIvoire_Info"
+    },
+    {
+     "url": "https://x.com/CapIvoire_Info/status/2128059627589828799",
+     "title": "3/6 🏭 Le minerai est concentré au Mali, puis expédié en Chine pour y être transformé.",
+     "description": "3/6 🏭 Le minerai est concentré au Mali, puis expédié en Chine pour y être transformé.\n\nDès 2023, Ganfeng et Leo Lithium envisageaient pourtant d’étudier un projet d’usine de conversion.\n\nAucune concrétisation au Mali n’est documentée.",
+     "snippet": "3/6 🏭 Le minerai est concentré au Mali, puis expédié en Chine pour y être transformé.\n\nDès 2023, Ganfeng et Leo Lithium envisageaient pourtant d’étudier un projet d’usine de conversion.\n\nAucune concrétisation au Mali n’est documentée.",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Cap’Ivoire Info",
+     "handle": "@CapIvoire_Info"
+    },
+    {
+     "url": "https://x.com/CapIvoire_Info/status/2128059631033303089",
+     "title": "4/6 ⚖️ Pour l’or, Bamako a choisi une autre voie.",
+     "description": "4/6 ⚖️ Pour l’or, Bamako a choisi une autre voie.\n\nEn juin 2025, Assimi Goïta a lancé avec le groupe russe Yadran un projet de raffinerie d’une capacité annuelle de 200 tonnes.\n\nPourquoi ne pas développer aussi la transformation locale du lithium ?",
+     "snippet": "4/6 ⚖️ Pour l’or, Bamako a choisi une autre voie.\n\nEn juin 2025, Assimi Goïta a lancé avec le groupe russe Yadran un projet de raffinerie d’une capacité annuelle de 200 tonnes.\n\nPourquoi ne pas développer aussi la transformation locale du lithium ?",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Cap’Ivoire Info",
+     "handle": "@CapIvoire_Info"
+    },
+    {
+     "url": "https://x.com/CapIvoire_Info/status/2128059635454357942",
+     "title": "5/6 🌍 Le Zimbabwe a restreint les exportations de concentré pour favoriser la transformation locale.",
+     "description": "5/6 🌍 Le Zimbabwe a restreint les exportations de concentré pour favoriser la transformation locale.\n\nLe groupe chinois Huayou y dispose d’une usine de sulfate de lithium de 400 millions de dollars.\n\nAu Mali, les difficultés énergétiques compliquent cette ambition.",
+     "snippet": "5/6 🌍 Le Zimbabwe a restreint les exportations de concentré pour favoriser la transformation locale.\n\nLe groupe chinois Huayou y dispose d’une usine de sulfate de lithium de 400 millions de dollars.\n\nAu Mali, les difficultés énergétiques compliquent cette ambition.",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Cap’Ivoire Info",
+     "handle": "@CapIvoire_Info"
+    },
+    {
+     "url": "https://x.com/CapIvoire_Info/status/2128059641489944938",
+     "title": "6/6 💬 Pourquoi les industriels chinois investissent-ils dans la transformation du lithium au Zimbabwe, alors que le Mali continue d’expédier",
+     "description": "6/6 💬 Pourquoi les industriels chinois investissent-ils dans la transformation du lithium au Zimbabwe, alors que le Mali continue d’expédier son concentré vers la Chine ?\n\nQue devrait exiger Bamako de ses partenaires chinois ?\n\n#Mali #Chine #Lithium",
+     "snippet": "6/6 💬 Pourquoi les industriels chinois investissent-ils dans la transformation du lithium au Zimbabwe, alors que le Mali continue d’expédier son concentré vers la Chine ?\n\nQue devrait exiger Bamako de ses partenaires chinois ?\n\n#Mali #Chine #Lithium",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Cap’Ivoire Info",
+     "handle": "@CapIvoire_Info"
+    }
+   ]
+  }
+ ]
+}

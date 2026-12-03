@@ -1,0 +1,116 @@
+{
+ "query": "United States Nigeria AFRICOM ambassador cooperation",
+ "_tag": "soc_us_ng",
+ "platforms": [
+  {
+   "name": "x",
+   "label": "X",
+   "kind": "social",
+   "fulltext": true,
+   "engine": "xai-xsearch",
+   "model": "grok-4.7",
+   "results": [
+    {
+     "url": "https://x.com/USAfricaCommand/status/2127330447969423402",
+     "title": "A @usairforce C-17 recently delivered defense equipment to the @DHQNigeria via a bilateral FMS agreement.",
+     "description": "A @usairforce C-17 recently delivered defense equipment to the @DHQNigeria via a bilateral FMS agreement.\n\nThis strengthens strategic cooperation to support Nigerian-led counterterrorism efforts—by invitation and rooted in mutual respect for sovereignty.",
+     "snippet": "A @usairforce C-17 recently delivered defense equipment to the @DHQNigeria via a bilateral FMS agreement.\n\nThis strengthens strategic cooperation to support Nigerian-led counterterrorism efforts—by invitation and rooted in mutual respect for sovereignty.",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "U.S. Africa Command (AFRICOM)",
+     "handle": "@USAfricaCommand"
+    },
+    {
+     "url": "https://x.com/ADCVanguard_/status/2127705264224952519",
+     "title": "No type, no quantity, no value.",
+     "description": "No type, no quantity, no value. That is what Nigerians have been told about the latest consignment of US military equipment delivered to the Nigerian Air Force, according to SaharaReporters.\n\nThe facts as reported. The US Africa Command, AFRICOM, said on its X handle on Monday that a US Air Force C-17 recently flew the equipment to Nigeria under a bilateral Foreign Military Sales agreement. AFRICOM said the delivery strengthens cooperation to support Nigerian led counterterrorism efforts and comes by invitation, rooted in respect for sovereignty. The Office of the Special Adviser to the President on Social Media confirmed it, saying the equipment was delivered in November 2026. SaharaReporters notes that neither AFRICOM nor the presidency disclosed the type, quantity or value of the equipment, and that an earlier consignment arrived in September under a similar agreement.\n\nNobody serious is against Nigeria buying the tools to fight terrorists. Soldiers and airmen on the front lines deserve the best equipment money can buy. Communities in Borno, Zamfara, Benue, Plateau and Niger deserve protection. That is not the argument.\n\nThe argument is about accountability. Foreign Military Sales are paid for. Nigerian taxpayers are paying. When two governments say equipment has arrived but neither will say what it is or what it cost, citizens are entitled to ask questions. In the United States, major arms sales notifications to Congress are routinely published. Nigerians should not get less information about their own purchases than Americans get about theirs.\n\nThere is a history here. Nigerians remember arms procurement scandals from the past, investigated by anti-corruption agencies and argued over in courts for years. Every unexplained defence purchase revives that memory, fairly or not. Transparency protects honest officials as much as it exposes dishonest ones.\n\nThe National Assembly has committees on defence and air force matters. They should ask for a briefing, in closed session if necessary, and publish at least the total value and the general category of what was bought. The Ministry of Defence can say how the equipment will be used, without endangering operations.\n\nThe ADC's published priorities put intelligence led security, better equipment and welfare for personnel, and accountability in public spending side by side. Those are not opposites. A military that is well funded and properly audited is a stronger military.\n\nThere is also a sovereignty question that AFRICOM itself raised. If cooperation is rooted in mutual respect, then Nigerians should hear the terms from their own government first.\n\nInsecurity has killed too many Nigerians for anyone to play politics with it. That is exactly why the public deserves to know what its money is buying. Tell us the value. Tell us what it does. Then let results on the ground speak.",
+     "snippet": "No type, no quantity, no value. That is what Nigerians have been told about the latest consignment of US military equipment delivered to the Nigerian Air Force, according to SaharaReporters.\n\nThe facts as reported. The US Africa Command, AFRICOM, said on its X handle on Monday that a US Air Force C-17 recently flew the equipment to Nigeria under a bilateral Foreign Military Sales agreement. AFRICOM said the delivery strengthens cooperation to support Nigerian led counterterrorism efforts and comes by invitation, rooted in respect for sovereignty. The Office of the Special Adviser to the President on Social Media confirmed it, saying the equipment was delivered in November 2026. SaharaReporters notes that neither AFRICOM nor the presidency disclosed the type, quantity or value of the equipment, and that an earlier consignment arrived in September under a similar agreement.\n\nNobody serious is against Nigeria buying the tools to fight terrorists. Soldiers and airmen on the front lines deserve the best equipment money can buy. Communities in Borno, Zamfara, Benue, Plateau and Niger deserve protection. That is not the argument.\n\nThe argument is about accountability. Foreign Military Sales are paid for. Nigerian taxpayers are paying. When two governments say equipment has arrived but neither will say what it is or what it cost, citizens are entitled to ask questions. In the United States, major arms sales notifications to Congress are routinely published. Nigerians should not get less information about their own purchases than Americans get about theirs.\n\nThere is a history here. Nigerians remember arms procurement scandals from the past, investigated by anti-corruption agencies and argued over in courts for years. Every unexplained defence purchase revives that memory, fairly or not. Transparency protects honest officials as much as it exposes dishonest ones.\n\nThe National Assembly has committees on defence and air force matters. They should ask for a briefing, in closed session if necessary, and publish at least the total value and the general category of what was bought. The Ministry of Defence can say how the equipment will be used, without endangering operations.\n\nThe ADC's published priorities put intelligence led security, better equipment and welfare for personnel, and accountability in public spending side by side. Those are not opposites. A military that is well funded and properly audited is a stronger military.\n\nThere is also a sovereignty question that AFRICOM itself raised. If cooperation is rooted in mutual respect, then Nigerians should hear the terms from their own government first.\n\nInsecurity has killed too many Nigerians for anyone to play politics with it. That is exactly why the public deserves to know what its money is buying. Tell us the value. Tell us what it does. Then let results on the ground speak.",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "ADC Vanguard",
+     "handle": "@ADCVanguard_"
+    },
+    {
+     "url": "https://x.com/AjagbeEyitayo/status/2128007795316281398",
+     "title": "The United States has delivered military equipment to Nigeria as part of efforts to support the counterterrorism efforts of Africa’s largest",
+     "description": "The United States has delivered military equipment to Nigeria as part of efforts to support the counterterrorism efforts of Africa’s largest democracy.\n\nThe US Africa Command (AFRICOM) announced the delivery in a post on X on Monday.\n\nAFRICOM said the equipment arrived aboard a US Air Force C-17 aircraft under a bilateral foreign military sales (FMS) agreement.\n\n“This strengthens strategic cooperation to support Nigerian-led counterterrorism efforts—by invitation and rooted in mutual respect for sovereignty,” AFRICOM said.\n\nThe latest delivery follows an earlier consignment of US military handed over to the Nigerian Air Force in September under a similar FMS agreement.",
+     "snippet": "The United States has delivered military equipment to Nigeria as part of efforts to support the counterterrorism efforts of Africa’s largest democracy.\n\nThe US Africa Command (AFRICOM) announced the delivery in a post on X on Monday.\n\nAFRICOM said the equipment arrived aboard a US Air Force C-17 aircraft under a bilateral foreign military sales (FMS) agreement.\n\n“This strengthens strategic cooperation to support Nigerian-led counterterrorism efforts—by invitation and rooted in mutual respect for sovereignty,” AFRICOM said.\n\nThe latest delivery follows an earlier consignment of US military handed over to the Nigerian Air Force in September under a similar FMS agreement.",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Eyitayofunmi 🇳🇬🇳🇬🇳🇬🇳🇬",
+     "handle": "@AjagbeEyitayo"
+    },
+    {
+     "url": "https://x.com/instablog9ja/status/2127671096774185205",
+     "title": "US Delivers Fresh Military Equipment to Nigeria to Support Counter-T£rrorism Operations The United States has delivered another shipment of",
+     "description": "US Delivers Fresh Military Equipment to Nigeria to Support Counter-T£rrorism Operations\n\nThe United States has delivered another shipment of military equipment to Nigeria, barely two months after a similar delivery was made to the Nigerian Air Force under a bilateral Foreign Military Sales agreement.\n\nThe US Africa Command (AFRICOM) disclosed the latest development on Monday through its official X account, stating that a US Air Force C-17 aircraft recently transported defence equipment to Nigeria’s Defence Headquarters.\n\nAlthough AFRICOM did not reveal the nature, quantity or value of the equipment, it said the delivery was intended to strengthen military cooperation between both countries and support Nigeria’s counter-terrorism efforts.",
+     "snippet": "US Delivers Fresh Military Equipment to Nigeria to Support Counter-T£rrorism Operations\n\nThe United States has delivered another shipment of military equipment to Nigeria, barely two months after a similar delivery was made to the Nigerian Air Force under a bilateral Foreign Military Sales agreement.\n\nThe US Africa Command (AFRICOM) disclosed the latest development on Monday through its official X account, stating that a US Air Force C-17 aircraft recently transported defence equipment to Nigeria’s Defence Headquarters.\n\nAlthough AFRICOM did not reveal the nature, quantity or value of the equipment, it said the delivery was intended to strengthen military cooperation between both countries and support Nigeria’s counter-terrorism efforts.",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Instablog9ja",
+     "handle": "@instablog9ja"
+    },
+    {
+     "url": "https://x.com/Policydossier/status/2127871661622043109",
+     "title": "US delivers more military equipment to Nigeria to strengthen counter-terrorism operations.",
+     "description": "US delivers more military equipment to Nigeria to strengthen counter-terrorism operations.\nThe United States has delivered another shipment of defence equipment to Nigeria's Defence Headquarters aboard a US Air Force C-17 aircraft.\nAccording to US Africa Command (AFRICOM), the delivery was made under a bilateral Foreign Military Sales agreement to support Nigeria-led counter-terrorism efforts while respecting the country's sovereignty.\nThe equipment's type, quantity and value were not disclosed.\nThe latest delivery follows a similar shipment in September 2026 to the Nigerian Air Force in Lagos and Kainji, highlighting growing US-Nigeria military cooperation.\nSource: Punch | Policy Dossier",
+     "snippet": "US delivers more military equipment to Nigeria to strengthen counter-terrorism operations.\nThe United States has delivered another shipment of defence equipment to Nigeria's Defence Headquarters aboard a US Air Force C-17 aircraft.\nAccording to US Africa Command (AFRICOM), the delivery was made under a bilateral Foreign Military Sales agreement to support Nigeria-led counter-terrorism efforts while respecting the country's sovereignty.\nThe equipment's type, quantity and value were not disclosed.\nThe latest delivery follows a similar shipment in September 2026 to the Nigerian Air Force in Lagos and Kainji, highlighting growing US-Nigeria military cooperation.\nSource: Punch | Policy Dossier",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Policy Dossier",
+     "handle": "@Policydossier"
+    },
+    {
+     "url": "https://x.com/AfricanHub_/status/2127429001329234172",
+     "title": "The United States has supplied Nigeria with military equipment to strengthen its fight against terrorism and other security threats.",
+     "description": "The United States has supplied Nigeria with military equipment to strengthen its fight against terrorism and other security threats.\n\nAccording to US Africa Command (AFRICOM), the equipment was transported aboard a US Air Force C-17 aircraft and delivered to Nigeria’s Defence Headquarters under an existing Foreign Military Sales agreement between the two countries.\n\nAFRICOM said the delivery is part of ongoing security cooperation aimed at supporting operations led by Nigerian forces against terrorist groups.\n\nNigeria continues to grapple with serious security challenges, including Islamist insurgency in the northeast, armed banditry and widespread kidnappings, as the country prepares for its 2027 general elections.",
+     "snippet": "The United States has supplied Nigeria with military equipment to strengthen its fight against terrorism and other security threats.\n\nAccording to US Africa Command (AFRICOM), the equipment was transported aboard a US Air Force C-17 aircraft and delivered to Nigeria’s Defence Headquarters under an existing Foreign Military Sales agreement between the two countries.\n\nAFRICOM said the delivery is part of ongoing security cooperation aimed at supporting operations led by Nigerian forces against terrorist groups.\n\nNigeria continues to grapple with serious security challenges, including Islamist insurgency in the northeast, armed banditry and widespread kidnappings, as the country prepares for its 2027 general elections.",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "African Hub",
+     "handle": "@AfricanHub_"
+    },
+    {
+     "url": "https://x.com/africansinnews/status/2127889383806119960",
+     "title": "🚨🇳🇬🇺🇸 AFRICOM announced the delivery of new military equipment to Nigeria’s Defence Headquarters via a US Air Force C-17 transport aircraft",
+     "description": "🚨🇳🇬🇺🇸 AFRICOM announced the delivery of new military equipment to Nigeria’s Defence Headquarters via a US Air Force C-17 transport aircraft on November 30. The shipment, part of a bilateral Foreign Military Sales agreement, aims to support Nigeria’s counterterrorism operations.",
+     "snippet": "🚨🇳🇬🇺🇸 AFRICOM announced the delivery of new military equipment to Nigeria’s Defence Headquarters via a US Air Force C-17 transport aircraft on November 30. The shipment, part of a bilateral Foreign Military Sales agreement, aims to support Nigeria’s counterterrorism operations.",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "African News feed.",
+     "handle": "@africansinnews"
+    },
+    {
+     "url": "https://x.com/cgtnafrica/status/2127706432246092191",
+     "title": "The US Africa Command (#AFRICOM) has confirmed delivering military equipment to Nigeria’s Defence Headquarters under a bilateral Foreign Mil",
+     "description": "The US Africa Command (#AFRICOM) has confirmed delivering military equipment to Nigeria’s Defence Headquarters under a bilateral Foreign Military Sales agreement. It aims to strengthen Nigerian-led counterterrorism operations, with AFRICOM stressing that the support is provided at Nigeria’s invitation and respects its sovereignty. (📸: @USAfricaCommand/X)",
+     "snippet": "The US Africa Command (#AFRICOM) has confirmed delivering military equipment to Nigeria’s Defence Headquarters under a bilateral Foreign Military Sales agreement. It aims to strengthen Nigerian-led counterterrorism operations, with AFRICOM stressing that the support is provided at Nigeria’s invitation and respects its sovereignty. (📸: @USAfricaCommand/X)",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "CGTN Africa",
+     "handle": "@cgtnafrica"
+    },
+    {
+     "url": "https://x.com/thecableng/status/2127525713138024623",
+     "title": "PHOTOS: US delivers military equipment to Nigeria The United States has delivered military equipment to Nigeria as part of efforts to suppor",
+     "description": "PHOTOS: US delivers military equipment to Nigeria\n\nThe United States has delivered military equipment to Nigeria as part of efforts to support the counterterrorism efforts of Africa’s largest democracy.\n\nThe US Africa Command (AFRICOM) announced the delivery in a post on X on Monday.",
+     "snippet": "PHOTOS: US delivers military equipment to Nigeria\n\nThe United States has delivered military equipment to Nigeria as part of efforts to support the counterterrorism efforts of Africa’s largest democracy.\n\nThe US Africa Command (AFRICOM) announced the delivery in a post on X on Monday.",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "TheCable",
+     "handle": "@thecableng"
+    },
+    {
+     "url": "https://x.com/NG_Info_News/status/2127712811878896047",
+     "title": "https://www.nigeriainfo.fm/news/homepagelagos/us-delivers-fresh-military-equipment-to-nigeria-for-counter-terrorism-operations1/ The United",
+     "description": "https://www.nigeriainfo.fm/news/homepagelagos/us-delivers-fresh-military-equipment-to-nigeria-for-counter-terrorism-operations1/\n\nThe United States has delivered fresh military equipment to Nigeria to support the fight against terrorism and insurgency.\n\nAFRICOM says the latest delivery will strengthen military cooperation and support Nigeria-led counter-terrorism operations.",
+     "snippet": "https://www.nigeriainfo.fm/news/homepagelagos/us-delivers-fresh-military-equipment-to-nigeria-for-counter-terrorism-operations1/\n\nThe United States has delivered fresh military equipment to Nigeria to support the fight against terrorism and insurgency.\n\nAFRICOM says the latest delivery will strengthen military cooperation and support Nigeria-led counter-terrorism operations.",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Nigeria Info News",
+     "handle": "@NG_Info_News"
+    }
+   ]
+  }
+ ]
+}

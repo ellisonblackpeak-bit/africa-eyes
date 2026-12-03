@@ -1,6 +1,42 @@
 {
  "success": true,
- "results": [],
+ "results": [
+  {
+   "title": "Vietnam Airlines, Vietjet, Vietravel đề xuất lùi khai thác thương mại ở Long Thành",
+   "url": "https://vnexpress.net/vietnam-airlines-vietjet-vietravel-de-xuat-lui-khai-thac-thuong-mai-o-long-thanh-5151297.html",
+   "content": "Sau các hãng quốc tế, Vietnam Airlines, Vietjet, Vietravel Airlines đề xuất lùi thời điểm khai thác thương mại sân bay Long Thành, chờ hoàn thiện hạ tầng, giao thông, dịch vụ.",
+   "published_date": "Wed, 02 Dec 2026 09:31:30 +0700",
+   "score": 0.6
+  },
+  {
+   "title": "BYD mang 8 xe lái thử đến Vietnam Mobility Show 2026",
+   "url": "https://vnexpress.net/byd-mang-8-xe-lai-thu-den-vietnam-mobility-show-2026-5151307.html",
+   "content": "BYD Việt Nam tổ chức lái thử 8 mẫu xe thuần điện và hybrid cắm sạc, đồng thời áp dụng giá bán ưu đãi cho các mẫu xe tại triển lãm ngày 5-6/12.",
+   "published_date": "Wed, 02 Dec 2026 09:30:00 +0700",
+   "score": 0.6
+  },
+  {
+   "title": "VinFast VF Wild – mẫu EREV tâm điểm tại Vietnam Mobility Show",
+   "url": "https://vnexpress.net/vinfast-vf-wild-mau-erev-tam-diem-tai-vietnam-mobility-show-5150961.html",
+   "content": "Mẫu bán tải điện mở rộng phạm vi đầu tiên tại Việt Nam sẽ được VinFast trưng bày, tổ chức lái thử và đưa vào đoàn diễu hành tại Vietnam Mobility Show 2026.",
+   "published_date": "Wed, 02 Dec 2026 09:00:00 +0700",
+   "score": 0.6
+  },
+  {
+   "title": "Runner chạy đêm Hà Nội ấn tượng với điện giải Revive Active Pro",
+   "url": "https://vnexpress.net/runner-chay-dem-ha-noi-an-tuong-voi-dien-giai-revive-active-pro-5150048.html",
+   "content": "Hàng nghìn runner ghé gian hàng Revive trước thềm VM Hanoi Midnight, dùng thử dòng nước điện giải mới và tham gia các hoạt động tương tác.",
+   "published_date": "Wed, 02 Dec 2026 08:50:00 +0700",
+   "score": 0.6
+  },
+  {
+   "title": "Hoàng Thùy Linh, Đen sẽ khuấy động gala Vietnam iContent Awards 2026",
+   "url": "https://vnexpress.net/hoang-thuy-linh-den-se-khuay-dong-gala-vietnam-icontent-awards-2026-5150825.html",
+   "content": "Ca sĩ Hoàng Thùy Linh và rapper Đen sẽ trình diễn loạt hit tại gala trao giải Vietnam iContent Awards 2026 ở TP HCM tối 11/12.",
+   "published_date": "Wed, 02 Dec 2026 08:00:00 +0700",
+   "score": 0.6
+  }
+ ],
  "engine": "rss",
  "_tag": "rss_vnexpress",
  "_query": "https://vnexpress.net/rss/tin-moi-nhat.rss",

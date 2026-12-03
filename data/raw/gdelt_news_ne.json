@@ -1,0 +1,23 @@
+{
+ "success": true,
+ "results": [
+  {
+   "title": "Dialogue , inclusion et cohésion sociale : de nouvelles infrastructures aménagées et équipées pour l  épanouissement des jeunes à Niamey",
+   "url": "https://www.actuniger.com/societe/dialogue-inclusion-et-cohesion-sociale-de-nouvelles-infrastructures-amenagees-et-equipees-pour-lepanouissement-des-jeunes-a-niamey.html",
+   "content": "",
+   "published_date": "2026-12-02T03:30:00Z",
+   "score": 0.5
+  }
+ ],
+ "engine": "gdelt",
+ "_tag": "ne",
+ "_query": "Niger OR Niamey OR uranium OR junta",
+ "_domains": [
+  "actuniger.com",
+  "lesahel.org",
+  "airinfo.org",
+  "malijet.com",
+  "maliweb.net"
+ ],
+ "_days": 3
+}

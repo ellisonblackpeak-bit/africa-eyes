@@ -1,0 +1,116 @@
+{
+ "query": "Nigeria China Chinese company project investment embassy",
+ "_tag": "soc_cn_ng",
+ "platforms": [
+  {
+   "name": "x",
+   "label": "X",
+   "kind": "social",
+   "fulltext": true,
+   "engine": "xai-xsearch",
+   "model": "grok-4.7",
+   "results": [
+    {
+     "url": "https://x.com/thecompasshub/status/2127455162532770217",
+     "title": "Air Peace Returns to China After 4 Years, Targets February 2027.",
+     "description": "Air Peace Returns to China After 4 Years, Targets February 2027.\n\nAir Peace Limited has announced plans to resume direct passenger flights to Guangzhou, China, in February 2027, four years after suspending its operations on the route, as the airline moves to strengthen air connectivity and trade relations between Nigeria and China.\n\nThe airline will also introduce cargo services to facilitate the movement of goods from China to Nigeria and other West African countries, leveraging its extensive African route network.\n\nThe Chairman/Chief Executive Officer of Air Peace, Dr Allen Onyema, disclosed the development at the first anniversary celebration of the Ogun State Chinese Enterprises Association, held on Sunday, November 29, 2026.\n\nThe event attracted over 2,000 Chinese investors, the Chinese Consul-General in Nigeria, a representative of the Inspector-General of Police, members of the diplomatic corps, bank chief executives, traditional rulers from Ogun State and other dignitaries.",
+     "snippet": "Air Peace Returns to China After 4 Years, Targets February 2027.\n\nAir Peace Limited has announced plans to resume direct passenger flights to Guangzhou, China, in February 2027, four years after suspending its operations on the route, as the airline moves to strengthen air connectivity and trade relations between Nigeria and China.\n\nThe airline will also introduce cargo services to facilitate the movement of goods from China to Nigeria and other West African countries, leveraging its extensive African route network.\n\nThe Chairman/Chief Executive Officer of Air Peace, Dr Allen Onyema, disclosed the development at the first anniversary celebration of the Ogun State Chinese Enterprises Association, held on Sunday, November 29, 2026.\n\nThe event attracted over 2,000 Chinese investors, the Chinese Consul-General in Nigeria, a representative of the Inspector-General of Police, members of the diplomatic corps, bank chief executives, traditional rulers from Ogun State and other dignitaries.",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "The Compass Hub",
+     "handle": "@thecompasshub"
+    },
+    {
+     "url": "https://x.com/Spearhead_Af/status/2128138139277386031",
+     "title": "Nigeria's Air Peace Opens Direct Flight Route To China 4 years after suspending operations to China, Nigerian airline Air Peace has announce",
+     "description": "Nigeria's Air Peace Opens Direct Flight Route To China\n\n4 years after suspending operations to China, Nigerian airline Air Peace has announced that it will relaunch direct flights to Guangzhou, China, starting February 2027.\n\nThis development comes as China has opened up its market to Africa, tariff-free, and deepened its strategic ties with the continent. For the people of Nigeria, it represents a blossoming relationship with Africa’s largest trading partner, one which stands in sharp contrast to the endless, arrogant parasitism of the West.",
+     "snippet": "Nigeria's Air Peace Opens Direct Flight Route To China\n\n4 years after suspending operations to China, Nigerian airline Air Peace has announced that it will relaunch direct flights to Guangzhou, China, starting February 2027.\n\nThis development comes as China has opened up its market to Africa, tariff-free, and deepened its strategic ties with the continent. For the people of Nigeria, it represents a blossoming relationship with Africa’s largest trading partner, one which stands in sharp contrast to the endless, arrogant parasitism of the West.",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "The Spearhead",
+     "handle": "@Spearhead_Af"
+    },
+    {
+     "url": "https://x.com/ChinaGSProject/status/2128187474601984367",
+     "title": "Nigeria’s probe into Chinese retailers puts foreign business practices, local traders’ livelihoods and the future of China-Nigeria commercia",
+     "description": "Nigeria’s probe into Chinese retailers puts foreign business practices, local traders’ livelihoods and the future of China-Nigeria commercial relations under scrutiny.\n\nhttps://chinaglobalsouth.com/2026/12/02/nigeria-probe-chinese-retailers-local-trade-jobs/",
+     "snippet": "Nigeria’s probe into Chinese retailers puts foreign business practices, local traders’ livelihoods and the future of China-Nigeria commercial relations under scrutiny.\n\nhttps://chinaglobalsouth.com/2026/12/02/nigeria-probe-chinese-retailers-local-trade-jobs/",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "The China-Global South Project",
+     "handle": "@ChinaGSProject"
+    },
+    {
+     "url": "https://x.com/bivins1/status/2127352178893570372",
+     "title": "Look at what Chinese investment has done in Nigeria.",
+     "description": "Look at what Chinese investment has done in Nigeria.\nHuaxin acquired Lafarge Africa—and within a year, new production lines were underway at Sagamu and Ashaka, set for commissioning in the next six months.\nIn Benin, a Chinese industrial park producing aluminium frames posted $1 billion in 2025 turnover and employs 30,000 people.\nDangote is about to learn a thing or two about Chinese efficiency.\n— Segun Alebiosu, CEO, FirstBank Nigeria\n#NGX #HBMNG",
+     "snippet": "Look at what Chinese investment has done in Nigeria.\nHuaxin acquired Lafarge Africa—and within a year, new production lines were underway at Sagamu and Ashaka, set for commissioning in the next six months.\nIn Benin, a Chinese industrial park producing aluminium frames posted $1 billion in 2025 turnover and employs 30,000 people.\nDangote is about to learn a thing or two about Chinese efficiency.\n— Segun Alebiosu, CEO, FirstBank Nigeria\n#NGX #HBMNG",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "charles bivins",
+     "handle": "@bivins1"
+    },
+    {
+     "url": "https://x.com/TheYorubaTimes/status/2127343117946830900",
+     "title": "“Look at what the Chinese have done with their investments in Nigeria.",
+     "description": "“Look at what the Chinese have done with their investments in Nigeria. They acquired Lafarge Cement and within one year, they were putting a new production line in Sagamu and Ashaka, which will be commissioned within the next six months.\n\n“In Benin, a Chinese industrial park produces aluminium frames and recorded a turnover of $1 billion in 2025. The industrial park also employs 30,000 workers.”\n\n— Segun Alebiosu, CEO of FirstBank Nigeria.",
+     "snippet": "“Look at what the Chinese have done with their investments in Nigeria. They acquired Lafarge Cement and within one year, they were putting a new production line in Sagamu and Ashaka, which will be commissioned within the next six months.\n\n“In Benin, a Chinese industrial park produces aluminium frames and recorded a turnover of $1 billion in 2025. The industrial park also employs 30,000 workers.”\n\n— Segun Alebiosu, CEO of FirstBank Nigeria.",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "The Yoruba Times",
+     "handle": "@TheYorubaTimes"
+    },
+    {
+     "url": "https://x.com/EkitiArshavin/status/2128208832635486590",
+     "title": "Governor Biodun Oyebanji earlier today, met with the Managing Director of CCECC Nigeria Limited, Mr Eric Shen, and members of his team to re",
+     "description": "Governor Biodun Oyebanji earlier today,  met with the Managing Director of CCECC Nigeria Limited, Mr Eric Shen, and members of his team to review the progress of some ongoing projects being handled by the company across Ekiti State.\n\nRead more👇\nhttps://www.facebook.com/share/p/1A4t9FDEPE/",
+     "snippet": "Governor Biodun Oyebanji earlier today,  met with the Managing Director of CCECC Nigeria Limited, Mr Eric Shen, and members of his team to review the progress of some ongoing projects being handled by the company across Ekiti State.\n\nRead more👇\nhttps://www.facebook.com/share/p/1A4t9FDEPE/",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Arshavin🇳🇬💥💪",
+     "handle": "@EkitiArshavin"
+    },
+    {
+     "url": "https://x.com/Mirabiu/status/2128182816932344047",
+     "title": "Originally, China Exim Bank was expected to finance the project.",
+     "description": "Originally, China Exim Bank was expected to finance the project.\nAfter its withdrawal, the Nigerian government and the contractor, China Civil Engineering Construction Corporation (CCECC), sought another financier.They approached the China Development Bank (CDB).",
+     "snippet": "Originally, China Exim Bank was expected to finance the project.\nAfter its withdrawal, the Nigerian government and the contractor, China Civil Engineering Construction Corporation (CCECC), sought another financier.They approached the China Development Bank (CDB).",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "venom🐍🐍🐍",
+     "handle": "@Mirabiu"
+    },
+    {
+     "url": "https://x.com/OlayinkaLere/status/2128166657730240589",
+     "title": "Wike vows to deliver 10 FCT projects before end of December, tackles Amaechi over Rivers funds The Minister of the Nigerian Federal Capital",
+     "description": "Wike vows to deliver 10 FCT projects before end of December, tackles Amaechi over Rivers funds\n\nThe Minister of the Nigerian Federal Capital Territory (FCT), Mr Nyesom Wike, has assured residents that 10 major road projects across the territory will be completed and handed over within the next two to three weeks.\n\nWike gave the assurance on Wednesday, in Abuja while speaking with journalists shortly after inspecting ongoing projects at Kaura, the Tungan Madaki–Zuba corridor, and and the road network spanning Zaudna, Kabba, and Kagini communities near Dei Dei, all within Abuja Municipal Area council, AMAC.\n\nThe minister expressed satisfaction with the pace and quality of work executed by the contractors, noting that Infosys had nearly completed asphalting at Kaura, while CCECC was set to hand over the Tungan Madaki–Zuba stretch within three weeks.\n\nHe added that stone-base work at  Kagini was almost concluded, leaving only asphalting ahead of the December commissioning deadline.\n\n\"We are happy and we are working very hard to see that, as promised to the people of the FCT, these 10 projects will be handed over to them in December before the elections,\" Wike said.\n\nOn traffic management, the minister warned commercial drivers against illegal roadside parking and picking up passengers at unauthorized points.\n\nHe explained that his administration had temporarily exercised restraint in enforcement due to the political season, but stressed that full compliance would be enforced once new government buses and taxis are fully deployed.\n\n\"Be assured we are going to be hard on them. When our buses and taxis are fully out, no driver will escape it. We will impound their vehicles and we will also prosecute them,\" he stated.\n\nReacting to remarks by former Minister of Transportation and current Vice Presidential Candidate of the Africa Democratic Congress, ADC, Mr Rotimi Amaechi, who alleged at the party rally in Ekiti State that Nigerians were experiencing hardship under the ruling party, Wike accused the former Rivers governor of lacking moral standing.\n\nWike challenged Amaechi to account for public funds managed during his tenure in Rivers State, alleging unaccounted sums of 10 million dollars for fumigation, $39 million for the Karibi-Whyte Hospital, N68 billion for the monorail project, and $308 million from the sale of state gas turbines.\n\n\"Look at how we are opening all the communities and linking farmlands to the city to cushion hardship. Amaechi should go and answer the questions being asked in Rivers before talking about hardship while flying in a private jet,\" Wike said.\n\nDismissing claims that his infrastructural drive was concentrated in rural areas with low voter turnout, the minister noted that Kaura, Kagini, and Apo-Karshi are all situated within the Abuja Municipal Area Council (AMAC).\n\nHe described critics of his administration's urban impact as \"a few elites\" who hardly participate in voting, expressing confidence that President Bola Tinubu would win AMAC, the entire FCT, and Rivers State in the 2027 general elections.\n\n\"Mark today, December 2; we will win AMAC and we will win the FCT. Just as Rivers State is in the kitty, the FCT is also in the kitty,\" Wike added, urging journalists and residents to perform their civic duty by voting on election day.",
+     "snippet": "Wike vows to deliver 10 FCT projects before end of December, tackles Amaechi over Rivers funds\n\nThe Minister of the Nigerian Federal Capital Territory (FCT), Mr Nyesom Wike, has assured residents that 10 major road projects across the territory will be completed and handed over within the next two to three weeks.\n\nWike gave the assurance on Wednesday, in Abuja while speaking with journalists shortly after inspecting ongoing projects at Kaura, the Tungan Madaki–Zuba corridor, and and the road network spanning Zaudna, Kabba, and Kagini communities near Dei Dei, all within Abuja Municipal Area council, AMAC.\n\nThe minister expressed satisfaction with the pace and quality of work executed by the contractors, noting that Infosys had nearly completed asphalting at Kaura, while CCECC was set to hand over the Tungan Madaki–Zuba stretch within three weeks.\n\nHe added that stone-base work at  Kagini was almost concluded, leaving only asphalting ahead of the December commissioning deadline.\n\n\"We are happy and we are working very hard to see that, as promised to the people of the FCT, these 10 projects will be handed over to them in December before the elections,\" Wike said.\n\nOn traffic management, the minister warned commercial drivers against illegal roadside parking and picking up passengers at unauthorized points.\n\nHe explained that his administration had temporarily exercised restraint in enforcement due to the political season, but stressed that full compliance would be enforced once new government buses and taxis are fully deployed.\n\n\"Be assured we are going to be hard on them. When our buses and taxis are fully out, no driver will escape it. We will impound their vehicles and we will also prosecute them,\" he stated.\n\nReacting to remarks by former Minister of Transportation and current Vice Presidential Candidate of the Africa Democratic Congress, ADC, Mr Rotimi Amaechi, who alleged at the party rally in Ekiti State that Nigerians were experiencing hardship under the ruling party, Wike accused the former Rivers governor of lacking moral standing.\n\nWike challenged Amaechi to account for public funds managed during his tenure in Rivers State, alleging unaccounted sums of 10 million dollars for fumigation, $39 million for the Karibi-Whyte Hospital, N68 billion for the monorail project, and $308 million from the sale of state gas turbines.\n\n\"Look at how we are opening all the communities and linking farmlands to the city to cushion hardship. Amaechi should go and answer the questions being asked in Rivers before talking about hardship while flying in a private jet,\" Wike said.\n\nDismissing claims that his infrastructural drive was concentrated in rural areas with low voter turnout, the minister noted that Kaura, Kagini, and Apo-Karshi are all situated within the Abuja Municipal Area Council (AMAC).\n\nHe described critics of his administration's urban impact as \"a few elites\" who hardly participate in voting, expressing confidence that President Bola Tinubu would win AMAC, the entire FCT, and Rivers State in the 2027 general elections.\n\n\"Mark today, December 2; we will win AMAC and we will win the FCT. Just as Rivers State is in the kitty, the FCT is also in the kitty,\" Wike added, urging journalists and residents to perform their civic duty by voting on election day.",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Lere Olayinka - Aresa 1",
+     "handle": "@OlayinkaLere"
+    },
+    {
+     "url": "https://x.com/civicunityng/status/2128166078698168639",
+     "title": "Peter Obi blasts Tinubu’s foreign trips… yet Obi has criss-crossed the US, Canada, Germany, the UK and Rome with zero factories, zero jobs a",
+     "description": "Peter Obi blasts Tinubu’s foreign trips… yet Obi has criss-crossed the US, Canada, Germany, the UK and Rome with zero factories, zero jobs and zero signed trade deals to show for it.\n\nObi cites Trump’s China trip as the standard. Both Trump and Tinubu delivered. Tinubu’s state visit elevated Nigeria-China ties to a Comprehensive Strategic Partnership — infrastructure, industry and billions in pledged investment.\n\nBefore the lectures on diplomacy, show the receipts. \n\nWhat exactly did Obi’s globe-trotting bring home?\n\n#Countdown2Election",
+     "snippet": "Peter Obi blasts Tinubu’s foreign trips… yet Obi has criss-crossed the US, Canada, Germany, the UK and Rome with zero factories, zero jobs and zero signed trade deals to show for it.\n\nObi cites Trump’s China trip as the standard. Both Trump and Tinubu delivered. Tinubu’s state visit elevated Nigeria-China ties to a Comprehensive Strategic Partnership — infrastructure, industry and billions in pledged investment.\n\nBefore the lectures on diplomacy, show the receipts. \n\nWhat exactly did Obi’s globe-trotting bring home?\n\n#Countdown2Election",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Civic Unity Nigeria",
+     "handle": "@civicunityng"
+    },
+    {
+     "url": "https://x.com/GaAondu30975/status/2127850623781818560",
+     "title": "\"Yes. Chinese firms are already deep in Nigeria’s power sector Mambila, transmission upgrades, gas plants, and the proposed $2bn super grid.",
+     "description": "\"Yes. Chinese firms are already deep in Nigeria’s power sector Mambila, transmission upgrades, gas plants, and the proposed $2bn super grid. \nThe real issue isn’t getting them involved, it’s making sure we get technology transfer, local jobs, and deals that don’t leave us heavily indebted for decades.",
+     "snippet": "\"Yes. Chinese firms are already deep in Nigeria’s power sector Mambila, transmission upgrades, gas plants, and the proposed $2bn super grid. \nThe real issue isn’t getting them involved, it’s making sure we get technology transfer, local jobs, and deals that don’t leave us heavily indebted for decades.",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Àondu Yaven ga🇳🇬💪🏾",
+     "handle": "@GaAondu30975"
+    }
+   ]
+  }
+ ]
+}
