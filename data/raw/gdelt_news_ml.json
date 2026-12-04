@@ -1,0 +1,51 @@
+{
+ "success": true,
+ "results": [
+  {
+   "title": "Mali : la TikTokeuse Saïda Aina Minta placée sous mandat de dépôt",
+   "url": "https://malijet.com/les_faits_divers_au_mali/313111-mali-la-tiktokeuse-saida-aina-minta-placee-sous-mandat-de.html",
+   "content": "",
+   "published_date": "2026-12-04T02:30:00Z",
+   "score": 0.5
+  },
+  {
+   "title": "Formation professionnelle : le Mali sinspire du modèle suisse",
+   "url": "https://malijet.com/actualite-politique-au-mali/313101-formation-professionnelle-le-mali-sinspire-du-modele-suis.html",
+   "content": "",
+   "published_date": "2026-12-04T01:30:00Z",
+   "score": 0.5
+  },
+  {
+   "title": "Abuja : la CEDEAO et la France font le point sur la situation au Sahel",
+   "url": "https://malijet.com/actualite-politique-au-mali/313102-abuja-la-cedeao-et-la-france-font-le-point-sur-la-situatio.html",
+   "content": "",
+   "published_date": "2026-12-04T01:30:00Z",
+   "score": 0.5
+  },
+  {
+   "title": "9ᵉ JOURNÉE CANAM : LE COMITÉ SYNDICAL MOBILISE LES ACTEURS AUTOUR DES ENJEUX DU RAMU ET DE LA DIGITALISATION DES SOINS DE SANTÉ",
+   "url": "https://malijet.com/la_sante_au_mali/313112-9-journee-canam-le-comite-syndical-mobilise-les-acteurs-a.html",
+   "content": "",
+   "published_date": "2026-12-04T02:30:00Z",
+   "score": 0.5
+  },
+  {
+   "title": "Afrique : Blocage des roues - Les répercussions de la corruption sur le bien - être",
+   "url": "https://fr.allafrica.com/stories/202612040130.html",
+   "content": "",
+   "published_date": "2026-12-04T11:00:00Z",
+   "score": 0.5
+  }
+ ],
+ "engine": "gdelt",
+ "_tag": "ml",
+ "_query": "Mali OR Bamako OR jihadist OR orpaillage",
+ "_domains": [
+  "malijet.com",
+  "maliweb.net",
+  "reuters.com",
+  "africanews.com",
+  "allafrica.com"
+ ],
+ "_days": 3
+}

@@ -2,17 +2,17 @@
  "success": true,
  "results": [
   {
-   "title": "Mali : les jihadistes du JNIM imposent un blocus sur la ville de Tonka - Journal de l'Afrique - France 24",
-   "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261127-mali-les-djihadistes-du-jnim-impose-un-blocus-sur-la-ville-de-tonka",
-   "snippet": "Les jihadistes du Groupe de Soutien à l'islam et aux musulmans (JNIM) affilié à Al-Qaïda, imposent depuis ce vendredi un blocus à Tonka, localité du nord du Mali. C'est l'installation, depuis quelques semaines, dans cette ville située dans la région de Tombouctou d'un détachement des forces russes d'Africa Corps et de l'armée malienne qui suscite l'ire des jihadistes. [...] # Mali : les jihadistes",
-   "published": "Fri, 27 Nov 2026 22:30:34 GMT",
-   "source": "tavily"
-  },
-  {
    "title": "The Dynamics of Combating the Spread of Radical Islamist Organizations in the Sahel – A Situational Overview - ICT",
    "url": "https://ict.org.il/the-dynamics-of-combating-the-spread-of-radical-islamist-organizations-in-the-sahel-a-situational-overview",
    "snippet": "challenges for both countries. For example, the growing cooperation between JNIM rebels and Tuareg separatists. In April 2026, the separatist Tuareg ‘Azawad Liberation Front’ (ALF/FLA) and JNIM—an Al-Qaeda affiliate—launched major, coordinated attacks across northern, central, and southern Mali. They encircled and besieged the capital, Bamako, killed Mali’s Minister of Defense, and seized key hubs",
    "published": "Mon, 30 Nov 2026 07:51:14 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "Bamako blockade: is fuel JNIM’s new siege weapon? – Sahel Watch",
+   "url": "https://sahel.watch/en/bamako-fuel-blockade-jnim",
+   "snippet": "## What is the Bamako blockade?\n\nThe blockade refers to the campaign launched by JNIM to strangle Mali’s hydrocarbon supply. On 3 September 2025, its spokesperson Abou Houzeifa al-Bambari announced it in a video released by the group’s propaganda outlet. The initial stated objective was to obtain the lifting of fuel taxes in rural areas; it quickly turned into an instrument of political pressure a",
+   "published": "Wed, 02 Dec 2026 08:00:00 GMT",
    "source": "tavily"
   },
   {
@@ -23,17 +23,17 @@
    "source": "tavily"
   },
   {
-   "title": "Mali: les jihadistes du Jnim amorcent le blocus de Tonka, près de Tombouctou - RFI",
-   "url": "https://www.rfi.fr/fr/afrique/20261130-mali-les-jihadistes-du-jnim-amorcent-le-blocus-de-tonka-pr%C3%A8s-de-tombouctou",
-   "snippet": "Le Jnim a décrété le blocus de Tonka après l'installation, à l'entrée de la ville, d'un détachement de l'armée malienne et de ses partenaires russes de l'Africa Corps. Depuis un an, au moins quatre assassinats ciblés avaient été perpétrés par les jihadistes à Tonka, contre des civils accusés de collaborer avec l'armée ou de la soutenir. En novembre 2025, l'exécution publique de la jeune blogueuse ",
-   "published": "Mon, 30 Nov 2026 11:47:23 GMT",
-   "source": "tavily"
-  },
-  {
    "title": "Mali Security Risk 2026 — Weekly Threat Assessment & Safety Brief | GeoBit",
    "url": "https://www.geobit.ai/brief/country/mali",
    "snippet": "Mali remains under sustained pressure from multiple armed groups, primarily the Jama'at Nusrat al-Islam wal-Muslimin (JNIM) and affiliated factions, despite intensive Malian military and Africa Corps air operations. The past week has seen a marked operational tempo focused on disruption of militant columns, strikes on assembly areas, and recovery of detained soldiers. The security environment rema",
    "published": "Mon, 30 Nov 2026 05:00:23 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "Mali: à Tonka sous blocus jihadiste, au moins 19 civils tués par le Jnim et par l'armée - RFI",
+   "url": "https://www.rfi.fr/fr/afrique/20261204-mali-%C3%A0-tonka-sous-blocus-jihadiste-au-moins-19-civils-tu%C3%A9s-par-le-jnim-et-par-l-arm%C3%A9e",
+   "snippet": "L'armée les soupçonnait-elle d'appartenir au Jnim ? En tout état de cause, les huit hommes étaient désarmés et ont été abattus sommairement, sans combat, selon les villageois interrogés, qui racontent également qu'un groupe d'hommes parti chercher les corps des victimes la nuit suivante a été frappé par un tir de drone : trois morts et cinq blessés, dont certains gravement. Les habitants accusent ",
+   "published": "Fri, 04 Dec 2026 12:43:24 GMT",
    "source": "tavily"
   },
   {
@@ -44,13 +44,6 @@
    "source": "tavily"
   },
   {
-   "title": "ACLED on X: \"Clashes between rival jihadist groups are intensifying along Burkina Faso’s border with Mali as JNIM…\"",
-   "url": "https://x.com/ACLEDINFO/status/2128534743449014569",
-   "snippet": "# ACLED on X: \"Clashes between rival jihadist groups are intensifying along Burkina Faso’s border with Mali as JNIM…\"\n\nClashes between rival jihadist groups are intensifying along Burkina Faso’s border with Mali as JNIM & ISSP fight for territory & influence. ACLED’s Héni Nsaibia told @AJEnglish the fighting is forcing #JNIM to divert resources from fighting state forces. [...] - Author: @ACLEDINF",
-   "published": "Thu, 03 Dec 2026 17:00:03 GMT",
-   "source": "tavily"
-  },
-  {
    "title": "JNIM Claims More Than 40 Russian Mercenaries Killed or Wounded in Mali",
    "url": "https://militarnyi.com/en/news/jnim-claims-more-than-40-russian-mercenaries-killed-or-wounded-in-mali",
    "snippet": "## Private Air Defense Shoots Down Jet-Powered Geran Drone Using Ukrainian Laser\n\nA Ukrainian laser developed by a Brave1 grant recipient has shot down a Russian jet-powered Shahed-type strike drone.The interception was carried o... [...] The Ministry of Defence of the Russian Federation has begun forming Soviet-style military construction units, which will be staffed by conscripts a...\n\n## Russia",
@@ -58,10 +51,17 @@
    "source": "tavily"
   },
   {
-   "title": "RFI Fulfulde on Facebook: \"🇲🇱Mali: Fedde kuliyankoore Jnim fuɗɗii waɗude uddere e wuro Tonka tawaango e diiwal Tomkouctou e ban…\"",
-   "url": "https://www.facebook.com/RFIff/videos/mali-fedde-kuliyankoore-jnim-fu%C9%97%C9%97ii-wa%C9%97ude-uddere-e-wuro-tonka-tawaango-e-diiwal/909197938886849",
-   "snippet": "# RFI Fulfulde on Facebook: \"🇲🇱Mali: Fedde kuliyankoore Jnim fuɗɗii waɗude uddere e wuro Tonka tawaango e diiwal Tomkouctou e ban…\"\n\n🇲🇱Mali: Fedde kuliyankoore Jnim fuɗɗii waɗude uddere e wuro Tonka tawaango e diiwal Tomkouctou e bannge fuɗnaange leydi ndii\n#JNIM #bamakomali #Tombouctou #tonka #RFI\n\n- Author: RFI Fulfulde\n- Posted: 2026-11-30T15:45:38+00:00\n- Reactions: 51\n- Comment count: 0\n- Has",
-   "published": "Mon, 30 Nov 2026 15:45:38 GMT",
+   "title": "Amadou Koufa (Amadou Diallo) | Profile | Africa Confidential",
+   "url": "https://www.africa-confidential.com/profile/id/4425/page/2",
+   "snippet": "Vol 61 No 14 | MALI Keïta clings on 9th July 2020 Maïga cut off support for the commission that Dicko had set up to try to develop a dialogue with Mali's two most prominent homegrown jihadist chiefs Iyad ag Ghaly head of the Jama'a Nusrat ul-Islam wa al-Muslimin (JNIM) and Amadou Koufa who leads its central Malian subsidiary the Front de Libération du Macina (FLM – AC Vol 60 No 19 The talking cure",
+   "published": "Mon, 30 Nov 2026 18:00:00 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "Post",
+   "url": "https://x.com/ACLEDINFO/status/2128534743449014569",
+   "snippet": "Clashes between rival jihadist groups are intensifying along Burkina Faso's border with Mali as JNIM & ISSP fight for territory & influence.",
+   "published": "",
    "source": "tavily"
   }
  ],

@@ -2,17 +2,10 @@
  "success": true,
  "results": [
   {
-   "title": "South Africa moving ahead on new nuclear plans",
-   "url": "https://www.world-nuclear-news.org/articles/south-africa-moving-ahead-on-new-nuclear-plans",
-   "content": "Energy Minister Kgosientsho Ramokgopa has said his department is preparing to put the case for an additional 5.2 GW of nuclear capacity in South Africa \"before the public and will consider submissions on their merits\".",
-   "published_date": "Fri, 20 Nov 2026 14:11:09 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Partners prepare to procure next batch of equipment for Polish plant",
-   "url": "https://www.world-nuclear-news.org/articles/partners-prepare-to-procure-next-batch-of-equipment-for-polish-plant",
-   "content": "Polskie Elektrownie Jądrowe has signed a letter of intent with the Westinghouse-Bechtel consortium concerning the extension of the scope of the Engineering Development Agreement to cover activities related to the procurement of long lead items for the initial unit of Poland's planned first nuclear power plant.",
-   "published_date": "Fri, 20 Nov 2026 16:00:58 GMT",
+   "title": "Canada sets new net-zero agenda",
+   "url": "https://www.world-nuclear-news.org/articles/canada-sets-new-net-zero-agenda",
+   "content": "Prime Minister Mark Carney said Canada will not meet its 2030 emissions targets and must take a new, positive approach to climate action to build a competitive, net-zero economy by 2050.",
+   "published_date": "Fri, 04 Dec 2026 15:11:44 GMT",
    "score": 0.6
   },
   {
@@ -156,10 +149,10 @@
    "score": 0.6
   },
   {
-   "title": "Lloyd's Register approves new rules for nuclear for maritime",
-   "url": "https://www.world-nuclear-news.org/articles/lloyds-register-approves-new-rules-for-nuclear-for-maritime",
-   "content": "UK-based classification society and professional advisory service Lloyd's Register has approved Rules for the Classification of Ships and Offshore Units Integrated with Nuclear Power, providing a common classification framework to support the assessment of nuclear technologies for maritime use.",
-   "published_date": "Fri, 20 Nov 2026 16:45:21 GMT",
+   "title": "Korea signs first international export of NTD technology",
+   "url": "https://www.world-nuclear-news.org/articles/korea-signs-first-international-export-of-ntd-technology",
+   "content": "The Jordan Atomic Energy Commission, the Korea Atomic Energy Research Institute, and FNC Technology Company have signed a contract for the design, supply, installation, and commissioning of a neutron transmutation doping facility at the Jordan Research and Training Reactor, a 5 MWt multipurpose research reactor.",
+   "published_date": "Fri, 04 Dec 2026 15:12:28 GMT",
    "score": 0.6
   },
   {
@@ -209,6 +202,13 @@
    "url": "https://www.world-nuclear-news.org/articles/bwxt-awarded-ap1000-manufacturing-qualification-contracts",
    "content": "Westinghouse Electric Company and BWXT Canada have agreed to qualify BWXT Canada to manufacture key components for AP1000 projects, a move the companies say expands opportunities for the Canadian and US nuclear supply chains.",
    "published_date": "Wed, 25 Nov 2026 12:51:31 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Ontario agreements support European SMR roll-outs",
+   "url": "https://www.world-nuclear-news.org/articles/ontario-agreements-support-european-smr-roll-outs",
+   "content": "The Government of Ontario has formally announced the launch of Ontario Power Generation's new Origin Nuclear subsidiary - and its selection as the operator for a proposed fleet of 14 BWRX-300 small modular reactors at three sites in the UK, as well as supporting construction of up to 24 SMRs in Poland.",
+   "published_date": "Thu, 03 Dec 2026 14:19:42 GMT",
    "score": 0.6
   }
  ],
