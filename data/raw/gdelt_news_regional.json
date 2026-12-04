@@ -1,14 +1,6 @@
 {
  "success": true,
- "results": [
-  {
-   "title": "Algérie : Les États - Unis et le pays veulent intensifier leur coopération dans la lutte contre le trafic de drogue",
-   "url": "https://fr.allafrica.com/stories/202612010220.html",
-   "content": "",
-   "published_date": "2026-12-01T11:30:00Z",
-   "score": 0.5
-  }
- ],
+ "results": [],
  "engine": "gdelt",
  "_tag": "regional",
  "_query": "Sahel OR ECOWAS OR JNIM OR ISWAP",
