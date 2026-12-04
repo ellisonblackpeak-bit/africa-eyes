@@ -2,41 +2,6 @@
  "success": true,
  "results": [
   {
-   "title": "Energy crisis reinforces comeback of nuclear power, says IEA",
-   "url": "https://www.world-nuclear-news.org/articles/energy-crisis-reinforces-comeback-of-nuclear-power-says-iea",
-   "content": "Unprecedented disruption in the energy world - primarily resulting from the war in the Middle East - is set to reinforce the comeback of nuclear power, according to the International Energy Agency's latest World Energy Outlook , which has revised its forecast for nuclear upwards.",
-   "published_date": "Thu, 19 Nov 2026 16:39:51 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "New nuclear projects offer economic advantages for Ontario",
-   "url": "https://www.world-nuclear-news.org/articles/new-nuclear-projects-offer-economic-advantages-for-ontario",
-   "content": "Four major nuclear projects could bring billions of dollars of economic benefits to Ontario and to Canada - but government and industry need to act now to turn the nuclear buildout into a lasting industrial advantage, according to a report from the national body representing Canada's manufacturing sector.",
-   "published_date": "Thu, 19 Nov 2026 08:35:50 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Bulgaria's NEK signs MoU for potential BWRX-300 projects",
-   "url": "https://www.world-nuclear-news.org/articles/bulgarias-nek-signs-mou-for-potential-bwrx-300-projects",
-   "content": "State-owned electricity company Natsionalna Elektricheska Kompania has signed a memorandum of understanding with Poland's SGE and Blue Bird Energy to cooperate on the deployment of BWRX-300 small modular reactors in Bulgaria.",
-   "published_date": "Thu, 19 Nov 2026 10:42:59 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Hot and cold testing under way for Turkey's Akkuyu 1",
-   "url": "https://www.world-nuclear-news.org/articles/hot-cold-testing-under-way-for-turkeys-akkuyu-1",
-   "content": "The first nuclear power reactor in Turkey has moved a step closer to start-up, with hot and cold commissioning tests taking place.",
-   "published_date": "Thu, 19 Nov 2026 10:46:39 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Samsung, Tesser to collaborate on nuclear-powered LNG carrier",
-   "url": "https://www.world-nuclear-news.org/articles/samsung-tesser-to-collaborate-on-nuclear-power-lng-carrier",
-   "content": "South Korean shipbuilder Samsung Heavy Industries and US nuclear technology company Tesser Atomics have entered into an exclusive strategic collaboration on a demonstration project for a transatlantic nuclear-powered liquefied natural gas carrier.",
-   "published_date": "Thu, 19 Nov 2026 15:31:29 GMT",
-   "score": 0.6
-  },
-  {
    "title": "South Africa moving ahead on new nuclear plans",
    "url": "https://www.world-nuclear-news.org/articles/south-africa-moving-ahead-on-new-nuclear-plans",
    "content": "Energy Minister Kgosientsho Ramokgopa has said his department is preparing to put the case for an additional 5.2 GW of nuclear capacity in South Africa \"before the public and will consider submissions on their merits\".",
@@ -170,6 +135,27 @@
    "score": 0.6
   },
   {
+   "title": "Copenhagen Atomics, IAEA agree molten salt reactor cooperation",
+   "url": "https://www.world-nuclear-news.org/articles/copenhagen-atomics-iaea-agree-molten-salt-reactor-cooperation",
+   "content": "The International Atomic Energy Agency and Copenhagen Atomics have signed an agreement to strengthen cooperation on molten salt reactor technology.",
+   "published_date": "Thu, 03 Dec 2026 09:01:21 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "UK endorses X-energy/Centrica 12-unit HTGR project",
+   "url": "https://www.world-nuclear-news.org/articles/uk-endorses-x-energy-centrica-12-unit-htgr-project",
+   "content": "A project proposed by utility Centrica and reactor developer X-energy for up to 12 Xe-100 high-temperature gas-cooled reactors at a site in Hartlepool has become the first to be accepted into the UK government's Advanced Nuclear Pipeline scheme.",
+   "published_date": "Thu, 03 Dec 2026 14:44:06 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Second San'ao unit achieves first criticality",
+   "url": "https://www.world-nuclear-news.org/articles/second-sanao-unit-achieves-first-criticality",
+   "content": "The second unit at the San'ao nuclear power plant in China's Zhejiang province achieved first criticality - a self-sustaining nuclear chain reaction - at 13:35 on 2 December, China General Nuclear has announced.",
+   "published_date": "Thu, 03 Dec 2026 15:41:16 GMT",
+   "score": 0.6
+  },
+  {
    "title": "Lloyd's Register approves new rules for nuclear for maritime",
    "url": "https://www.world-nuclear-news.org/articles/lloyds-register-approves-new-rules-for-nuclear-for-maritime",
    "content": "UK-based classification society and professional advisory service Lloyd's Register has approved Rules for the Classification of Ships and Offshore Units Integrated with Nuclear Power, providing a common classification framework to support the assessment of nuclear technologies for maritime use.",
@@ -209,6 +195,20 @@
    "url": "https://www.world-nuclear-news.org/articles/taiwan-votes-in-favour-of-return-to-nuclear-energy",
    "content": "Taiwanese voters have backed the use of nuclear power and an end to the government's nuclear phase-out policy, preliminary results of a national referendum indicate.",
    "published_date": "Mon, 30 Nov 2026 16:27:06 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Nuclea Energy concludes Moltex acquisition",
+   "url": "https://www.world-nuclear-news.org/articles/nuclea-concludes-moltex-acquisition",
+   "content": "Nuclea Energy has concluded its acquisition of Moltex Energy Limited's technology and intellectual property portfolio, adding the WATSS used nuclear fuel recycling technology and the SSR-W small modular reactor design to Nuclea's portfolio which already includes the Morpheus lead-cooled microreactor design.",
+   "published_date": "Fri, 20 Nov 2026 10:18:43 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Radiant expands facilities to support microreactor deployment",
+   "url": "https://www.world-nuclear-news.org/articles/radiant-expands-facilities-to-support-microreactor-deployment",
+   "content": "The multimillion-dollar expansion of Radiant's US manufacturing footprint includes a new headquarters and manufacturing facility in California, where its first commercial reactors will be assembled, as well as continued development of its campus in Tennessee.",
+   "published_date": "Fri, 20 Nov 2026 14:00:28 GMT",
    "score": 0.6
   }
  ],

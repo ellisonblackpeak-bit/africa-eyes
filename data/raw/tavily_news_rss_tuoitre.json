@@ -1,6 +1,14 @@
 {
  "success": true,
- "results": [],
+ "results": [
+  {
+   "title": "IFC Hanoi: Điểm sáng văn phòng hạng A tích hợp tại Tây Hồ Tây",
+   "url": "https://tuoitre.vn/ifc-hanoi-diem-sang-van-phong-hang-a-tich-hop-tai-tay-ho-tay-100261201173417331.htm",
+   "content": "Tọa lạc tại khu đô thị mới Tây Hồ Tây, IFC Hanoi cung cấp 59.700m² sàn văn phòng hạng A cùng hệ sinh thái lưu trú - thương mại tích hợp, đáp ứng nhu cầu mở rộng của các doanh nghiệp.",
+   "published_date": "12/4/2026 8:00:00 AM",
+   "score": 0.6
+  }
+ ],
  "engine": "rss",
  "_tag": "rss_tuoitre",
  "_query": "https://tuoitre.vn/rss/tin-moi-nhat.rss",

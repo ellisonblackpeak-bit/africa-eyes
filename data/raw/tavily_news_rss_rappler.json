@@ -1,6 +1,21 @@
 {
  "success": true,
- "results": [],
+ "results": [
+  {
+   "title": "[Market Rider] Remembering ‘Choy’ Lorayes: Bidding farewell to a true friend",
+   "url": "https://www.rappler.com/business/market-rider-remembering-roberto-choy-lorayes-bidding-farewell/",
+   "content": "'Choy' had the good fortune of making a historic contribution during one of the most fragile chapters in Philippine capital market history",
+   "published_date": "Fri, 04 Dec 2026 09:45:35 +0800",
+   "score": 0.6
+  },
+  {
+   "title": "4 sons, a diary, and a long journey from Davao to Duterte’s trial in The Hague",
+   "url": "https://www.rappler.com/philippines/clarita-alia-sons-diary-long-journey-davao-duterte-icc-trial-hague/",
+   "content": "The aging Clarita Alia had waited for this moment that once seemed beyond reach, the day Rodrigo Duterte would stand before the ICC and answer for the killings that tore her family apart and claimed thousands of Filipino lives",
+   "published_date": "Fri, 04 Dec 2026 09:31:59 +0800",
+   "score": 0.6
+  }
+ ],
  "engine": "rss",
  "_tag": "rss_rappler",
  "_query": "https://www.rappler.com/feed/",

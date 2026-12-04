@@ -2,10 +2,52 @@
  "success": true,
  "results": [
   {
+   "title": "Zaɓi biyu da ya rage wa Pantami kan takarar gwamnan Gombe",
+   "url": "https://www.bbc.com/hausa/articles/c6074xz4ggvzo?at_medium=RSS&at_campaign=rss",
+   "content": "Hukuncin ya biyo bayan zargin cewa Pantami bai cika sharuɗɗan da dokar zaɓe da ƙa'idojin INEC suka tanada ba kafin ya shiga takarar.",
+   "published_date": "Thu, 03 Dec 2026 14:02:47 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Ana zargin Boko Haram da kashe matafiya a Borno",
+   "url": "https://www.bbc.co.uk/hausa/live/c6j9mrn2vx78t?at_medium=RSS&at_campaign=rss",
+   "content": "Wannan shafi ne da ke kawo muku abubuwan da ke faruwa a Najeriya da sauran sassan duniya na ranar Alhamis 03/12/2026.",
+   "published_date": "",
+   "score": 0.6
+  },
+  {
+   "title": "Tsibirin da ake tursasa wa mata haihuwa sannan su rayu a matsayin bayi",
+   "url": "https://www.bbc.com/hausa/articles/cqz0knex8x8eo?at_medium=RSS&at_campaign=rss",
+   "content": "Watu wengi kwenye kisiwa cha Sumba nchini Indonesia wanakabiliwa na unyanyasaji wa kutisha, kutokana na mfumo wa imani wa kale unaofanya baadhi yao kuchukuliwa kama mali ya watu wenye uwezo yaani matajiri.",
+   "published_date": "Thu, 03 Dec 2026 15:40:03 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Da gaske ne ƴan hamayyar Najeriya sun amince da ɗan takara ɗaya a asirce?",
+   "url": "https://www.bbc.com/hausa/articles/c3qj5gpkql9xo?at_medium=RSS&at_campaign=rss",
+   "content": "Tun bayan taron shugabannin jam'iyyun hamayya da wasu daga cikin masu neman shugabancin Najeriya a 2027, ana ta tambayar dalilin da ya sa suka kasa cimma matsaya kan ɗan takara guda da zai kalubalanci Shugaba Bola Tinubu.",
+   "published_date": "Thu, 03 Dec 2026 03:55:06 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Ana zazzafar muhawara kan sa yara halartar sallar Asuba a Aljeriya",
+   "url": "https://www.bbc.com/hausa/articles/c6808xnee201o?at_medium=RSS&at_campaign=rss",
+   "content": "Wasu masu wa'azi a Aljeriya sun bayar da kyaututtuka ga yara da ke halartar sallar asuba.",
+   "published_date": "Thu, 03 Dec 2026 03:58:45 GMT",
+   "score": 0.6
+  },
+  {
    "title": "Yadda kotu ta soke takarar Pantami",
    "url": "https://www.bbc.com/hausa/articles/c6x2w379eelko?at_medium=RSS&at_campaign=rss",
    "content": "Wata kotun ɗaukaka ƙara da ke Abuja ta soke takarar Farfesa Isa Ali Pantami a matsayin ɗan takarar gwamnan Gombe a PDP, inda ta umarci a gudanar da sabon zaɓen fitar da gwani cikin kwanaki 21.",
    "published_date": "Wed, 02 Dec 2026 19:35:52 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Yadda Amurka ta so amfani da Jemagu a matsayin makaman yaƙi",
+   "url": "https://www.bbc.com/hausa/articles/c804wvxg6rk9o?at_medium=RSS&at_campaign=rss",
+   "content": "Wazo la mabomu ya popo lilitolewa na Lytle S. Adams, daktari wa meno kutoka jimbo la Pennsylvania nchini Marekani, baada ya kutembelea mapango ya Carlsbad Caverns, yaliyopo New Mexico. Mapango hayo yalikuwa makazi ya makundi makubwa ya popo.",
+   "published_date": "Thu, 03 Dec 2026 03:57:29 GMT",
    "score": 0.6
   },
   {
@@ -23,48 +65,6 @@
    "score": 0.6
   },
   {
-   "title": "Dalilai 4 da suka sa ƴanbindiga suka matsa wa Neja",
-   "url": "https://www.bbc.com/hausa/articles/c60rk9xqypzqo?at_medium=RSS&at_campaign=rss",
-   "content": "A baya-bayan nan ana samun ƙaruwar kai hare-hare, musamman a karamar hukumar Borgu na jihar Neja. Wani mazaunin yankin ya shaida wa BBC cewa a makon da ya gabata kaɗai, hare-haren da aka kai sun yi sanadiyyar mutuwar sama da mutum 40.",
-   "published_date": "Wed, 02 Dec 2026 17:10:30 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Mata biyu da ke takarar shugaban Najeriya don kawar da Tinubu",
-   "url": "https://www.bbc.com/hausa/articles/cm0evd5g10wvo?at_medium=RSS&at_campaign=rss",
-   "content": "Di two female Nigerian presidential candidates wey dia names dey on di ballot to contest for di 2027 general elections say dem believe say time don reach for di kontri to get a female president.",
-   "published_date": "Wed, 02 Dec 2026 14:04:23 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Wane yanki ne zai raba gardama a zaɓen Najeriya na 2027?",
-   "url": "https://www.bbc.com/hausa/articles/cwvg216ylg7go?at_medium=RSS&at_campaign=rss",
-   "content": "Yayin da zaɓen shugaban Najeriya na shekarar 2027 ke ƙara matsowa, tuni masana da al'umma suka fara hasashen irin rawar da ƴan takara za su iya takawa a jihohi da kuma yankuna shida na ƙasar, kafin samun ƙuri'un da ake buƙata domin samun nasara.",
-   "published_date": "Wed, 02 Dec 2026 03:57:05 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Yadda Majalisar Dinkin Duniya ke zargin Isra'ila da Hezbollah da aikata laifukan yaki",
-   "url": "https://www.bbc.com/hausa/articles/cm7823exqvlwo?at_medium=RSS&at_campaign=rss",
-   "content": "Isra'ila ta yi watsi da rahoton a matsayin wanda ba shi da tushe, tana mai cewa sakon da ofishin kare hakkin dan adam na Majalisar Dinkin Duniya ya fitar shi ne cewa \"ta'addanci yana biyan bukata\".",
-   "published_date": "Wed, 02 Dec 2026 03:57:27 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Me ya sa masu amfani da shafukan sada zumunta ke rububin zuwa Burkina Faso?",
-   "url": "https://www.bbc.com/hausa/articles/cqdr1ndgl56yo?at_medium=RSS&at_campaign=rss",
-   "content": "Duk da gargadin tafiye-tafiye, masu ƙirƙirar abun ciki daga ko'ina cikin duniya sun jawo hankalin zuwa Burkina Faso.",
-   "published_date": "Wed, 02 Dec 2026 03:59:08 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Zaɓi uku da ya rage wa ƴan adawar Najeriya",
-   "url": "https://www.bbc.com/hausa/articles/cvj6ln6kg1nxo?at_medium=RSS&at_campaign=rss",
-   "content": "A ranar Litinin manyan ƴan takarar shugaban ƙasa a jam'iyyun hamayya na Najeriya suka yi wata ganawa a Abuja, babban birnin ƙasar da niyyar samun matsaya kan yadda za su tunkari babban zaɓen ƙasar na 2027.",
-   "published_date": "Tue, 01 Dec 2026 17:23:02 GMT",
-   "score": 0.6
-  },
-  {
    "title": "Sauke manhaja",
    "url": "https://www.bbc.com/hausa/articles/c68xkyvg0n81o?at_medium=RSS&at_campaign=rss",
    "content": "Mahnajar BBC World News za ta ba ku damar samun labaran duniya da na cikin gida da ɗumi-ɗumi.",
@@ -72,10 +72,31 @@
    "score": 0.6
   },
   {
-   "title": "Tottenham ta lafta farashin fam miliyan 10 kan Richarlison, City ta rufe kofar sayar da Gvardiol",
-   "url": "https://www.bbc.com/hausa/articles/c5742jrgd04ko?at_medium=RSS&at_campaign=rss",
-   "content": "Tottenham ta fada wa Man U cewa dole ta biya fam miliyan 10 idan tana son ɗaukar Richarlison. Ita kuwa Manchester City ta fadawa wa Barcelona cewa ba ta da niyyar sayar da Josko Gvardiol.",
-   "published_date": "Tue, 01 Dec 2026 03:58:53 GMT",
+   "title": "An yi kuskure kan ƙwallon da ta taɓa hannun Gyokeres - Alƙalan wasa",
+   "url": "https://www.bbc.co.uk/hausa/live/cqp837n6v7xmt?at_medium=RSS&at_campaign=rss",
+   "content": "Wannan shafi ne da ke kawo muku labaran wasanni kai-tsaye da ke faruwa a sassan duniya daga ranar 3 zuwa 6 ga watan Disamban 2026.",
+   "published_date": "",
+   "score": 0.6
+  },
+  {
+   "title": "AC Milan na bibiyar Endrick, Liverpool ba za ta saki Mac Allister ba",
+   "url": "https://www.bbc.com/hausa/articles/cwz0knkv4ny9o?at_medium=RSS&at_campaign=rss",
+   "content": "Liverpool ta yi wa ɗanwasan tsakiya Alexis Mac Allister tayin sabuwar kwangila, AC Milan ta sjirya shiga zawarcin ɗanwasan gaban Real Madrid, Endrick kuma ɗanwasan bayan RB Leipzig, wanda anchester United ke nema David Raum bai ƙulla sabuwar kwangila da ƙungiyarsa ba.",
+   "published_date": "Thu, 03 Dec 2026 03:57:07 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Hakimi da Temwa Chawinga sun lashe kyautar gwarazan ƙwallon Afrika",
+   "url": "https://www.bbc.com/hausa/articles/cmy0e7e45kklo?at_medium=RSS&at_campaign=rss",
+   "content": "Achraf Hakimi da Temwa Chawinga sun lashe kyautar ta maza da ta mata ne a wajen wani ƙwarya-ƙwaryar biki da aka yi a jihar Lagos ta Najeriya.",
+   "published_date": "Thu, 03 Dec 2026 03:54:20 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Chelsea na zawarcin Lopez, Fulham na son ta ci gaba da riƙe Bassey",
+   "url": "https://www.bbc.com/hausa/articles/c50md4pjrp82o?at_medium=RSS&at_campaign=rss",
+   "content": "Kocin Chelsea, Xabi Alonso, na son yin musayar 'yan wasa da Barcelona, inda zai bayar da ɗan wasan Brazil, Estevao Willian domin ya samu ɗan wasan Spain, Fermin Lopez. Ita kuwa Fulham na ƙoƙarin shawo kan ɗan wasan Najeriya, Calvin Bassey domin ya ci gaba da taka leda a kungiyar.",
+   "published_date": "Sun, 29 Nov 2026 03:56:35 GMT",
    "score": 0.6
   },
   {
@@ -86,24 +107,52 @@
    "score": 0.6
   },
   {
-   "title": "Arsenal 2-2 Man City: Wasa ya ci 'yan kallo",
-   "url": "https://www.bbc.co.uk/hausa/live/cmly7qjlxdq2t?at_medium=RSS&at_campaign=rss",
-   "content": "Wannan shafi ne da ke kawo muku labaran wasannin kai tsaye daga BBC Hausa daga 23 zuwa 29 ga watan Nuwambar 2026",
-   "published_date": "",
+   "title": "Dalilai 4 da suka sa ƴanbindiga suka matsa wa Neja",
+   "url": "https://www.bbc.com/hausa/articles/c60rk9xqypzqo?at_medium=RSS&at_campaign=rss",
+   "content": "A baya-bayan nan ana samun ƙaruwar kai hare-hare, musamman a karamar hukumar Borgu na jihar Neja. Wani mazaunin yankin ya shaida wa BBC cewa a makon da ya gabata kaɗai, hare-haren da aka kai sun yi sanadiyyar mutuwar sama da mutum 40.",
+   "published_date": "Wed, 02 Dec 2026 17:10:30 GMT",
    "score": 0.6
   },
   {
-   "title": "Fitattun ƴan ƙwallo da ba su taɓa samun jan kati ba",
-   "url": "https://www.bbc.com/hausa/articles/crx27g1p1x4wo?at_medium=RSS&at_campaign=rss",
-   "content": "A duniyar ƙwallon ƙafa, samun katin gargaɗi ko jan kati abu ne da ya zama ruwan dare, musamman ga ƴan wasan da suka yi dogon lokaci suna buga wasa a manyan mataki.",
-   "published_date": "Sat, 28 Nov 2026 13:37:28 GMT",
+   "title": "Yadda jima'i ke ƙara fita daga ran matasa - Bincike",
+   "url": "https://www.bbc.com/hausa/articles/c65y1led344no?at_medium=RSS&at_campaign=rss",
+   "content": "Matasa da yawa a Birtaniya ba su taɓa yin jima'i ba, amma da yawa suna yin jima'i da kallon batsa.",
+   "published_date": "Sun, 29 Nov 2026 13:39:49 GMT",
    "score": 0.6
   },
   {
-   "title": "Chelsea na zawarcin Lopez, Fulham na son ta ci gaba da riƙe Bassey",
-   "url": "https://www.bbc.com/hausa/articles/c50md4pjrp82o?at_medium=RSS&at_campaign=rss",
-   "content": "Kocin Chelsea, Xabi Alonso, na son yin musayar 'yan wasa da Barcelona, inda zai bayar da ɗan wasan Brazil, Estevao Willian domin ya samu ɗan wasan Spain, Fermin Lopez. Ita kuwa Fulham na ƙoƙarin shawo kan ɗan wasan Najeriya, Calvin Bassey domin ya ci gaba da taka leda a kungiyar.",
-   "published_date": "Sun, 29 Nov 2026 03:56:35 GMT",
+   "title": "Mata biyu da ke takarar shugaban Najeriya don kawar da Tinubu",
+   "url": "https://www.bbc.com/hausa/articles/cm0evd5g10wvo?at_medium=RSS&at_campaign=rss",
+   "content": "Di two female Nigerian presidential candidates wey dia names dey on di ballot to contest for di 2027 general elections say dem believe say time don reach for di kontri to get a female president.",
+   "published_date": "Wed, 02 Dec 2026 14:04:23 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Zaɓi uku da ya rage wa ƴan adawar Najeriya",
+   "url": "https://www.bbc.com/hausa/articles/cvj6ln6kg1nxo?at_medium=RSS&at_campaign=rss",
+   "content": "A ranar Litinin manyan ƴan takarar shugaban ƙasa a jam'iyyun hamayya na Najeriya suka yi wata ganawa a Abuja, babban birnin ƙasar da niyyar samun matsaya kan yadda za su tunkari babban zaɓen ƙasar na 2027.",
+   "published_date": "Tue, 01 Dec 2026 17:23:02 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Me ya sa masu amfani da shafukan sada zumunta ke rububin zuwa Burkina Faso?",
+   "url": "https://www.bbc.com/hausa/articles/cqdr1ndgl56yo?at_medium=RSS&at_campaign=rss",
+   "content": "Duk da gargadin tafiye-tafiye, masu ƙirƙirar abun ciki daga ko'ina cikin duniya sun jawo hankalin zuwa Burkina Faso.",
+   "published_date": "Wed, 02 Dec 2026 03:59:08 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Yadda Majalisar Dinkin Duniya ke zargin Isra'ila da Hezbollah da aikata laifukan yaki",
+   "url": "https://www.bbc.com/hausa/articles/cm7823exqvlwo?at_medium=RSS&at_campaign=rss",
+   "content": "Isra'ila ta yi watsi da rahoton a matsayin wanda ba shi da tushe, tana mai cewa sakon da ofishin kare hakkin dan adam na Majalisar Dinkin Duniya ya fitar shi ne cewa \"ta'addanci yana biyan bukata\".",
+   "published_date": "Wed, 02 Dec 2026 03:57:27 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Wane yanki ne zai raba gardama a zaɓen Najeriya na 2027?",
+   "url": "https://www.bbc.com/hausa/articles/cwvg216ylg7go?at_medium=RSS&at_campaign=rss",
+   "content": "Yayin da zaɓen shugaban Najeriya na shekarar 2027 ke ƙara matsowa, tuni masana da al'umma suka fara hasashen irin rawar da ƴan takara za su iya takawa a jihohi da kuma yankuna shida na ƙasar, kafin samun ƙuri'un da ake buƙata domin samun nasara.",
+   "published_date": "Wed, 02 Dec 2026 03:57:05 GMT",
    "score": 0.6
   },
   {
@@ -160,55 +209,6 @@
    "url": "https://www.bbc.com/hausa/articles/cqe857klje56o?at_medium=RSS&at_campaign=rss",
    "content": "Mataimakin Darakta Janar na kula da harkokin lafiya a matakin farko, Dakta Nidal Ghoneim, ya bayyana yayin wani taron manema labarai da aka gudanar a gaban Asibitin Yara na Al-Rantisi da ke Gaza cewa, adadin wadanda suka kamu da cutar sankarau ya kai mutum 272 a watan Oktoban da ya gabata.",
    "published_date": "Tue, 01 Dec 2026 03:58:07 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Manyan abubuwa 5 da ƴan takarar hamayyar Najeriya suka cimma",
-   "url": "https://www.bbc.com/hausa/articles/cq1j689617gzo?at_medium=RSS&at_campaign=rss",
-   "content": "Manyan abubuwa 5 da ƴan takarar hamayyar Najeriya suka cimma",
-   "published_date": "Mon, 30 Nov 2026 16:19:03 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Mutumin da ya shafe shekara 16 yana yi wa mata fyaɗe a ƙasashe 5",
-   "url": "https://www.bbc.com/hausa/articles/cmx209v2v7pqo?at_medium=RSS&at_campaign=rss",
-   "content": "An samu Aaron Stewart da laifin aikata laifukan jima'i na tsawon shekaru 16.",
-   "published_date": "Mon, 30 Nov 2026 19:20:38 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Me ya sa Shettima da Atiku suke sukar juna?",
-   "url": "https://www.bbc.com/hausa/articles/c6jre001ndxzo?at_medium=RSS&at_campaign=rss",
-   "content": "Abin da ya fara a matsayin jawabin yaƙin neman zaɓe a Enugu ya rikiɗe zuwa ɗaya daga cikin musayar kalamai mafi ƙarfi a yaƙin neman zaɓen shugaban ƙasa na 2027.",
-   "published_date": "Mon, 30 Nov 2026 13:51:59 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Yadda Lagos da wasu birane ke nutsewa cikin hanzari",
-   "url": "https://www.bbc.com/hausa/articles/cv1j6z374kj0o?at_medium=RSS&at_campaign=rss",
-   "content": "Wani bincike ya gano yadda wasu birane ciki harda Lagos da Alexandria ke nutsewa cikin nsauri, fiye da hasashen da aka yi a baya.",
-   "published_date": "Mon, 30 Nov 2026 03:55:01 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Zaɓen gwaji ya nuna cewa har yanzu INEC ba ta shirya ba - ADC",
-   "url": "https://www.bbc.co.uk/hausa/live/cvkg5e6p5044t?at_medium=RSS&at_campaign=rss",
-   "content": "Wannan shafi ne da ke kawo muku labaran abubuwan da ke faruwa a Najeriya da sauran sassan duniya a ranar Lahadi 29/11/2026",
-   "published_date": "",
-   "score": 0.6
-  },
-  {
-   "title": "Yadda hare-haren ƴan Houthi suka sauya rayuwar mutanen Saudiyya",
-   "url": "https://www.bbc.com/hausa/articles/ck782zg132xyo?at_medium=RSS&at_campaign=rss",
-   "content": "Duk da yajin aikin, kasuwanni da gidajen cin abinci a Riyadh suna ci gaba da aiki yayin da mazauna birnin ke cewa sun amince gwamnati ta kare su.",
-   "published_date": "Mon, 30 Nov 2026 03:54:33 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Mutumin da ya ɗauki Osama bin Laden a jirgi daga Sudan zuwa Afghanistan",
-   "url": "https://www.bbc.com/hausa/articles/cmx2r0z736n7o?at_medium=RSS&at_campaign=rss",
-   "content": "A wata hira da BBC, a yayin cika shekara 25 da hare-haren 11 ga Satumban 2001, wani tsohon matukin jirgi na kamfanin Ariana Afghan Airlines, Mohammad Omar Afzal, ya ce Osama bin Laden yana cikin jirgin da ya tashi daga Sudan zuwa Afghanistan.",
-   "published_date": "Mon, 30 Nov 2026 03:54:47 GMT",
    "score": 0.6
   }
  ],
