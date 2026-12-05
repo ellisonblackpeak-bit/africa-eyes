@@ -1,28 +1,6 @@
 {
  "success": true,
- "results": [
-  {
-   "title": "Agricultural Promotion Bank Wins Two International Awards for 2026",
-   "url": "https://laotiantimes.com/2026/12/04/agricultural-promotion-bank-wins-two-international-awards-for-2026/",
-   "content": "The Agricultural Promotion Bank (APB) has received two international awards recognizing its work in rural finance and sustainable banking, highlighting its role in supporting farmers, entrepreneurs, and communities across Laos. APB representatives Nooxay Phoumsouvanh, Deputy Chief Executive Director, and Horace Arputhaselan, Chief Commercial Officer, received the awards at a ceremony held at the Pullman Bangkok […]",
-   "published_date": "Fri, 04 Dec 2026 07:07:09 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Laos Plans Mekong Shipping Route Linking Vientiane to Cambodia",
-   "url": "https://laotiantimes.com/2026/12/04/laos-plans-mekong-shipping-route-linking-vientiane-to-cambodia/",
-   "content": "Laos plans to study a new Mekong River shipping route linking Vientiane with the Cambodian border, as part of efforts to expand river trade and connect waterways with the country’s road and rail networks. Minister of Public Works and Transport Leklai Sivilay announced the plan at a nationwide waterways meeting held from 3 to 4 […]",
-   "published_date": "Fri, 04 Dec 2026 06:35:00 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Laos, South Korea Set Up Joint Committee for UNESCO World Heritage Sites",
-   "url": "https://laotiantimes.com/2026/12/04/laos-south-korea-set-up-joint-committee-for-unesco-world-heritage-sites/",
-   "content": "Laos and South Korea have agreed to bring the management of the country’s three UNESCO World Heritage sites under a single committee, in a bid to improve coordination and strengthen conservation efforts. The Lao World Heritage Integrated Management Committee will oversee cooperation between the offices responsible for Luang Prabang, the Vat Phou temple complex in […]",
-   "published_date": "Fri, 04 Dec 2026 05:00:27 +0000",
-   "score": 0.6
-  }
- ],
+ "results": [],
  "engine": "rss",
  "_tag": "rss_laotiantimes",
  "_query": "https://laotiantimes.com/feed/",

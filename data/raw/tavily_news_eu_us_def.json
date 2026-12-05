@@ -2,6 +2,13 @@
  "success": true,
  "results": [
   {
+   "title": "Pedro Santa Clara on X: \"Homework for a Continent\" / X",
+   "url": "https://x.com/psantacl/status/2129179181413994647",
+   "snippet": "Europe spends 55-60% of what the US spends on defense. European NATO members spent about €450 billion on defense in 2025, It is 55 to 60 percent of the",
+   "published": "",
+   "source": "tavily"
+  },
+  {
    "title": "EU defense spending to bring modest growth as US arms makers benefit",
    "url": "https://www.aa.com.tr/en/europe/-eu-defense-spending-to-bring-modest-growth-as-us-arms-makers-benefit/4143157",
    "snippet": "Average defense spending across the EU’s 27 member states is projected to rise to 1.8% of gross domestic product (GDP) in 2026 from 1.3% in 2021, an increase of about €100 billion ($108.9 billion) in inflation-adjusted terms.\n\nEstonia, Finland and Germany recorded some of the sharpest increases as European governments responded to the threat from Russia and uncertainty over US military support for",
@@ -9,10 +16,24 @@
    "source": "tavily"
   },
   {
-   "title": "EU preparing tens of billions to end its military dependence on the US - New defence programme focused on air and missile defence, intelligence and surveillance : r/geopolitics",
-   "url": "https://www.reddit.com/r/geopolitics/comments/1y7m72h/eu_preparing_tens_of_billions_to_end_its_military",
-   "snippet": "Europe is cutting the US out of its defence procurement. The current security environment exposes how dependent European countries remain on American equipment,",
+   "title": "The EU Is Preparing Tens of Billions to Cut Its Military Dependence on the US",
+   "url": "https://www.reddit.com/r/worldnews/comments/1y7tgtq/the_eu_is_preparing_tens_of_billions_to_cut_its",
+   "snippet": "The EU is preparing tens of billions of euros in loans and grants to build military capabilities Europe still relies on Washington to provide.",
    "published": "",
+   "source": "tavily"
+  },
+  {
+   "title": "US considers new Arctic strategy to push allies to boost spending",
+   "url": "https://www.bbc.com/news/articles/c6y80j3yexgyo",
+   "snippet": "\"Nato, Europe and Canada have immunised themselves from\" shifts in US policy under Trump, said Erwan Lagadec, a professor of international affairs at George Washington University. \"They've seen this movie before.\"\n\nTrump has repeatedly criticised his Nato allies for not spending enough on defence. Nato members are now committed to spending 3.5% on defence by 2035, an increase from the previous tar",
+   "published": "Wed, 02 Dec 2026 10:18:44 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "America sells the weapons. Europe pays. That is about to change.",
+   "url": "https://www.linkedin.com/pulse/america-sells-weapons-europe-pays-change-rj-mollen-uys5e",
+   "snippet": "That model is ending. EU defence spending rose from 218 billion euros in 2021 to an estimated 381 billion in 2025. NATO allies have committed to 5 percent of GDP by 2035. And the demand will not fade soon. Even with talk of a deal to end the war with Iran, the US still answers Iranian fire with what it calls self-defence strikes, and the deal language I have seen leaves plenty of room for operatio",
+   "published": "Thu, 03 Dec 2026 15:00:21 GMT",
    "source": "tavily"
   },
   {
@@ -30,24 +51,10 @@
    "source": "tavily"
   },
   {
-   "title": "Reagan National Defense Survey Finds Majority Backs U.S. Global Leadership and Increased Defense Spending | The Ronald Reagan Presidential Foundation & Institute",
-   "url": "https://www.reaganfoundation.org/reagan-institute/press-releases/reagan-national-defense-survey-finds-majority-backs-us-global-leadership-and-incr",
-   "snippet": "- NATO & Europe: Sixty-eight percent (68%) of Americans support using U.S. military force to defend a NATO ally if attacked, 73% view the alliance as important to U.S. security, and 69% support maintaining or expanding U.S. troop presence in Europe.\n- Ukraine: Fifty-eight percent (58%) of Americans support a U.S. pledge to help militarily defend Ukraine if Russia attacks again, as part of a peace ",
-   "published": "Thu, 03 Dec 2026 13:00:00 GMT",
-   "source": "tavily"
-  },
-  {
-   "title": "Secretary of State Marco Rubio And NATO Secretary General Mark Rutte After Their Meeting - United States Department of State",
-   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-and-nato-secretary-general-mark-rutte-after-their-meeting-2",
-   "snippet": "SECRETARY GENERAL RUTTE:  Well, good morning.  I really want to welcome Marco Rubio, Secretary of State, to the NATO building.  He’s a great friend of NATO.  Let me assure you, Marco, again that the successful summit in The Hague and Ankara when it comes to spending the money in Europe, ramping up defense budgets, ramping up the defense industry, keeping Ukraine as strong as possible in the fight,",
-   "published": "Wed, 02 Dec 2026 10:00:00 GMT",
-   "source": "tavily"
-  },
-  {
-   "title": "DOW Leader Says NATO 3.0 Moving Forward, Credits American, European Leadership > U.S. Department of War > Defense Department News | U.S. Department of War",
-   "url": "https://www.war.gov/News/News-Stories/Article/Article/4668091/dow-leader-says-nato-30-moving-forward-credits-american-european-leadership",
-   "snippet": "Subscribe to War.gov Products Choose which War.gov products you want delivered to your inbox. Subscribe",
-   "published": "Thu, 03 Dec 2026 18:00:00 GMT",
+   "title": "How's That Decoupling from America Going? - States of Play by Sam Olsen",
+   "url": "https://samolsen.substack.com/p/hows-that-decoupling-from-america",
+   "snippet": "more than $245 billion in military procurement contracts signed by European NATO countries between February 2022 and July 2025, 53 per cent of the value went",
+   "published": "",
    "source": "tavily"
   }
  ],

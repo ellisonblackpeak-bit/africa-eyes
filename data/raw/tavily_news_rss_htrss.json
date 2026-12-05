@@ -2,6 +2,76 @@
  "success": true,
  "results": [
   {
+   "title": "Fake police extort ₹8.25 crore from South Delhi businessman twice, abduct him again",
+   "url": "https://www.hindustantimes.com/india-news/fake-police-extort-rs-8-25-crore-from-south-delhi-businessman-twice-abduct-him-again-101796477989049.html",
+   "content": "The first incident dates back to 2022, when some people allegedly impersonating police officers threatened the businessman and his mother.",
+   "published_date": "Sat, 05 Dec 2026 19:12:27 +0530",
+   "score": 0.6
+  },
+  {
+   "title": "Tanker carrying 33 Indian seafarers targeted in attack at Fujairah Anchorage in UAE",
+   "url": "https://www.hindustantimes.com/india-news/tanker-carrying-33-indian-seafarers-targeted-in-attack-at-fujairah-anchorage-in-uae-101796463500567.html",
+   "content": "Sonowal, in a post on X on Saturday, confirmed that all 33 Indian crew members are safe and accounted for, with no injuries reported.",
+   "published_date": "Sat, 05 Dec 2026 15:11:58 +0530",
+   "score": 0.6
+  },
+  {
+   "title": "NHRC takes cognisance of 71 Indian workers stranded in Uzbekistan, seeks comments from MEA",
+   "url": "https://www.hindustantimes.com/india-news/nhrc-takes-cognisance-of-71-indian-workers-stranded-in-uzbekistan-seeks-comments-from-mea-101796463013593.html",
+   "content": "NHRC takes cognisance of 71 Indian workers stranded in Uzbekistan, seeks comments from MEA",
+   "published_date": "Sat, 05 Dec 2026 15:00:13 +0530",
+   "score": 0.6
+  },
+  {
+   "title": "‘God resides in hearts, not structures’: Delhi HC orders deity’s removal from Laxmi Nagar site",
+   "url": "https://www.hindustantimes.com/india-news/god-resides-in-hearts-not-structures-delhi-hc-orders-deity-s-removal-from-laxmi-nagar-site-101796462058961.html",
+   "content": "DDA’s counsel opposed the petition, submitting that the land in question was earmarked for a nursery school but had been illegally encroached upon",
+   "published_date": "Sat, 05 Dec 2026 14:44:18 +0530",
+   "score": 0.6
+  },
+  {
+   "title": "Aaftab Poonawalla’s security concerns addressed, Delhi court accepts Tihar jail report",
+   "url": "https://www.hindustantimes.com/india-news/aaftab-poonawalla-s-security-concerns-addressed-delhi-court-accepts-tihar-jail-report-101796461758693.html",
+   "content": "The Saket court accepted a Tihar jail report stating that Poonawalla’s warder and sevadar had been changed and inmates allegedly threatening him shifted.",
+   "published_date": "Sat, 05 Dec 2026 14:39:18 +0530",
+   "score": 0.6
+  },
+  {
+   "title": "India must secure critical infrastructure against AI cyberattacks, says Zscaler founder Jay Chaudhry",
+   "url": "https://www.hindustantimes.com/india-news/india-must-secure-critical-infrastructure-against-ai-cyberattacks-says-zscaler-founder-jay-chaudhry-101796455637299.html",
+   "content": "Jay Chaudhry said India must protect critical infrastructure and adopt zero-trust architecture as AI makes cyberattacks easier and more sophisticated.",
+   "published_date": "Sat, 05 Dec 2026 12:57:16 +0530",
+   "score": 0.6
+  },
+  {
+   "title": "25-foot leopard tail hanging from terrace of Delhi's Travancore Palace evokes memories of mountains",
+   "url": "https://www.hindustantimes.com/india-news/25-foot-leopard-tail-hanging-from-terrace-of-delhi-travancore-palace-evokes-memories-of-mountains-101796448225954.html",
+   "content": "There is no sign of the rest of the snow leopard. The installation is called “Julley” — a Ladakh greeting for hello.",
+   "published_date": "Sat, 05 Dec 2026 11:11:26 +0530",
+   "score": 0.6
+  },
+  {
+   "title": "Delhi wakes up to another day of 'very poor' air",
+   "url": "https://www.hindustantimes.com/india-news/delhi-wakes-up-to-another-day-of-very-poor-air-101796447557336.html",
+   "content": "According to CPCB standards, an AQI of 0-50 is considered 'good', 51-100 'satisfactory.",
+   "published_date": "Sat, 05 Dec 2026 10:56:37 +0530",
+   "score": 0.6
+  },
+  {
+   "title": "NIA arrests Tripura man in ₹30-crore methamphetamine smuggling case linked to Mizoram",
+   "url": "https://www.hindustantimes.com/india-news/nia-arrests-tripura-man-in-30-crore-methamphetamine-smuggling-case-linked-to-mizoram-101796448015381.html",
+   "content": "The NIA alleged that the accused was part of a network smuggling drugs from Myanmar to India and Bangladesh through Mizoram, Tripura and Assam.",
+   "published_date": "Sat, 05 Dec 2026 10:50:14 +0530",
+   "score": 0.6
+  },
+  {
+   "title": "India’s cheetah population rises to 66 as Centre plans expansion to four more states",
+   "url": "https://www.hindustantimes.com/india-news/indias-cheetah-population-rises-to-66-as-centre-plans-expansion-to-four-more-states-101796447542374.html",
+   "content": "India’s cheetah population has reached 66, including 47 India-born animals, as the Centre plans to expand habitats to Gujarat, Rajasthan, Uttar Pradesh and Chhattisgarh.",
+   "published_date": "Sat, 05 Dec 2026 10:42:22 +0530",
+   "score": 0.6
+  },
+  {
    "title": "More women in Parliament, state assemblies would enrich democracy: PM Modi",
    "url": "https://www.hindustantimes.com/india-news/more-women-in-parliament-state-assemblies-would-enrich-democracy-pm-modi-101796441888039.html",
    "content": "Addressing Lok Manthan in Jaipur, he also said more than 650 Indian idols and artefacts had been brought back over the past 12 years.",
@@ -118,62 +188,6 @@
    "url": "https://www.hindustantimes.com/india-news/teenagerled-group-releases-digitised-electoral-roll-data-amid-sir-row-101796380678571.html",
    "content": "“India is rewriting its voter rolls. We are turning them into open data that anyone can check,” the project’s website said.",
    "published_date": "Fri, 04 Dec 2026 16:07:58 +0530",
-   "score": 0.6
-  },
-  {
-   "title": "Shweta Taneja wins at UN correspondents' awards for AI reporting",
-   "url": "https://www.hindustantimes.com/india-news/shweta-taneja-wins-at-un-correspondents-awards-for-ai-reporting-in-ht-101796376971130.html",
-   "content": "The award recognised Taneja’s reporting on the intersection of artificial intelligence, sustainability and deep-tech innovation in India.",
-   "published_date": "Fri, 04 Dec 2026 15:43:38 +0530",
-   "score": 0.6
-  },
-  {
-   "title": "‘You want me to become a gunda?’ Rahul Gandhi's angry response to ‘manage’ INDIA bloc question",
-   "url": "https://www.hindustantimes.com/india-news/you-want-me-to-become-a-gunda-rahul-gandhis-angry-response-to-manage-india-bloc-question-101796368471688.html",
-   "content": "Rahul Gandhi responded sharply to a media question on whether he had failed to manage the INDIA bloc.",
-   "published_date": "Fri, 04 Dec 2026 14:05:18 +0530",
-   "score": 0.6
-  },
-  {
-   "title": "India has what it takes to be a sustainable aviation fuel powerhouse: Airbus’s Julie Kitcher",
-   "url": "https://www.hindustantimes.com/india-news/india-has-what-it-takes-to-be-a-sustainable-aviation-fuel-powerhouse-airbus-s-julie-kitcher-101796366686164.html",
-   "content": "Julie Kitcher called for the need to stimulate the supply of SAF to bring down the cost through economies of scale",
-   "published_date": "Fri, 04 Dec 2026 12:14:45 +0530",
-   "score": 0.6
-  },
-  {
-   "title": "‘India and US must shape new global order’: Ex-US intel chief Avril Haines",
-   "url": "https://www.hindustantimes.com/india-news/india-and-us-must-shape-new-global-order-ex-us-intel-chief-avril-haines-101796365426216.html",
-   "content": "‘Expansion of surveillance, aggressive cyber operations and support for Russia in the war against Ukraine are among the foremost short-term challenges emanating from Beijing’",
-   "published_date": "Fri, 04 Dec 2026 11:53:45 +0530",
-   "score": 0.6
-  },
-  {
-   "title": "Adopted persons can’t get birth mother’s identity without her consent: Delhi HC",
-   "url": "https://www.hindustantimes.com/india-news/adopted-persons-can-t-get-birth-mother-s-identity-without-her-consent-delhi-hc-101796360144189.html",
-   "content": "Ahigh court said an adoptee’s right to know their origins was an aspect of the right to life, but this right had to be balanced against the mother’s right to privacy",
-   "published_date": "Fri, 04 Dec 2026 10:25:43 +0530",
-   "score": 0.6
-  },
-  {
-   "title": "Ladakh election voting highlights: 71.85% turnout recorded in first-ever polls for hill development councils",
-   "url": "https://www.hindustantimes.com/india-news/ladakh-election-voting-live-lahdcs-ladakh-eight-autonomous-hill-development-councils-leh-kargil-polls-latest-updates-101796357714535.html",
-   "content": "Ladakh election voting highlights: The Indian National Congress and the BJP fielded 79 candidates each, while the National Conference put up 14 contenders. Along with this, 94 independent candidates were also in the fray.",
-   "published_date": "Fri, 04 Dec 2026 10:24:22 +0530",
-   "score": 0.6
-  },
-  {
-   "title": "US delegation’s visit focused on advancing negotiations for bilateral trade agreement: Commerce ministry",
-   "url": "https://www.hindustantimes.com/india-news/us-delegation-s-visit-focused-on-advancing-negotiations-for-bilateral-trade-agreement-commerce-ministry-101796358700841.html",
-   "content": "The US delegation was led by Brendan Lynch, while Darpan Jain headed India's team during the discussions in New Delhi from November 30 to December 2.",
-   "published_date": "Fri, 04 Dec 2026 10:22:08 +0530",
-   "score": 0.6
-  },
-  {
-   "title": "Using AI tools including ChatGPT to answer exam questions is unfair means: Delhi HC",
-   "url": "https://www.hindustantimes.com/india-news/using-ai-tools-including-chatgpt-to-answer-exam-questions-is-unfair-means-delhi-hc-101796359123529.html",
-   "content": "The Delhi high court ruled that using tools such as ChatGPT to answer exam questions gives students an unfair advantage and undermines examination integrity.",
-   "published_date": "Fri, 04 Dec 2026 10:08:43 +0530",
    "score": 0.6
   }
  ],

@@ -2,6 +2,41 @@
  "success": true,
  "results": [
   {
+   "title": "Recent Russia attacks on Ukraine could be war crimes: EU",
+   "url": "https://www.rapporteur.com/news/recent-russia-attacks-on-ukraine-could-be-war-crimes-eu/",
+   "content": "Kaja Kallas accuses Moscow of deliberately targeting civilians and seeking to trigger a humanitarian crisis as winter sets in",
+   "published_date": "Sat, 05 Dec 2026 13:30:02 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Incoming NATO military chief urges alliance to move faster",
+   "url": "https://www.rapporteur.com/news/incoming-nato-military-chief-urges-alliance-to-move-faster/",
+   "content": "Germany’s top general warns Europe faces its most dangerous period in decades as Russia grows increasingly aggressive",
+   "published_date": "Sat, 05 Dec 2026 11:45:45 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Greece starts seismic surveys into landmark gas project",
+   "url": "https://www.rapporteur.com/news/greece-starts-seismic-surveys-into-landmark-gas-project/",
+   "content": "Athens seeks to become a regional gas hub as wars in Iran and Ukraine disrupt global energy supplies",
+   "published_date": "Sat, 05 Dec 2026 11:44:52 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Trump says pilot rescued after F-16 lost near Iran",
+   "url": "https://www.rapporteur.com/news/trump-says-pilot-rescued-after-f-16-lost-near-iran/",
+   "content": "Tehran claims the US jet was downed by friendly fire as Washington investigates the incident",
+   "published_date": "Sat, 05 Dec 2026 08:34:18 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "ECONOMY BRIEF: Moscow’s magical assets",
+   "url": "https://www.rapporteur.com/news/economy-brief-moscows-magical-assets/",
+   "content": "Supporting Ukraine, funding its post-war reconstruction, and providing leverage in future talks with Putin. Is there anything Russia’s frozen funds can’t do?",
+   "published_date": "Sat, 05 Dec 2026 07:00:24 +0000",
+   "score": 0.6
+  },
+  {
    "title": "Editors’ Choice: Progressive pain in Spain",
    "url": "https://www.rapporteur.com/news/editors-choice-progressive-pain-in-spain/",
    "content": "The Friday edition of our PM newsletter looks at the week that was in European politics and policy",
@@ -174,41 +209,6 @@
    "url": "https://www.rapporteur.com/news/first-aid-test-run-for-council-vote-on-tobacco-rules/",
    "content": "In today's edition: MedTech, preparedness, Choose Europe",
    "published_date": "Fri, 04 Dec 2026 06:25:02 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Property Valuation and AVM: some use cases",
-   "url": "https://www.rapporteur.com/video/property-valuation-and-avm-some-use-cases/",
-   "content": "Property valuation is a critical component of mortgage lending, yet traditional physical appraisals and broad market indices cannot provide continuous, property-specific insights. Comparables-based Automated Valuation Models (AVMs) address this gap by analyzing a property’s unique characteristics and benchmarking it against recent transactions of similar nearby properties. By delivering instant, scalable, and explainable valuations with confidence […]",
-   "published_date": "Fri, 04 Dec 2026 06:00:40 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Montenegro’s New Year’s resolution fades",
-   "url": "https://www.rapporteur.com/news/rapporteur-am-montenegros-new-years-resolution-fades/",
-   "content": "Also, in Friday's edition: Séjourné battles capitals over procurement",
-   "published_date": "Fri, 04 Dec 2026 05:56:32 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Consumers brace for higher food prices",
-   "url": "https://www.rapporteur.com/news/consumers-brace-for-higher-food-prices/",
-   "content": "Higher energy costs, trade disruptions and drought are likely to push up grocery bills in 2027",
-   "published_date": "Fri, 04 Dec 2026 03:00:36 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Séjourné attempts to outbid capitals in procurement battle",
-   "url": "https://www.rapporteur.com/news/sejourne-attempts-to-outbid-capitals-in-procurement-battle/",
-   "content": "The European Commission is ditching directives in favour of regulations",
-   "published_date": "Fri, 04 Dec 2026 03:00:28 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Vox surge puts Spanish conservatives to the test",
-   "url": "https://www.rapporteur.com/news/vox-surge-puts-spanish-conservatives-to-the-test/",
-   "content": "More than 4.5 million people voted for Vox in Spain's general elections",
-   "published_date": "Fri, 04 Dec 2026 03:00:26 +0000",
    "score": 0.6
   }
  ],
