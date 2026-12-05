@@ -1,14 +1,6 @@
 {
  "success": true,
- "results": [
-  {
-   "title": "Những hạn mốc cho ACV, Vietnam Airlines, Vietjet ở sân bay Long Thành",
-   "url": "https://tuoitre.vn/nhung-han-moc-cho-acv-vietnam-airlines-vietjet-o-san-bay-long-thanh-100261204195216756.htm",
-   "content": "Ngày mai 5-12 là thời hạn để Tổng công ty Cảng hàng không Việt Nam - ACV, Vietnam Airlines và Vietjet báo cáo Bộ Xây dựng về những hạng mục có nguy cơ chậm tại sân bay Long Thành giai đoạn 1.",
-   "published_date": "12/4/2026 8:40:00 PM",
-   "score": 0.6
-  }
- ],
+ "results": [],
  "engine": "rss",
  "_tag": "rss_tuoitre",
  "_query": "https://tuoitre.vn/rss/tin-moi-nhat.rss",
