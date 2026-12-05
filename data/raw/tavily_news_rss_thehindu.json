@@ -1,6 +1,35 @@
 {
  "success": true,
- "results": [],
+ "results": [
+  {
+   "title": "Delhi traffic police seek parallel elevated corridor as Barapullah flyover congestion persists",
+   "url": "https://www.thehindu.com/news/cities/Delhi/delhi-traffic-police-seek-parallel-elevated-corridor-as-barapullah-flyover-congestion-persists/article71780965.ece",
+   "content": "With traffic equivalent to nine lanes converging into just three near Sundial Park, the police have asked the PWD to explore a two-lane corridor alongside the Old Barapullah flyover to ease kilometre-long jams on the newly opened Phase-III stretch.",
+   "published_date": "Sun, 06 Dec 2026 04:20:18 +0530",
+   "score": 0.6
+  },
+  {
+   "title": "India slams Pakistan over ‘Indian proxy’ link to Balochistan attack",
+   "url": "https://www.thehindu.com/news/international/india-slams-pakistan-over-indian-proxy-link-to-balochistan-attack/article71781927.ece",
+   "content": "Indian government sources dismissed the allegations as “propaganda”, indicating the attack was a result of the internal insurgency",
+   "published_date": "Sun, 06 Dec 2026 03:55:28 +0530",
+   "score": 0.6
+  },
+  {
+   "title": "Mumbai launches 340 km water taxi network with 44 routes across 27 locations; Devyan Service Starts",
+   "url": "https://www.thehindu.com/news/cities/mumbai/mumbai-launches-340-km-water-taxi-network-with-44-routes-across-27-locations-devyan-service-starts/article71781502.ece",
+   "content": "The plan places water taxi at the centre of travel in Mumbai and the Mumbai Metropolitan Region",
+   "published_date": "Sun, 06 Dec 2026 02:39:06 +0530",
+   "score": 0.6
+  },
+  {
+   "title": "25 weddings a day, 25% more traffic: Delhi braces for evening congestion",
+   "url": "https://www.thehindu.com/news/cities/Delhi/25-weddings-a-day-25-more-traffic-delhi-braces-for-evening-congestion/article71781205.ece",
+   "content": "With wedding-related traffic adding to the evening rush, the Delhi Traffic Police have deployed additional personnel, 40 CAPF jawans and 40 traffic marshals across key stretches, extended duty hours and asked farmhouses and resorts to step up parking arrangements to prevent gridlocks",
+   "published_date": "Sun, 06 Dec 2026 02:12:54 +0530",
+   "score": 0.6
+  }
+ ],
  "engine": "rss",
  "_tag": "rss_thehindu",
  "_query": "https://www.thehindu.com/feeder/default.rss",

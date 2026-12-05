@@ -1,6 +1,14 @@
 {
  "success": true,
- "results": [],
+ "results": [
+  {
+   "title": "Kỷ niệm 20 năm tổ chức, Giải Golf Saigontourist Group trao 1 tỉ đồng học bổng",
+   "url": "https://tuoitre.vn/ky-niem-20-nam-to-chuc-giai-golf-saigontourist-group-trao-1-ti-dong-hoc-bong-100261205202558906.htm",
+   "content": "Ngày 5-12, tại Sân Golf Thủ Đức - Vietnam Golf & Country Club, Tổng Công ty Du lịch Sài Gòn (Saigontourist Group) tổ chức Giải Golf Saigontourist Group vì Cộng đồng lần thứ 20 - năm 2026.",
+   "published_date": "12/5/2026 8:44:00 PM",
+   "score": 0.6
+  }
+ ],
  "engine": "rss",
  "_tag": "rss_tuoitre",
  "_query": "https://tuoitre.vn/rss/tin-moi-nhat.rss",

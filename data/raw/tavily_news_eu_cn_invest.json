@@ -2,17 +2,17 @@
  "success": true,
  "results": [
   {
+   "title": "China tightens its grip on overseas investment by Chinese companies",
+   "url": "https://agendapublica.es/noticia/21769/china-tightens-its-grip-overseas-investment-by-chinese-companies",
+   "snippet": "This is particularly relevant to Spain. In recent years, the government has presented Chinese investment in electric vehicles and batteries as an opportunity to rebuild manufacturing capacity and become part of new supply chains. The CATL and Stellantis projects in Figueruelas, Chery’s partnership with Ebro in Barcelona and AESC’s planned gigafactory in Navalmoral de la Mata, among others, reflect",
+   "published": "Wed, 02 Dec 2026 04:50:00 GMT",
+   "source": "tavily"
+  },
+  {
    "title": "China’s New Outbound Investment Rules Put Europe’s Industrial Strategy to the Test – The Diplomat",
    "url": "https://thediplomat.com/2026/12/chinas-new-outbound-investment-rules-put-europes-industrial-strategy-to-the-test",
    "snippet": "The EU’s push to regulate foreign investments now runs headlong into China’s new requirements for outbound capital. EU conditions designed to ensure that a Chinese investment contributes to local industrial development may raise questions under China’s domestic regulatory framework. The extent of that overlap will depend on the specific commitments involved and whether they meet the conditions set",
    "published": "Mon, 30 Nov 2026 18:00:00 GMT",
-   "source": "tavily"
-  },
-  {
-   "title": "Europe, China and the Investment Bargain",
-   "url": "https://www.linkedin.com/pulse/europe-china-investment-bargain-hanot-isabel-z5tme",
-   "snippet": "A Chinese company investing in Europe may itself face Chinese filing, reporting and foreign-exchange requirements when moving capital abroad. A European company investing in China generally starts from a much freer capital environment. Once the investment is made, however, the picture changes again.\n\nCompanies invest because they ultimately expect a return. [...] # Europe, China and the Investment",
-   "published": "Sat, 28 Nov 2026 14:56:23 GMT",
    "source": "tavily"
   },
   {
@@ -30,10 +30,17 @@
    "source": "tavily"
   },
   {
-   "title": "Chinese tech investment in Europe but retainment of local staff and agreement to use local ...",
-   "url": "https://x.com/haugejostein/status/2127484922575143419",
-   "snippet": "These are the kinds of deals that could benefit both China and Europe: Chinese tech investment in Europe but retainment of local staff and agreement to use",
-   "published": "",
+   "title": "How Europe got derailed by China, as Beijing takes global lead on technology and clean energy – EUobserver",
+   "url": "https://euobserver.com/252930/how-europe-got-derailed-by-china-as-beijing-takes-global-lead-on-technology-and-clean-energy",
+   "snippet": "What is ailing Europe isn’t first and foremost due to the various financial obstacles that remain between the EU’s 27 countries and hold back private investment. It is a failure of state planning, and ultimately a political one.\n\nWhat the EU doesn’t have and China does is, first, the ability to steer investment towards a set of predetermined long-term policy goals, and second, to stick to them.\n\nT",
+   "published": "Tue, 01 Dec 2026 19:00:00 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "Partial improvements overshadowed by rising needs: Europe-China Resilience Audit Update 2026 | Merics",
+   "url": "https://merics.org/en/report/partial-improvements-overshadowed-rising-needs-europe-china-resilience-audit-update-2026",
+   "snippet": "The EU’s revised Foreign Investment Screening Regulation will harmonize minimum standards between member states when it will apply in January 2028, yet will leave space for national screening regimes. Countries’ varying treatment of greenfield investment and degree of FDI screening, will therefore remain important till 2028 and beyond, especially given the tendency to attract Chinese investment in",
+   "published": "Thu, 03 Dec 2026 09:00:00 GMT",
    "source": "tavily"
   },
   {
@@ -44,17 +51,17 @@
    "source": "tavily"
   },
   {
-   "title": "China in 2027 | Merics",
-   "url": "https://merics.org/en/merics-briefs/china-2027",
-   "snippet": "Travel rules are making it harder for some skilled Chinese professionals to leave the country, while Chinese companies investing in Europe are ensuring the most demanding work remains in their own hands. For example, battery giant CATL is training locals to run the lines at its new plant in Spain but is bringing in up to 1,700 of its own specialists for the most technically demanding phases. [...]",
-   "published": "Thu, 03 Dec 2026 17:00:00 GMT",
-   "source": "tavily"
-  },
-  {
    "title": "Europe's China toolbox buys time, not competitiveness",
    "url": "https://aliciagarciaherrero.substack.com/p/europes-china-toolbox-buys-time-not",
    "snippet": "The agenda has been clear since Mario Draghi’s 2024 report on competitiveness: invest an additional €750 billion to €800 billion a year, bring down industrial electricity prices that are two to three times U.S. levels, integrate a single market still fragmented in services, energy and capital, and build a genuine capital markets union so that European savings stop financing growth elsewhere.\n\nProg",
    "published": "Fri, 04 Dec 2026 03:11:00 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "China's new overseas investment rules take effect. Here's what to expect",
+   "url": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
+   "snippet": "The rules are aimed at preventing key technology and talent from leaving the country, particularly in sectors where China holds \"valuable know-how,\" according to political consultancy Eurasia Group. Those include artificial intelligence and semiconductors, electric vehicles and solar manufacturing. [...] Key Points\n\n   Beijing tightened scrutiny of cross-border deals involving sensitive technology",
+   "published": "Tue, 01 Dec 2026 00:49:16 GMT",
    "source": "tavily"
   }
  ],

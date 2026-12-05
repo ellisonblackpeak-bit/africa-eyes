@@ -2,7 +2,28 @@
  "success": true,
  "results": [
   {
-   "title": "Fake police extort ₹8.25 crore from South Delhi businessman twice, abduct him again",
+   "title": "Two Indians arrested in Nepal for possessing narcotic drugs",
+   "url": "https://www.hindustantimes.com/india-news/two-indians-arrested-in-nepal-for-possessing-narcotic-drugs-101796489206898.html",
+   "content": "Police recovered 350 grams of brown sugar from them, seized their motorcycle and sent the two accused into custody.",
+   "published_date": "Sat, 05 Dec 2026 22:19:20 +0530",
+   "score": 0.6
+  },
+  {
+   "title": "2 members of interstate 'Thak-Thak' gang arrested by Delhi Police; 15 Faridabad cases linked to them",
+   "url": "https://www.hindustantimes.com/india-news/2-members-of-interstate-thak-thak-gang-arrested-by-delhi-police-15-faridabad-cases-linked-to-them-101796489027688.html",
+   "content": "The arrests were made following an analysis of the dashcam footage of a car theft in Faridabad that had gone viral on social media, they said.",
+   "published_date": "Sat, 05 Dec 2026 22:16:31 +0530",
+   "score": 0.6
+  },
+  {
+   "title": "Chandra Shekhar Aazad asks why Rahul Gandhi couldn’t keep INDIA bloc united against delimitation",
+   "url": "https://www.hindustantimes.com/india-news/chandra-shekhar-aazad-asks-why-rahul-gandhi-couldn-t-keep-india-bloc-united-against-delimitation-101796485977204.html",
+   "content": "At a press conference, Aazad also took strong exception to Gandhi accusing him of doing an about-turn on the voting on the bill in the Lok Sabha.",
+   "published_date": "Sat, 05 Dec 2026 21:34:39 +0530",
+   "score": 0.6
+  },
+  {
+   "title": "Delhi businessman who lost ₹8.25 crore to fake cops in 2022, 2024 kidnapped by them",
    "url": "https://www.hindustantimes.com/india-news/fake-police-extort-rs-8-25-crore-from-south-delhi-businessman-twice-abduct-him-again-101796477989049.html",
    "content": "The first incident dates back to 2022, when some people allegedly impersonating police officers threatened the businessman and his mother.",
    "published_date": "Sat, 05 Dec 2026 19:12:27 +0530",
@@ -139,55 +160,6 @@
    "url": "https://www.hindustantimes.com/india-news/we-won-t-be-there-mamata-warns-india-bloc-against-taking-back-mps-who-crossvoted-101796392740718.html",
    "content": "Banerjee reiterated her support for the opposition alliance, saying people continued to trust the INDIA bloc because it had not betrayed them.",
    "published_date": "Fri, 04 Dec 2026 19:29:00 +0530",
-   "score": 0.6
-  },
-  {
-   "title": "Mamata Banerjee vows action against TMC’s Kirti Azad for ‘betrayal’ on delimitation bill",
-   "url": "https://www.hindustantimes.com/india-news/mamata-banerjee-vows-action-against-tmc-s-kirti-azad-for-betrayal-on-delimitation-bill-cross-voting-101796384670175.html",
-   "content": "At a press conference on Friday, Banerjee expressed solidarity with the INDIA bloc and further apologised to the people of the state.",
-   "published_date": "Fri, 04 Dec 2026 17:16:31 +0530",
-   "score": 0.6
-  },
-  {
-   "title": "‘I am your part-time brother’: Stalin told Rahul Gandhi, says DMK leader",
-   "url": "https://www.hindustantimes.com/india-news/i-am-your-part-time-brother-stalin-told-rahul-gandhi-says-dmk-leader-101796382771996.html",
-   "content": "The November 29 visit by an INDIA bloc delegation, which included Congress president Mallikarjun Kharge and Rahul Gandhi, failed to move Stalin.",
-   "published_date": "Fri, 04 Dec 2026 17:00:12 +0530",
-   "score": 0.6
-  },
-  {
-   "title": "Amarinder Singh joins Congress: A 40-year political journey from CM’s chair to political shifts",
-   "url": "https://www.hindustantimes.com/india-news/amarinder-singh-joins-congress-a-40-year-political-journey-from-cm-s-chair-to-political-shifts-101796383379219.html",
-   "content": "Amarinder Singh rejoined the Congress in New Delhi after meeting top party leaders Sonia Gandhi and Rahul Gandhi",
-   "published_date": "Fri, 04 Dec 2026 16:52:58 +0530",
-   "score": 0.6
-  },
-  {
-   "title": "'Leave it to your judgement': MEA on US national Matthew VanDyke's recent allegations",
-   "url": "https://www.hindustantimes.com/india-news/leave-it-to-your-judgement-mea-on-us-national-matthew-vandykes-recent-allegations-101796381950381.html",
-   "content": "VanDyke was arrested and jailed in India earlier this year for allegedly training armed ethnic groups in Myanmar, along with six Ukrainians.",
-   "published_date": "Fri, 04 Dec 2026 16:47:11 +0530",
-   "score": 0.6
-  },
-  {
-   "title": "Starlink claims it has fulfilled all the security conditions for India launch",
-   "url": "https://www.hindustantimes.com/india-news/starlink-pushes-back-on-india-myths-says-it-met-all-security-conditions-101796382658374.html",
-   "content": "Starlink said it demonstrated its compliance to more than 30 representatives from India’s security and telecom technical agencies on October 30-31, 2025",
-   "published_date": "Fri, 04 Dec 2026 16:40:57 +0530",
-   "score": 0.6
-  },
-  {
-   "title": "Delhi HC declines stay on 50% traffic challan deposit rule, seeks Centre’s response",
-   "url": "https://www.hindustantimes.com/india-news/delhi-hc-declines-stay-on-50-traffic-challan-deposit-rule-seeks-centre-s-response-101796382118661.html",
-   "content": "The Delhi high court declined to stay amended motor vehicle rules requiring motorists to deposit 50% of a traffic challan before approaching a court.",
-   "published_date": "Fri, 04 Dec 2026 16:31:58 +0530",
-   "score": 0.6
-  },
-  {
-   "title": "Teenager-led group releases digitised electoral roll data amid SIR row",
-   "url": "https://www.hindustantimes.com/india-news/teenagerled-group-releases-digitised-electoral-roll-data-amid-sir-row-101796380678571.html",
-   "content": "“India is rewriting its voter rolls. We are turning them into open data that anyone can check,” the project’s website said.",
-   "published_date": "Fri, 04 Dec 2026 16:07:58 +0530",
    "score": 0.6
   }
  ],
