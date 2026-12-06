@@ -2,6 +2,34 @@
  "success": true,
  "results": [
   {
+   "title": "Ukraine peace talks plan includes path to ease sanctions on Russia",
+   "url": "https://www.politico.eu/article/europe-ukraine-peace-talks-russia-sanctions-framework/",
+   "content": "European officials have outlined a framework for negotiations but say the process is stuck because Putin shows no interest in peace.",
+   "published_date": "Sun, 06 Dec 2026 13:15:05 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Mercedes rules out closing German factories after deal with unions",
+   "url": "https://www.politico.eu/article/mercedes-rules-out-closing-german-factories-after-deal-with-unions/",
+   "content": "Under the deal, the company will invest €7 billion in German factories, while workers will accept to work longer hours without additional pay.",
+   "published_date": "Sun, 06 Dec 2026 10:40:04 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Israel says it killed Hamas military chief in Gaza strike",
+   "url": "https://www.politico.eu/article/israel-killed-hamas-military-chief-nafez-sabih-gaza-strike/",
+   "content": "Nafez Sabih was the fifth leader of Hamas' military wing since the war in Gaza began in October 2023.",
+   "published_date": "Sun, 06 Dec 2026 09:51:42 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Security Sunday: Machtwechsel in Israel – was ändert sich in Nahost? Mit Melody Sucharewicz",
+   "url": "https://www.politico.eu/podcast/berlin-playbook-podcast/security-sunday-machtwechsel-in-israel-was-andert-sich-in-nahost-mit-melody-sucharewicz/",
+   "content": "Präsentiert von YouTube.",
+   "published_date": "Sun, 06 Dec 2026 04:10:00 +0000",
+   "score": 0.6
+  },
+  {
    "title": "France’s Mélenchon targets right-wing Lisnard as presidential race heats up",
    "url": "https://www.politico.eu/article/jean-luc-melenchon-right-wing-david-lisnard-france-presidential-race-2027/",
    "content": "The leftist presidential candidate rallied a large crowd in Le Havre, whose mayor Edouard Philippe is one of his main rivals in next year’s presidential election.",
@@ -41,34 +69,6 @@
    "url": "https://www.politico.eu/article/ecb-christine-lagarde-is-heading-to-davos/",
    "content": "Christine Lagarde said on the ECB’s intranet that she intends to accept the job of WEF Chair.",
    "published_date": "Fri, 04 Dec 2026 18:07:52 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "EU considers forcing Big Oil to store carbon as a condition to keep selling fossil fuels",
-   "url": "https://www.politico.eu/article/eu-considers-forcing-big-oil-to-store-carbon-as-a-condition-to-keep-selling-fossil-fuels/",
-   "content": "Rules could help channel money to a technology seen as vital for tackling climate change.",
-   "published_date": "Fri, 04 Dec 2026 18:06:57 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "EU to slash exports on critical minerals, scrap metal in bid to tackle Chinese dependence",
-   "url": "https://www.politico.eu/article/eu-exports-critical-minerals-scrap-metal-tackle-chinese-dependence/",
-   "content": "The bloc wants to restrict exports of valuable waste materials under its Circular Economy Act to shore up supplies for European industry.",
-   "published_date": "Fri, 04 Dec 2026 17:48:07 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "‘Exceptionally unwise’: Dutch PM slams US bill on chip export controls",
-   "url": "https://www.politico.eu/article/exceptionally-unwise-dutch-pm-jetten-slams-us-bill-chip-export-controls-match-act/",
-   "content": "The MATCH Act could create major problems for the European semiconductor supply chain, including the Netherlands' tech giant ASML.",
-   "published_date": "Fri, 04 Dec 2026 17:36:03 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "‘Ridiculous’: French tech titans lash out at Silicon Valley founder",
-   "url": "https://www.politico.eu/article/ridiculous-france-tech-titans-lash-out-at-us-silicon-valley-founder/",
-   "content": "“Keep the insults coming,” one venture capitalist quipped in response to statements that France is ”irrelevant” on tech.",
-   "published_date": "Fri, 04 Dec 2026 16:46:30 +0000",
    "score": 0.6
   }
  ],

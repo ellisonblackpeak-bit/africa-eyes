@@ -2,6 +2,27 @@
  "success": true,
  "results": [
   {
+   "title": "French minister weighs in on ‘Putin’s propaganda’ over Kaliningrad",
+   "url": "https://www.rapporteur.com/news/french-minister-weighs-in-on-putins-propaganda-over-kaliningrad/",
+   "content": "Europeans have 'no intention' of blockading the Russian exclave on the Baltic Sea, Jean-Noël Barrot says",
+   "published_date": "Sun, 06 Dec 2026 13:22:11 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Slovenians vote in referendum over tax cuts for the rich",
+   "url": "https://www.rapporteur.com/news/slovenians-vote-in-referendum-over-tax-cuts-for-the-rich/",
+   "content": "Ljubljana's Trump-admiring premier vows to press on with 'cheap state' policy regardless of outcome",
+   "published_date": "Sun, 06 Dec 2026 10:12:53 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Kyiv’s anti-graft efforts showing progress, EBRD chief says",
+   "url": "https://www.rapporteur.com/news/kyivs-anti-graft-efforts-showing-progress-ebrd-chief-says/",
+   "content": "'The ... institutions that have been put in place to fight corruption are working'",
+   "published_date": "Sun, 06 Dec 2026 05:00:33 +0000",
+   "score": 0.6
+  },
+  {
    "title": "Capitals consider further rollback of EU’s petrol, diesel car ban",
    "url": "https://www.rapporteur.com/news/capitals-consider-further-rollback-of-eus-petrol-diesel-car-ban/",
    "content": "A new category of cars could expand the potential market for combustion-engine models post-2035",
@@ -188,27 +209,6 @@
    "url": "https://www.rapporteur.com/news/firepower-eib-partners-to-unveil-two-new-defence-funds/",
    "content": "In today's edition: cyber defence, MFF, energy infrastructure",
    "published_date": "Fri, 04 Dec 2026 06:51:05 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "THE HACK: Council talks space",
-   "url": "https://www.rapporteur.com/news/the-hack-council-talks-space/",
-   "content": "In today's edition: encryption panic, AI chips, Meta scam ads",
-   "published_date": "Fri, 04 Dec 2026 06:37:56 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "VOLTAGE: The ‘Ketchup War’ is back on",
-   "url": "https://www.rapporteur.com/news/voltage-the-ketchup-war-is-back-on/",
-   "content": "In today's edition: Russian oil ban, energy security, Made in Europe",
-   "published_date": "Fri, 04 Dec 2026 06:33:05 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "HARVEST: NGTs’ road to application",
-   "url": "https://www.rapporteur.com/news/harvest-ngts-road-to-application/",
-   "content": "In today's edition: food prices, animal disease, CAP co-financing",
-   "published_date": "Fri, 04 Dec 2026 06:29:27 +0000",
    "score": 0.6
   }
  ],

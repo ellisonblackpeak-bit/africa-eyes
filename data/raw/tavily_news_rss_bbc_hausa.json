@@ -2,6 +2,34 @@
  "success": true,
  "results": [
   {
+   "title": "Wane fom ne e-ECA8A da ke janyo muhawara tsakanin ƴan adawar Najeriya da INEC?",
+   "url": "https://www.bbc.com/hausa/articles/cqy7rm32103go?at_medium=RSS&at_campaign=rss",
+   "content": "Yayin da babban zaɓen Najeriya na 2027 ke matsowa, wata sabuwar muhawara ta kaure tsakanin Hukumar zaɓe mai zaman kanta ta Najeriya (INEC), da 'yan siyasa da kuma ƙungiyoyin sa ido kan zaɓe.",
+   "published_date": "Sun, 06 Dec 2026 04:01:34 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Sai mun ga bayan Hamas a Gaza - Netanyahu",
+   "url": "https://www.bbc.co.uk/hausa/live/cmj4rzjl7lndt?at_medium=RSS&at_campaign=rss",
+   "content": "Wannan shafi ne da ke kawo muku abubuwan da ke faruwa a Najeriya da sauran sassan duniya na ranar Lahadi 06/12/2026.",
+   "published_date": "",
+   "score": 0.6
+  },
+  {
+   "title": "Me ya sa ƴan majalisa ke son a binciki ƴan China da ke kasuwanci a Najeriya?",
+   "url": "https://www.bbc.com/hausa/articles/c94gnlnvx0r6o?at_medium=RSS&at_campaign=rss",
+   "content": "Maalisar ta kuma nuna damuwa kan yawaitar kayayyaki marasa inganci ko na jabu a ƙasar.",
+   "published_date": "Sun, 06 Dec 2026 09:58:29 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "China ta ɓullo da dokokin hana mutane soyayya da mutum-mutumi",
+   "url": "https://www.bbc.com/hausa/articles/c6x2wgv00w4jo?at_medium=RSS&at_campaign=rss",
+   "content": "Sabbin dokokin na da nufin na da nufin dakatar da mutane daga ƙulla alaƙar soyayya mutum-mutumin robo.",
+   "published_date": "Sun, 06 Dec 2026 04:05:30 GMT",
+   "score": 0.6
+  },
+  {
    "title": "Mahara sun kashe aƙalla mutum 30 a Plateau",
    "url": "https://www.bbc.co.uk/hausa/live/c32l5rknq9g1t?at_medium=RSS&at_campaign=rss",
    "content": "Wannan shafi ne da ke kawo muku abubuwan da ke faruwa a Najeriya da sauran sassan duniya na ranar Asabar 05/12/2026.",
@@ -37,34 +65,6 @@
    "score": 0.6
   },
   {
-   "title": "Yawan manyan masu arziƙin duniya ya kai ƙololuwa",
-   "url": "https://www.bbc.com/hausa/articles/cm36g8g4990go?at_medium=RSS&at_campaign=rss",
-   "content": "A cewar bankin Switzerland UBS, jimillar dukiyar attajiran duniya ta kai kusan dala tiriliyan 20.",
-   "published_date": "Sat, 05 Dec 2026 04:02:19 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Me ya sa ƙwaƙwalwar mace ke sauyawa bayan ɗaukar ciki?",
-   "url": "https://www.bbc.com/hausa/articles/cmy49qx7w7gno?at_medium=RSS&at_campaign=rss",
-   "content": "Mata na fuskantar manyan sauye-sauye a cikin ƙwaƙwalwarsu yayin da suke da juna biyu da kuma bayan haihuwa. Waɗannan sauye-sauye na rage wasu daga cikin alaƙoƙin da ke tsakanin ƙwayoyin halittar ƙwaƙwalwa, domin shirya tunaninsu da kula da tarbiyyar yara.",
-   "published_date": "Sat, 05 Dec 2026 04:01:50 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Wa'adin Tinubu na biyu zai iya zama mafi muni - Obasanjo",
-   "url": "https://www.bbc.com/hausa/articles/cq4gnrykzpk2o?at_medium=RSS&at_campaign=rss",
-   "content": "Tsohon shugaban ƙasar ya bayyana cewa Najeriya na fama da matsalolin tattalin arziki, rashin tsaro, talauci, rashin aikin yi da kuma raguwar ƙarfin masana'antu da samar da kayayyaki.",
-   "published_date": "Fri, 04 Dec 2026 12:27:46 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Magoya bayan Hezbollah sun yi arangama da jami'an tsaro a Lebanon",
-   "url": "https://www.bbc.co.uk/hausa/live/crwy48jkdxe9t?at_medium=RSS&at_campaign=rss",
-   "content": "Wannan shafi ne da ke kawo muku abubuwan da ke faruwa a Najeriya da sauran sassan duniya na ranar Juma'a 04/12/2026.",
-   "published_date": "",
-   "score": 0.6
-  },
-  {
    "title": "Sauke manhaja",
    "url": "https://www.bbc.com/hausa/articles/c68xkyvg0n81o?at_medium=RSS&at_campaign=rss",
    "content": "Mahnajar BBC World News za ta ba ku damar samun labaran duniya da na cikin gida da ɗumi-ɗumi.",
@@ -76,6 +76,13 @@
    "url": "https://www.bbc.co.uk/hausa/live/cqp837n6v7xmt?at_medium=RSS&at_campaign=rss",
    "content": "Wannan shafi ne da ke kawo muku labaran wasanni kai-tsaye da ke faruwa a sassan duniya daga ranar 3 zuwa 6 ga watan Disamban 2026.",
    "published_date": "",
+   "score": 0.6
+  },
+  {
+   "title": "Foden na iya barin Man City,AC Milan na zawarcin Fernandes",
+   "url": "https://www.bbc.com/hausa/articles/cwnv466n58jjo?at_medium=RSS&at_campaign=rss",
+   "content": "Phil Foden na fuskantar rashin tabbas game da makomarsa a Manchester City,AC Milan na zawarcin Bruno Fernandes",
+   "published_date": "Sun, 06 Dec 2026 04:01:53 GMT",
    "score": 0.6
   },
   {
@@ -104,6 +111,34 @@
    "url": "https://www.bbc.com/hausa/articles/cmy0e7e45kklo?at_medium=RSS&at_campaign=rss",
    "content": "Achraf Hakimi da Temwa Chawinga sun lashe kyautar ta maza da ta mata ne a wajen wani ƙwarya-ƙwaryar biki da aka yi a jihar Lagos ta Najeriya.",
    "published_date": "Thu, 03 Dec 2026 03:54:20 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Yawan manyan masu arziƙin duniya ya kai ƙololuwa",
+   "url": "https://www.bbc.com/hausa/articles/cm36g8g4990go?at_medium=RSS&at_campaign=rss",
+   "content": "A cewar bankin Switzerland UBS, jimillar dukiyar attajiran duniya ta kai kusan dala tiriliyan 20.",
+   "published_date": "Sat, 05 Dec 2026 04:02:19 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Wa'adin Tinubu na biyu zai iya zama mafi muni - Obasanjo",
+   "url": "https://www.bbc.com/hausa/articles/cq4gnrykzpk2o?at_medium=RSS&at_campaign=rss",
+   "content": "Tsohon shugaban ƙasar ya bayyana cewa Najeriya na fama da matsalolin tattalin arziki, rashin tsaro, talauci, rashin aikin yi da kuma raguwar ƙarfin masana'antu da samar da kayayyaki.",
+   "published_date": "Fri, 04 Dec 2026 12:27:46 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Magoya bayan Hezbollah sun yi arangama da jami'an tsaro a Lebanon",
+   "url": "https://www.bbc.co.uk/hausa/live/crwy48jkdxe9t?at_medium=RSS&at_campaign=rss",
+   "content": "Wannan shafi ne da ke kawo muku abubuwan da ke faruwa a Najeriya da sauran sassan duniya na ranar Juma'a 04/12/2026.",
+   "published_date": "",
+   "score": 0.6
+  },
+  {
+   "title": "Me ya sa ƙwaƙwalwar mace ke sauyawa bayan ɗaukar ciki?",
+   "url": "https://www.bbc.com/hausa/articles/cmy49qx7w7gno?at_medium=RSS&at_campaign=rss",
+   "content": "Mata na fuskantar manyan sauye-sauye a cikin ƙwaƙwalwarsu yayin da suke da juna biyu da kuma bayan haihuwa. Waɗannan sauye-sauye na rage wasu daga cikin alaƙoƙin da ke tsakanin ƙwayoyin halittar ƙwaƙwalwa, domin shirya tunaninsu da kula da tarbiyyar yara.",
+   "published_date": "Sat, 05 Dec 2026 04:01:50 GMT",
    "score": 0.6
   },
   {
@@ -174,41 +209,6 @@
    "url": "https://www.bbc.com/hausa/articles/c3qj5gpkql9xo?at_medium=RSS&at_campaign=rss",
    "content": "Tun bayan taron shugabannin jam'iyyun hamayya da wasu daga cikin masu neman shugabancin Najeriya a 2027, ana ta tambayar dalilin da ya sa suka kasa cimma matsaya kan ɗan takara guda da zai kalubalanci Shugaba Bola Tinubu.",
    "published_date": "Thu, 03 Dec 2026 03:55:06 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Ana zazzafar muhawara kan sa yara halartar sallar Asuba a Aljeriya",
-   "url": "https://www.bbc.com/hausa/articles/c6808xnee201o?at_medium=RSS&at_campaign=rss",
-   "content": "Wasu masu wa'azi a Aljeriya sun bayar da kyaututtuka ga yara da ke halartar sallar asuba.",
-   "published_date": "Thu, 03 Dec 2026 03:58:45 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Yadda dukiyar Dangote ta yi tashin gwauron zabi a wuni ɗaya",
-   "url": "https://www.bbc.com/hausa/articles/c6d7140ye5e4o?at_medium=RSS&at_campaign=rss",
-   "content": "Attajirin Afrika, Aliko Dangote, ya samu ƙarin kusan dala biliyan 30 a ƙiyasin arziƙinsa cikin kwana guda, bayan fara sayar da hannun jarin matatar mansa ta Dangote a kasuwar hannayen jari ta Najeriya.",
-   "published_date": "Wed, 02 Dec 2026 13:13:12 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Ambaliya ta tilasta wa dubban mutane barin matsugunansu a Gaza",
-   "url": "https://www.bbc.co.uk/hausa/live/ck4gn662318vt?at_medium=RSS&at_campaign=rss",
-   "content": "Wannan shafi ne da ke kawo muku abubuwan da ke faruwa a Najeriya da sauran sassan duniya na ranar Laraba 2 ga watan Disamban 2026.",
-   "published_date": "",
-   "score": 0.6
-  },
-  {
-   "title": "Yadda Amurka ta so amfani da Jemagu a matsayin makaman yaƙi",
-   "url": "https://www.bbc.com/hausa/articles/c804wvxg6rk9o?at_medium=RSS&at_campaign=rss",
-   "content": "Wazo la mabomu ya popo lilitolewa na Lytle S. Adams, daktari wa meno kutoka jimbo la Pennsylvania nchini Marekani, baada ya kutembelea mapango ya Carlsbad Caverns, yaliyopo New Mexico. Mapango hayo yalikuwa makazi ya makundi makubwa ya popo.",
-   "published_date": "Thu, 03 Dec 2026 03:57:29 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Yadda kotu ta soke takarar Pantami",
-   "url": "https://www.bbc.com/hausa/articles/c6x2w379eelko?at_medium=RSS&at_campaign=rss",
-   "content": "Wata kotun ɗaukaka ƙara da ke Abuja ta soke takarar Farfesa Isa Ali Pantami a matsayin ɗan takarar gwamnan Gombe a PDP, inda ta umarci a gudanar da sabon zaɓen fitar da gwani cikin kwanaki 21.",
-   "published_date": "Wed, 02 Dec 2026 19:35:52 GMT",
    "score": 0.6
   }
  ],

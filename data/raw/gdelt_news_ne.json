@@ -1,0 +1,23 @@
+{
+ "success": true,
+ "results": [
+  {
+   "title": "Abuja : la CEDEAO et la France font le point sur la situation au Sahel",
+   "url": "https://malijet.com/actualite-politique-au-mali/313102-abuja-la-cedeao-et-la-france-font-le-point-sur-la-situatio.html",
+   "content": "",
+   "published_date": "2026-12-04T01:30:00Z",
+   "score": 0.5
+  }
+ ],
+ "engine": "gdelt",
+ "_tag": "ne",
+ "_query": "Niger OR Niamey OR uranium OR junta",
+ "_domains": [
+  "actuniger.com",
+  "lesahel.org",
+  "airinfo.org",
+  "malijet.com",
+  "maliweb.net"
+ ],
+ "_days": 3
+}
