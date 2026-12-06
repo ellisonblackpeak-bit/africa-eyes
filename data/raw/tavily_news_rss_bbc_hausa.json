@@ -2,17 +2,24 @@
  "success": true,
  "results": [
   {
-   "title": "Wane fom ne e-ECA8A da ke janyo muhawara tsakanin ƴan adawar Najeriya da INEC?",
-   "url": "https://www.bbc.com/hausa/articles/cqy7rm32103go?at_medium=RSS&at_campaign=rss",
-   "content": "Yayin da babban zaɓen Najeriya na 2027 ke matsowa, wata sabuwar muhawara ta kaure tsakanin Hukumar zaɓe mai zaman kanta ta Najeriya (INEC), da 'yan siyasa da kuma ƙungiyoyin sa ido kan zaɓe.",
-   "published_date": "Sun, 06 Dec 2026 04:01:34 GMT",
+   "title": "Eisenkot ya sanar da kafa gwamnatin da za ta maye gurbin Netanyahu",
+   "url": "https://www.bbc.co.uk/hausa/live/cmj4rzjl7lndt?at_medium=RSS&at_campaign=rss",
+   "content": "Har yanzu ba a bayyana cikakken tsarin sabuwar gwamnatin ba, amma Mista Eisenkot ya wallafa a shafukan sada zumunta cewa: “Na yi nasara.”",
+   "published_date": "",
    "score": 0.6
   },
   {
-   "title": "Sai mun ga bayan Hamas a Gaza - Netanyahu",
-   "url": "https://www.bbc.co.uk/hausa/live/cmj4rzjl7lndt?at_medium=RSS&at_campaign=rss",
-   "content": "Wannan shafi ne da ke kawo muku abubuwan da ke faruwa a Najeriya da sauran sassan duniya na ranar Lahadi 06/12/2026.",
-   "published_date": "",
+   "title": "Abubuwan da ke cikin rahoton da Premier League ta fitar kan laifukan Man City",
+   "url": "https://www.bbc.com/hausa/articles/c6808mr0v8yno?at_medium=RSS&at_campaign=rss",
+   "content": "Hukumar ƙwallon ƙafar Ingila ta Premier League ta fitar da wani rahoto mai shafi 958, wanda ya ƙunshi cikakkun bayanai kan yadda aka samu Manchester City da laifin karya dokokin kuɗaɗen gasar.",
+   "published_date": "Sun, 06 Dec 2026 17:08:47 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Wane fom ne EEC8A da ke janyo muhawara tsakanin ƴan adawar Najeriya da INEC?",
+   "url": "https://www.bbc.com/hausa/articles/cqy7rm32103go?at_medium=RSS&at_campaign=rss",
+   "content": "Yayin da babban zaɓen Najeriya na 2027 ke matsowa, wata sabuwar muhawara ta kaure tsakanin Hukumar zaɓe mai zaman kanta ta Najeriya (INEC), da 'yan siyasa da kuma ƙungiyoyin sa ido kan zaɓe.",
+   "published_date": "Sun, 06 Dec 2026 04:01:34 GMT",
    "score": 0.6
   },
   {
@@ -58,13 +65,6 @@
    "score": 0.6
   },
   {
-   "title": "Yaƙin neman zaɓenmu ne ya firgita gwamnatin Kaduna - Isa Ashiru",
-   "url": "https://www.bbc.com/hausa/articles/c5vg28mvzznjo?at_medium=RSS&at_campaign=rss",
-   "content": "Wata babbar kotun tarayya da ke jihar Kaduna ta umarci hukumar zaɓen Najeriya INEC da ta cire sunan Isa Mohammed Ashiru daga jerin ’yan takarar gwamnan jihar Kaduna a zaɓen shekarar 2027, saboda ƙarar da Mikati ya shigar yana ƙalubalantar matsayinsa a ADC.",
-   "published_date": "Sat, 05 Dec 2026 10:07:29 GMT",
-   "score": 0.6
-  },
-  {
    "title": "Sauke manhaja",
    "url": "https://www.bbc.com/hausa/articles/c68xkyvg0n81o?at_medium=RSS&at_campaign=rss",
    "content": "Mahnajar BBC World News za ta ba ku damar samun labaran duniya da na cikin gida da ɗumi-ɗumi.",
@@ -72,7 +72,7 @@
    "score": 0.6
   },
   {
-   "title": "Magoya bayan Man United sun yi zanga-zaga a filin atisaye",
+   "title": "Premier League ta fitar da cikakken rahoto mai shafi 958 kan laifukan Man City",
    "url": "https://www.bbc.co.uk/hausa/live/cqp837n6v7xmt?at_medium=RSS&at_campaign=rss",
    "content": "Wannan shafi ne da ke kawo muku labaran wasanni kai-tsaye da ke faruwa a sassan duniya daga ranar 3 zuwa 6 ga watan Disamban 2026.",
    "published_date": "",
@@ -114,10 +114,10 @@
    "score": 0.6
   },
   {
-   "title": "Yawan manyan masu arziƙin duniya ya kai ƙololuwa",
-   "url": "https://www.bbc.com/hausa/articles/cm36g8g4990go?at_medium=RSS&at_campaign=rss",
-   "content": "A cewar bankin Switzerland UBS, jimillar dukiyar attajiran duniya ta kai kusan dala tiriliyan 20.",
-   "published_date": "Sat, 05 Dec 2026 04:02:19 GMT",
+   "title": "Me ya sa ƙwaƙwalwar mace ke sauyawa bayan ɗaukar ciki?",
+   "url": "https://www.bbc.com/hausa/articles/cmy49qx7w7gno?at_medium=RSS&at_campaign=rss",
+   "content": "Mata na fuskantar manyan sauye-sauye a cikin ƙwaƙwalwarsu yayin da suke da juna biyu da kuma bayan haihuwa. Waɗannan sauye-sauye na rage wasu daga cikin alaƙoƙin da ke tsakanin ƙwayoyin halittar ƙwaƙwalwa, domin shirya tunaninsu da kula da tarbiyyar yara.",
+   "published_date": "Sat, 05 Dec 2026 04:01:50 GMT",
    "score": 0.6
   },
   {
@@ -128,17 +128,17 @@
    "score": 0.6
   },
   {
-   "title": "Magoya bayan Hezbollah sun yi arangama da jami'an tsaro a Lebanon",
-   "url": "https://www.bbc.co.uk/hausa/live/crwy48jkdxe9t?at_medium=RSS&at_campaign=rss",
-   "content": "Wannan shafi ne da ke kawo muku abubuwan da ke faruwa a Najeriya da sauran sassan duniya na ranar Juma'a 04/12/2026.",
-   "published_date": "",
+   "title": "Yawan manyan masu arziƙin duniya ya kai ƙololuwa",
+   "url": "https://www.bbc.com/hausa/articles/cm36g8g4990go?at_medium=RSS&at_campaign=rss",
+   "content": "A cewar bankin Switzerland UBS, jimillar dukiyar attajiran duniya ta kai kusan dala tiriliyan 20.",
+   "published_date": "Sat, 05 Dec 2026 04:02:19 GMT",
    "score": 0.6
   },
   {
-   "title": "Me ya sa ƙwaƙwalwar mace ke sauyawa bayan ɗaukar ciki?",
-   "url": "https://www.bbc.com/hausa/articles/cmy49qx7w7gno?at_medium=RSS&at_campaign=rss",
-   "content": "Mata na fuskantar manyan sauye-sauye a cikin ƙwaƙwalwarsu yayin da suke da juna biyu da kuma bayan haihuwa. Waɗannan sauye-sauye na rage wasu daga cikin alaƙoƙin da ke tsakanin ƙwayoyin halittar ƙwaƙwalwa, domin shirya tunaninsu da kula da tarbiyyar yara.",
-   "published_date": "Sat, 05 Dec 2026 04:01:50 GMT",
+   "title": "Yaƙin neman zaɓenmu ne ya firgita gwamnatin Kaduna - Isa Ashiru",
+   "url": "https://www.bbc.com/hausa/articles/c5vg28mvzznjo?at_medium=RSS&at_campaign=rss",
+   "content": "Wata babbar kotun tarayya da ke jihar Kaduna ta umarci hukumar zaɓen Najeriya INEC da ta cire sunan Isa Mohammed Ashiru daga jerin ’yan takarar gwamnan jihar Kaduna a zaɓen shekarar 2027, saboda ƙarar da Mikati ya shigar yana ƙalubalantar matsayinsa a ADC.",
+   "published_date": "Sat, 05 Dec 2026 10:07:29 GMT",
    "score": 0.6
   },
   {
@@ -146,13 +146,6 @@
    "url": "https://www.bbc.com/hausa/articles/cwvg2ry7dl55o?at_medium=RSS&at_campaign=rss",
    "content": "Ta fara aikin renon jariran da aka jefar ne shekaru da suka gabata, bayan ta samu kiran waya game da wani sabon jariri da aka jefar a cikin wani gini da ba a kammala ba.",
    "published_date": "Fri, 04 Dec 2026 18:02:47 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Mutumin da ake zargi da cin zarafin yara 110 a Internet",
-   "url": "https://www.bbc.com/hausa/articles/ckvg2py41vrpo?at_medium=RSS&at_campaign=rss",
-   "content": "'Yan sanda sun ce an shigar da ƙarar ne bayan wani bincike na kasa da kasa na tsawon shekaru huɗu kan cin zarafin yara.",
-   "published_date": "Fri, 04 Dec 2026 16:51:27 GMT",
    "score": 0.6
   },
   {
@@ -170,20 +163,6 @@
    "score": 0.6
   },
   {
-   "title": "Zaɓi biyu da ya rage wa Pantami kan takarar gwamnan Gombe",
-   "url": "https://www.bbc.com/hausa/articles/c6074xz4ggvzo?at_medium=RSS&at_campaign=rss",
-   "content": "Hukuncin ya biyo bayan zargin cewa Pantami bai cika sharuɗɗan da dokar zaɓe da ƙa'idojin INEC suka tanada ba kafin ya shiga takarar.",
-   "published_date": "Thu, 03 Dec 2026 14:02:47 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Yadda matan da ke fuskantar hukuncin kisa a Iran ke neman a ceci rayuwarsu",
-   "url": "https://www.bbc.com/hausa/articles/c6wy48gplpjlo?at_medium=RSS&at_campaign=rss",
-   "content": "Wata ƙungiyar kare haƙƙin jama'a ta ce ana yanke wa mata masu zanga-zanga da masu adawa hukuncin kisa a adadin da ba a gani ba tsawon shekaru da dama.",
-   "published_date": "Fri, 04 Dec 2026 03:57:16 GMT",
-   "score": 0.6
-  },
-  {
    "title": "Mun shekara shida muna soyayya, amma ya fasa aurena saboda nakasata - Aisha",
    "url": "https://www.bbc.com/hausa/articles/cr894qpx30lwo?at_medium=RSS&at_campaign=rss",
    "content": "Daga makaranta zuwa wuraren aiki, da kuma harkokin zamantakewa, akwai abubuwa da dama da ke zama ƙalubale da ke hana su cin moriyar damar da sauran mutane ke samu.",
@@ -198,17 +177,38 @@
    "score": 0.6
   },
   {
-   "title": "Tsibirin da ake tursasa wa mata haihuwa sannan su rayu a matsayin bayi",
-   "url": "https://www.bbc.com/hausa/articles/cqz0knex8x8eo?at_medium=RSS&at_campaign=rss",
-   "content": "Watu wengi kwenye kisiwa cha Sumba nchini Indonesia wanakabiliwa na unyanyasaji wa kutisha, kutokana na mfumo wa imani wa kale unaofanya baadhi yao kuchukuliwa kama mali ya watu wenye uwezo yaani matajiri.",
-   "published_date": "Thu, 03 Dec 2026 15:40:03 GMT",
-   "score": 0.6
-  },
-  {
    "title": "Da gaske ne ƴan hamayyar Najeriya sun amince da ɗan takara ɗaya a asirce?",
    "url": "https://www.bbc.com/hausa/articles/c3qj5gpkql9xo?at_medium=RSS&at_campaign=rss",
    "content": "Tun bayan taron shugabannin jam'iyyun hamayya da wasu daga cikin masu neman shugabancin Najeriya a 2027, ana ta tambayar dalilin da ya sa suka kasa cimma matsaya kan ɗan takara guda da zai kalubalanci Shugaba Bola Tinubu.",
    "published_date": "Thu, 03 Dec 2026 03:55:06 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Yadda kotu ta soke takarar Pantami",
+   "url": "https://www.bbc.com/hausa/articles/c6x2w379eelko?at_medium=RSS&at_campaign=rss",
+   "content": "Wata kotun ɗaukaka ƙara da ke Abuja ta soke takarar Farfesa Isa Ali Pantami a matsayin ɗan takarar gwamnan Gombe a PDP, inda ta umarci a gudanar da sabon zaɓen fitar da gwani cikin kwanaki 21.",
+   "published_date": "Wed, 02 Dec 2026 19:35:52 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Dalilai 4 da suka sa ƴanbindiga suka matsa wa Neja",
+   "url": "https://www.bbc.com/hausa/articles/c60rk9xqypzqo?at_medium=RSS&at_campaign=rss",
+   "content": "A baya-bayan nan ana samun ƙaruwar kai hare-hare, musamman a karamar hukumar Borgu na jihar Neja. Wani mazaunin yankin ya shaida wa BBC cewa a makon da ya gabata kaɗai, hare-haren da aka kai sun yi sanadiyyar mutuwar sama da mutum 40.",
+   "published_date": "Wed, 02 Dec 2026 17:10:30 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Yadda jima'i ke ƙara fita daga ran matasa - Bincike",
+   "url": "https://www.bbc.com/hausa/articles/c65y1led344no?at_medium=RSS&at_campaign=rss",
+   "content": "Matasa da yawa a Birtaniya ba su taɓa yin jima'i ba, amma da yawa suna yin jima'i da kallon batsa.",
+   "published_date": "Sun, 29 Nov 2026 13:39:49 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Mata biyu da ke takarar shugaban Najeriya don kawar da Tinubu",
+   "url": "https://www.bbc.com/hausa/articles/cm0evd5g10wvo?at_medium=RSS&at_campaign=rss",
+   "content": "Di two female Nigerian presidential candidates wey dia names dey on di ballot to contest for di 2027 general elections say dem believe say time don reach for di kontri to get a female president.",
+   "published_date": "Wed, 02 Dec 2026 14:04:23 GMT",
    "score": 0.6
   }
  ],

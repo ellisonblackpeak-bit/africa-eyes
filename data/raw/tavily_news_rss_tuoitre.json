@@ -1,21 +1,6 @@
 {
  "success": true,
- "results": [
-  {
-   "title": "Xe điện nhỏ gọn 2 ghế ngồi, loạt xe máy điện hút khách lái thử",
-   "url": "https://tuoitre.vn/xe-dien-nho-gon-2-ghe-ngoi-loat-xe-may-dien-hut-khach-lai-thu-100261206134551167.htm",
-   "content": "Khoảng 100 mẫu ô tô, xe máy cùng nhiều công nghệ xanh được giới thiệu tại Vietnam Mobility Show 2026, thu hút đông đảo khách tham quan, trải nghiệm.",
-   "published_date": "12/6/2026 3:22:00 PM",
-   "score": 0.6
-  },
-  {
-   "title": "Xem tàu ngầm chở đặc công nước, pháo bắn 5.000 phát/phút, xuồng cảm tử 'Make in Vietnam'",
-   "url": "https://tuoitre.vn/xem-tau-ngam-cho-dac-cong-nuoc-phao-ban-5000-phat-phut-xuong-cam-tu-make-in-vietnam-100261206121353453.htm",
-   "content": "Tàu ngầm chở đặc công nước trên biển, pháo bờ bắn 5.000 phát/phút, hay xuồng cảm tử không người lái được điều khiển bằng vệ tinh là những khí tài hiện do chính Việt Nam nghiên cứu, sản xuất được trưng bày tại Triển lãm Quốc phòng.",
-   "published_date": "12/6/2026 2:39:00 PM",
-   "score": 0.6
-  }
- ],
+ "results": [],
  "engine": "rss",
  "_tag": "rss_tuoitre",
  "_query": "https://tuoitre.vn/rss/tin-moi-nhat.rss",
