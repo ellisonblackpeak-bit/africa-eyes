@@ -2,17 +2,10 @@
  "success": true,
  "results": [
   {
-   "title": "Niger to fine Chinese firms over oil revenues",
-   "url": "https://finance.yahoo.com/energy/articles/niger-fine-chinese-firms-over-142747173.html",
-   "snippet": "# Niger to fine Chinese firms over oil revenues\n\nNiger will fine the Chinese companies that produce and transport its oil, its foreign minister said, after the government accused Beijing's state-owned producer CNPC of keeping about $5 billion from crude sales abroad, despite agreeing in May to bring export earnings into local banks. With the war in the Middle East pushing up crude prices this year",
-   "published": "Mon, 30 Nov 2026 14:27:47 GMT",
-   "source": "tavily"
-  },
-  {
-   "title": "Niger Dispute With Chinese Oil Firms Escalates Over Payments - Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-29/niger-dispute-with-chinese-oil-firms-escalates-over-payments",
-   "snippet": "The dispute comes as Niger seeks to enforce rules governing how oil-export earnings are handled, with the government saying China National Petroleum Corp. kept more than 3 trillion CFA francs ($5 billion) in export proceeds in accounts outside the region since shipments began in April 2024. [...] # Niger Dispute With Chinese Oil Firms Escalates Over Payments\n\n## Takeaways by Bloomberg AI\n\nNiger sa",
-   "published": "Sun, 29 Nov 2026 10:53:53 GMT",
+   "title": "Niger blocks operations of Chinese oil giant, subsidiaries | Africanews",
+   "url": "https://www.africanews.com/2026/11/30/niger-blocks-operations-of-chinese-oil-giant-subsidiaries",
+   "snippet": "#### Niger\n\nNiger's military government has announced sanctions -- including the withdrawal of licences -- against a major Chinese oil company and its subsidiaries that it says failed to keep commitments to boost production.\n\nThe military authorities, who seized power in a coup in 2023, said in a statement read on national television late Saturday that China National Petroleum Corporation (CNPC) h",
+   "published": "Mon, 30 Nov 2026 09:54:34 GMT",
    "source": "tavily"
   },
   {
@@ -33,7 +26,14 @@
    "title": "Niger to fine Chinese oil firms and reclaim fields, citing lack of progress",
    "url": "https://www.reuters.com/business/energy/niger-fine-chinese-oil-firms-reclaim-fields-citing-lack-progress-2026-11-30",
    "snippet": "Niger is to impose penalties on Chinese oil companies operating in the country and reclaim undeveloped oil fields ​after it said there had been too little",
-   "published": "Mon, 30 Nov 2026 22:00:00 GMT",
+   "published": "Mon, 30 Nov 2026 03:00:00 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "Nigeria signs new deal with Chinese consortium to revive 2 state-owned refineries",
+   "url": "https://www.aa.com.tr/en/africa/nigeria-signs-new-deal-with-chinese-consortium-to-revive-2-state-owned-refineries/4148483",
+   "snippet": "Nigeria’s state-owned oil company has signed an agreement Friday with a Chinese-backed consortium to advance plans to rehabilitate and commercially restart two long-dormant oil refineries, in a renewed push to reduce dependence on imported petroleum products, according to the company.\n\nThe Nigerian National Petroleum Company Limited (NNPC) signed the agreement in China, moving its proposed technic",
+   "published": "Sat, 05 Dec 2026 03:00:00 GMT",
    "source": "tavily"
   }
  ],
