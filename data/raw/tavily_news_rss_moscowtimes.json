@@ -2,6 +2,20 @@
  "success": true,
  "results": [
   {
+   "title": "Tatneft Becomes Latest Gas Station Chain in Russia to Reimpose Fuel Rationing",
+   "url": "https://www.themoscowtimes.com/2026/12/07/tatneft-becomes-latest-gas-station-chain-in-russia-to-reimpose-fuel-rationing-a812464",
+   "content": "The company is now capping gasoline purchases at 50 liters per customer, while filling jerricans was banned entirely.",
+   "published_date": "Mon, 07 Dec 2026 10:56:34 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Drone Attacks Kill 2 in Belgorod Region",
+   "url": "https://www.themoscowtimes.com/2026/12/07/drone-attacks-kill-2-in-belgorod-region-a812463",
+   "content": "The Defense Ministry said it intercepted 210 Ukrainian drones across Russia and annexed Crimea between Sunday night and Monday morning.",
+   "published_date": "Mon, 07 Dec 2026 09:38:11 GMT",
+   "score": 0.6
+  },
+  {
    "title": "U.S.-Registered Government Plane Leaves Moscow After Brief Stop",
    "url": "https://www.themoscowtimes.com/2026/12/06/u-s-registered-government-plane-leaves-moscow-after-brief-stop-a812462",
    "content": "The plane, operated by the U.S. Department of Justice, landed at the capital's Vnukovo Airport. It had taken off from the Latvian capital Riga.",
@@ -27,13 +41,6 @@
    "url": "https://www.themoscowtimes.com/2026/12/05/12-killed-by-russian-attacks-on-ukraine-key-dam-targeted-a812459",
    "content": "Officials said Russia fired 25 cruise missiles, 123 long-range drones and an unspecified number of ballistic missiles.",
    "published_date": "Sat, 05 Dec 2026 12:37:51 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Russian-Born Financier, FIDE President Faces Fraud Charges in U.S.",
-   "url": "https://www.themoscowtimes.com/2026/12/05/russian-born-financier-fide-president-faces-fraud-charges-in-u-s-a812458",
-   "content": "Turlov’s company, Freedom Holding, is accused of owing customers around $4 billion in securities.",
-   "published_date": "Sat, 05 Dec 2026 10:56:50 GMT",
    "score": 0.6
   },
   {
@@ -202,13 +209,6 @@
    "url": "https://www.themoscowtimes.com/2026/12/02/ship-carrying-russian-corn-sinks-off-iran-s-northern-coast-a812427",
    "content": "The vessel, Darya-ye Morvarid, was transporting 2,800 metric tons of imported corn when it sank at 2:30 a.m. local time at the Anzali anchorage, Iranian media reported.",
    "published_date": "Wed, 02 Dec 2026 11:10:37 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "U.K. Sanctions Developer of Russian Starlink Rival",
-   "url": "https://www.themoscowtimes.com/2026/12/02/u-k-sanctions-developer-of-russian-starlink-rival-a812426",
-   "content": "Bureau 1440 leads the Rassvet project, a low-Earth orbit satellite network that Russia hopes to use for communications and military operations.",
-   "published_date": "Wed, 02 Dec 2026 09:48:22 GMT",
    "score": 0.6
   }
  ],

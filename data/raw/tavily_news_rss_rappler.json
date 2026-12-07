@@ -1,6 +1,28 @@
 {
  "success": true,
- "results": [],
+ "results": [
+  {
+   "title": "UP forms special investigating committee to probe Basti Roque’s death",
+   "url": "https://www.rappler.com/philippines/metro-manila/university-forms-special-investigating-committee-nico-sebastian-roque-death/",
+   "content": "The five-person special investigating committee will be based at the University of the Philippines Manila",
+   "published_date": "Mon, 07 Dec 2026 18:30:00 +0800",
+   "score": 0.6
+  },
+  {
+   "title": "Why Sol Iglesias’ testimony matters in Duterte’s ICC trial",
+   "url": "https://www.rappler.com/philippines/sol-iglesias-witness-matters-icc-trial-rodrigo-duterte-case/",
+   "content": "Sol Iglesias, an assistant professor of political science at the University of the Philippines Diliman, takes the witness stand after examining the patterns and factors that shaped Duterte’s war on drugs, including the escalation and de-escalation of killings",
+   "published_date": "Mon, 07 Dec 2026 17:48:41 +0800",
+   "score": 0.6
+  },
+  {
+   "title": "No Metro Manila water crisis expected despite Super El Niño – MWSS",
+   "url": "https://www.rappler.com/business/no-metro-manila-water-crisis-expected-super-el-nino-mwss/",
+   "content": "'We don't see any problem next year. We are very confident actually that we will not have any water crisis in Metro Manila,' says Metropolitan Waterworks and Sewerage System Chief Regulator Patrick Ty",
+   "published_date": "Mon, 07 Dec 2026 17:01:35 +0800",
+   "score": 0.6
+  }
+ ],
  "engine": "rss",
  "_tag": "rss_rappler",
  "_query": "https://www.rappler.com/feed/",

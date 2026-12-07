@@ -2,6 +2,139 @@
  "success": true,
  "results": [
   {
+   "title": "Safe Hearts sets a bold ambition for Europe’s heart health. How can Member States turn it into results? [Promoted Content]",
+   "url": "https://www.rapporteur.com/opinion/safe-hearts-sets-a-bold-ambition-for-europes-heart-health-how-can-member-states-turn-it-into-results/",
+   "content": "The EU Safe Hearts Plan targets an ambitious decrease in premature cardiovascular deaths by 2035. Member States must decide how to deliver.",
+   "published_date": "Mon, 07 Dec 2026 11:00:33 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "German factory orders unexpectedly slump in October",
+   "url": "https://www.rapporteur.com/news/german-factory-orders-unexpectedly-slump-in-october/",
+   "content": "New orders, a key indicator of future business activity, dropped 3.1% month-on-month",
+   "published_date": "Mon, 07 Dec 2026 10:13:57 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "FIREPOWER: Ireland seeking 11th hour SAFE loan?",
+   "url": "https://www.rapporteur.com/news/firepower-ireland-seeking-11th-hour-safe-loan/",
+   "content": "In today's edition: Black Sea hub, shadow fleet, OSCE",
+   "published_date": "Mon, 07 Dec 2026 09:11:43 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "THE HACK: EU rules for workplace ‘brain data’",
+   "url": "https://www.rapporteur.com/news/the-hack-eu-rules-for-workplace-brain-data/",
+   "content": "In today's edition: Product Act, AI agents, space law",
+   "published_date": "Mon, 07 Dec 2026 09:08:07 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "VOLTAGE: Crunch week for cars and carbon",
+   "url": "https://www.rapporteur.com/news/voltage-crunch-week-for-cars-and-carbon/",
+   "content": "In today's edition: Draghi's Rhine Group, Spanish nuclear, Octopus Energy",
+   "published_date": "Mon, 07 Dec 2026 09:02:30 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "FIRST AID: The CEO asking for more EU rules",
+   "url": "https://www.rapporteur.com/news/first-aid-the-ceo-asking-for-more-eu-rules/",
+   "content": "In today's edition: week ahead, cannabis & cancer, tobacco",
+   "published_date": "Mon, 07 Dec 2026 08:48:12 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "HARVEST: Agri-Food Days kick off year-end policy sprint",
+   "url": "https://www.rapporteur.com/news/harvest-agri-food-days-kick-off-year-end-policy-sprint/",
+   "content": "In today's edition: fur farming, hen’s cages, Brazilian poultry",
+   "published_date": "Mon, 07 Dec 2026 08:40:31 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "The Meloni-Le Pen trap",
+   "url": "https://www.rapporteur.com/news/rapporteur-am-the-meloni-le-pen-trap/",
+   "content": "Also, in Monday's edition: a big week for EU-China relations",
+   "published_date": "Mon, 07 Dec 2026 07:05:05 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "AI and codebreaking: Europe’s race against the clock",
+   "url": "https://www.rapporteur.com/opinion/ai-and-codebreaking-europes-race-against-the-clock/",
+   "content": "As AI accelerates codebreaking research, Europe must urgently replace today’s encryption",
+   "published_date": "Mon, 07 Dec 2026 03:00:49 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Russia’s fur industry doubles down after EU sanctions carve-out",
+   "url": "https://www.rapporteur.com/news/russias-fur-industry-doubles-down-after-eu-sanctions-carve-out/",
+   "content": "Brussels to unveil new fur rules as Russian producers eye Europe",
+   "published_date": "Mon, 07 Dec 2026 03:00:45 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Spanish election signals possible nuclear revival",
+   "url": "https://www.rapporteur.com/news/spanish-election-signals-possible-nuclear-revival/",
+   "content": "Spain’s swing to the right could ‘put a brake’ on renewable energy development",
+   "published_date": "Mon, 07 Dec 2026 03:00:36 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "INTERVIEW: Europe’s €1.4 trillion power grid splurge ‘vastly unnecessary’",
+   "url": "https://www.rapporteur.com/news/interview-europes-e1-4-trillion-power-grid-splurge-vastly-unnecessary/",
+   "content": "Greg Jackson, who has been likened to a British Elon Musk, says there is something 'structurally wrong' with Europe's electricity system",
+   "published_date": "Mon, 07 Dec 2026 03:00:36 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "‘Time is not on our side,’ industry warns ahead of pharma rules roll out",
+   "url": "https://www.rapporteur.com/news/time-is-not-on-our-side-industry-warns-ahead-of-pharma-rules-roll-out/",
+   "content": "The generics trade body warns that the sector must develop several hundred thousand shortage prevention plans within months",
+   "published_date": "Mon, 07 Dec 2026 03:00:33 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Flying the Russian flag changes the shadow fleet calculus",
+   "url": "https://www.rapporteur.com/news/flying-the-russian-flag-changes-the-shadow-fleet-calculus/",
+   "content": "Drone strike off Finland may have been blowback from Kremlin strategy to intimidate EU capitals",
+   "published_date": "Mon, 07 Dec 2026 03:00:32 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Companies urge caution on EU’s anti-China ‘diversification’ push",
+   "url": "https://www.rapporteur.com/news/companies-urge-caution-on-eus-anti-china-diversification-push/",
+   "content": "The warnings come as European industries grapple with high energy prices and US tariffs",
+   "published_date": "Mon, 07 Dec 2026 03:00:32 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "EU weighs allowing bosses to use employees’ ‘brain data’",
+   "url": "https://www.rapporteur.com/news/eu-weighs-allowing-bosses-to-use-workers-brain-data/",
+   "content": "Draft EU workplace law eyes new rules for AI in the office or on the shop floor",
+   "published_date": "Mon, 07 Dec 2026 03:00:26 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "INTERVIEW: Tandem Health CEO wants a single EU medical device authority",
+   "url": "https://www.rapporteur.com/news/interview-tandem-health-ceo-wants-a-single-eu-medical-device-authority/",
+   "content": "Europe’s regulatory complexity is at least consistent, co-founder Lukas Saari says",
+   "published_date": "Mon, 07 Dec 2026 03:00:17 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Black Sea Security Hub risks treading water without NATO input, general says",
+   "url": "https://www.rapporteur.com/news/black-sea-security-hub-risks-treading-water-without-nato-input-general-says/",
+   "content": "Romania and Bulgaria want their joint security hub to be operational from spring 2027",
+   "published_date": "Mon, 07 Dec 2026 03:00:10 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Unions demand delay to ‘unacceptable’ EU job law",
+   "url": "https://www.rapporteur.com/news/unions-demand-delay-to-unacceptable-eu-job-law/",
+   "content": "Quality Jobs Act could subject workers to ‘very invasive’ forms of AI monitoring",
+   "published_date": "Mon, 07 Dec 2026 03:00:02 +0000",
+   "score": 0.6
+  },
+  {
    "title": "Eisenkot ready to unseat Netanyahu",
    "url": "https://www.rapporteur.com/news/eisenkot-ready-to-unseat-netanyahu/",
    "content": "Eisenkot has appealed to liberal voters while pledging to maintain Israeli control over the occupied West Bank",
@@ -76,139 +209,6 @@
    "url": "https://www.rapporteur.com/news/greece-starts-seismic-surveys-into-landmark-gas-project/",
    "content": "Athens seeks to become a regional gas hub as wars in Iran and Ukraine disrupt global energy supplies",
    "published_date": "Sat, 05 Dec 2026 11:44:52 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Trump says pilot rescued after F-16 lost near Iran",
-   "url": "https://www.rapporteur.com/news/trump-says-pilot-rescued-after-f-16-lost-near-iran/",
-   "content": "Tehran claims the US jet was downed by friendly fire as Washington investigates the incident",
-   "published_date": "Sat, 05 Dec 2026 08:34:18 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "ECONOMY BRIEF: Moscow’s magical assets",
-   "url": "https://www.rapporteur.com/news/economy-brief-moscows-magical-assets/",
-   "content": "Supporting Ukraine, funding its post-war reconstruction, and providing leverage in future talks with Putin. Is there anything Russia’s frozen funds can’t do?",
-   "published_date": "Sat, 05 Dec 2026 07:00:24 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Editors’ Choice: Progressive pain in Spain",
-   "url": "https://www.rapporteur.com/news/editors-choice-progressive-pain-in-spain/",
-   "content": "The Friday edition of our PM newsletter looks at the week that was in European politics and policy",
-   "published_date": "Fri, 04 Dec 2026 16:55:58 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Norway emerges as potential solution to OSCE leadership crisis",
-   "url": "https://www.rapporteur.com/news/norway-emerges-as-potential-solution-to-osce-leadership-crisis/",
-   "content": "Georgia insists its bid remains alive, with opposition down to just three EU countries",
-   "published_date": "Fri, 04 Dec 2026 15:43:33 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Ukraine’s allies vow to combat Russia’s shadow fleet",
-   "url": "https://www.rapporteur.com/news/ukraines-allies-vow-to-combat-russias-shadow-fleet/",
-   "content": "The vessels, largely using the flags of third countries, emerged in 2022 as Moscow sought to overcome sanctions",
-   "published_date": "Fri, 04 Dec 2026 15:13:28 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Why fair trading for all strengthens EU competitiveness [Promoted Content]",
-   "url": "https://www.rapporteur.com/opinion/why-fair-trading-for-all-strengthens-eu-competitiveness/",
-   "content": "Extending EU fair trading protections to suppliers of all sizes and everyday consumer goods would strengthen supply chains. Consistent safeguards can protect farmers, preserve robust negotiations and support investment, innovation and affordability, helping build a more competitive European grocery sector.",
-   "published_date": "Fri, 04 Dec 2026 15:00:42 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "AfD’s path to power in Saxony-Anhalt clears",
-   "url": "https://www.rapporteur.com/news/afds-path-to-power-in-saxony-anhalt-clears/",
-   "content": "No obstacle to Alternative for Germany (AfD) taking control of the regional government",
-   "published_date": "Fri, 04 Dec 2026 14:55:22 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Irish health minister faces no-confidence vote before EU talks",
-   "url": "https://www.rapporteur.com/news/irish-health-minister-faces-no-confidence-vote-before-eu-talks/",
-   "content": "Carroll MacNeill is accused of pressuring a hospital chief over staffing shortages",
-   "published_date": "Fri, 04 Dec 2026 14:42:33 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Flip by China averts UN climate science shutdown",
-   "url": "https://www.rapporteur.com/news/flip-by-china-averts-un-climate-science-shutdown/",
-   "content": "Timeline for publication of key IPCC reports remains undecided, however",
-   "published_date": "Fri, 04 Dec 2026 13:45:16 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Fire at Russian nuclear centre caused by munitions blast: authorities",
-   "url": "https://www.rapporteur.com/news/fire-at-russian-nuclear-centre-caused-by-munitions-blast-authorities/",
-   "content": "Emergency services said five people had been killed at the centre in a fire",
-   "published_date": "Fri, 04 Dec 2026 13:21:48 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "There’s no plug-and-play ethics for AI; a human toolkit is needed",
-   "url": "https://www.rapporteur.com/news/theres-no-plug-and-play-ethics-for-ai-a-human-toolkit-is-needed/",
-   "content": "An EU-funded tool doesn't certify AI as responsible; it makes engineers and ethicists debate how a system is built and measures how it improves over time",
-   "published_date": "Fri, 04 Dec 2026 13:13:58 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Commission plans to monitor European citizens’ AI literacy",
-   "url": "https://www.rapporteur.com/news/commission-plans-to-monitor-european-citizens-ai-literacy/",
-   "content": "Overhaul of 'Digital Decade' targets set to track 'AI-isation' of European societies",
-   "published_date": "Fri, 04 Dec 2026 13:12:35 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "US intervention sinks deal to slash global shipping emissions",
-   "url": "https://www.rapporteur.com/news/us-intervention-sinks-deal-to-slash-global-shipping-emissions/",
-   "content": "Talks in London end with last year's provisional net-zero deal dead in the water",
-   "published_date": "Fri, 04 Dec 2026 13:09:44 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Europe has the ideas. It is time to unleash their full potential. [Promoted Content]",
-   "url": "https://www.rapporteur.com/opinion/europe-has-the-ideas-it-is-time-to-unleash-their-full-potential/",
-   "content": "Europe’s innovators don’t lack talent or ambition, but too often lack the funding. Treating intellectual property as a valuable financial asset could change that.",
-   "published_date": "Fri, 04 Dec 2026 13:00:49 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "EU releases €1.8bn to bolster Ukraine’s air defences",
-   "url": "https://www.rapporteur.com/news/eu-releases-e1-8bn-to-bolster-ukraines-air-defences/",
-   "content": "The funding will cover drones, ammunition and advanced European-made missile defence systems",
-   "published_date": "Fri, 04 Dec 2026 11:56:06 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Carbon pricing reform in chaos as conservatives squabble",
-   "url": "https://www.rapporteur.com/news/carbon-pricing-reform-in-chaos-as-conservatives-squabble/",
-   "content": "Departure of the liberal Renew group's negotiator adds to uncertainty over EU emissions trading system",
-   "published_date": "Fri, 04 Dec 2026 11:56:01 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "New EU product law draft softens obligations for online marketplaces",
-   "url": "https://www.rapporteur.com/news/new-eu-product-law-draft-softens-obligations-for-online-marketplaces/",
-   "content": "Product Act, due to be presented next week, has been delayed over internal and industry concerns",
-   "published_date": "Fri, 04 Dec 2026 11:29:23 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "When disaster strikes, Europe’s preparedness plans must not leave animals behind [Promoted Content]",
-   "url": "https://www.rapporteur.com/opinion/when-disaster-strikes-europes-preparedness-plans-must-not-leave-animals-behind/",
-   "content": "Written by Ruud Tombrock and Nancy de Briyne. Ask people to leave their homes without their pets or leave the farm animals in their care behind as a wildfire approaches or floodwaters rise, and many will refuse. This is not stubbornness. It is a deeply human response, rooted in compassion and a sense of moral […]",
-   "published_date": "Fri, 04 Dec 2026 11:00:56 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "EU condemns Russian ‘propaganda’ over fake Macron-Burnham transcript",
-   "url": "https://www.rapporteur.com/news/tit-for-tat-demarches-over-fake-macron-burnham-transcript/",
-   "content": "Europe should not be \"distracted\" by the row, said EU",
-   "published_date": "Fri, 04 Dec 2026 09:26:48 +0000",
    "score": 0.6
   }
  ],

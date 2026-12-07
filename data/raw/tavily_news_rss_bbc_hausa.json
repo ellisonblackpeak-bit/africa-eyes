@@ -2,6 +2,41 @@
  "success": true,
  "results": [
   {
+   "title": "Yadda wankin hula ke neman kai jam'iyyar ADC dare a Kaduna",
+   "url": "https://www.bbc.com/hausa/articles/c5y4j1m4p2d2o?at_medium=RSS&at_campaign=rss",
+   "content": "Shu'aibu Abubakar Idris Miqati ya shaida wa BBC cewa hujjar da ya gabatar a gaban kotu ita ce cewa Isa Ashiru Kudan bai cancanci shiga zaɓen fidda gwani na jam'iyyar ba bisa tanadin dokokin jam'iyyar da kuma ƙa'idojin zaɓe.",
+   "published_date": "Mon, 07 Dec 2026 10:41:38 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Mu muka harbo jirginmu bisa kuskure a Iran - Amurka",
+   "url": "https://www.bbc.co.uk/hausa/live/c35y18ez9yvxt?at_medium=RSS&at_campaign=rss",
+   "content": "Wannan shafi ne da ke kawo muku muhimman abubuwan da ke faruwa a Najeriya da ƙasashe maƙwafta da sauran sassan duniya na ranar Litinin 7 ga watan Disamba, 2026.",
+   "published_date": "",
+   "score": 0.6
+  },
+  {
+   "title": "Nawa ne kuɗin tallata ɗan takara a manyan allunan talla a Najeriya?",
+   "url": "https://www.bbc.com/hausa/articles/cwm2j46jk70ro?at_medium=RSS&at_campaign=rss",
+   "content": "Allunan tallata ƴan takara sun karaɗe lungu da sako na Najeriya, musamman jihohin Lagos, Abuja, Port Harcourt da kuma sauran biranen ƙasar gabanin babban zaɓen 2027.",
+   "published_date": "Mon, 07 Dec 2026 03:56:57 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Arsenal na zawarcin Kroupi da Nusa, Bayern Munich na harin Foden.",
+   "url": "https://www.bbc.com/hausa/articles/cm742v3lk0vko?at_medium=RSS&at_campaign=rss",
+   "content": "Arsenal na zawarcin ɗan wasan Bournemouth da Faransa, Eli Junior Kroupi, da kuma ɗan wasan RB Leipzig da Norway, Antonio Nusa, mai shekara 21,domin yiwuwar ɗaukar su a watan Janairu",
+   "published_date": "Mon, 07 Dec 2026 03:57:10 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Matsalolin da ba sa barin wasu mata har abada bayan haihuwa",
+   "url": "https://www.bbc.com/hausa/articles/cq3dgmj71dk5o?at_medium=RSS&at_campaign=rss",
+   "content": "Haihuwa na ɗauke da haɗari, kuma tana iya jawo matsaloli ga uwa da jariri, ko ma ta kai ga mutuwa.",
+   "published_date": "Mon, 07 Dec 2026 03:56:40 GMT",
+   "score": 0.6
+  },
+  {
    "title": "Eisenkot ya sanar da kafa gwamnatin da za ta maye gurbin Netanyahu",
    "url": "https://www.bbc.co.uk/hausa/live/cmj4rzjl7lndt?at_medium=RSS&at_campaign=rss",
    "content": "Har yanzu ba a bayyana cikakken tsarin sabuwar gwamnatin ba, amma Mista Eisenkot ya wallafa a shafukan sada zumunta cewa: “Na yi nasara.”",
@@ -27,41 +62,6 @@
    "url": "https://www.bbc.com/hausa/articles/c94gnlnvx0r6o?at_medium=RSS&at_campaign=rss",
    "content": "Maalisar ta kuma nuna damuwa kan yawaitar kayayyaki marasa inganci ko na jabu a ƙasar.",
    "published_date": "Sun, 06 Dec 2026 09:58:29 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "China ta ɓullo da dokokin hana mutane soyayya da mutum-mutumi",
-   "url": "https://www.bbc.com/hausa/articles/c6x2wgv00w4jo?at_medium=RSS&at_campaign=rss",
-   "content": "Sabbin dokokin na da nufin na da nufin dakatar da mutane daga ƙulla alaƙar soyayya mutum-mutumin robo.",
-   "published_date": "Sun, 06 Dec 2026 04:05:30 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Mahara sun kashe aƙalla mutum 30 a Plateau",
-   "url": "https://www.bbc.co.uk/hausa/live/c32l5rknq9g1t?at_medium=RSS&at_campaign=rss",
-   "content": "Wannan shafi ne da ke kawo muku abubuwan da ke faruwa a Najeriya da sauran sassan duniya na ranar Asabar 05/12/2026.",
-   "published_date": "",
-   "score": 0.6
-  },
-  {
-   "title": "Dalilin da ya sa matasan Afirka ke rububin komawa China",
-   "url": "https://www.bbc.com/hausa/articles/ckx28yq9vzd3o?at_medium=RSS&at_campaign=rss",
-   "content": "Kimanin kashi 16 cikin 100 na matasan da ke tunanin barin Afirka sun ce China ce ƙasar da suka fi son zuwa.",
-   "published_date": "Sat, 05 Dec 2026 16:25:44 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Da gaske ne Taliban ta hana amfani da sunan mata a hukumance?",
-   "url": "https://www.bbc.com/hausa/articles/ck7v20prg3l9o?at_medium=RSS&at_campaign=rss",
-   "content": "Maimakon haka, an ce za a riƙa rubuta sunan \"Bibi\", wata kalma ta girmamawa da ake amfani da ita wajen kiran mata, wadda za ta iya nufin \"Madam\", \"Inna\" ko \"Kaka\".",
-   "published_date": "Sat, 05 Dec 2026 14:18:48 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Shin goyon bayan da Obasanjo ya bai wa Obi zai sa ya yi nasara a 2027?",
-   "url": "https://www.bbc.com/hausa/articles/cq5y13nz2ynzo?at_medium=RSS&at_campaign=rss",
-   "content": "Goyon bayan da tsohon shugaban Najeriya Olusegun Obasanjo ya sake bai wa Peter Obi gabanin babban zaɓen ƙasar na 2027 ya sake buɗe muhawara kan tasirin manyan 'yan siyasa wajen sauya ra'ayin masu kaɗa ƙuri'a.",
-   "published_date": "Sat, 05 Dec 2026 04:01:21 GMT",
    "score": 0.6
   },
   {
@@ -111,6 +111,41 @@
    "url": "https://www.bbc.com/hausa/articles/cmy0e7e45kklo?at_medium=RSS&at_campaign=rss",
    "content": "Achraf Hakimi da Temwa Chawinga sun lashe kyautar ta maza da ta mata ne a wajen wani ƙwarya-ƙwaryar biki da aka yi a jihar Lagos ta Najeriya.",
    "published_date": "Thu, 03 Dec 2026 03:54:20 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Shin goyon bayan da Obasanjo ya bai wa Obi zai sa ya yi nasara a 2027?",
+   "url": "https://www.bbc.com/hausa/articles/cq5y13nz2ynzo?at_medium=RSS&at_campaign=rss",
+   "content": "Goyon bayan da tsohon shugaban Najeriya Olusegun Obasanjo ya sake bai wa Peter Obi gabanin babban zaɓen ƙasar na 2027 ya sake buɗe muhawara kan tasirin manyan 'yan siyasa wajen sauya ra'ayin masu kaɗa ƙuri'a.",
+   "published_date": "Sat, 05 Dec 2026 04:01:21 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "China ta ɓullo da dokokin hana mutane soyayya da mutum-mutumi",
+   "url": "https://www.bbc.com/hausa/articles/c6x2wgv00w4jo?at_medium=RSS&at_campaign=rss",
+   "content": "Sabbin dokokin na da nufin na da nufin dakatar da mutane daga ƙulla alaƙar soyayya mutum-mutumin robo.",
+   "published_date": "Sun, 06 Dec 2026 04:05:30 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Mahara sun kashe aƙalla mutum 30 a Plateau",
+   "url": "https://www.bbc.co.uk/hausa/live/c32l5rknq9g1t?at_medium=RSS&at_campaign=rss",
+   "content": "Wannan shafi ne da ke kawo muku abubuwan da ke faruwa a Najeriya da sauran sassan duniya na ranar Asabar 05/12/2026.",
+   "published_date": "",
+   "score": 0.6
+  },
+  {
+   "title": "Dalilin da ya sa matasan Afirka ke rububin komawa China",
+   "url": "https://www.bbc.com/hausa/articles/ckx28yq9vzd3o?at_medium=RSS&at_campaign=rss",
+   "content": "Kimanin kashi 16 cikin 100 na matasan da ke tunanin barin Afirka sun ce China ce ƙasar da suka fi son zuwa.",
+   "published_date": "Sat, 05 Dec 2026 16:25:44 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Da gaske ne Taliban ta hana amfani da sunan mata a hukumance?",
+   "url": "https://www.bbc.com/hausa/articles/ck7v20prg3l9o?at_medium=RSS&at_campaign=rss",
+   "content": "Maimakon haka, an ce za a riƙa rubuta sunan \"Bibi\", wata kalma ta girmamawa da ake amfani da ita wajen kiran mata, wadda za ta iya nufin \"Madam\", \"Inna\" ko \"Kaka\".",
+   "published_date": "Sat, 05 Dec 2026 14:18:48 GMT",
    "score": 0.6
   },
   {
@@ -174,41 +209,6 @@
    "url": "https://www.bbc.com/hausa/articles/c85y156qnxlgo?at_medium=RSS&at_campaign=rss",
    "content": "Yayin da ake tunkarar babban zaɓen Najeriya na 2027, wasu jam'iyyun adawa na fuskantar matsaloli wajen tabbatar da 'yan takararsu na gwamna a jihohi daban-daban.",
    "published_date": "Fri, 04 Dec 2026 03:57:40 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Da gaske ne ƴan hamayyar Najeriya sun amince da ɗan takara ɗaya a asirce?",
-   "url": "https://www.bbc.com/hausa/articles/c3qj5gpkql9xo?at_medium=RSS&at_campaign=rss",
-   "content": "Tun bayan taron shugabannin jam'iyyun hamayya da wasu daga cikin masu neman shugabancin Najeriya a 2027, ana ta tambayar dalilin da ya sa suka kasa cimma matsaya kan ɗan takara guda da zai kalubalanci Shugaba Bola Tinubu.",
-   "published_date": "Thu, 03 Dec 2026 03:55:06 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Yadda kotu ta soke takarar Pantami",
-   "url": "https://www.bbc.com/hausa/articles/c6x2w379eelko?at_medium=RSS&at_campaign=rss",
-   "content": "Wata kotun ɗaukaka ƙara da ke Abuja ta soke takarar Farfesa Isa Ali Pantami a matsayin ɗan takarar gwamnan Gombe a PDP, inda ta umarci a gudanar da sabon zaɓen fitar da gwani cikin kwanaki 21.",
-   "published_date": "Wed, 02 Dec 2026 19:35:52 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Dalilai 4 da suka sa ƴanbindiga suka matsa wa Neja",
-   "url": "https://www.bbc.com/hausa/articles/c60rk9xqypzqo?at_medium=RSS&at_campaign=rss",
-   "content": "A baya-bayan nan ana samun ƙaruwar kai hare-hare, musamman a karamar hukumar Borgu na jihar Neja. Wani mazaunin yankin ya shaida wa BBC cewa a makon da ya gabata kaɗai, hare-haren da aka kai sun yi sanadiyyar mutuwar sama da mutum 40.",
-   "published_date": "Wed, 02 Dec 2026 17:10:30 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Yadda jima'i ke ƙara fita daga ran matasa - Bincike",
-   "url": "https://www.bbc.com/hausa/articles/c65y1led344no?at_medium=RSS&at_campaign=rss",
-   "content": "Matasa da yawa a Birtaniya ba su taɓa yin jima'i ba, amma da yawa suna yin jima'i da kallon batsa.",
-   "published_date": "Sun, 29 Nov 2026 13:39:49 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Mata biyu da ke takarar shugaban Najeriya don kawar da Tinubu",
-   "url": "https://www.bbc.com/hausa/articles/cm0evd5g10wvo?at_medium=RSS&at_campaign=rss",
-   "content": "Di two female Nigerian presidential candidates wey dia names dey on di ballot to contest for di 2027 general elections say dem believe say time don reach for di kontri to get a female president.",
-   "published_date": "Wed, 02 Dec 2026 14:04:23 GMT",
    "score": 0.6
   }
  ],
