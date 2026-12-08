@@ -2,24 +2,17 @@
  "success": true,
  "results": [
   {
+   "title": "Gastech Exhibition & Conference on X: \"US LNG exports reach record high as Europe increases imports. US LNG exports reached a record 12.06 …\"",
+   "url": "https://x.com/GastechEvent/status/2128157585895215149",
+   "snippet": "US LNG exports reached a record 12.06 million metric tons in November, with Europe receiving around 77% of shipments as buyers increased imports ahead of winter. Higher output from recently expanded facilities, alongside cooler Gulf Coast temperatures that improved liquefaction efficiency, helped drive the increase. Further growth is expected as new export capacity ramps up. [...] The record highl",
+   "published": "Wed, 02 Dec 2026 16:01:22 GMT",
+   "source": "tavily"
+  },
+  {
    "title": "U.S. Natural Gas Is Supplying Energy to the World: September 2026 Summary | Department of Energy",
    "url": "https://www.energy.gov/hgeo/articles/us-natural-gas-supplying-energy-world-september-2026-summary",
    "snippet": "- U.S. natural gas exports totaled 841.3 billion cubic feet (Bcf), while imports totaled 231.8 Bcf, resulting in 609.5 Bcf of net exports.\n- U.S. LNG exports reached 33 countries across Europe, Asia, Africa, Latin America and the Caribbean.\n- Europe received more than half of all U.S. LNG exports during the month, totaling 292.8 Bcf.\n- The Netherlands was the largest individual destination for U.S",
    "published": "Fri, 04 Dec 2026 18:22:58 GMT",
-   "source": "tavily"
-  },
-  {
-   "title": "US-Europe Relations: The LNG Edition - CEPA",
-   "url": "https://cepa.org/article/us-europe-relations-the-lng-edition",
-   "snippet": "For Central Europe, deeper dependence on American supply also raises questions about sovereignty and the importance of preserving alternatives. LNG terminals can receive gas from different countries, giving buyers more room to maneuver than if they are tied to infrastructure linked to one supplier.\n\nWhile American LNG strengthens regional autonomy when it expands countries’ ability to resist Russi",
-   "published": "Wed, 02 Dec 2026 18:43:42 GMT",
-   "source": "tavily"
-  },
-  {
-   "title": "Asia Turns to Coal as Europe Is Forced to Buy Expensive LNG | OilPrice.com",
-   "url": "https://oilprice.com/Energy/Natural-Gas/Asia-Turns-to-Coal-as-Europe-Is-Forced-to-Buy-Expensive-LNG.html",
-   "snippet": "European gas prices have moved in sync with Asian ones, which is hardly a surprise as Europe emerges as the second-largest LNG-importing region following the ban on Russian pipeline gas and, more importantly, the sabotage of the Nord Stream pipeline. As a result of its foreign policy, the EU switched its gas dependence from Russia to the U.S. and liquefied gas—and is paying the price for that, whi",
-   "published": "Sun, 06 Dec 2026 22:00:00 GMT",
    "source": "tavily"
   },
   {
@@ -30,31 +23,38 @@
    "source": "tavily"
   },
   {
-   "title": "US LNG Flowing to Europe as Premium Over Asia at Four-Year High",
-   "url": "https://gcaptain.com/us-lng-flowing-to-europe-as-premium-over-asia-at-four-year-high",
-   "snippet": "EU’s Russian Arctic LNG Bill Hits €8.7 Billion as Yamal Faces Shipping Challenge Come January\n\nEnergy\n\n### EU’s Russian Arctic LNG Bill Hits €8.7 Billion as Yamal Faces Shipping Challenge Come January\n\nThe European Union paid an estimated €8.7 billion for liquefied natural gas from Russia’s Yamal project in the first 10 months of 2026, exceeding the estimated total for all of 2025, as the countdow",
-   "published": "Tue, 01 Dec 2026 15:26:00 GMT",
+   "title": "US-Europe Relations: The LNG Edition - CEPA",
+   "url": "https://cepa.org/article/us-europe-relations-the-lng-edition",
+   "snippet": "While military assurances are still waiting to be formalized, American LNG is already arriving in substantial quantities. The US supplied 62 of the 81 cargoes received at Poland’s Świnoujście LNG terminal last year.\n\nPoland now wants to turn that bilateral trade into a regional business. [...] And the relationship should prove more durable than any president’s enthusiasm as future incumbents inher",
+   "published": "Wed, 02 Dec 2026 18:43:42 GMT",
    "source": "tavily"
   },
   {
-   "title": "US LNG exports reach record as Europe draws cargoes from Asia",
-   "url": "https://www.reuters.com/legal/litigation/us-lng-exports-reach-record-europe-draws-cargoes-asia-2026-12-01",
-   "snippet": "US companies shipped a record 12 million metric tons of liquefied natural gas in November, driven by strong European demand, cooler weather along the Gulf",
-   "published": "Wed, 02 Dec 2026 03:00:00 GMT",
+   "title": "Europe remains top destination for US LNG in Nov as winter competition persists",
+   "url": "https://www.spglobal.com/energy/en/news-research/latest-news/lng/120226-europe-remains-top-destination-for-us-lng-in-nov-as-winter-competition-persists",
+   "snippet": "Europe remained the top destination for US LNG cargoes for a fourth consecutive month in November as buyers in the region competed for available winter",
+   "published": "Wed, 02 Dec 2026 16:00:00 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "European Gas Falls Below €80 for First Time Since October | OilPrice.com",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Falls-Below-80-for-First-Time-Since-October.html",
+   "snippet": "China is strengthening its ties…\n\nA new ICSG report says…\n\nEuropean benchmark natural gas prices fell early on Monday as LNG flows from the United States continue to point to Europe instead of Asia, in a small relief for the continent which faces winter with the lowest gas inventory levels in a decade. [...] European natural gas buffers are draining at the fastest pace in a decade, which puts furt",
+   "published": "Mon, 07 Dec 2026 12:30:00 GMT",
    "source": "tavily"
   },
   {
    "title": "Europe is Awash in LNG, Sending Natural Gas Prices to Lowest Point in Months",
    "url": "https://www.naturalgasintel.com/news/europe-is-awash-in-lng-sending-natural-gas-prices-to-lowest-point-in-months",
-   "snippet": "12/7/26\n\nNatural gas futures floundered on Monday as traders took stock of further bearish weather forecasts and anemic storage withdrawal expectations.\n\nNGI projects the next US Energy Information Administration (EIA) Weekly Natural Gas Storage Report for the week ended Dec. 4 will show a withdrawal of 30 Bcf, up 6 Bcf week/week. [...] European natural gas prices continued to fall Monday, hitting",
+   "snippet": "European natural gas prices continued to fall Monday, hitting their lowest point since October as LNG floods the continent.\n\nNGI charts show European Union natural gas storage at 61.3% full on Dec. 5, 2026, versus 72.6% a year earlier. Inventories totaled 694.5 TWh, 223.7 TWh below the five-year average.\n\nAt a Glance:\n- LNG imports slowing storage withdrawals\n- Cargo arrivals highest since last wi",
    "published": "Mon, 07 Dec 2026 18:00:00 GMT",
    "source": "tavily"
   },
   {
-   "title": "Access Denied",
-   "url": "https://www.spglobal.com/energy/en/news-research/latest-news/lng/120226-europe-remains-top-destination-for-us-lng-in-nov-as-winter-competition-persists",
-   "snippet": "# Access Denied\n\n# Access Denied\n\n You don't have permission to access \" on this server.\nReference #18.acc83017.1796263380.ce041b82",
-   "published": "Thu, 03 Dec 2026 00:00:00 GMT",
+   "title": "CrowdSec Challenge",
+   "url": "https://energynews.pro/en/us-loads-record-lng-volume-as-europe-remains-top-destination",
+   "snippet": "Your browser is being verified\n\nConsulting the crowd...\n\nThis page runs a brief security check to confirm you are not a bot.\n\nThe verification is automatic and typically completes within a few seconds. No action is required on your part.\n\nCookies must be enabled for this site: the result of the check is stored in one.\n\nThis check is powered by CrowdSec, a collaborative cybersecurity platform.",
+   "published": "Fri, 04 Dec 2026 16:00:00 GMT",
    "source": "tavily"
   }
  ],

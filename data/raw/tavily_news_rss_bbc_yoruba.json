@@ -2,17 +2,66 @@
  "success": true,
  "results": [
   {
+   "title": "Ààrẹ Tinubu buwọ́lu òfin ìdásílẹ̀ ọlọ́pàá ìpínlẹ̀",
+   "url": "https://www.bbc.com/yoruba/articles/cjdgnrg2rplo?at_medium=RSS&at_campaign=rss",
+   "content": "Agbẹnusọ Aarẹ, Bayo Onanuga lo kede igbesẹ tuntun yii loju opo ayelujara X rẹ lẹyin ti Tinubu buwọlu ofin naa tan.",
+   "published_date": "Tue, 08 Dec 2026 16:09:29 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Amòfin ni mí, èmi kìí ṣe onímọ̀-ẹ̀rọ tó ń fi epo dísù tan iná ojú pópó - Sharafadeen Alli",
+   "url": "https://www.bbc.com/yoruba/articles/c623jg8z7ml0o?at_medium=RSS&at_campaign=rss",
+   "content": "Sẹnẹtọ Sharafa Alli tun fidi rẹ mulẹ pe oun si ti ṣiṣẹ ni kootu ri daadaa, ati pe kii ṣe gbogbo amofin naa lo n maa n lọ sile ẹjọ.",
+   "published_date": "Tue, 08 Dec 2026 09:46:33 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Kò ṣeé má gbọ̀ọ́",
+   "url": "https://www.bbc.com/yoruba/articles/c87e81lzqqvo?at_medium=RSS&at_campaign=rss",
+   "content": "Àkójọpọ̀ ìròyìn káàkiri àgbáyé tí kò ṣe è má gbọ̀ ọ́",
+   "published_date": "Tue, 08 Dec 2026 14:05:23 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Tinubu yóò tọwọ́ bọ̀wé àdéhùn ìwé òfin dídá ọlọ́pàá ìpínlẹ̀ sílẹ̀ lónìí",
+   "url": "https://www.bbc.com/yoruba/articles/cwp9dprevz93o?at_medium=RSS&at_campaign=rss",
+   "content": "Ofin yii, bakan naa yoo pese ilana ati iyatọ laarin ọlọpaa ipinlẹ ati ọlọpaa ijọba apapọ.",
+   "published_date": "Tue, 08 Dec 2026 08:00:44 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "2027: Àwọn agbófinró lè pa ọ́ lẹ́sẹ̀kẹsẹ̀ tí o bá já àpótí ìdìbò gbà - Keyamo",
+   "url": "https://www.bbc.com/yoruba/articles/cmeq4p51gvplo?at_medium=RSS&at_campaign=rss",
+   "content": "Minisita fun irinajo ofurufu ati idagbasoke ẹka naa; Amofin agba Festus Keyamo lo sọ bẹẹ lọjọ Aje, ọjọ keje oṣu Kejila ọdun 2026 yii.",
+   "published_date": "Tue, 08 Dec 2026 08:03:28 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Àwọn ìwà tó lè sọ èèyàn dèrò ẹ̀wọ̀n lásíkò ètò ìdìbò ọdún 2027",
+   "url": "https://www.bbc.com/yoruba/articles/c6n8397vr83xo?at_medium=RSS&at_campaign=rss",
+   "content": "Labẹ ofin eto idibo ọdun 2026, iyẹn, Electoral Act 2026 to rọpo ofin ti wọn ṣe lọdun 2022, Electoral Act 2022, pupọ ninu nnkan ti awọn eeyan le ṣe labẹ ofin eto idibo atijọ naa lo ti di eewọ bayii.",
+   "published_date": "Tue, 08 Dec 2026 07:15:35 GMT",
+   "score": 0.6
+  },
+  {
    "title": "Ọmọ Fulani kan rèé tí oríkì Yorùbá dùn lẹ́nu rẹ̀, Nana Aisha ṣàlàyé bó ti di akéwì nílẹ̀ Yorùbá",
    "url": "https://www.bbc.com/yoruba/watch/cvwy0325z3r3o?at_medium=RSS&at_campaign=rss",
    "content": "Nana Aisha sọ pe oun le sọ ede mẹrin daadaa, awọn ede to le sọ naa ni Yoruba, Fufude, Hausa ati ede Gẹẹsi.",
-   "published_date": "Mon, 07 Dec 2026 18:11:19 GMT",
+   "published_date": "Tue, 08 Dec 2026 06:46:23 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Ìdí tí àwọn tó ń gbé ètò jáde lórí ayélujára ṣe ń sàbẹ̀wò sí Burkina Faso",
+   "url": "https://www.bbc.com/yoruba/articles/cj93rex2py7po?at_medium=RSS&at_campaign=rss",
+   "content": "Awọn igbesẹ Taoré yii lo ba awọn ọdọ Afirika lọkan mu tori ọrọ awọn asaaju ti wọn fi ibo yan se su wọn.",
+   "published_date": "Tue, 08 Dec 2026 08:56:50 GMT",
    "score": 0.6
   },
   {
    "title": "Ọwọ́ tẹ afurasí mẹ́rin nílé ìtura Abuja lẹ́yìn tí wọ́n gba ₦10.9m lọ́wọ́ àgbẹ̀ tí wọ́n jí gbé ní Oyo",
    "url": "https://www.bbc.com/yoruba/articles/ck62p55q86npo?at_medium=RSS&at_campaign=rss",
    "content": "Ọwọ tẹ awọn afurasi naa lẹyin ti awọn ọtẹlẹmuyẹ Intelligence Response Team (IRT), bẹrẹ si n tọpinpin wọn lẹyin ti wọn tu ẹni ti wọn ji gbe silẹ, iyẹn Ibrahim Abdullahi, to jẹ ẹni ọgọta ọdun.",
-   "published_date": "Mon, 07 Dec 2026 17:11:38 GMT",
+   "published_date": "Tue, 08 Dec 2026 06:50:48 GMT",
    "score": 0.6
   },
   {
@@ -30,10 +79,17 @@
    "score": 0.6
   },
   {
-   "title": "Kò ṣe é má gbọ̀ ọ́",
+   "title": "Tí kì í bá ṣe ti Ọba Adewolu Ladoja, bóyá àwọn èèyàn kò bá má mọ̀ mí - Tunde Kelani",
+   "url": "https://www.bbc.com/yoruba/articles/cwp8061v0em4o?at_medium=RSS&at_campaign=rss",
+   "content": "Ọpọ awọn sinima ti Tunde Kilani gbe sita lo jẹ pe Oba Adewolu Ladoja lo jẹ agbateru agba rẹ .",
+   "published_date": "Mon, 07 Dec 2026 07:27:32 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Kò ṣeé má gbọ̀ọ́",
    "url": "https://www.bbc.com/yoruba/articles/c87e81lzqqvo?at_medium=RSS&at_campaign=rss",
    "content": "Àkójọpọ̀ ìròyìn káàkiri àgbáyé tí kò ṣe è má gbọ̀ ọ́",
-   "published_date": "Mon, 07 Dec 2026 13:26:22 GMT",
+   "published_date": "Tue, 08 Dec 2026 14:05:23 GMT",
    "score": 0.6
   },
   {
@@ -58,13 +114,6 @@
    "score": 0.6
   },
   {
-   "title": "Tí kì í bá ṣe ti Oba Adewolu Ladoja, bóyá àwọn èèyàn kò bá má mọ̀ mí - Tunde Kelani",
-   "url": "https://www.bbc.com/yoruba/articles/cwp8061v0em4o?at_medium=RSS&at_campaign=rss",
-   "content": "Ọpọ awọn sinima ti Tunde Kilani gbe sita lo jẹ pe Oba Adewolu Ladoja lo jẹ agbateru agba rẹ .",
-   "published_date": "Mon, 07 Dec 2026 07:27:32 GMT",
-   "score": 0.6
-  },
-  {
    "title": "A máa ti àwọn ilé ijó yín pa bí ẹ kò bá dáwọ́ fífi ariwo da àwọn ará adúgbò láàmú - Ìjọba Oyo ṣèkìlọ̀",
    "url": "https://www.bbc.com/yoruba/articles/cq62pw7y35gro?at_medium=RSS&at_campaign=rss",
    "content": "Alaja ajọ naa, Adajọ Aderonke Adekemi Aderemi to gbe idari naa sita sọ pe awọn ile ijo ati ibi igbafẹ ti wọn ba kọ lati tẹle aṣẹ yii lo ṣeeṣe ki wọn foju wina ofin, to fi mọ titi awọn ibi igbafẹ bẹẹ pa.",
@@ -86,10 +135,24 @@
    "score": 0.6
   },
   {
+   "title": "Darapọ̀ mọ́ wa lórí WhatsApp",
+   "url": "https://whatsapp.com/channel/0029Vb18ZTM9Gv7NliClgu0M?at_medium=RSS&at_campaign=rss",
+   "content": "Má jẹ́ kí etí rẹ ó di sí gbogbo ìròyìn ohun tó ń lọ ní Naijiria àti káàkiri àgbáyé. Mọ̀ nípa wọn lórí ìkànnì Whatsapp rẹ",
+   "published_date": "Mon, 15 Apr 2024 11:20:59 GMT",
+   "score": 0.6
+  },
+  {
    "title": "Ohun tí àwọn àjèjì tó fẹ́ ọmọ Nàìjíríà ní láti mọ̀ nípa òfin ìwé ìgbélùú tuntun",
    "url": "https://www.bbc.com/yoruba/articles/cm4gnrvdr54do?at_medium=RSS&at_campaign=rss",
    "content": "Minisita Ọrọ Abẹle, Olubunmi Tunji-Ojo, lo kede igbesẹ tuntun naa lọjọ Iṣẹgun, niluu Abuja.",
    "published_date": "Sun, 06 Dec 2026 07:22:55 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Olúwa ló darí Ooni sí mi, ìdí iṣẹ́ ìráńṣẹ́ ni wọ́n ti pàdé mi - Naomi Ogunwusi",
+   "url": "https://www.bbc.com/yoruba/watch/c3zxvy7x9ddyo?at_medium=RSS&at_campaign=rss",
+   "content": "Oríṣiríṣi àhesọ̀ ọ̀rọ̀ ló ti ń wáyé lórí bí Ooni Adeyeye Ogunwusi àti olorì rẹ̀ nígbà kan, Naomi Silekunola ṣe pàdé. alaye ree.",
+   "published_date": "Fri, 27 Nov 2026 09:32:51 GMT",
    "score": 0.6
   },
   {
@@ -100,17 +163,17 @@
    "score": 0.6
   },
   {
+   "title": "Inú mi kò dùn nígbà tí Taiwo mi ṣe ìgbéyàwó torí ó dà bí ẹni pé wọ́n gba ìyàwó mi ni - Kehinde Afolabi",
+   "url": "https://www.bbc.com/yoruba/watch/c6y49k47vjqxo?at_medium=RSS&at_campaign=rss",
+   "content": "Inú mi kò dùn nígbà tí Taiwo mi ṣe ìgbéyàwó torí ó dà bí ẹni pé wọ́n gba ìyàwó mi ni - Kehinde Afolabi",
+   "published_date": "Tue, 24 Nov 2026 12:51:14 GMT",
+   "score": 0.6
+  },
+  {
    "title": "Kàyééfì! Ayédèru pásítọ̀ fi ìlérí ìrẹsì ọ̀fẹ́, mọ́to jí ọmọ oṣù mẹ́fà gbé lọ l'Osun",
    "url": "https://www.bbc.com/yoruba/articles/cq772k583exyo?at_medium=RSS&at_campaign=rss",
    "content": "Ileri ireṣi ọfẹ, mọto, ile atawọn nnkan mi-in lo si fi tan wọn.",
    "published_date": "Fri, 04 Dec 2026 14:32:47 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Lẹ́yìn ọ̀sẹ̀ méjì lọ́gbà ẹ̀wọ̀n, Dunmininu, akọ̀ròyìn orí ayélujára tọrọ àforíjí lọ́wọ́ ìyàwó Olóògbé Toluwanisings",
-   "url": "https://www.bbc.com/yoruba/articles/cmn801le10glo?at_medium=RSS&at_campaign=rss",
-   "content": "Aforiji naa n waye lẹyin to ti ọgba ẹwọn Agodi niluu Ibadan de, iyẹn lẹyin ọsẹ meji to lo ni ahamọ.",
-   "published_date": "Sat, 05 Dec 2026 12:01:04 GMT",
    "score": 0.6
   },
   {
@@ -121,17 +184,17 @@
    "score": 0.6
   },
   {
-   "title": "Darapọ̀ mọ́ wa lórí WhatsApp",
-   "url": "https://whatsapp.com/channel/0029Vb18ZTM9Gv7NliClgu0M?at_medium=RSS&at_campaign=rss",
-   "content": "Má jẹ́ kí etí rẹ ó di sí gbogbo ìròyìn ohun tó ń lọ ní Naijiria àti káàkiri àgbáyé. Mọ̀ nípa wọn lórí ìkànnì Whatsapp rẹ",
-   "published_date": "Mon, 15 Apr 2024 11:20:59 GMT",
-   "score": 0.6
-  },
-  {
    "title": "Àtìlẹ́yìn Obasanjo fún Peter Obi kò túmọ̀ sí àṣeyọrí nínú ètò ìdìbò ààrẹ, Alake dá a padà fún Ààrẹ Naijiria tẹ́lẹ̀",
    "url": "https://www.bbc.com/yoruba/articles/cx7v20y781nqo?at_medium=RSS&at_campaign=rss",
    "content": "Dele Alake sọ pe \"Atiku Aubakar ati Peter Obi ni Obasanjo ṣàtìlẹ́yìn fún un ninu ìbò ààrẹ ọdún 2019, amọ, Muhammadu Buhari lo jawe olúborí ninu eto idibo ọhun.",
    "published_date": "Sat, 05 Dec 2026 06:12:09 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Ẹ̀kọ́ ọ̀fẹ́ 20 ni mo kọ̀wé fún, ṣùgbọ́n mẹ́rin péré ni mo rí gbà - Akẹ́kọ̀ọ́ tó gba First Class",
+   "url": "https://www.bbc.com/yoruba/watch/cmze7y6k43xro?at_medium=RSS&at_campaign=rss",
+   "content": "Nigba to n ba BBC sọrọ, ọmọbinrin naa ṣalaye irin ajo rẹ, ati bo ṣe tiraka lati de ipo naa, pẹlu afojusun rẹ lẹyin ọdun marun-un si asiko yii.",
+   "published_date": "Wed, 25 Nov 2026 10:52:49 GMT",
    "score": 0.6
   },
   {
@@ -142,73 +205,10 @@
    "score": 0.6
   },
   {
-   "title": "\"Ìgbà mẹ́rin ọ̀tọ̀ọ̀tọ̀ ni mo ti kó sọ́wọ́ ajínigbé, ohun tí ojú mí rí rèé\"",
-   "url": "https://www.bbc.com/yoruba/watch/c9143kgkdg1eo?at_medium=RSS&at_campaign=rss",
-   "content": "Sunday Abogunrin Omobolade salaye fun BBC News Yoruba nipa irinajo rẹ sọdọ awọn ajinigbe ati igbinyanju rẹ lati sa kur nigba mẹta, eyi to ja si pabo.",
-   "published_date": "Mon, 23 Nov 2026 13:14:53 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Àwọn ohun tí mo là kọjá ló tọ́ mi sọ́nà tí mò ń tọ̀ báyìí - Dieko, ọmọ Kunle Afolayan sọ̀rọ̀",
-   "url": "https://www.bbc.com/yoruba/watch/cmwy979qe29lo?at_medium=RSS&at_campaign=rss",
-   "content": "Nigba to n ba BBC sọrọ, Dieko jẹ ko di mimọ pe ko si nnkan to kan awọn mọlẹbi ori ayelujara kan ohun to n ṣẹlẹ ninu idile oun.",
-   "published_date": "Thu, 19 Nov 2026 07:24:55 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Onídìrí àti Púlọ́ńbà ni àwọn òbí mi àmọ́ mo ní ìpínnu pé mo gbọ́dọ̀ tayọ - Akẹ́kọ̀ọ́jáde tọ tayọ",
-   "url": "https://www.bbc.com/yoruba/watch/c69vw8yv3xy7o?at_medium=RSS&at_campaign=rss",
-   "content": "BBC News Yoruba ba Francis Olusegun sọrọ, ẹni tii se akẹ̀kọ́ọ̀jade tó gbégbá orókè ní fásitì Ilọrin ṣàlàyé bó ṣe ṣe é, to fi tayọ ju awọn akẹẹgbẹ rẹ lọ.",
-   "published_date": "Wed, 11 Nov 2026 07:23:59 GMT",
-   "score": 0.6
-  },
-  {
    "title": "''Mọ̀lẹ́bí mi méje tó rìnrìn àjò pẹ̀lú okọ̀ ojú omi láti Afirika lọ sí Yuroopu ló kú lójú agbami''",
    "url": "https://www.bbc.com/yoruba/articles/cw5y132veyxpo?at_medium=RSS&at_campaign=rss",
    "content": "Ajọ International Organization for Migration (IOM) to n maa n ri sọrọ awọn eeyan to n lọ ṣatipo nilẹ okeeere ṣalaye pe laarin ọjọ diẹ ni ounjẹ ati omi awọn ero inu ọkọ oju omi naa ti tan.",
    "published_date": "Fri, 04 Dec 2026 15:07:08 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "\"Àwàdà ìyá mi gan ju tèmi lọ, kódà mo lè sọ pé 'Content creator' ni ìyá mi, kò kàn ní ibí tó ti lè lòó ni\" Aunty Arike, Ozain ṣàlàyé",
-   "url": "https://www.bbc.com/yoruba/articles/cmy864w5p5zlo?at_medium=RSS&at_campaign=rss",
-   "content": "Ozain sọ fun BBC News Yoruba wi pe owo kọ lo sun owo de idi sikiiti ṣiṣe, ati pe oun ko mọ pe wọn n rowo nibẹ gan an.",
-   "published_date": "Thu, 03 Dec 2026 17:05:05 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Iléẹjọ́ America sún ìgbẹ́jọ́ ẹ̀sùn egbòogi olóró tí wọ́n fi kan Ààrẹ Tinubu sí oṣù Kejì ọdún 2027",
-   "url": "https://www.bbc.com/yoruba/articles/cmp869r6x664o?at_medium=RSS&at_campaign=rss",
-   "content": "Iwaju ile-ẹjọ ti wọn pe ni United States District Court to wa ni Colombia, ni ẹjọ ọhun wa ninu ẹsun ti nọmba rẹ jẹ No. 1:23-cv-01816-BAH.",
-   "published_date": "Thu, 03 Dec 2026 06:44:13 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Ohun tí a mọ̀ nípa àwọn afurasí jàndùkú tó ba ọ̀pọ̀ dúkìá jẹ́ lọ́ọ́fíìsì ẹgbẹ́ APM àti APC n'Ibadan",
-   "url": "https://www.bbc.com/yoruba/articles/cq1j6egl0k8zo?at_medium=RSS&at_campaign=rss",
-   "content": "‎Awọn afurasi janduku naa ni a gbọ pe wọn ba ọpọ dukia jẹ ti awọn eeyan naa si tun yin ibọn si ara ilẹ ẹgbẹ oṣelu naa.",
-   "published_date": "Thu, 03 Dec 2026 18:54:38 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "\"Mo ti ri iyawo ti mo fẹẹ fi ṣe aya, ṣugbọn irawọ wa ko papọ\" - Don Jazzy",
-   "url": "https://www.bbc.com/yoruba/articles/c8dx1w7kvy13o?at_medium=RSS&at_campaign=rss",
-   "content": "Ogbontarigi onkọrin naa sọ pe pẹlu boun ṣe pe ọdun mẹrinlelogoji bayii, ọpọ awọn eeyan lo ti n beere lọwọ oun pe igba wo loun fẹẹ fẹyawo sile.",
-   "published_date": "Thu, 03 Dec 2026 14:25:33 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Theodosia Okoh: Obìnrin tó ṣe àṣíá orílẹ̀èdè Ghana ṣùgbọ́n tí ìjọba ṣe àṣìṣe àwòrán rẹ̀ lórí owo tí wọ́n ṣẹ̀ṣẹ̀ tẹ̀?",
-   "url": "https://www.bbc.com/yoruba/articles/cmdx1ezv2gnqo?at_medium=RSS&at_campaign=rss",
-   "content": "Aworan obinrin to wa ninu 50 cedi ti wọn gbe jade lọjọ kinni, oṣu Kejila jọ onimọ sayẹnsi, Letitia Obeng, dipo ẹgbọn rẹ ti wọn fẹ tẹ oju rẹ sara owo naa, Theodosia Okoh.",
-   "published_date": "Thu, 03 Dec 2026 08:10:15 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Agbébọn pa èèyàn tó lé lógójí nípìńlẹ̀ Niger, àwọn tó lé lọ́gọ́rùn-ún di àwátì",
-   "url": "https://www.bbc.com/yoruba/articles/c6p3e9z43dy8o?at_medium=RSS&at_campaign=rss",
-   "content": "Awọn olugbe agbegbe naa sọ pe ọsan ọjọ Aje ni wọn bẹrẹ ikọlu naa, wọn si gbe e wọ alẹ ọjọ Iṣẹgun.",
-   "published_date": "Wed, 02 Dec 2026 10:21:43 GMT",
    "score": 0.6
   }
  ],
