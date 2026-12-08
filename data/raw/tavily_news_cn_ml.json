@@ -2,13 +2,6 @@
  "success": true,
  "results": [
   {
-   "title": "Three Nations, One Alliance, and a New Path for the Sahel - Time Africa",
-   "url": "https://africa.time.com/cover-story/three-nations-one-alliance-and-a-new-path-for-the-sahel",
-   "snippet": "Goita implemented a revised mining code in 2023, which ensured that Mali now controls 30% of the mine, the Chinese industry leader, Ganfeng Lithium, holds a 65% stake with the final 5% stake going to local Malian investors. [...] In keeping with increased state participation in extractive industries, Mali, Africa’s second largest producer of Lithium has also increased its stakes in mining ventures",
-   "published": "Mon, 30 Nov 2026 15:55:43 GMT",
-   "source": "tavily"
-  },
-  {
    "title": "🔴🇲🇱 Mali: Several Chinese firms forced to leave gold mining sites, a surprising discovery!",
    "url": "https://www.youtube.com/watch?v=ywKi5AiVhVs",
    "snippet": "exploitants chinois [musique] sont notamment concernés par des activités d'opéage semi-industriel [musique] et illégal au Mali. Les enquêteurs ont documenté l'utilisation de machines importantes, le recrutement [musique] de travailleurs locaux et l'exploitation de terrain sans sans respect des règles applicables. Cette situation a provoqué des tensions avec certaines communautés, notamment lorsque",
@@ -16,24 +9,31 @@
    "source": "tavily"
   },
   {
+   "title": "Africa is becoming an increasingly important center of global geopolitical competition, and its mineral wealth is at the heart of it. From the cobalt-rich mines of the Democratic Republic of the Cong",
+   "url": "https://www.instagram.com/p/DgqKJZ2Ibpb",
+   "snippet": "The US, China and Russia are competing for Africa's mineral wealth, from cobalt mines in the Democratic Republic of Congo to lithium deposits in Mali and",
+   "published": "",
+   "source": "tavily"
+  },
+  {
    "title": "Mali’s Next Generation of Gold Mines Holds the Key to Diversifying Production by 2030 - Ecofin Agency",
    "url": "https://www.ecofinagency.com/news/0112-61333-mali-s-next-generation-of-gold-mines-holds-the-key-to-diversifying-production-by-2030",
-   "snippet": "Burkina Faso plans to open service centers at post offices in 50 municipalities, giving residents ...\n\nChinese mining equipment manufacturer Breton Technology has signed a nonbinding agreement for gold mining and energy projects in Mozambique valued at up...\n\nThe World Bank Group has launched consultations on its 2027–2031 partnership framework for the Central African Republic, with job creation a",
-   "published": "Tue, 01 Dec 2026 13:00:00 GMT",
+   "snippet": "output is Kalana, described as Mali’s first industrial gold mine, for which a new owner is being sought. A prefeasibility study published in 2021 estimated that the project had the potential to produce an average of 150,000 ounces of gold annually over an 11-year mine life. [...] Mali’s gold industry has several new mining projects in the pipeline that stand to increase national production by 2030",
+   "published": "Tue, 01 Dec 2026 11:00:00 GMT",
    "source": "tavily"
   },
   {
-   "title": "Mali government approves mining permit for Roscan Gold project - The Globe and Mail",
-   "url": "https://www.theglobeandmail.com/business/article-mali-government-approves-mining-permit-for-roscan-gold-project",
-   "snippet": "Listen to this article\n\nLearn more about audio\n\nMali’s government has granted Roscan Gold Mali SARL ROS-X a permit to develop and operate a large-scale gold mine at the Kandiole-Nord deposit in the west of the country, paving the way for production after years of exploration.\n\nThe Council of Ministers approved the permit in a decree published Friday night. [...] The permit is valid for up to 12 ye",
-   "published": "Mon, 30 Nov 2026 15:01:42 GMT",
+   "title": "Mali Gold Production Rises 12% - 2026-12-7 | ScrapMonster",
+   "url": "https://www.scrapmonster.com/news/gold/mali-gold-production-rises-12-2026-12-7/100651",
+   "snippet": "Source: Mali Mines Ministry data reported by Reuters. Fourth-quarter production requirement calculated by ScrapMonster.\n\n## Mining Sector Recovers Following Regulatory Disputes\n\nBarrick Mining has been restoring production at its Loulo-Gounkoto mining complex following disruptions associated with Mali's 2023 mining code, which increased the government's participation in mining revenues. [...] The ",
+   "published": "Mon, 07 Dec 2026 07:28:39 GMT",
    "source": "tavily"
   },
   {
-   "title": "Mali has approved a mining permit for Roscan Gold Mali SARL to develop and operate the Kandiole-Nord gold deposit in the country’s western Kayes region, advancing the project from exploration towards… | African Economy Inc.",
-   "url": "https://www.linkedin.com/posts/africaneconomyinc_mali-has-approved-a-mining-permit-for-roscan-activity-7533439904039497731-1N_M",
-   "snippet": "to proceed with development and operations at the site. The decision comes as Mali seeks to strengthen its control over the mining industry and increase the economic benefits derived from its mineral resources. Gold remains the country's leading export, making the sector central to export earnings and government revenue. [...] to several major mining operations. The approval follows exploration wo",
-   "published": "Tue, 01 Dec 2026 08:00:37 GMT",
+   "title": "Mali gold output rises over 12% in third quarter, mines ministry data shows - MINING.COM",
+   "url": "https://www.mining.com/web/mali-gold-output-rises-over-12-in-third-quarter-mines-ministry-data-shows",
+   "snippet": "Mali’s industrial gold production rose over 12% in the third quarter of 2026, slightly beating the government’s forecast, data from the mines ministry showed.\n\nMali is one of Africa’s biggest gold producers and home to industrial mines operated by international companies including Barrick Gold (TSX: ABX), B2Gold (TSX: BTO), Allied Gold (TSX: AAUC) and Resolute Mining (ASX: RSG). [...] Its data sho",
+   "published": "Thu, 03 Dec 2026 21:00:00 GMT",
    "source": "tavily"
   },
   {
@@ -44,10 +44,17 @@
    "source": "tavily"
   },
   {
-   "title": "Cosatu Headquarters Braamfontein on Facebook: \"Kennedy Manduna argues that the African continent has rich concentration of critical minerals yet th…\"",
-   "url": "https://www.facebook.com/CosatuHeadquartersBraam/posts/kennedy-manduna-argues-that-the-african-continent-has-rich-concentration-of-crit/1142511448778987",
-   "snippet": "There's Chinese dominance in African critical minerals\n\nOf 166 Chinese owned mining projects globally, 66 are in Africa, more than in any other region\n\nPresently, over 6 Chinese firms have invested more than $3.5 billion in Zambia's copper belt province\n\n[Image: May be an image of studying and text]\n\n- Author: Cosatu Headquarters Braamfontein\n- Posted: 2026-12-01T10:02:26+00:00\n- Shared link: \n- L",
-   "published": "Tue, 01 Dec 2026 10:02:26 GMT",
+   "title": "CGTN Africa on Facebook: \"Six artisanal miners, including two women and two teenagers, have died after an illegal gold mine co…\"",
+   "url": "https://www.facebook.com/cgtnafrica/posts/six-artisanal-miners-including-two-women-and-two-teenagers-have-died-after-an-il/1669746421858402",
+   "snippet": "- Author: CGTN Africa\n- Posted: 2026-12-07T18:49:47+00:00\n- Shared link: \n- Links: \n- Reactions: 4\n- Comment count: 0\n- Shares: 0\n- Privacy: Public [...] # CGTN Africa on Facebook: \"Six artisanal miners, including two women and two teenagers, have died after an illegal gold mine co…\"\n\nSix artisanal miners, including two women and two teenagers, have died after an illegal gold mine collapsed in Mal",
+   "published": "Mon, 07 Dec 2026 18:49:47 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "Subscribe to read",
+   "url": "https://www.ft.com/content/b245e25a-0e2e-449d-8915-0c1648dd02c0?syn-25a6b1a6=1",
+   "snippet": "# \"Will Guinea’s mining boom pay off? \"\n\nSubscribe to unlock this article\n\n## Try unlimited access\n\nOnly $1 for 4 weeks\n\nThen $75 per month. Complete digital access to quality FT journalism on any device. Cancel anytime during your trial.\n\n## Explore more offers.\n\n### FT Digital Edition\n\n$16.99 per month\n\nOur digitised version of the FT newspaper, for easy reading on any device.\n\n### Standard Digi",
+   "published": "Thu, 03 Dec 2026 16:17:49 GMT",
    "source": "tavily"
   }
  ],

@@ -2,6 +2,27 @@
  "success": true,
  "results": [
   {
+   "title": "'Yadda aka yi wa ƴan uwana kisan gilla a gabana a Filato'",
+   "url": "https://www.bbc.com/hausa/articles/cmwy8x139y1yo?at_medium=RSS&at_campaign=rss",
+   "content": "Adadin mutanen da suka mutu sakamakon mummunan harin da aka kai a yankunan ƙananan hukumomin Barkin Ladi da Bokkos na jihar Filato ya karu zuwa 80.",
+   "published_date": "Mon, 07 Dec 2026 15:07:38 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Tinubu ya gana da gwamnan Filato kan kisan sama da mutane 70 a jihar",
+   "url": "https://www.bbc.co.uk/hausa/live/c35y18ez9yvxt?at_medium=RSS&at_campaign=rss",
+   "content": "Wannan shafi ne da ke kawo muku muhimman abubuwan da ke faruwa a Najeriya da ƙasashe maƙwafta da sauran sassan duniya na ranar Litinin 7 ga watan Disamba, 2026.",
+   "published_date": "",
+   "score": 0.6
+  },
+  {
+   "title": "An ci gaba da neman jirgin MH370 da ya ɓace shekaru 12 da suka gabata",
+   "url": "https://www.bbc.com/hausa/articles/cm9q8dp83w4do?at_medium=RSS&at_campaign=rss",
+   "content": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+   "published_date": "Mon, 07 Dec 2026 17:24:20 GMT",
+   "score": 0.6
+  },
+  {
    "title": "Yadda wankin hula ke neman kai jam'iyyar ADC dare a Kaduna",
    "url": "https://www.bbc.com/hausa/articles/c5y4j1m4p2d2o?at_medium=RSS&at_campaign=rss",
    "content": "Shu'aibu Abubakar Idris Miqati ya shaida wa BBC cewa hujjar da ya gabatar a gaban kotu ita ce cewa Isa Ashiru Kudan bai cancanci shiga zaɓen fidda gwani na jam'iyyar ba bisa tanadin dokokin jam'iyyar da kuma ƙa'idojin zaɓe.",
@@ -9,24 +30,10 @@
    "score": 0.6
   },
   {
-   "title": "Mu muka harbo jirginmu bisa kuskure a Iran - Amurka",
-   "url": "https://www.bbc.co.uk/hausa/live/c35y18ez9yvxt?at_medium=RSS&at_campaign=rss",
-   "content": "Wannan shafi ne da ke kawo muku muhimman abubuwan da ke faruwa a Najeriya da ƙasashe maƙwafta da sauran sassan duniya na ranar Litinin 7 ga watan Disamba, 2026.",
-   "published_date": "",
-   "score": 0.6
-  },
-  {
    "title": "Nawa ne kuɗin tallata ɗan takara a manyan allunan talla a Najeriya?",
    "url": "https://www.bbc.com/hausa/articles/cwm2j46jk70ro?at_medium=RSS&at_campaign=rss",
    "content": "Allunan tallata ƴan takara sun karaɗe lungu da sako na Najeriya, musamman jihohin Lagos, Abuja, Port Harcourt da kuma sauran biranen ƙasar gabanin babban zaɓen 2027.",
    "published_date": "Mon, 07 Dec 2026 03:56:57 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Arsenal na zawarcin Kroupi da Nusa, Bayern Munich na harin Foden.",
-   "url": "https://www.bbc.com/hausa/articles/cm742v3lk0vko?at_medium=RSS&at_campaign=rss",
-   "content": "Arsenal na zawarcin ɗan wasan Bournemouth da Faransa, Eli Junior Kroupi, da kuma ɗan wasan RB Leipzig da Norway, Antonio Nusa, mai shekara 21,domin yiwuwar ɗaukar su a watan Janairu",
-   "published_date": "Mon, 07 Dec 2026 03:57:10 GMT",
    "score": 0.6
   },
   {
@@ -58,17 +65,17 @@
    "score": 0.6
   },
   {
-   "title": "Me ya sa ƴan majalisa ke son a binciki ƴan China da ke kasuwanci a Najeriya?",
-   "url": "https://www.bbc.com/hausa/articles/c94gnlnvx0r6o?at_medium=RSS&at_campaign=rss",
-   "content": "Maalisar ta kuma nuna damuwa kan yawaitar kayayyaki marasa inganci ko na jabu a ƙasar.",
-   "published_date": "Sun, 06 Dec 2026 09:58:29 GMT",
-   "score": 0.6
-  },
-  {
    "title": "Sauke manhaja",
    "url": "https://www.bbc.com/hausa/articles/c68xkyvg0n81o?at_medium=RSS&at_campaign=rss",
    "content": "Mahnajar BBC World News za ta ba ku damar samun labaran duniya da na cikin gida da ɗumi-ɗumi.",
    "published_date": "Tue, 29 Sep 2026 13:46:57 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Arsenal na zawarcin Kroupi da Nusa, Bayern Munich na harin Foden.",
+   "url": "https://www.bbc.com/hausa/articles/cm742v3lk0vko?at_medium=RSS&at_campaign=rss",
+   "content": "Arsenal na zawarcin ɗan wasan Bournemouth da Faransa, Eli Junior Kroupi, da kuma ɗan wasan RB Leipzig da Norway, Antonio Nusa, mai shekara 21,domin yiwuwar ɗaukar su a watan Janairu",
+   "published_date": "Mon, 07 Dec 2026 03:57:10 GMT",
    "score": 0.6
   },
   {
@@ -111,6 +118,13 @@
    "url": "https://www.bbc.com/hausa/articles/cmy0e7e45kklo?at_medium=RSS&at_campaign=rss",
    "content": "Achraf Hakimi da Temwa Chawinga sun lashe kyautar ta maza da ta mata ne a wajen wani ƙwarya-ƙwaryar biki da aka yi a jihar Lagos ta Najeriya.",
    "published_date": "Thu, 03 Dec 2026 03:54:20 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Me ya sa ƴan majalisa ke son a binciki ƴan China da ke kasuwanci a Najeriya?",
+   "url": "https://www.bbc.com/hausa/articles/c94gnlnvx0r6o?at_medium=RSS&at_campaign=rss",
+   "content": "Maalisar ta kuma nuna damuwa kan yawaitar kayayyaki marasa inganci ko na jabu a ƙasar.",
+   "published_date": "Sun, 06 Dec 2026 09:58:29 GMT",
    "score": 0.6
   },
   {
@@ -195,20 +209,6 @@
    "url": "https://www.bbc.co.uk/hausa/live/c6j9mrn2vx78t?at_medium=RSS&at_campaign=rss",
    "content": "Wannan shafi ne da ke kawo muku abubuwan da ke faruwa a Najeriya da sauran sassan duniya na ranar Alhamis 03/12/2026.",
    "published_date": "",
-   "score": 0.6
-  },
-  {
-   "title": "Mun shekara shida muna soyayya, amma ya fasa aurena saboda nakasata - Aisha",
-   "url": "https://www.bbc.com/hausa/articles/cr894qpx30lwo?at_medium=RSS&at_campaign=rss",
-   "content": "Daga makaranta zuwa wuraren aiki, da kuma harkokin zamantakewa, akwai abubuwa da dama da ke zama ƙalubale da ke hana su cin moriyar damar da sauran mutane ke samu.",
-   "published_date": "Fri, 04 Dec 2026 03:58:11 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Jihohi 5 da takarar gwamnonin ƴan hamayya ke ƙasa tana dabo",
-   "url": "https://www.bbc.com/hausa/articles/c85y156qnxlgo?at_medium=RSS&at_campaign=rss",
-   "content": "Yayin da ake tunkarar babban zaɓen Najeriya na 2027, wasu jam'iyyun adawa na fuskantar matsaloli wajen tabbatar da 'yan takararsu na gwamna a jihohi daban-daban.",
-   "published_date": "Fri, 04 Dec 2026 03:57:40 GMT",
    "score": 0.6
   }
  ],
