@@ -1,6 +1,14 @@
 {
  "success": true,
- "results": [],
+ "results": [
+  {
+   "title": "iCAUR mang V23 và V27 đến Vietnam Mobility Show 2026",
+   "url": "https://tuoitre.vn/icaur-mang-v23-va-v27-den-vietnam-mobility-show-2026-100261209161930065.htm",
+   "content": "Ngày 5-12, iCAUR Việt Nam tham gia Triển lãm Phương tiện di chuyển Việt Nam 2026 (Vietnam Mobility Show - VnMS 2026) với hai mẫu SUV V23 và V27, cùng hoạt động lái thử, tìm hiểu sản phẩm và tư vấn chương trình đặt cọc sớm.",
+   "published_date": "12/9/2026 7:30:00 PM",
+   "score": 0.6
+  }
+ ],
  "engine": "rss",
  "_tag": "rss_tuoitre",
  "_query": "https://tuoitre.vn/rss/tin-moi-nhat.rss",

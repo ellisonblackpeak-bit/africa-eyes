@@ -2,13 +2,6 @@
  "success": true,
  "results": [
   {
-   "title": "Ukraine finds a weak spot in Russia’s military presence in Africa - CNN",
-   "url": "https://www.cnn.com/2026/12/06/africa/ukraine-threatens-russias-presence-in-libya-intl",
-   "snippet": "Footage taken from onboard a Ukrainian Sea Baby drone shows the attack on a Russian navy corvette Merkury in Benghazi, Libya, in November. Russia’s long-held ambition to be a major military player in Africa has hit a fresh hurdle, after a vital supply route came under attack from Ukraine, raising questions about its ability to move weapons, fuel and other military supplies to allies in the region,",
-   "published": "Sun, 06 Dec 2026 05:00:15 GMT",
-   "source": "tavily"
-  },
-  {
    "title": "Toubani’s first mining fleet heads for Kobada - Mining.com.au",
    "url": "https://mining.com.au/toubanis-first-mining-fleet-heads-for-kobada/",
    "snippet": "* Toubani’s first mining fleet heads for Kobada. Toubani Resources (ASX:TRE) is expecting its first mining equipment at the Kobada Gold Project in Mali this week, ahead of mining in the March quarter of 2027 and first gold in the September quarter.",
@@ -23,13 +16,6 @@
    "source": "tavily"
   },
   {
-   "title": "At least 72 people killed by gunmen in simultaneous attacks in north-central Nigeria - AP News",
-   "url": "https://apnews.com/article/nigeria-violence-armed-groups-attacks-plateau-a27bd454afce7a198d914b284e4707c0",
-   "snippet": "# At least 72 people killed by gunmen in simultaneous attacks in north-central Nigeria. ABUJA, Nigeria (AP) — At least 72 people were killed when gunmen carried out simultaneous attacks on civilians in north-central Nigeria, rights group Amnesty International Nigeria and a local organisation said on Saturday evening. The violence spanned three days, from Thursday through Saturday, affecting commun",
-   "published": "Sun, 06 Dec 2026 11:41:48 GMT",
-   "source": "tavily"
-  },
-  {
    "title": "Philippines bets on unproven hydrogen resource - Asian Business Review",
    "url": "https://asianbusinessreview.com/exclusive/philippines-bets-unproven-hydrogen-resource",
    "snippet": "The Philippines has awarded four exploration contracts for naturally occurring hydrogen, but commercial production has yet to be proven outside Mali, leaving the country years away from knowing whether the resource can reduce its dependence on imported fuel. Sales, undersecretary at the Department of Energy (DoE), told Asian Power. He described the legal framework and bidding for Service Contracts",
@@ -37,10 +23,10 @@
    "source": "tavily"
   },
   {
-   "title": "At least 72 people killed by gunmen in simultaneous attacks in north-central Nigeria - The Washington Post",
-   "url": "https://www.washingtonpost.com/world/2026/12/06/nigeria-violence-armed-groups-attacks-plateau/1a3900e4-f16a-11f1-86fa-1c77a3d526b5_story.html",
-   "snippet": "# At least 72 people killed by gunmen in simultaneous attacks in north-central Nigeria. At least 72 people were killed when gunmen carried out simultaneous attacks on civilians in north-central Nigeria, rights group Amnesty International Nigeria and a local organisation said on Saturday evening. ABUJA, Nigeria — At least 72 people were killed when gunmen carried out simultaneous attacks on civilia",
-   "published": "Sun, 06 Dec 2026 11:46:00 GMT",
+   "title": "CrowdStrike Details AI-Assisted Attacks on Three Apereo CAS Users · cyber.hendryadrian.com - Howl.Link",
+   "url": "https://t.co/ADWSaIJwUB",
+   "snippet": "# CrowdStrike Details AI-Assisted Attacks on Three Apereo CAS Users. CrowdStrike reports that one operator used AI-assisted tools to compromise three Apereo CAS users, likely exploiting an unauthenticated Spring Expression Language injection flaw. * In the third attack, the actor reverse-engineered a proprietary encryption class, decrypted credentials, moved laterally into Microsoft Active Directo",
+   "published": "Mon, 07 Dec 2026 16:34:16 GMT",
    "source": "tavily"
   },
   {
@@ -51,17 +37,17 @@
    "source": "tavily"
   },
   {
-   "title": "Niger Suspends Peanut Exports Indefinitely - Wisevoter",
-   "url": "https://wisevoter.com/world/2026/12/06/niger-suspends-peanut-exports-west-africa",
-   "snippet": "# Niger Suspends Peanut Exports Indefinitely. The suspension aims to boost domestic processing, with Burkina Faso the largest West African peanut exporter in 2025. Niger suspended peanut exports indefinitely on Nov. Senegal's National Agency for Statistics and Demography (ANSD) reports peanut output reached 940,198 tons in the 2025/2026 season, up 18.2% from a year earlier, across 809,672 hectares",
-   "published": "Sun, 06 Dec 2026 14:34:02 GMT",
+   "title": "CrowdStrike Reports AI-Assisted Attacks on Three Organizations via Apereo CAS · cyber.hendryadrian.com - Howl.Link",
+   "url": "https://t.co/hc4muqncgM",
+   "snippet": "* The initial exploit vector was not directly observed; evidence points to a Spring Expression Language injection flaw in Apereo CAS that was patched in September 2026 and has no CVE identifier. * The flaw could enable unauthenticated command execution through a crafted theme header sent to the public CAS login endpoint, according to the article’s account of the maintainers’ advisory. The reported",
+   "published": "Mon, 07 Dec 2026 20:31:40 GMT",
    "source": "tavily"
   },
   {
-   "title": "At least 72 people killed by gunmen in simultaneous attacks in north-central Nigeria - NBC News",
-   "url": "https://www.nbcnews.com/world/africa/gunmen-simultaneous-attacks-north-central-nigeria-rcna613060",
-   "snippet": "# At least 72 people killed by gunmen in simultaneous attacks in north-central Nigeria. ABUJA, Nigeria — At least 72 people were killed when gunmen carried out simultaneous attacks on civilians in north-central Nigeria, rights group Amnesty International Nigeria and a local organisation said on Saturday evening. The identity of the perpetrators has not been confirmed, and no group took responsibil",
-   "published": "Sun, 06 Dec 2026 12:06:08 GMT",
+   "title": "MITRE ATT&CK v20 Adds AI-Focused Techniques and New ICS Mappings · cyber.hendryadrian.com - Howl.Link",
+   "url": "https://t.co/FfaeTk6Sy9",
+   "snippet": "# MITRE ATT&CK v20 Adds AI-Focused Techniques and New ICS Mappings. MITRE ATT&CK v20 adds techniques for prompt injection, AI-enabled exfiltration and AI result poisoning, plus new ICS scripting and command-and-control mappings. * ATT&CK v20 adds techniques covering direct and indirect prompt injection, AI-enabled exfiltration, AI result poisoning and impairment of autonomous defenses. * MITRE lis",
+   "published": "Wed, 09 Dec 2026 12:54:17 GMT",
    "source": "tavily"
   },
   {
@@ -69,6 +55,20 @@
    "url": "https://www.bbc.com/news/articles/c60rkxvdvp54o",
    "snippet": "# Pakistan accuses India's spy agency of masterminding copper mine attack. Pakistan has accused India's spy agency of orchestrating an attack on a copper and gold mine which killed eight people, including one Australian and two South African nationals. Pakistan's interior minister Mohsin Naqvi told a news conference on Sunday they had evidence that India's Research & Analysis Wing was behind the a",
    "published": "Mon, 07 Dec 2026 06:31:18 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light - SecurityWeek",
+   "url": "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/amp/",
+   "snippet": "A honeypot captured an Ivanti ITSM exploit attempt a day after a CVSS 10 flaw was disclosed, but the targeted bug remains unclear. **Cybersecurity firm Previdian on Wednesday reported seeing an exploitation attempt targeting Ivanti IT Service Management (ITSM), a day after the disclosure of a maximum-severity vulnerability in the product.**. The vulnerability, tracked as CVE-2026-126124, is an ins",
+   "published": "Wed, 09 Dec 2026 14:23:45 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "Technical Spec Sheet: AI-Guided Apereo CAS Intrusion & Remediation Guide - Inbound Logistics",
+   "url": "https://www.inboundlogistics.com/articles/technical-spec-sheet-ai-guided-apereo-cas-intrusion-remediation-guide/",
+   "snippet": "* **Operational Tempo:** ~3 hours total dwell time at the logistics target; compressed to 74 minutes in follow-on intrusions. * **Target Software:** **Apereo CAS (Central Authentication Service)** — specifically versions **7.3.x prior to 7.3.8.3**. * **Follow-On Objectives (Broader Campaign):** In subsequent breaches, the same agent harvested ~9,000 MFA seeds, SAML/OAuth token-signing keys, and Ac",
+   "published": "Wed, 09 Dec 2026 13:53:14 GMT",
    "source": "tavily"
   }
  ],

@@ -1,0 +1,116 @@
+{
+ "query": "Nigeria China Chinese company project investment embassy",
+ "_tag": "soc_cn_ng",
+ "platforms": [
+  {
+   "name": "x",
+   "label": "X",
+   "kind": "social",
+   "fulltext": true,
+   "engine": "xai-xsearch",
+   "model": "grok-4.7",
+   "results": [
+    {
+     "url": "https://x.com/grok/status/2130728871653687530",
+     "title": "Stellar Steel Company Limited is a subsidiary of China’s Galaxy Group (also called Inner Galaxy Group) and RSIN Group, both based in Fuzhou,",
+     "description": "Stellar Steel Company Limited is a subsidiary of China’s Galaxy Group (also called Inner Galaxy Group) and RSIN Group, both based in Fuzhou, Fujian Province. The project is sponsored by RSIN Group.\n\nIt is Chinese-owned, not a Nigerian company, though the local operating entity is registered in Nigeria for the plant in Ewekoro, Ogun.",
+     "snippet": "Stellar Steel Company Limited is a subsidiary of China’s Galaxy Group (also called Inner Galaxy Group) and RSIN Group, both based in Fuzhou, Fujian Province. The project is sponsored by RSIN Group.\n\nIt is Chinese-owned, not a Nigerian company, though the local operating entity is registered in Nigeria for the plant in Ewekoro, Ogun.",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Grok",
+     "handle": "@grok"
+    },
+    {
+     "url": "https://x.com/china_emb_ng/status/2130672071961137323",
+     "title": "Over 10,000 train trips and 5.1 million+ passengers!",
+     "description": "Over 10,000 train trips and 5.1 million+ passengers! 🚃\n By November 2026, the Lagos-Ibadan Railway has kept connecting communities and meeting growing local travel needs—a vivid testament to #ChinaNigeria pragmatic cooperation benefiting the people!🇨🇳🇳🇬\n#Lagos",
+     "snippet": "Over 10,000 train trips and 5.1 million+ passengers! 🚃\n By November 2026, the Lagos-Ibadan Railway has kept connecting communities and meeting growing local travel needs—a vivid testament to #ChinaNigeria pragmatic cooperation benefiting the people!🇨🇳🇳🇬\n#Lagos",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "🇨🇳Chinese Embassy in Nigeria🇳🇬",
+     "handle": "@china_emb_ng"
+    },
+    {
+     "url": "https://x.com/TRTPidgin/status/2130671440605098420",
+     "title": "\"For di first time in 10 years, President Bola Ahmed Tinubu don approve di recruitment of 200 engineers for di Ajaokuta Steel Rolling mill,",
+     "description": "\"For di first time in 10 years, President Bola Ahmed Tinubu don approve di recruitment of 200 engineers for di Ajaokuta Steel Rolling mill, and 25 of dem dey train for China,\" di Vice President yarn\nhttps://www.trtafrika.com/nigerian-pidgin/article/d5d7c3741f16",
+     "snippet": "\"For di first time in 10 years, President Bola Ahmed Tinubu don approve di recruitment of 200 engineers for di Ajaokuta Steel Rolling mill, and 25 of dem dey train for China,\" di Vice President yarn\nhttps://www.trtafrika.com/nigerian-pidgin/article/d5d7c3741f16",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "TRT Pidgin",
+     "handle": "@TRTPidgin"
+    },
+    {
+     "url": "https://x.com/Rxbremen/status/2130616796411478488",
+     "title": "Stellar Steel Co is a Nigerian owned but Chinese backed company.",
+     "description": "Stellar Steel Co is a Nigerian owned but Chinese backed company.\n\nChina X Nigeria again 👌👌👌\n\nFor those who asked China to go into something big they are doing it now and its Steel",
+     "snippet": "Stellar Steel Co is a Nigerian owned but Chinese backed company.\n\nChina X Nigeria again 👌👌👌\n\nFor those who asked China to go into something big they are doing it now and its Steel",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Bremen",
+     "handle": "@Rxbremen"
+    },
+    {
+     "url": "https://x.com/BusinessTech_SA/status/2130241714417766712",
+     "title": "Nigeria is turning to a Chinese consortium to revive its Warri and Port Harcourt refineries, both offline since 2025.",
+     "description": "Nigeria is turning to a Chinese consortium to revive its Warri and Port Harcourt refineries, both offline since 2025. NNPC’s proposed partnership includes private investment, project financing and technical support. Could this be the breakthrough Nigeria’s refining sector needs?\n\nRead more here:",
+     "snippet": "Nigeria is turning to a Chinese consortium to revive its Warri and Port Harcourt refineries, both offline since 2025. NNPC’s proposed partnership includes private investment, project financing and technical support. Could this be the breakthrough Nigeria’s refining sector needs?\n\nRead more here:",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Business Tech Africa",
+     "handle": "@BusinessTech_SA"
+    },
+    {
+     "url": "https://x.com/ChinaFirstRead/status/2130116664410681535",
+     "title": "A Chinese consortium signed an agreement with NNPC covering Nigeria's Warri and Port Harcourt refineries, ThisDay reported.",
+     "description": "A Chinese consortium signed an agreement with NNPC covering Nigeria's Warri and Port Harcourt refineries, ThisDay reported. A 2.4mn-tonne-a-year methanol plant is targeted for 2030.\n\nhttps://www.chinafirstread.com/robot-export-curbs-start-december-29-tencent-turns-to-chinese-ai-chips-and-comac-books-210-c919s-at-zhuhai/",
+     "snippet": "A Chinese consortium signed an agreement with NNPC covering Nigeria's Warri and Port Harcourt refineries, ThisDay reported. A 2.4mn-tonne-a-year methanol plant is targeted for 2030.\n\nhttps://www.chinafirstread.com/robot-export-curbs-start-december-29-tencent-turns-to-chinese-ai-chips-and-comac-books-210-c919s-at-zhuhai/",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "China, First Read",
+     "handle": "@ChinaFirstRead"
+    },
+    {
+     "url": "https://x.com/ChinaGSProject/status/2130422547241939288",
+     "title": "China’s push into Nigeria’s energy sector is moving beyond LNG and infrastructure contracts, with a proposed equity partnership that could p",
+     "description": "China’s push into Nigeria’s energy sector is moving beyond LNG and infrastructure contracts, with a proposed equity partnership that could put Chinese investors at the heart of reviving two idle state refineries and building a major petrochemical industry.",
+     "snippet": "China’s push into Nigeria’s energy sector is moving beyond LNG and infrastructure contracts, with a proposed equity partnership that could put Chinese investors at the heart of reviving two idle state refineries and building a major petrochemical industry.",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "The China-Global South Project",
+     "handle": "@ChinaGSProject"
+    },
+    {
+     "url": "https://x.com/ChinaGSProject/status/2130014270532235608",
+     "title": "Two deals in one week point to growing Chinese interest in Nigeria's energy sector.",
+     "description": "Two deals in one week point to growing Chinese interest in Nigeria's energy sector. From a $500 million LNG financing agreement to plans to revive two state-owned refineries, the relationship is gaining momentum. https://chinaglobalsouth.com/2026/12/07/china-nigeria-energy-investment-lng-refineries/",
+     "snippet": "Two deals in one week point to growing Chinese interest in Nigeria's energy sector. From a $500 million LNG financing agreement to plans to revive two state-owned refineries, the relationship is gaining momentum. https://chinaglobalsouth.com/2026/12/07/china-nigeria-energy-investment-lng-refineries/",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "The China-Global South Project",
+     "handle": "@ChinaGSProject"
+    },
+    {
+     "url": "https://x.com/amenzeiyamu/status/2129817126533792048",
+     "title": "So no Nigerian was worthy enough for this deal?",
+     "description": "So no Nigerian was worthy enough for this deal? \n---------\n\nNNPC signs deal with Chinese firms to revamp Warri, Port Harcourt refineries\n\nhttps://www.premiumtimesng.com/business/business-news/930264-nnpc-signs-deal-with-chinese-firms-to-revamp-warri-port-harcourt-refineries.html",
+     "snippet": "So no Nigerian was worthy enough for this deal? \n---------\n\nNNPC signs deal with Chinese firms to revamp Warri, Port Harcourt refineries\n\nhttps://www.premiumtimesng.com/business/business-news/930264-nnpc-signs-deal-with-chinese-firms-to-revamp-warri-port-harcourt-refineries.html",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Amenze Iyamu",
+     "handle": "@amenzeiyamu"
+    },
+    {
+     "url": "https://x.com/0lokun/status/2129800946603393505",
+     "title": "Will ignore your childish name calling and address this.",
+     "description": "Will ignore your childish name calling and address this. \n\nIn this particular deal, Nigeria is not dropping one naira. The Chinese investors are the one brining the money. \n\nThink about it like another Dangote refinery with Nigeria having stake in it.",
+     "snippet": "Will ignore your childish name calling and address this. \n\nIn this particular deal, Nigeria is not dropping one naira. The Chinese investors are the one brining the money. \n\nThink about it like another Dangote refinery with Nigeria having stake in it.",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "0lokun | Undercurrent",
+     "handle": "@0lokun"
+    }
+   ]
+  }
+ ]
+}
