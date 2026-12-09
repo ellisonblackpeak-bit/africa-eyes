@@ -2,6 +2,34 @@
  "success": true,
  "results": [
   {
+   "title": "EU Parliament’s centrists sign agreement to work together until 2029",
+   "url": "https://www.politico.eu/article/eu-parliament-centrists-sign-agreement-work-together-until-2029-epp-sd-renew/",
+   "content": "Centrist groups make a new EU-wide digital tax a red line for the approval of long-term budget.",
+   "published_date": "Tue, 08 Dec 2026 18:48:02 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "EU floats funding Ukraine from €395B crisis fund",
+   "url": "https://www.politico.eu/article/eu-floats-funding-ukraine-from-e395b-crisis-fund/",
+   "content": "European governments are discussing a new workaround to lock in financial support to Kyiv from 2028 to 2034.",
+   "published_date": "Tue, 08 Dec 2026 18:07:17 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Encryption crisis sparks warning over Europe’s digital ID",
+   "url": "https://www.politico.eu/article/encryption-crisis-blows-hole-in-europes-digital-id-plans/",
+   "content": "EU shouldn’t spend money on “technology that can be hackable by Russia right away,” says Estonian minister.",
+   "published_date": "Tue, 08 Dec 2026 17:37:50 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Europe ‘still divided’ on how to approach Russia, Norwegian foreign minister says",
+   "url": "https://www.politico.eu/article/europe-still-divided-on-how-to-approach-russia-norwegian-foreign-minister-says/",
+   "content": "Espen Barth Eide urged Europeans to think about the long-term in maintaining dialogue with Moscow.",
+   "published_date": "Tue, 08 Dec 2026 17:35:21 +0000",
+   "score": 0.6
+  },
+  {
    "title": "49.3 : Lecornu abat ses cartes",
    "url": "https://www.politico.eu/podcast/playbook-paris-podcast/49-3-lecornu-abat-ses-cartes/",
    "content": "Il reste peu de temps à Sébastien Lecornu pour faire adopter son budget avant la fin de l’année. Après avoir longtemps masqué son jeu, le Premier ministre a décidé de faire usage de l’article 49, alinéa 3, de la Constitution, en espérant ne pas tomber sur une motion de censure. Après la non-censure des socialistes […]",
@@ -41,34 +69,6 @@
    "url": "https://www.politico.eu/article/concurrence-lue-soumet-les-clouds-damazon-et-de-microsoft-a-ses-regles-sur-les-big-tech/",
    "content": "Bruxelles prend cette décision alors que l’administration Trump cible la réglementation numérique de l’UE.",
    "published_date": "Tue, 08 Dec 2026 14:54:24 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "UK private school fined nearly £150k for breaching Russia sanctions",
-   "url": "https://www.politico.eu/article/uk-private-school-fined-nearly-150k-for-breaching-russia-sanctions/",
-   "content": "School in South London took fee payments for the children of a sanctioned Russian individual.",
-   "published_date": "Tue, 08 Dec 2026 14:52:07 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Every reason to act About",
-   "url": "https://www.politico.eu/sponsored-content/every-reason-to-act-about/",
-   "content": "",
-   "published_date": "Tue, 08 Dec 2026 14:20:00 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "EU plans carve-outs on AI monitoring of workers’ ‘brain data’",
-   "url": "https://www.politico.eu/article/eu-plans-carve-outs-on-ai-monitoring-of-workers-brain-data/",
-   "content": "Employers could use brain-scanning devices to monitor fatigue, but not a worker's productivity, under drafts of the upcoming Quality Jobs Act.",
-   "published_date": "Tue, 08 Dec 2026 14:17:01 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Every reason to act",
-   "url": "https://www.politico.eu/sponsored-content/every-reason-to-act/",
-   "content": "POLITICAL ADVERTISEMENT More information here",
-   "published_date": "Tue, 08 Dec 2026 14:15:00 +0000",
    "score": 0.6
   }
  ],

@@ -2,7 +2,14 @@
  "success": true,
  "results": [
   {
-   "title": "Tinubu ya rattaba hannu kan dokar kafa ƴansandan jihohi",
+   "title": "Ko matsalar tsaro za ta kau bayan Tinubu ya sanya hannu kan dokar ƴansandan jihohi?",
+   "url": "https://www.bbc.com/hausa/articles/cmvg2zd0lk6xo?at_medium=RSS&at_campaign=rss",
+   "content": "Tinubu ya sanya hannu kan dokar ne ranar Talata 8 ga watan Disamba a Abuja babban birnin ƙasar.",
+   "published_date": "Tue, 08 Dec 2026 16:51:29 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Pakistan ta kai mummunan hari kusa da iyakarta da Afghanistan",
    "url": "https://www.bbc.co.uk/hausa/live/cqpv9p2ng7ydt?at_medium=RSS&at_campaign=rss",
    "content": "Wannan shafi ne da ke kawo muku muhimman abubuwan da ke faruwa a Najeriya da ƙasashe maƙwafta da sauran sassan duniya na ranar Talata 8 ga watan Disamba, 2026.",
    "published_date": "",
@@ -16,17 +23,17 @@
    "score": 0.6
   },
   {
-   "title": "Waɗanne yankuna ne Tinubu da Atiku da Obi za su fi fuskantar ƙalubale a 2027?",
-   "url": "https://www.bbc.com/hausa/articles/cx987mr62mqdo?at_medium=RSS&at_campaign=rss",
-   "content": "Yayin da ake tunkarar zaɓen shugaban Najeriya na 2027, ana ci gaba da nazari kan tasirin manyan ƴan takarar shugaban ƙasar a yankuna daban-daban, da kuma wuraren da kowannensu zai iya fuskantar ƙalubale wajen neman samun nasara.",
-   "published_date": "Tue, 08 Dec 2026 03:56:59 GMT",
-   "score": 0.6
-  },
-  {
    "title": "Yadda rasuwar mahaifina ta rage min sha'awar ƙwallon ƙafa - Messi",
    "url": "https://www.bbc.com/hausa/articles/cqn70pr8mr77o?at_medium=RSS&at_campaign=rss",
    "content": "Lionel Messi ya ce zai ci gaba da yanke shawara kan yin ritaya ɗungurungum daga ƙwallon ƙafa shekara bayan shekara, yayin da yake neman sake gano garɗin ƙwallon ƙafa bayan \"watanni shida masu wahala\" da ya tsinci kansa a ciki.",
    "published_date": "Tue, 08 Dec 2026 14:06:07 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Waɗanne yankuna ne Tinubu da Atiku da Obi za su fi fuskantar ƙalubale a 2027?",
+   "url": "https://www.bbc.com/hausa/articles/cx987mr62mqdo?at_medium=RSS&at_campaign=rss",
+   "content": "Yayin da ake tunkarar zaɓen shugaban Najeriya na 2027, ana ci gaba da nazari kan tasirin manyan ƴan takarar shugaban ƙasar a yankuna daban-daban, da kuma wuraren da kowannensu zai iya fuskantar ƙalubale wajen neman samun nasara.",
+   "published_date": "Tue, 08 Dec 2026 03:56:59 GMT",
    "score": 0.6
   },
   {
@@ -55,13 +62,6 @@
    "url": "https://www.bbc.co.uk/hausa/live/c35y18ez9yvxt?at_medium=RSS&at_campaign=rss",
    "content": "Wannan shafi ne da ke kawo muku muhimman abubuwan da ke faruwa a Najeriya da ƙasashe maƙwafta da sauran sassan duniya na ranar Litinin 7 ga watan Disamba, 2026.",
    "published_date": "",
-   "score": 0.6
-  },
-  {
-   "title": "An ci gaba da neman jirgin MH370 da ya ɓace shekaru 12 da suka gabata",
-   "url": "https://www.bbc.com/hausa/articles/cm9q8dp83w4do?at_medium=RSS&at_campaign=rss",
-   "content": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
-   "published_date": "Mon, 07 Dec 2026 17:24:20 GMT",
    "score": 0.6
   },
   {
@@ -111,6 +111,13 @@
    "url": "https://www.bbc.com/hausa/articles/c5y4j1m4p2d2o?at_medium=RSS&at_campaign=rss",
    "content": "Shu'aibu Abubakar Idris Miqati ya shaida wa BBC cewa hujjar da ya gabatar a gaban kotu ita ce cewa Isa Ashiru Kudan bai cancanci shiga zaɓen fidda gwani na jam'iyyar ba bisa tanadin dokokin jam'iyyar da kuma ƙa'idojin zaɓe.",
    "published_date": "Mon, 07 Dec 2026 10:41:38 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "An ci gaba da neman jirgin MH370 da ya ɓace shekaru 12 da suka gabata",
+   "url": "https://www.bbc.com/hausa/articles/cm9q8dp83w4do?at_medium=RSS&at_campaign=rss",
+   "content": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+   "published_date": "Mon, 07 Dec 2026 17:24:20 GMT",
    "score": 0.6
   },
   {
@@ -202,13 +209,6 @@
    "url": "https://www.bbc.com/hausa/articles/cq4gnrykzpk2o?at_medium=RSS&at_campaign=rss",
    "content": "Tsohon shugaban ƙasar ya bayyana cewa Najeriya na fama da matsalolin tattalin arziki, rashin tsaro, talauci, rashin aikin yi da kuma raguwar ƙarfin masana'antu da samar da kayayyaki.",
    "published_date": "Fri, 04 Dec 2026 12:27:46 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Yawan manyan masu arziƙin duniya ya kai ƙololuwa",
-   "url": "https://www.bbc.com/hausa/articles/cm36g8g4990go?at_medium=RSS&at_campaign=rss",
-   "content": "A cewar bankin Switzerland UBS, jimillar dukiyar attajiran duniya ta kai kusan dala tiriliyan 20.",
-   "published_date": "Sat, 05 Dec 2026 04:02:19 GMT",
    "score": 0.6
   }
  ],
