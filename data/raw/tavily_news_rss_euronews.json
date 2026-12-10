@@ -2,6 +2,41 @@
  "success": true,
  "results": [
   {
+   "title": "Gaza: Winter floods devastate camps as strawberry cultivation resumes",
+   "url": "https://www.euronews.com/video/2026/12/10/gaza-winter-floods-devastate-camps-as-strawberry-cultivation-resumes",
+   "content": "While Palestinian families struggle with flooded tents after eight consecutive days of rain, a displaced farmer in Khan Younis has successfully revived strawberry cultivation despite severe water shortages.",
+   "published_date": "Thu, 10 Dec 2026 09:35:39 +0100",
+   "score": 0.6
+  },
+  {
+   "title": "Ukraine: Woman found dead under rubble of Chernihiv shopping centre",
+   "url": "https://www.euronews.com/video/2026/12/10/ukraine-woman-found-dead-under-rubble-of-chernihiv-shopping-centre",
+   "content": "A Russian strike destroyed a shopping centre in Chernihiv, killing a woman and wounding at least 33 people were wounded in attacks across the northern Ukrainian city.",
+   "published_date": "Thu, 10 Dec 2026 09:03:13 +0100",
+   "score": 0.6
+  },
+  {
+   "title": "Latest news bulletin | December 10th, 2026 – Morning",
+   "url": "https://www.euronews.com/video/2026/12/10/latest-news-bulletin-december-10th-2026-morning",
+   "content": "Catch up with the most important stories from around Europe and beyond this December 10th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+   "published_date": "Thu, 10 Dec 2026 07:00:32 +0100",
+   "score": 0.6
+  },
+  {
+   "title": "Drone attack on Colombian President De la Espriella's helicopter kills one",
+   "url": "https://www.euronews.com/2026/12/10/drone-attack-on-colombian-president-de-la-espriellas-helicopter-kills-one",
+   "content": "A drone aimed at the helicopter of Colombian President Abelardo de la Espriella missed its target in the city of Pasto, close to Ecuador, killing one person and seriously injuring another.",
+   "published_date": "Thu, 10 Dec 2026 05:08:17 +0100",
+   "score": 0.6
+  },
+  {
+   "title": "UK prosecutors charge Andrew Tate with sexual offences against 15-year-old girl",
+   "url": "https://www.euronews.com/2026/12/09/uk-prosecutors-charge-andrew-tate-with-sexual-offences-against-15-year-old-girl",
+   "content": "British prosecutors have brought four additional charges against controversial social media influencer Andrew Tate over alleged sexual offences involving a 15-year-old girl, the Crown Prosecution Service (CPS) announced on Wednesday.",
+   "published_date": "Wed, 09 Dec 2026 20:52:59 +0100",
+   "score": 0.6
+  },
+  {
    "title": "France: Major fire ravages swimming complex on the outskirts of Paris",
    "url": "https://www.euronews.com/video/2026/12/09/france-major-fire-ravages-swimming-complex-on-the-outskirts-of-paris",
    "content": "A major fire engulfed the Camille-Muffat Aquatic Centre in Rosny-sous-Bois, on the eastern outskirts of Paris, on Wednesday 9 December 2026, causing part of its roof to collapse. Nearly 130 firefighters were deployed. No injuries were reported.",
@@ -174,41 +209,6 @@
    "url": "https://www.euronews.com/2026/12/09/europe-must-break-its-fossil-fuel-dependency-or-be-broken-by-it",
    "content": "Ten of Europe’s leading CEOs argue in a joint op-ed for Euronews that efficiency, electrification, clean energy and carbon pricing can deliver competitiveness and affordability. Together, the CEOs employ 250,000 people and operate more than 500 factories across the continent.",
    "published_date": "Wed, 09 Dec 2026 07:00:57 +0100",
-   "score": 0.6
-  },
-  {
-   "title": "Latest news bulletin | December 9th, 2026 – Morning",
-   "url": "https://www.euronews.com/video/2026/12/09/latest-news-bulletin-december-9th-2026-morning",
-   "content": "Catch up with the most important stories from around Europe and beyond this December 9th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-   "published_date": "Wed, 09 Dec 2026 07:00:32 +0100",
-   "score": 0.6
-  },
-  {
-   "title": "Houthi strike on Saudi Arabia's Kingdom Tower causes damage and injures 13",
-   "url": "https://www.euronews.com/2026/12/09/houthi-strike-on-saudi-kingdom-tower-causes-damage-and-injures-13",
-   "content": "The strike on the 99-storey skyscraper comes just two days after the Houthis targeted Al Faisaliah Tower, another well-known building in Riyadh.",
-   "published_date": "Wed, 09 Dec 2026 05:14:30 +0100",
-   "score": 0.6
-  },
-  {
-   "title": "Poland: Rescuers battle thick mud to save nine trapped European bison",
-   "url": "https://www.euronews.com/video/2026/12/08/poland-rescuers-battle-thick-mud-to-save-nine-trapped-european-bison",
-   "content": "Nine European bison were rescued on Monday 7 December 2026 after becoming trapped in a muddy swamp near Lake Gniewosz, close to the northwestern town of Mirosławiec. Firefighters and conservationists worked for three hours to free the exhausted animals.",
-   "published_date": "Tue, 08 Dec 2026 22:57:44 +0100",
-   "score": 0.6
-  },
-  {
-   "title": "Denmark: Architect Kengo Kuma brings Japanese bathing culture to Copenhagen",
-   "url": "https://www.euronews.com/video/2026/12/08/denmark-architect-kengo-kuma-brings-japanese-bathing-culture-to-copenhagen",
-   "content": "A new swimming and wellness complex designed by renowned Japanese architect Kengo Kuma has opened on Copenhagen's waterfront, attracting considerable public interest. All 600 opening-day tickets sold out in less than a minute.",
-   "published_date": "Tue, 08 Dec 2026 22:29:06 +0100",
-   "score": 0.6
-  },
-  {
-   "title": "Celebrations and uncertainty: Syria two years after Assad's fall",
-   "url": "https://www.euronews.com/2026/12/08/celebrations-and-uncertainty-syria-two-years-after-assads-fall",
-   "content": "While some Syrians believe the fall of the regime opened the door to a new era, others feel that political change has yet to be reflected in their daily lives.",
-   "published_date": "Tue, 08 Dec 2026 22:08:18 +0100",
    "score": 0.6
   }
  ],

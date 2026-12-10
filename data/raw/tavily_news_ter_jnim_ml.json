@@ -2,73 +2,17 @@
  "success": true,
  "results": [
   {
-   "title": "Toubani’s first mining fleet heads for Kobada - Mining.com.au",
-   "url": "https://mining.com.au/toubanis-first-mining-fleet-heads-for-kobada/",
-   "snippet": "* Toubani’s first mining fleet heads for Kobada. Toubani Resources (ASX:TRE) is expecting its first mining equipment at the Kobada Gold Project in Mali this week, ahead of mining in the March quarter of 2027 and first gold in the September quarter.",
-   "published": "Tue, 08 Dec 2026 04:30:39 GMT",
+   "title": "Mali Security Risk 2026 — Weekly Threat Assessment & Safety Brief | GeoBit",
+   "url": "https://www.geobit.ai/brief/country/mali",
+   "snippet": "# Key Developments\n- San, Ségou Region — 24 November: JNIM reportedly seized three military positions in a coordinated assault, compounding earlier losses in the same town. Concurrent operations by Malian air forces targeted JNIM assembly points and equipment across multiple locations (Dandougou, Sofara area, north and south of Niono), indicating a reactive cycle of attack and counterstrike.\n<!--T",
+   "published": "Mon, 07 Dec 2026 05:00:23 GMT",
    "source": "tavily"
   },
   {
-   "title": "Mobile Network Attacks Put Calls, Messages and Accounts at Risk · cyber.hendryadrian.com - Howl.Link",
-   "url": "https://t.co/E6CsmTrRny",
-   "snippet": "Zimperium reports evidence of compromise at 5–10 mobile network operators, with more potentially affected. Activity linked to LIMINAL PANDA and SilentAir reportedly targeted subscribers in Taiwan and intercepted calls, SMS messages and authentication codes. * Researchers identified evidence of compromise at 5 to 10 mobile network operators; additional networks may be affected. * The investigation ",
-   "published": "Tue, 08 Dec 2026 14:54:12 GMT",
-   "source": "tavily"
-  },
-  {
-   "title": "Philippines bets on unproven hydrogen resource - Asian Business Review",
-   "url": "https://asianbusinessreview.com/exclusive/philippines-bets-unproven-hydrogen-resource",
-   "snippet": "The Philippines has awarded four exploration contracts for naturally occurring hydrogen, but commercial production has yet to be proven outside Mali, leaving the country years away from knowing whether the resource can reduce its dependence on imported fuel. Sales, undersecretary at the Department of Energy (DoE), told Asian Power. He described the legal framework and bidding for Service Contracts",
-   "published": "Mon, 07 Dec 2026 01:00:00 GMT",
-   "source": "tavily"
-  },
-  {
-   "title": "CrowdStrike Details AI-Assisted Attacks on Three Apereo CAS Users · cyber.hendryadrian.com - Howl.Link",
-   "url": "https://t.co/ADWSaIJwUB",
-   "snippet": "# CrowdStrike Details AI-Assisted Attacks on Three Apereo CAS Users. CrowdStrike reports that one operator used AI-assisted tools to compromise three Apereo CAS users, likely exploiting an unauthenticated Spring Expression Language injection flaw. * In the third attack, the actor reverse-engineered a proprietary encryption class, decrypted credentials, moved laterally into Microsoft Active Directo",
-   "published": "Mon, 07 Dec 2026 16:34:16 GMT",
-   "source": "tavily"
-  },
-  {
-   "title": "Attack on Titan 3 Xbox achievements revealed with weird Gamerscore values - TrueAchievements",
-   "url": "https://www.trueachievements.com/news/attack-on-titan-3-xbox-achievements",
-   "snippet": "*   _Attack on Titan 3_ Achievements. # Attack on Titan 3 Xbox achievements revealed with weird Gamerscore values. The Attack on Titan 3 Xbox achievements have been revealed, showing you exactly what you need to do if you want to add another Mythic to your collection. Image 2: Attack on Titan 3 Xbox achievements revealed with weird Gamerscore values. Attack on Titan 3 KOEI TECMO Achievement List X",
-   "published": "Mon, 07 Dec 2026 11:51:59 GMT",
-   "source": "tavily"
-  },
-  {
-   "title": "CrowdStrike Reports AI-Assisted Attacks on Three Organizations via Apereo CAS · cyber.hendryadrian.com - Howl.Link",
-   "url": "https://t.co/hc4muqncgM",
-   "snippet": "* The initial exploit vector was not directly observed; evidence points to a Spring Expression Language injection flaw in Apereo CAS that was patched in September 2026 and has no CVE identifier. * The flaw could enable unauthenticated command execution through a crafted theme header sent to the public CAS login endpoint, according to the article’s account of the maintainers’ advisory. The reported",
-   "published": "Mon, 07 Dec 2026 20:31:40 GMT",
-   "source": "tavily"
-  },
-  {
-   "title": "MITRE ATT&CK v20 Adds AI-Focused Techniques and New ICS Mappings · cyber.hendryadrian.com - Howl.Link",
-   "url": "https://t.co/FfaeTk6Sy9",
-   "snippet": "# MITRE ATT&CK v20 Adds AI-Focused Techniques and New ICS Mappings. MITRE ATT&CK v20 adds techniques for prompt injection, AI-enabled exfiltration and AI result poisoning, plus new ICS scripting and command-and-control mappings. * ATT&CK v20 adds techniques covering direct and indirect prompt injection, AI-enabled exfiltration, AI result poisoning and impairment of autonomous defenses. * MITRE lis",
-   "published": "Wed, 09 Dec 2026 12:54:17 GMT",
-   "source": "tavily"
-  },
-  {
-   "title": "Pakistan accuses India's spy agency of masterminding copper mine attack - BBC",
-   "url": "https://www.bbc.com/news/articles/c60rkxvdvp54o",
-   "snippet": "# Pakistan accuses India's spy agency of masterminding copper mine attack. Pakistan has accused India's spy agency of orchestrating an attack on a copper and gold mine which killed eight people, including one Australian and two South African nationals. Pakistan's interior minister Mohsin Naqvi told a news conference on Sunday they had evidence that India's Research & Analysis Wing was behind the a",
-   "published": "Mon, 07 Dec 2026 06:31:18 GMT",
-   "source": "tavily"
-  },
-  {
-   "title": "Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light - SecurityWeek",
-   "url": "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/amp/",
-   "snippet": "A honeypot captured an Ivanti ITSM exploit attempt a day after a CVSS 10 flaw was disclosed, but the targeted bug remains unclear. **Cybersecurity firm Previdian on Wednesday reported seeing an exploitation attempt targeting Ivanti IT Service Management (ITSM), a day after the disclosure of a maximum-severity vulnerability in the product.**. The vulnerability, tracked as CVE-2026-126124, is an ins",
-   "published": "Wed, 09 Dec 2026 14:23:45 GMT",
-   "source": "tavily"
-  },
-  {
-   "title": "Technical Spec Sheet: AI-Guided Apereo CAS Intrusion & Remediation Guide - Inbound Logistics",
-   "url": "https://www.inboundlogistics.com/articles/technical-spec-sheet-ai-guided-apereo-cas-intrusion-remediation-guide/",
-   "snippet": "* **Operational Tempo:** ~3 hours total dwell time at the logistics target; compressed to 74 minutes in follow-on intrusions. * **Target Software:** **Apereo CAS (Central Authentication Service)** — specifically versions **7.3.x prior to 7.3.8.3**. * **Follow-On Objectives (Broader Campaign):** In subsequent breaches, the same agent harvested ~9,000 MFA seeds, SAML/OAuth token-signing keys, and Ac",
-   "published": "Wed, 09 Dec 2026 13:53:14 GMT",
+   "title": "Guinea: Announced Extremist Arrests Highlight Transit, Recruitment, and Radicalisation Risks in Upper Guinea | African Security Analysis",
+   "url": "https://www.africansecurityanalysis.org/updates/announced-extremist-arrests-highlight-transit-recruitment-and-radicalisation-risks-in-upper-guinea",
+   "snippet": "# Guinea: Announced Extremist Arrests Highlight Transit, Recruitment, and Radicalisation Risks in Upper Guinea\nIt would also require manpower, networks, and resources at a time when JNIM remains heavily engaged in Mali and is expanding pressure in other coastal-facing theatres. Crisis Group has assessed that JNIM’s wider expansion beyond the Sahel creates both opportunities and strategic dilemmas ",
+   "published": "Sun, 06 Dec 2026 12:00:00 GMT",
    "source": "tavily"
   }
  ],

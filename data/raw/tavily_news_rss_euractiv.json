@@ -2,6 +2,111 @@
  "success": true,
  "results": [
   {
+   "title": "Greek wastewater findings prompt discussion on EU rules [Partner Content]",
+   "url": "https://www.rapporteur.com/news/greek-analysis-puts-pharmaceuticals-share-of-wastewater-toxic-load-at-7/",
+   "content": "Greek analysis puts pharmaceuticals’ share of calculated wastewater toxicity at 7% at two treatment facilities, prompting calls to reassess the scientific basis for the EU’s financing model",
+   "published_date": "Thu, 10 Dec 2026 08:30:36 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "HARVEST: Midterm breakthrough?",
+   "url": "https://www.rapporteur.com/news/harvest-midterm-breakthrough/",
+   "content": "In today's edition: Várhelyi, animal welfare, Brazilian poultry",
+   "published_date": "Thu, 10 Dec 2026 08:04:24 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "FIREPOWER: Military Schengen gets the green light",
+   "url": "https://www.rapporteur.com/news/firepower-military-schengen-gets-the-green-light/",
+   "content": "In today's edition: joint procurement, German reform, Defence Semester",
+   "published_date": "Thu, 10 Dec 2026 07:46:52 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "VOLTAGE: EU ministers to reject Brussels power plan",
+   "url": "https://www.rapporteur.com/news/voltage-eu-ministers-to-reject-brussels-power-plan/",
+   "content": "In today's edition: renewables target, biomass rules, clean jet fuel",
+   "published_date": "Thu, 10 Dec 2026 07:21:46 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "FIRST AID: EU countries’ critical medicines wishlist",
+   "url": "https://www.rapporteur.com/news/first-aid-eu-countries-critical-medicines-wishlist/",
+   "content": "In today's edition: wastewater, global health, MFN",
+   "published_date": "Thu, 10 Dec 2026 07:13:05 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "A lifeline for Ukraine",
+   "url": "https://www.rapporteur.com/news/rapporteur-am-a-lifeline-for-ukraine/",
+   "content": "Also, in Thursday's edition: Germans do battle over Frontex reform",
+   "published_date": "Thu, 10 Dec 2026 06:51:01 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "EU negotiators agree on emergency mechanism for military mobility",
+   "url": "https://www.rapporteur.com/news/eu-negotiators-agree-on-emergency-mechanism-for-military-mobility/",
+   "content": "The goal is to move military convoys quickly across the continent",
+   "published_date": "Thu, 10 Dec 2026 05:30:40 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Brussels denied more sway over electricity taxes and grid fees",
+   "url": "https://www.rapporteur.com/news/brussels-denied-more-sway-over-electricity-taxes-and-grid-fees/",
+   "content": "Proposed 'future-proof bills' law is about to get a haircut from energy ministers",
+   "published_date": "Thu, 10 Dec 2026 03:00:44 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Greek elections move close to EU presidency",
+   "url": "https://www.rapporteur.com/news/greek-elections-move-close-to-eu-presidency/",
+   "content": "Elections and potential instability in Greece are coming too close for comfort",
+   "published_date": "Thu, 10 Dec 2026 03:00:43 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "MEP majority bloc digs in on EU digital tax",
+   "url": "https://www.rapporteur.com/news/mep-majority-bloc-digs-in-on-eu-digital-tax/",
+   "content": "The European Parliament's pro-EU centrist groups have threatened to veto the budget unless the tax stays",
+   "published_date": "Thu, 10 Dec 2026 03:00:38 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Global health cuts leave Europe exposed, researchers warn",
+   "url": "https://www.rapporteur.com/news/global-health-cuts-leave-europe-exposed-researchers-warn/",
+   "content": "Europe remains at risk of imported polio cases as long as the virus circulates elsewhere",
+   "published_date": "Thu, 10 Dec 2026 03:00:28 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "EXCLUSIVE: EPP opposition to EU preference delays sovereign cloud vote",
+   "url": "https://www.rapporteur.com/news/exclusive-epp-opposition-to-eu-preference-delays-sovereign-cloud-vote/",
+   "content": "Other groups were not arrayed against the compromise deal",
+   "published_date": "Thu, 10 Dec 2026 03:00:23 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "France’s presidential race comes to Christmas dinner",
+   "url": "https://www.rapporteur.com/news/frances-presidential-race-comes-to-christmas-dinner/",
+   "content": "’Tis the season to be political as the presidential election looms over French festivities",
+   "published_date": "Thu, 10 Dec 2026 03:00:22 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Countries push for inclusion of insulin, antibiotics in EU critical medicines list",
+   "url": "https://www.rapporteur.com/news/countries-push-for-inclusion-of-insulin-antibiotics-in-eu-critical-medicines-list/",
+   "content": "19 countries called on Brussels to focus on long-term production capability",
+   "published_date": "Thu, 10 Dec 2026 03:00:04 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Capitals fail to agree on car CO2 limits, made-in-Europe rules",
+   "url": "https://www.rapporteur.com/news/capitals-fail-to-agree-on-car-co2-limits-made-in-europe-rules/",
+   "content": "Ireland, chairing talks, plans one more bid to broker a deal next week",
+   "published_date": "Wed, 09 Dec 2026 18:44:05 +0000",
+   "score": 0.6
+  },
+  {
    "title": "Germany’s armed forces to expand by 150 units by 2029",
    "url": "https://www.rapporteur.com/news/germanys-armed-forces-to-expand-by-150-units-by-2029/",
    "content": "Such changes haven't been seen since the Bundeswehr was created, Boris Pistorius says",
@@ -104,111 +209,6 @@
    "url": "https://www.rapporteur.com/opinion/what-a-successful-epr-system-should-look-like/",
    "content": "Building a circular economy requires a fundamental shift in how products are designed, produced, consumed, reused and recycled. These stages are closely interconnected, and progress towards greater circularity depends on policies that address the entire product life cycle. Extended Producer Responsibility (EPR) has a central role to play in this transition. By making producers responsible […]",
    "published_date": "Wed, 09 Dec 2026 15:00:54 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "AfD eyes national power after Saxony-Anhalt breakthrough",
-   "url": "https://www.rapporteur.com/news/afd-eyes-national-power-after-saxony-anhalt-breakthrough/",
-   "content": "Friedrich Merz vows to resist the far-right’s nationalist agenda",
-   "published_date": "Wed, 09 Dec 2026 15:00:32 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "EIT Awards winners share lessons on bringing new technologies to market",
-   "url": "https://www.rapporteur.com/news/eit-awards-winners-share-lessons-on-bringing-new-technologies-to-market/",
-   "content": "Finnish company Hycamite, which turns methane into hydrogen and solid carbon for battery materials, and German startup Noah Labs, which uses voice analysis to detect worsening heart failure, were among the winners of last week’s EIT Awards in Budapest.",
-   "published_date": "Wed, 09 Dec 2026 14:58:17 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "EU unveils plan to curb ‘deadly’ Chinese dependencies",
-   "url": "https://www.rapporteur.com/news/eu-unveils-plan-to-curb-deadly-chinese-dependencies/",
-   "content": "Brussels tools up to defend against competitors that ‘weaponise dependencies against us,’ says Šefčovič",
-   "published_date": "Wed, 09 Dec 2026 13:30:42 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Workers to get ‘right to disconnect’ under draft EU law",
-   "url": "https://www.rapporteur.com/news/workers-to-get-right-to-disconnect-under-draft-eu-law/",
-   "content": "Quality Jobs Act would leave leeway for governments to decide details",
-   "published_date": "Wed, 09 Dec 2026 13:23:35 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Rights groups condemn treatment of migrants on Greek island",
-   "url": "https://www.rapporteur.com/news/rights-groups-condemn-treatment-of-migrants-on-greek-island/",
-   "content": "The rights groups said at least 62 people have died making the crossing from Libya in small boats this year",
-   "published_date": "Wed, 09 Dec 2026 13:01:09 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Brussels to simplify rules on uptake of clean jet fuel",
-   "url": "https://www.rapporteur.com/news/brussels-to-simplify-rules-on-uptake-of-clean-jet-fuel/",
-   "content": "Requirement to tank up in Europe may be eased, but targets for sustainable aviation fuels are here to stay, EU official says",
-   "published_date": "Wed, 09 Dec 2026 12:55:08 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Collapsing socialists bury claim to European Parliament’s top job",
-   "url": "https://www.rapporteur.com/news/collapsing-socialists-bury-claim-to-eu-parliament-top-job/",
-   "content": "European citizens don't care about who presides over what, Iratxe García says",
-   "published_date": "Wed, 09 Dec 2026 12:33:04 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "UK firm JCB faces ‘incredibly serious’ Russia sanctions-busting claims",
-   "url": "https://www.rapporteur.com/news/uk-firm-jcb-faces-incredibly-serious-russia-sanctions-busting-claims/",
-   "content": "A television show alleged that hundreds of millions of euros worth of construction equipment has ended up in Russia since Britain slapped sanctions on Moscow",
-   "published_date": "Wed, 09 Dec 2026 12:16:47 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Capitals must ease sovereignty to boost defence, ASD chief says",
-   "url": "https://www.rapporteur.com/news/capitals-must-ease-sovereignty-to-boost-defence-asd-chief-says/",
-   "content": "Europe’s defence industry grew by 9.8% in 2025 to €200 billion",
-   "published_date": "Wed, 09 Dec 2026 11:33:45 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "EU court upholds decision against Meta’s targeted ad policies",
-   "url": "https://www.rapporteur.com/news/eu-court-upholds-decision-against-metas-targeted-ad-policies/",
-   "content": "Privacy body's 2023 decision forced Meta to allow EU users to refuse consent",
-   "published_date": "Wed, 09 Dec 2026 11:10:10 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Europe needs renewable molecules to match its ambitions [Promoted Content]",
-   "url": "https://www.rapporteur.com/opinion/europe-needs-renewable-molecules-to-match-its-ambitions-europes-transition-needs-molecules-and-electrons/",
-   "content": "Europe’s transition cannot rely on renewable electricity alone. Biomethane production grew 13% in 2025, but substantial potential remains untapped. Europe now needs greater ambition to scale renewable molecules alongside renewable electrons and strengthen competitiveness, resilience and circularity.",
-   "published_date": "Wed, 09 Dec 2026 11:00:14 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "EU fails to agree on imports of Brazilian chicken",
-   "url": "https://www.rapporteur.com/news/eu-fails-to-agree-on-imports-of-brazilian-chicken/",
-   "content": "Italy played a decisive role in derailing the vote",
-   "published_date": "Wed, 09 Dec 2026 10:07:08 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Environmental groups sue Norway’s Equinor to block new oil fields",
-   "url": "https://www.rapporteur.com/news/environmental-groups-sue-norways-equinor-to-block-new-oil-fields/",
-   "content": "The groups say it's the world's first climate lawsuit against a state-controlled oil and gas company",
-   "published_date": "Wed, 09 Dec 2026 09:20:45 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Belgium’s medicines chief wants new law to help implement EU pharma package [Partner Content]",
-   "url": "https://www.rapporteur.com/interview/belgiums-medicines-chief-wants-new-law-to-help-implement-eu-pharma-package/",
-   "content": "Hugues Malonne wants to rewrite Belgian law alongside the Critical Medicines Act and Biotech Act, and says member states need \"maximum harmonisation wherever possible\"",
-   "published_date": "Wed, 09 Dec 2026 08:45:29 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Rapporteur appoints first editor-in-chief",
-   "url": "https://www.rapporteur.com/news/rapporteur-appoints-first-editor-in-chief/",
-   "content": "The appointment marks the next step in Rapporteur’s development following the successful launch of the new brand earlier this year",
-   "published_date": "Wed, 09 Dec 2026 08:38:20 +0000",
    "score": 0.6
   }
  ],

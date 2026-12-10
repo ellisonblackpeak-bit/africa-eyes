@@ -1,14 +1,6 @@
 {
  "success": true,
- "results": [
-  {
-   "title": "Laos, Vietnam Launch ADB-Backed Study to Expand Clean Power Trade",
-   "url": "https://laotiantimes.com/2026/12/09/laos-vietnam-launch-adb-backed-study-to-expand-clean-power-trade/",
-   "content": "An Asian Development Bank (ADB)-backed study will assess the grid upgrades, regulations, and financing Laos and Vietnam need to expand cross-border electricity trade. The countries signed a memorandum of understanding this year targeting at least 8 gigawatts of Lao power exports to Vietnam by 2030. The study will assess planned power projects in both countries […]",
-   "published_date": "Wed, 09 Dec 2026 06:19:13 +0000",
-   "score": 0.6
-  }
- ],
+ "results": [],
  "engine": "rss",
  "_tag": "rss_laotiantimes",
  "_query": "https://laotiantimes.com/feed/",
