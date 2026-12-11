@@ -1,6 +1,14 @@
 {
  "success": true,
- "results": [],
+ "results": [
+  {
+   "title": "Laos, Cambodia Set USD 700 Million Trade Target for 2030",
+   "url": "https://laotiantimes.com/2026/12/11/laos-cambodia-set-usd-700-million-trade-target-for-2030/",
+   "content": "Laos and Cambodia agreed to raise bilateral trade to USD 700 million by 2030, officials reported on 10 December. The two countries’ commerce ministers made the agreement at the 3rd Cambodia-Laos Joint Trade Committee meeting in Phnom Penh. Both sides said they will reach the target through trade facilitation, supply chain integration and stronger business […]",
+   "published_date": "Fri, 11 Dec 2026 07:19:24 +0000",
+   "score": 0.6
+  }
+ ],
  "engine": "rss",
  "_tag": "rss_laotiantimes",
  "_query": "https://laotiantimes.com/feed/",

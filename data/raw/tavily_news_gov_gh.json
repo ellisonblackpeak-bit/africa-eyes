@@ -2,9 +2,16 @@
  "success": true,
  "results": [
   {
+   "title": "Ghana Policy Brief",
+   "url": "https://thedocs.worldbank.org/en/doc/04550683ea33769b1bea8f189e73d289-0320082026/original/WaterSAP-Ghana-Brief-Policy-V5-compressed.pdf",
+   "snippet": "Government flagship programs such as the Feed Ghana Programme, the Big Push, the New Economy programme, the 24-Hour Economy, the Agri-Connect Compact,",
+   "published": "Fri, 11 Dec 2026 17:00:00 GMT",
+   "source": "tavily"
+  },
+  {
    "title": "8288-2027-budget-statement-and-economic-policy-of-the-government-of-ghana.html",
    "url": "https://www.tralac.org/documents/resources/by-country/ghana/8288-2027-budget-statement-and-economic-policy-of-the-government-of-ghana.html",
-   "snippet": "Fiscal Policy Objectives\ninvestments that will accelerate growth and transform the economy. 799. More specifically, our fiscal policy priorities for 2027 are to: [...] \n889. Mr. Speaker, the current Medium-Term Revenue Strategy (MTRS) expires at the end of 2027. Government has therefore begun developing a new MTRS, which we will finalise by the end of July 2027, in line with our commitments under ",
+   "snippet": "889. Mr. Speaker, the current Medium-Term Revenue Strategy (MTRS) expires at the end of 2027. Government has therefore begun developing a new MTRS, which we will finalise by the end of July 2027, in line with our commitments under the Policy Coordination Instrument (PCI). The new MTRS will guide revenue policy for 2028 to 2032. \n2027 Expenditure Measures [...] Ministry of Fisheries and Aquaculture",
    "published": "Mon, 07 Dec 2026 20:24:18 GMT",
    "source": "tavily"
   },
@@ -16,10 +23,17 @@
    "source": "tavily"
   },
   {
-   "title": "Press Releases - The Presidency, Republic of Ghana",
-   "url": "https://presidency.gov.gh/press-releases",
-   "snippet": "Press Releases\n\n# Latest Updates\n\nStay informed with news, press releases, and stories that highlight the President’s work, public addresses, and key decisions\n\n05 December 2026\n\n### Local food law, minimum guaranteed prices coming – President Mahama tells farmers.\n\nPresident John Dramani Mahama has announced that the government will introduce a local food procurement law and set minimum guarantee",
-   "published": "Sat, 05 Dec 2026 23:00:00 GMT",
+   "title": "The President of the Republic of Ghana | MoCDTI Ghana",
+   "url": "https://moc.gov.gh/about/the-president",
+   "snippet": "We set policy for communications, digital technology and innovation in Ghana, and oversee the agencies that deliver it.",
+   "published": "Fri, 11 Dec 2026 07:00:00 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "Bawumia challenges government to name policies driving Ghana's ...",
+   "url": "https://www.modernghana.com/videonews/joynews/1/769959",
+   "snippet": "Bawumia challenges government to name policies driving Ghana's economic stability.",
+   "published": "Fri, 11 Dec 2026 09:00:00 GMT",
    "source": "tavily"
   },
   {
@@ -27,13 +41,6 @@
    "url": "https://www.facebook.com/JKayodeFayemi/posts/the-government-of-ghana-under-the-distinguished-patronage-of-his-excellency-pres/1781236536702475",
    "snippet": "I was pleased to join former African Heads of State and Government, former leaders of continental institutions, eminent scholars, policymakers and business leaders to reflect on Africa’s strategic position in the changing global order and contribute to shaping the priorities of Ghana’s Chairship of the African Union in 2027. [...] The ongoing reconfiguration of the global order presents challenges",
    "published": "Sun, 06 Dec 2026 15:22:02 GMT",
-   "source": "tavily"
-  },
-  {
-   "title": "MINISTRY VALIDATES NATIONAL CLEAN COOKING POLICY AND ...",
-   "url": "https://energymin.gov.gh/ministry-validates-national-clean-cooking-policy-and-strategy",
-   "snippet": "The Ministry of Energy and Green Transition has held a final stakeholder validation workshop on the National Clean Cooking Policy and National Clean Cooking",
-   "published": "Thu, 10 Dec 2026 15:00:00 GMT",
    "source": "tavily"
   }
  ],
