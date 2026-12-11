@@ -2,13 +2,6 @@
  "success": true,
  "results": [
   {
-   "title": "Ministry of Foreign Affairs, Ghana on Facebook: \"MINISTRY OF FOREIGN AFFAIRS REPATRIATES THE MORTAL REMAINS OF MS. MERCY YABA BREDU FROM CHINA. The M…\"",
-   "url": "https://www.facebook.com/mfarighana/posts/ministry-of-foreign-affairs-repatriates-the-mortal-remains-of-ms-mercy-yaba-bred/1674682671370644",
-   "snippet": "# Ministry of Foreign Affairs, Ghana on Facebook: \"MINISTRY OF FOREIGN AFFAIRS REPATRIATES THE MORTAL REMAINS OF MS. MERCY YABA BREDU FROM CHINA. The M…\"\n\nMINISTRY OF FOREIGN AFFAIRS REPATRIATES THE MORTAL REMAINS OF MS. MERCY YABA BREDU FROM CHINA.\n\nThe Ministry of Foreign Affairs, on 8 December 2026, repatriated the mortal remains of Ms. Mercy Yaba Bredu from China to Ghana. Her remains have bee",
-   "published": "Wed, 09 Dec 2026 18:42:14 GMT",
-   "source": "tavily"
-  },
-  {
    "title": "National Guard patrols added to NYC subway after Chinese man fatally beaten | Crime News | Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/8/national-guard-patrols-added-to-nyc-subway-after-chinese-man-fatally-beaten",
    "snippet": "# National Guard patrols added to NYC subway after Chinese man fatally beaten\nNew York City is deploying additional police officers and National Guard troops across its subway system following the fatal beating of a Chinese immigrant, Liang Jie Cai.\n\nNew York Governor Kathy Hochul announced on Tuesday that the state would expand National Guard patrols to 200 subway stations, adding 35 stations to ",
@@ -16,17 +9,17 @@
    "source": "tavily"
   },
   {
-   "title": "NYPD and National Guard increase subway presence after fatal attack on Chinese chef | PBS News",
-   "url": "https://www.pbs.org/newshour/nation/nypd-and-national-guard-increase-subway-presence-after-fatal-attack-on-chinese-chef",
-   "snippet": "# Anger and mourning across the globe\nThe killing sparked widespread condemnation from New York to Beijing, renewing debates about racial discrimination and resulting in an outpouring of sympathy and indignation from Asian celebrities. [...] Another resident, Sun Zhiqiang, decried the racism she believes spurred Liang's killing.\n\n\"We are all equal as human beings. People in the U.S. should not be ",
-   "published": "Tue, 08 Dec 2026 21:18:15 GMT",
-   "source": "tavily"
-  },
-  {
    "title": "Al Jazeera English on Instagram: \"Two teenagers face murder charges in the fatal beating of Chinese immigrant Liang Jie Cai, as New Yo…\"",
    "url": "https://www.instagram.com/p/Dgtxxern71R",
    "snippet": "# Al Jazeera English on Instagram: \"Two teenagers face murder charges in the fatal beating of Chinese immigrant Liang Jie Cai, as New Yo…\"\n\nTwo teenagers face murder charges in the fatal beating of Chinese immigrant Liang Jie Cai, as New York expands police and National Guard patrols to 200 subway stations. Governor Kathy Hochul said 300 additional Guard members would be trained in case they are n",
    "published": "Wed, 09 Dec 2026 05:00:14 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "NYPD and National Guard increase subway presence following fatal attack on Chinese chef - WBAL",
+   "url": "https://www.wbaltv.com/article/nypd-national-guard-new-york-subway-safety-fatal-attack-chef/74641926",
+   "snippet": "# NYPD and National Guard increase subway presence following fatal attack on Chinese chef\nNEW YORK —\n\nNew York has expanded its police and National Guard presence in the city’s subway system following the beating death of a Chinese chef, officials announced Tuesday as anger and sympathy over the killing reverberated across the globe. [...] Another resident, Sun Zhiqiang, decried the racism she bel",
+   "published": "Tue, 08 Dec 2026 18:34:00 GMT",
    "source": "tavily"
   },
   {
@@ -44,17 +37,24 @@
    "source": "tavily"
   },
   {
-   "title": "New York march honours Chinese immigrant chef killed in brutal subway attack",
-   "url": "https://www.bbc.com/news/articles/cr782l5pwg94o",
-   "snippet": "# New Yorkers march to honour immigrant chef killed in subway attack\nLiang Jie Cai, a 42-year-old chef and Chinese immigrant, was travelling home from work on 25 November when he was attacked by a group of teenagers on the train and platform.\n\nHe died in hospital on Friday nine days after the attack. Three teenagers, aged 12, 15 and 17, have been arrested and face charges including attempted murde",
-   "published": "Sun, 06 Dec 2026 16:45:33 GMT",
-   "source": "tavily"
-  },
-  {
    "title": "Chinese chef's US death sparks outrage in China as Asian stars pay tribute",
    "url": "https://www.npr.org/2026/12/08/g-s1-158058/chinese-chefs-us-death-sparks-outrage-in-china-as-asian-stars-pay-tribute",
    "snippet": "# Chinese chef's US death sparks outrage in China as Asian stars pay tribute\nThe immigrant chef, Liang Jie Cai, died Friday from injuries suffered when he was attacked on a subway platform. A 17-year-old was indicted on a murder charge and will face trial as an adult. A second youth accused in the killing appeared Monday in a court for children who are too young to be held criminally responsible f",
    "published": "Tue, 08 Dec 2026 13:59:29 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "Deadly New York subway beating sparks a protest from China | PBS News",
+   "url": "https://www.pbs.org/newshour/nation/deadly-new-york-subway-beating-sparks-a-protest-from-china",
+   "snippet": "BEIJING (AP) — China's government demanded Monday that U.S. authorities \"severely\" punish the children accused of fatally beating a Chinese chef on a subway platform in New York, where the case has drawn widespread condemnation.\n\nLiang Jie Cai, 42, was on a train in Brooklyn around 11:20 p.m. on Nov. 25 when he was approached by three children and beaten, police said. He suffered severe head traum",
+   "published": "Mon, 07 Dec 2026 18:56:53 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "What we know about New York subway killing of chef Jacky Liang",
+   "url": "https://www.bbc.com/news/articles/cj5y175vxe9ko",
+   "snippet": "# What we know about New York subway killing of chef Liang Jie Cai\nRestaurant chef Liang Jie Cai, a 42-year-old Chinese immigrant, was commuting home from work on 25 November when he was allegedly attacked by three young people, including a 12-year-old, on the train and then on the platform.\n\nLiang, who was on life support after the attack, died from his injuries on Friday. [...] \n## What happened",
+   "published": "Mon, 07 Dec 2026 16:30:23 GMT",
    "source": "tavily"
   }
  ],

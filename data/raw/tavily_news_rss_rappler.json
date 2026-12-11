@@ -1,6 +1,21 @@
 {
  "success": true,
- "results": [],
+ "results": [
+  {
+   "title": "Meghan Markle’s father pleads not guilty to child pornography charge",
+   "url": "https://www.rappler.com/world/us-canada/meghan-markle-father-thomas-plea-child-pornography-charge/",
+   "content": "One of the photos appeared to have been taken in a room at a motel that is part of a chain in the Philippines",
+   "published_date": "Fri, 11 Dec 2026 10:03:28 +0800",
+   "score": 0.6
+  },
+  {
+   "title": "[Market Rider] Who really pays for the Philippines’ port congestion problem?",
+   "url": "https://www.rappler.com/business/market-rider-who-really-pays-philippines-port-congestion-problem/",
+   "content": "A container port is not a warehouse but is figuratively like a conveyor belt. Every box follows a tightly linked sequence. When any single step stalls, the entire belt jams.",
+   "published_date": "Fri, 11 Dec 2026 09:40:29 +0800",
+   "score": 0.6
+  }
+ ],
  "engine": "rss",
  "_tag": "rss_rappler",
  "_query": "https://www.rappler.com/feed/",

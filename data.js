@@ -1,26 +1,26 @@
 window.SITE_DATA = {
- "generatedAt": "2026-12-10T17:10:36+08:00",
+ "generatedAt": "2026-12-11T12:42:42+08:00",
  "appName": "China Eyes",
  "window": "近 3 日",
  "windowDays": 3,
  "translation": {
-  "newsTitles": 231,
-  "newsTotal": 231,
-  "socialTitles": 19,
-  "socialTotal": 19,
-  "newsBodies": 126,
-  "newsBodiesZh": 125,
-  "newsSummariesZh": 231,
-  "socialBodies": 19,
-  "socialBodiesZh": 19,
-  "socialSnippetsZh": 19,
+  "newsTitles": 218,
+  "newsTotal": 218,
+  "socialTitles": 15,
+  "socialTotal": 15,
+  "newsBodies": 117,
+  "newsBodiesZh": 115,
+  "newsSummariesZh": 218,
+  "socialBodies": 15,
+  "socialBodiesZh": 15,
+  "socialSnippetsZh": 15,
   "pending": 3
  },
  "tierCounts": {
-  "1": 71,
+  "1": 66,
   "2": 59,
-  "3": 35,
-  "4": 66
+  "3": 29,
+  "4": 64
  },
  "tierLabel": {
   "1": "涉华动态",
@@ -37,30 +37,1813 @@ window.SITE_DATA = {
  "windowStrict": true,
  "orderMode": "tier_first",
  "highlights": [
-  "涉华动态｜US House passes bill banning imports of Chinese vehicles（Punch（尼日利亚），Thu, 10 Dec 2026）",
-  "涉美动态｜Deadly Nigeria attacks prompt fresh appeal for US help（MyJoyOnline（加纳），Thu, 10 Dec 2026）",
-  "当地政府动态｜2027: Atiku’s Wife, Titi, Urges Edo Women To Vote Out Tinubu, （ThisDay（尼日利亚），Thu, 10 Dec 2026）",
-  "本期归集：媒体条目 231 条（涉华 71、美国 59、当事国政府 35、其他报道 66；来自 94 家媒体）、社交平台动态 19 条、可追溯发布主体 111 个。时间窗口：近 3 日。"
+  "涉华动态｜Live: French FM calls on China to help avoid Ukraine war escal（france24.com，Fri, 11 Dec 2026）",
+  "涉美动态｜S. Korea eyes resuming talks with US on nuclear-powered subs, （koreatimes.co.kr，Fri, 11 Dec 2026）",
+  "当地政府动态｜NNPC, Omni Unveil Partnership to Transform Fuel Stations into （ThisDay（尼日利亚），Fri, 11 Dec 2026）",
+  "本期归集：媒体条目 218 条（涉华 66、美国 59、当事国政府 29、其他报道 64；来自 87 家媒体）、社交平台动态 15 条、可追溯发布主体 101 个。时间窗口：近 3 日。"
  ],
  "news": [
   {
-   "title": "LIVE UPDATES: Rodrigo Duterte on ICC Trial",
-   "url": "https://www.inquirer.net/498624/live-updates-rodrigo-duterte-on-icc-trial-dec-10-2026/",
-   "domain": "inquirer.net",
-   "source": "inquirer.net",
-   "published": "Thu, 10 Dec 2026 16:00:00 +0000",
-   "_dt": 1796918400.0,
-   "ageDays": 0.0,
-   "summary": "MANILA, Philippines — The prosecution is set to present its fifth witness on Thursday in the International Criminal Court (ICC) trial of former President Rodrigo Duterte for alleged crimes against humanity. READ: ICYMI: Rodrigo Duterte’s ICC trial Week 1 Cops asked journos to sign fake raid papers, lensman tells ICC December 10 , 2026 –",
-   "summary_zh": "菲律宾马尼拉——检方定于周四在国际刑事法院（ICC）审理前总统罗德里戈·杜特尔特涉嫌危害人类一案时传唤第五名证人。阅读：ICYMI：罗德里戈·杜特尔特的ICC审判第一周——警察曾要求记者签署虚假突击搜查文件，摄影记者向ICC陈述，2026年12月10日——",
+   "title": "NNPC, Omni Unveil Partnership to Transform Fuel Stations into Retail Hubs",
+   "url": "https://www.thisdaylive.com/2026/12/11/nnpc-omni-unveil-partnership-to-transform-fuel-stations-into-retail-hubs/",
+   "domain": "thisdaylive.com",
+   "source": "ThisDay（尼日利亚）",
+   "published": "Fri, 11 Dec 2026 04:17:06 +0000",
+   "_dt": 1796962626.0,
+   "ageDays": 0.02,
+   "summary": "The launch marks the beginning of a partnership aimed at transforming fuel stations into integrated retail and mobil-ity destinations, with both companies targeting 500 locations nationwide in 2027. The initiative, themed Beyond the Forecourt, will introduce convenience retail into NNPC Retail’s nationwide net-work, enabling customers to purchase everyday essentials while accessing services such as fuel, compressed natural gas (CNG) and electric vehicle (EV) charging.",
+   "summary_zh": "此次启动标志着双方合作的开端，旨在将加油站转型为综合零售和出行目的地；两家公司均计划于2027年在全国各地各拓展500个网点。该倡议以“超越加油站前庭”为主题，将便利零售业务引入NNPC Retail遍布全国的网络，使顾客在获得燃油、压缩天然气（CNG）和电动汽车（EV）充电等服务的同时，还能购买日常必需品。",
    "summarySource": "fulltext",
-   "body": "MANILA, Philippines — The prosecution is set to present its fifth witness on Thursday in the International Criminal Court (ICC) trial of former President Rodrigo Duterte for alleged crimes against humanity. READ: ICYMI: Rodrigo Duterte’s ICC trial Week 1 Cops asked journos to sign fake raid papers, lensman tells ICC December 10 , 2026 –",
+   "body": "The launch marks the beginning of a partnership aimed at transforming fuel stations into integrated retail and mobil-ity destinations, with both companies targeting 500 locations nationwide in 2027. The initiative, themed Beyond the Forecourt, will introduce convenience retail into NNPC Retail’s nationwide net-work, enabling customers to purchase everyday essentials while accessing services such as fuel, compressed natural gas (CNG) and electric vehicle (EV) charging. OmniMart is a technology-powered convenience retail model designed to support retail operators with inventory management, payment solutions and procurement financing. Through the partnership, Omni will provide the technology and commerce infrastructure to help retailers establish, manage and expand their businesses within NNPC’s network. Speaking at the launch, Baba Shettima Kukawa, Executive Director of NNPC Retail, said the partnership aligns with the company’s ambition to transform its service stations into mobility hubs and lifestyle destinations, offering customers more than traditional fuel services. “Today’s forecourt must offer more than fuel. We want customers to access everyday essentials and enjoy a more complete experience whenever they visit our stations. Our partnership with Omni brings us closer to that vision, combining our national network with the technology and retail expertise needed to scale this model,” he said. Deepankar Rustagi, Chief Executive Officer of Omni, described the opening as the culmination of months of plan-ning and the beginning of a broader nationwide expansion. “This is a dream of almost six months becoming a reality. NNPC Retail has an ambitious vision for the future of its forecourts, and we are excited to bring our retail infrastructure and expertise to help make that vision possible,” Rustagi said. He noted that Omni’s solutions would address some of the major challenges facing retail operators, particularly ac-cess to inventory, procurement financing and efficient store management. “Our goal is to make it easier for partners to establish and operate successful retail outlets. Through our inventory, payments and financing solutions, we provide the infrastructure retailers need to grow, whether they operate within a forecourt or independently,” he added. Wale Adisa, Head of Commerce at Omni, said the partnership would create opportunities for both existing and as-piring retail operators by providing them with the technology, capital and operational tools needed to grow their businesses. “What we are creating is a brand that partners can carry, backed by technology, capital and tools to make their busi-nesses greater,” Adisa said. He identified NNPC Retail’s existing customer traffic and nationwide station network as key advantages for scaling the OmniMart model, expressing optimism about achieving the 500-location target in 2027. The Ikeja outlet is the first OmniMart to open within the NNPC Retail network and is expected to serve as a blue-print for subsequent locations as both companies work towards expanding the partnership across Nigeria. Customers and prospective retail partners can find out more about OmniMart and its retail solutions at om-nimart.africa. Founded on January 22, 1995, THISDAY is published by THISDAY NEWSPAPERS LTD., 35 Creek Road Apapa, Lagos, Nigeria with offices in 36 states of Nigeria , the Federal Capital Territory and around the world. It is Nigeria’s most authoritative news media available on all platforms for the political, business, professional and diplomatic elite and broader middle classes while serving as the meeting point of new ideas, culture and technology for the aspirationals and millennials. The newspaper is a public trust dedicated to the pursuit of truth and reason covering a range of issues from breaking news to politics, business, the markets, the arts, sports and community to the crossroads of people and society. You can email us at: hello@thisdaylive.com or visit our contact us page",
+   "bodyLevel": "fulltext",
+   "country": [
+    "ng"
+   ],
+   "topic": [
+    "ene"
+   ],
+   "tier": 3,
+   "actor": "当事国政府",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_thisday",
+   "title_zh": "NNPC与Omni公布合作计划，将加油站改造成零售中心",
+   "body_zh": "此次启动标志着双方合作的开端，合作旨在将加油站转变为综合零售与出行目的地，两家公司均计划于2027年在全国各开设500家门店。该计划以“超越加油站前庭”为主题，将便利零售模式引入尼日利亚国家石油公司零售（NNPC Retail）的全国网络，使顾客在购买日常必需品的同时，还能享受加油、压缩天然气（CNG）和电动汽车（EV）充电等服务。OmniMart是一种技术驱动的便利零售模式，旨在为零售运营商提供库存管理、支付解决方案和采购融资支持。通过此次合作，Omni将提供技术和商业基础设施，帮助零售商在尼日利亚国家石油公司（NNPC）的网络内建立、管理并扩展业务。NNPC Retail执行董事Baba Shettima Kukawa在启动仪式上表示，此次合作契合公司将服务站转变为出行枢纽和生活方式目的地的愿景，为顾客提供传统加油服务之外的选择。他说：“如今，加油站前庭必须提供加油之外的更多服务。我们希望顾客能够购买日常必需品，并在每次到访我们的加油站时享受更完整的体验。我们与Omni的合作使我们更接近这一愿景，将我们的全国网络与推广这一模式所需的技术和零售专业能力结合起来。”Omni首席执行官Deepankar Rustagi称，此次启用是数月规划的成果，也是更大规模全国扩张的开始。Rustagi说：“这个几乎筹划了六个月的梦想终于成为现实。NNPC Retail对其加油站前庭的未来雄心勃勃，我们很高兴带来自己的零售基础设施和专业能力，帮助实现这一愿景。”他指出，Omni的解决方案将解决零售运营商面临的一些主要难题，尤其是库存获取、采购融资和门店高效管理等问题。他补充说：“我们的目标是让合作伙伴更容易建立并经营成功的零售店。通过库存、支付和融资解决方案，我们为零售商提供发展业务所需的基础设施，无论他们是在加油站前庭内经营，还是独立经营。”Omni商务主管Wale Adisa表示，此次合作将为现有和有志经营零售业务的运营商创造机会，为其扩大业务所需的技术、资本和运营工具。Adisa说：“我们正在打造一个合作伙伴可以沿用的品牌，并有技术、资本和工具作为支持，帮助他们把业务做大。”他将NNPC Retail现有的客流量和全国加油站网络视为推广OmniMart模式的主要优势，并对在2027年实现500家门店的目标表示乐观。Ikeja门店是NNPC Retail网络内首家开业的OmniMart，预计将成为后续门店的样板；两家公司正共同努力，将合作扩展至尼日利亚全国。顾客和有意成为零售合作伙伴的人士可访问om-nimart.africa，了解更多关于OmniMart及其零售解决方案的信息。THISDAY于1995年1月22日创刊，由THISDAY NEWSPAPERS LTD.出版，地址为尼日利亚拉各斯阿帕帕克里克路35号，在尼日利亚36个州、联邦首都辖区及世界各地设有办公室。该报是尼日利亚最具权威性的新闻媒体，通过所有平台向政治、商业、专业和外交精英以及更广泛的中产阶级提供新闻，同时充当抱负青年和千禧一代探索新思想、文化与技术的交汇点。这份报纸是一项公共信任，秉持追求真相与理性的宗旨，报道范围涵盖突发新闻、政治、商业、金融市场、艺术、体育、社区，以及人与社会的交汇点。您可以发送邮件至：hello@thisdaylive.com，或访问我们的联系我们页面",
+   "snippet_zh": ""
+  },
+  {
+   "title": "S. Korea eyes resuming talks with US on nuclear-powered subs, nuclear pact early next year",
+   "url": "https://www.koreatimes.co.kr/foreignaffairs/20261211/s-korea-eyes-resuming-talks-with-us-on-nuclear-powered-subs-nuclear-pact-early-next-year",
+   "domain": "koreatimes.co.kr",
+   "source": "koreatimes.co.kr",
+   "published": "Fri, 11 Dec 2026 04:17:02 GMT",
+   "_dt": 1796962622.0,
+   "ageDays": 0.02,
+   "summary": "South Korea is eyeing a resumption of consultations with the United States on nuclear-powered submarines, uranium enrichment and spent nuclear fuel reprocessing early next year, sources said Friday, as the allies seek to swiftly restart the discussions.",
+   "summary_zh": "消息人士周五表示，韩国正考虑明年初恢复与美国就核动力潜艇、铀浓缩和乏核燃料后处理进行磋商，两个盟国寻求迅速重启相关讨论。",
+   "summarySource": "fulltext",
+   "body": "South Korea is eyeing a resumption of consultations with the United States on nuclear-powered submarines, uranium enrichment and spent nuclear fuel reprocessing early next year, sources said Friday, as the allies seek to swiftly restart the discussions. On Thursday, National Security Adviser Wi Sung-lac told reporters in Washington that the two countries agreed to \"swiftly resume\" consultations on Seoul's push to develop nuclear-powered submarines and to gain greater flexibility in uranium enrichment and spent nuclear fuel reprocessing for peaceful purposes. Those are among the key security commitments outlined in a joint fact sheet (JFS) released after last year's summit between President Lee Jae Myung and U.S. President Donald Trump, but little progress has been made since the first round of talks in June. \"A date for the next round of negotiations has yet to be set and there is still some way to go before one can be finalized,\" a source familiar with the matter said. \"But I expect consultations to resume within the first quarter of next year.\" The next round is expected to take place in Washington, as the two sides agreed at their initial meeting in June to hold regular consultations, alternating between Seoul and Washington. Diplomatic sources said follow-up consultations were delayed partly because the U.S. negotiating team had prioritized talks on Iran's nuclear program amid the U.S.-Iran conflict. Delays in announcing South Korea's investment plans in the U.S. are also believed to have contributed to the holdup. They also cited strains in bilateral relations following Washington's reported restriction on intelligence sharing with South Korea related to North Korea, which came after Unification Minister Chung Dong-young publicly referred to a suspected uranium enrichment facility in the North's Kusong region. \"The atmosphere surrounding security consultations has improved recently. Though not all outstanding issues have been resolved, we will continue to make efforts to ensure that the South Korea-U.S. nuclear energy partnership is mutually beneficial,\" the source added. Foreign Minister nominee Lim Woong-soon, who currently serves as the second deputy director of the National Security Office, said at his parliamentary confirmation hearing Thursday that he would push to advance security consultations with the U.S. alongside Seoul's investment schemes, if appointed. \"I will make efforts to ensure that consultations on nuclear-powered submarines and other security issues also proceed at the pace of our investments in the U.S.,\" Lim said. The JFS also detailed Seoul's broader $350 billion investment commitment in the U.S. in exchange for lower U.S. tariffs on Korean goods. The two countries announced details of planned investment projects worth $200 billion in October, including a gas-fired power plant in Texas. South Korea is seeking to revise the 123 Agreement, the bilateral civil nuclear cooperation pact concluded in 2015, to secure greater flexibility to enrich uranium and reprocess spent nuclear fuel for peaceful purposes. Seoul is also pursuing U.S. support for its plan to develop nuclear-powered submarines",
+   "bodyLevel": "fulltext",
+   "country": [
+    "kr",
+    "in"
+   ],
+   "topic": [
+    "ene",
+    "sec"
+   ],
+   "tier": 2,
+   "actor": "美国",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": true,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_koreatimes",
+   "title_zh": "韩国考虑恢复与美国就核动力潜艇举行谈判，最迟明年年初签署核协议",
+   "body_zh": "消息人士周五表示，韩国正考虑明年初恢复与美国就核动力潜艇、铀浓缩和乏核燃料后处理问题进行磋商，两盟国寻求迅速重启相关讨论。韩国国家安全顾问魏承烈周四在华盛顿对记者表示，两国同意“迅速恢复”磋商，讨论韩国推动发展核动力潜艇以及为和平目的获得更大铀浓缩和乏核燃料后处理灵活性的相关议题。这些议题是去年韩国总统李在明与美国总统唐纳德·特朗普举行峰会后发布的联合情况说明书（JFS）列出的主要安全承诺之一，但自6月首轮会谈以来进展甚微。一位知情人士说：“下一轮谈判的日期尚未确定，在敲定日期前仍有一定距离。但我预计磋商将在明年第一季度恢复。”下一轮会谈预计将在华盛顿举行，因为双方在6月首次会晤时同意定期举行磋商，并在首尔和华盛顿之间轮流举办。外交消息人士称，后续磋商推迟的部分原因是，在美伊冲突期间，美国谈判团队优先处理伊朗核计划相关谈判。据认为，韩国推迟宣布对美投资计划也促成了此次搁置。消息人士还提到，华盛顿据报限制与韩国共享与朝鲜有关的情报后，双边关系出现紧张局面；这一限制是在韩国统一部长郑东永公开提及朝鲜龟城地区一处疑似铀浓缩设施之后出台的。该消息人士补充说：“近期围绕安全磋商的氛围有所改善。尽管所有悬而未决的问题尚未解决，我们将继续努力，确保韩美核能伙伴关系实现互利共赢。”目前担任国家安全办公室第二副主任的韩国外交部长候选人林五行周四在国会确认听证会上表示，如获任命，他将在推动韩美安全磋商的同时，推动韩国对美投资计划。他说：“我会努力确保有关核动力潜艇及其他安全问题的磋商，也能与我们在美国的投资同步推进。”联合情况说明书还详细介绍了韩国在美国承诺投资3500亿美元的更广泛计划，以换取美国降低对韩国商品的关税。两国10月宣布了总值2000亿美元的计划投资项目细节，其中包括在得克萨斯州建设一座燃气发电厂。韩国正寻求修订两国于2015年达成的民用核合作协议《123协议》，以确保在和平目的下拥有更大的铀浓缩和乏核燃料后处理灵活性。首尔还在争取美国支持其发展核动力潜艇的计划……",
+   "snippet_zh": ""
+  },
+  {
+   "title": "Role of public finance, markets in K-GX",
+   "url": "https://www.koreatimes.co.kr/opinion/20261211/role-of-public-finance-markets-in-k-gx",
+   "domain": "koreatimes.co.kr",
+   "source": "koreatimes.co.kr",
+   "published": "Fri, 11 Dec 2026 04:17:02 GMT",
+   "_dt": 1796962622.0,
+   "ageDays": 0.02,
+   "summary": "In October, the government held a public briefing on the Korea-Green Transformation (K-GX) Strategy, unveiling its key elements and the direction of its 10 signature projects. Over this period, the government plans to provide approximately 1,000 trillion won in support, combining 200 trillion won in public funding with more than 790 trillion won in climate finance, while the private sector is expected to invest 220 trillion won through the signature projects.",
+   "summary_zh": "10月，政府就韩国绿色转型（K-GX）战略举行公开说明会，公布了战略的核心内容及其10个旗舰项目的方向。政府计划在此期间提供约1,000万亿韩元支持，其中结合200万亿韩元公共资金与逾790万亿韩元气候融资；私营部门则预计将通过这些旗舰项目投资220万亿韩元。",
+   "summarySource": "fulltext",
+   "body": "In October, the government held a public briefing on the Korea-Green Transformation (K-GX) Strategy, unveiling its key elements and the direction of its 10 signature projects. K-GX is a comprehensive, 10-year plan running from 2026 to 2035, with the vision of achieving carbon neutrality and sustainable economic growth simultaneously. Over this period, the government plans to provide approximately 1,000 trillion won in support, combining 200 trillion won in public funding with more than 790 trillion won in climate finance, while the private sector is expected to invest 220 trillion won through the signature projects. The strategy will be pursued along three tracks. K-GX as a New Growth Engine seeks to strengthen industrial competitiveness through technological innovation and secure an early lead in high value-added global markets. K-GX for All draws on regional capabilities to ensure shared prosperity, leaving no group behind in the transition. Sustainable K-GX seeks to remove uncertainty through government seed funding and credible policy, thereby building an ecosystem for private investment. Among the key tasks on the industrial side, the government will first pursue K-Manufacturing Green Rebuilding, which aims to convert the core processes of five greenhouse gas-intensive industries, namely steel, petrochemicals, cement, oil refining, and semiconductors and displays, through decarbonization technology innovation. The government plans to announce sector-specific transition road maps at the end of 2026. Supporting policies also stand out. On tax and regulatory reform, the strategy proposes introducing a domestic production tax credit for core components and equipment in leading green industries such as solar, wind and secondary batteries for the first quarter of next year, as well as expanding tax support for hydrogen and SMRs by creating a new “future energy” category within the national strategic technologies. The government also plans to prepare institutional improvements by the first half of 2027 to promote greenhouse gas reductions and to ease the burden of the emissions trading scheme. The K-GX strategy mobilizes every policy instrument to accelerate the green transformation, from technological innovation and industrial development to fiscal, tax and financial support. The government's commitment is also evident in the 2027 budget of the Ministry of Climate, Energy and Environment, the lead ministry, which was finalized on Dec. 2 at 25.2 trillion won. This is 15.8 percent more than this year’s budget of 21.8 trillion won. The energy sector and the climate and decarbonization sector together account for 54.2 percent of the ministry's total expenditure and 89.5 percent of the overall increase, showing that the ministry's fiscal investment next year will concentrate on advancing K-GX, including energy system innovation and building a decarbonized industrial structure. Notably, the Climate Response Fund, which I once managed, was increased by 187 percent to 7.4 trillion won, and a new 2.3 trillion won Future Response Fund was added. Constructive responses suggest that, for the ministry's 2027 budget to deliver what K-GX pursues, namely real carbon reductions and new national growth engines, implementation plans must match the expanded spending. For example, some argue that the roles of nuclear power, liquefied natural gas power generation, clean hydrogen power generation, energy storage systems and demand response, alongside the expansion of renewable energy, should be reviewed comprehensively, so that power supply stability and carbon reduction are planned together as integrated infrastructure. Others argue that the commercialization and development into export industries of decarbonization technologies for industrial sectors such as steel, petrochemicals and cement, including CCUS, industrial heat pumps and low-carbon process innovation, should be considered from the planning stage. Others stress linking government fiscal investment to private investment through early-stage investment risk-sharing via the Climate Response Fund and policy finance, long-term purchase agreements, and expanded green transition guarantees and interest subsidies. In this context, some propose that performance evaluation of fiscal programs go beyond budget execution rates and installed capacity to incorporate substantive indicators such as actual greenhouse gas reductions, the easing of grid congestion, savings in energy costs, the amount of private investment induced, and the exports and jobs created by green industries. In my view, however, the single most important consideration in implementing K-GX is the connection to the market. However much the government raises its budget or refines its plans, success will ultimately be decided in the market. Follow-up measures and implementation reviews for K-GX must therefore remain connected to the market. Suppose that we succeed in the early commercialization of hydrogen-based steelmaking, one of the tasks on the industrial side. If, at that point, a global competitor is already producing and selling steel made with cheaper hydrogen-based steelmaking, or, even in the fortunate event that there is no competitor, if there are no customers willing to buy hydrogen-reduced steel that costs more than blast furnace steel, domestic steelmakers will struggle to produce and sell products using their early-commercialized technology, let alone achieve emissions reductions. The same applies to fostering the renewable energy industry, a technology-side task. Suppose that we succeed in developing next-generation renewable energy technology. If, at that point, a global competitor already holds cheaper renewable energy technology or if even with no competitor, there are no users in the market willing to buy next-generation renewable energy, the deployment of this technology will be limited. Ultimately, I believe the sustainability of K-GX depends not on technology-driven capital investment but on market-based production competitiveness. Kim Sung-woo, head of Environment & Energy Research Institute at Kim & Chang, is a board member of Korea Institute of Energy Technology Evaluation and Planning",
+   "bodyLevel": "fulltext",
+   "country": [
+    "af"
+   ],
+   "topic": [
+    "eco",
+    "pol"
+   ],
+   "tier": 3,
+   "actor": "当事国政府",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_koreatimes",
+   "title_zh": "公共金融与市场在 K-GX 中的作用",
+   "body_zh": "10月，政府举行了一场有关韩国绿色转型（K-GX）战略的公开说明会，公布了该战略的核心内容及其10个标志性项目的推进方向。K-GX是一项为期10年的综合计划，实施期为2026年至2035年，目标是同时实现碳中和与可持续经济增长。在此期间，政府计划提供约1,000万亿韩元支持，其中包括200万亿韩元公共资金和790多万亿韩元气候资金；私人部门预计将通过标志性项目投资220万亿韩元。该战略将沿着三条路径推进。“K-GX作为新增长引擎”旨在通过技术创新增强产业竞争力，并在全球高附加值市场抢占先机。“全民共享K-GX”着眼于调动各地区的能力，确保共同繁荣，使任何群体都不被绿色转型落下。“可持续K-GX”则通过政府种子资金和可信政策消除不确定性，从而为私人投资构建生态系统。在工业领域的关键任务中，政府将首先推进“K制造业绿色重建”，旨在借助脱碳技术创新，推动钢铁、石化、水泥、炼油以及半导体和显示器这五个温室气体高排放行业的核心流程转型。政府计划在2026年底公布各行业的转型路线图。相关配套政策同样值得关注。在税收和监管改革方面，该战略提出，最迟于明年第一季度首次对太阳能、风能和二次电池等绿色前沿产业的核心零部件和设备实行国内生产税收抵免；同时，将氢能和小型模块化反应堆（SMR）纳入国家战略技术，并设立新的“未来能源”类别，以扩大税收支持。政府还计划在2027年上半年之前完成制度优化，以促进温室气体减排，并减轻排放交易体系给企业带来的负担。K-GX战略调动一切政策工具，加快绿色转型进程，涵盖技术创新、产业发展以及财政、税收和金融支持。政府的投入力度也体现在牵头部门——气候、能源和环境部——的2027年预算中。该预算于12月2日敲定，金额为25.2万亿韩元，比今年21.8万亿韩元的预算高出15.8%。能源领域以及气候与脱碳领域合计占该部总支出的54.2%，占整体增幅的89.5%，显示该部门明年的财政投入将集中于推进K-GX，包括能源系统创新和建设脱碳产业结构。值得注意的是，我曾负责管理的“气候应对基金”大幅增加187%，达到7.4万亿韩元，同时新增一项规模为2.3万亿韩元的“未来应对基金”。建设性意见认为，要让该部2027年预算真正实现K-GX所追求的碳减排实效和新的国家增长引擎，实施计划必须与扩大的支出规模相匹配。例如，有意见指出，应全面审视核能、液化天然气发电、清洁氢能发电、储能系统和需求响应，以及扩大可再生能源利用等事项，将供电稳定性和碳减排作为一体化基础设施统筹规划。也有意见认为，从规划阶段起，就应考虑钢铁、石化和水泥等工业部门脱碳技术的商业化及其向出口型产业发展，其中包括碳捕集与封存（CCUS）、工业热泵和低碳工艺创新。还有意见强调，应通过气候应对基金和政策金融，在投资早期实施风险共担，同时利用长期采购协议、扩大绿色转型担保和利息补贴，将政府财政投入与私人投资连接起来。在这一背景下，有建议提出，对财政项目的绩效评价不应局限于预算执行率和已安装容量，还应纳入温室气体实际减排量、电网拥堵缓解程度、能源成本节约额、撬动的私人投资规模，以及绿色产业创造的出口额和就业岗位等实质性指标。然而在我看来，实施K-GX最重要的单一考量是与市场建立联系。无论政府如何增加预算或完善计划，最终成败都将由市场决定。因此，K-GX的后续措施和实施评估必须始终与市场保持紧密联系。假设我们成功实现氢基炼钢的早期商业化，这是工业领域的一项任务。如果届时某全球竞争对手已经在生产并销售采用成本更低的氢基炼钢技术制造的钢铁，那么，即使幸运地不存在竞争对手，如果也没有客户愿意购买成本高于高炉钢铁的氢减排钢铁，那么韩国钢铁企业将难以利用这项实现早期商业化的技术生产和销售产品，更不用说实现减排。培育可再生能源产业这一技术领域任务也是如此。假设我们成功开发出下一代可再生能源技术。如果届时某全球竞争对手已经拥有成本更低的可再生能源技术，或者即使不存在竞争对手，市场上也没有用户愿意购买下一代可再生能源，那么这项技术的部署仍将受到限制。归根结底，我认为，K-GX能否持续，不仅取决于技术驱动的资本投资，更取决于以市场为基础的生产竞争力。Kim & Chang环境与能源研究院院长Kim Sung-woo是韩国能源技术评价与规划研究院的理事。",
+   "snippet_zh": ""
+  },
+  {
+   "title": "N. Korea denounces S. Korea-US NCG meeting, calls 'denuclearization' its enemy",
+   "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261211/n-korea-denounces-s-korea-us-ncg-meeting-calls-denuclearization-its-enemy",
+   "domain": "koreatimes.co.kr",
+   "source": "koreatimes.co.kr",
+   "published": "Fri, 11 Dec 2026 04:17:02 GMT",
+   "_dt": 1796962622.0,
+   "ageDays": 0.02,
+   "summary": "North Korea on Friday denounced a recent nuclear deterrence meeting between South Korea and the United States, calling their shared goal of denuclearization a violation of its constitution and an enemy.",
+   "summary_zh": "朝鲜周五谴责韩国与美国近期举行的核威慑会议，称双方共同追求无核化的目标违反朝鲜宪法，是敌对行为。",
+   "summarySource": "fulltext",
+   "body": "North Korea on Friday denounced a recent nuclear deterrence meeting between South Korea and the United States, calling their shared goal of denuclearization a violation of its constitution and an enemy. Last week, South Korea and the U.S. held their seventh Nuclear Consultative Group (NCG) meeting, reaffirming their shared goal of denuclearizing North Korea and agreeing to explore ways for South Korean conventional forces to contribute more substantially to nuclear deterrence under the U.S. extended deterrence framework. In a statement by the Korean Central News Agency (KCNA), the North's foreign ministry called the NCG \"nothing but a nuclear-war mechanism\" designed to involve South Korea in U.S. nuclear operations and draw up \"an extremely dangerous nuclear operation plan\" targeting Pyongyang. \"It is not a secret that the NCG has focused on working out a scenario aimed at mounting a nuclear attack on the DPRK by using U.S. strategic and tactical nuclear weapons and the ROK's conventional weapons in contingency on the Korean peninsula,\" it claimed. DPRK stands for the Democratic People's Republic of Korea, North Korea's official name, and ROK stands for the Republic of Korea, South Korea's official name. The ministry also warned that challenging North Korea's status as a nuclear weapons state could prompt it to put its nuclear-use doctrine into practice. \"Denuclearization is a violation of our constitution and is our enemy,\" the statement said. \"We will never step back even an inch from our possession of nuclear weapons, utterly inviolable and irreversible.\" The statement followed a separate denunciation by Kim Yo-jong, the powerful sister of North Korean leader Kim Jong-un, who said Thursday that the country's nuclear status would \"remain unchanged forever\" and could never be reversed. Launched in 2023, the NCG is a bilateral consultation mechanism aimed at strengthening U.S. extended deterrence against North Korean nuclear threats and deepening Seoul's participation in discussions on nuclear and strategic planning. South Korea's unification ministry said it will keep working toward a Korean Peninsula \"free of war and nuclear weapons\" in line with the government's policy of peaceful coexistence with North Korea. \"We will make a concerted effort on that in collaboration with the international community,\" Chang Yoon-jeong, deputy spokesperson at the ministry, told a regular briefing. Pyongyang has protested the allies' denuclearization push in similar terms before, she noted, pointing to its denunciation in June, right after the sixth NCG meeting. At that time, a spokesperson at its foreign ministry issued a statement dismissing the demand. She noted the response this time came from both Kim Yo-jong and the foreign ministry, a sign that the North has stepped up its reaction",
+   "bodyLevel": "fulltext",
+   "country": [
+    "kr"
+   ],
+   "topic": [
+    "ene",
+    "pol"
+   ],
+   "tier": 2,
+   "actor": "美国",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": true,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_koreatimes",
+   "title_zh": "朝鲜谴责韩国与美国举行核磋商，称“无核化”为敌人",
+   "body_zh": "朝鲜周五谴责韩国与美国最近举行的一次核威慑会议，称双方以实现无核化为共同目标的行为违反朝鲜宪法，是敌人的行为。上周，韩国和美国举行了第七次核磋商机制会议（NCG），重申双方共同实现朝鲜无核化的目标，并同意探讨如何让韩国常规部队在美国延伸威慑框架下为核威慑作出更大贡献。朝鲜中央通讯社（KCNA）发表的声明称，朝鲜外交部指责NCG“无非是一种核战争机制”，旨在让韩国参与美国的核行动，并制定针对平壤的“极其危险的核行动计划”。该声明声称：“NCG致力于制定一种情景，即在朝鲜半岛发生紧急情况时，利用美国战略和战术核武器以及大韩民国的常规武器对朝鲜发动核攻击，这并不是什么秘密。”DPRK是朝鲜的正式国名“朝鲜民主主义人民共和国”的缩写，ROK是韩国的正式国名“大韩民国”的缩写。该部还警告称，挑战朝鲜作为核武器国家的地位，可能促使其付诸实施核使用学说。声明说：“无核化违反我们的宪法，是我们的敌人。”“对于我们拥有的核武器，我们绝不让出分毫；这一权利绝对不可侵犯，也不可逆转。”此前，朝鲜领导人金正恩权势强大的妹妹金英正已另行谴责有关做法。她周四表示，朝鲜的核地位将“永远保持不变”，绝不可能逆转。NCG于2023年启动，是韩美双边磋商机制，旨在加强美国针对朝鲜核威胁的延伸威慑，并深化首尔参与核与战略规划讨论。韩国统一部表示，将依照政府与朝鲜和平共处的政策，继续推动朝鲜半岛实现“无战争、无核武器”。该部副发言人张允贞在例行记者会上说：“我们将与国际社会合作，为此共同努力。”她指出，平壤此前曾以类似措辞抗议美韩推动无核化，并援引了今年6月、即第六次NCG会议后不久发出的谴责声明。当时，朝鲜外交部发言人发表声明，驳回了有关要求。她表示，这次回应同时来自金英正和外交部，表明朝鲜加大了反应力度",
+   "snippet_zh": ""
+  },
+  {
+   "title": "S. Korea, US to resume nuclear sub talks; no progress on US-N. Korea dialogue",
+   "url": "https://www.koreatimes.co.kr/world/20261211/s-korea-us-to-resume-nuclear-sub-talks-no-progress-on-us-n-korea-dialogue",
+   "domain": "koreatimes.co.kr",
+   "source": "koreatimes.co.kr",
+   "published": "Fri, 11 Dec 2026 04:17:02 GMT",
+   "_dt": 1796962622.0,
+   "ageDays": 0.02,
+   "summary": "WASHINGTON — South Korea and the United States have agreed to swiftly resume consultations on nuclear-powered submarines, uranium enrichment and spent nuclear fuel reprocessing, National Security Adviser Wi Sung-lac said Thursday. \"We agreed to swiftly resume security-related consultations under the joint fact sheet in the near future, particularly in the areas of enrichment, reprocessing and nuclear-powered submarines,\" Wi told reporters in Washington.",
+   "summary_zh": "华盛顿——韩国和美国已同意迅速恢复就核动力潜艇、铀浓缩和乏核燃料后处理进行的磋商，国家安全顾问魏胜烈周四表示。魏在华盛顿对记者说：“我们同意根据联合情况说明书，在近期迅速恢复与安全有关的磋商，重点讨论浓缩、后处理和核动力潜艇等议题。”",
+   "summarySource": "fulltext",
+   "body": "WASHINGTON — South Korea and the United States have agreed to swiftly resume consultations on nuclear-powered submarines, uranium enrichment and spent nuclear fuel reprocessing, National Security Adviser Wi Sung-lac said Thursday. \"We agreed to swiftly resume security-related consultations under the joint fact sheet in the near future, particularly in the areas of enrichment, reprocessing and nuclear-powered submarines,\" Wi told reporters in Washington. The first round of consultations took place in Seoul in June, with the second round to be held in Washington. Wi said efforts were under way to arrange the talks as soon as possible, although a specific date has yet to be set. Wi, who arrived in Washington on Tuesday, said he met with U.S. National Security Adviser Marco Rubio and other National Security Council officials, as well as officials from the White House Office of Management and Budget, the State Department, the Pentagon and the Department of the Navy. He said the two sides also discussed the envisioned transfer of wartime operational control (OPCON) from Washington to Seoul, shipbuilding cooperation and intelligence cooperation. Wi assessed that bilateral relations were generally progressing in a desirable direction. Regarding provisions in the latest U.S. National Defense Authorization Act (NDAA) bill aimed at strengthening congressional oversight of the envisioned OPCON transition, Wi said such concerns were not entirely new and expressed confidence that they would not significantly affect the overall course of the transition. \"I do not think they will have a major impact on the overall course,\" Wi said, adding that he had held productive consultations with officials in the U.S. Congress on the issue. On the prospects of renewed dialogue between Washington and Pyongyang, Wi said the issue was discussed during his visit, although there had been no tangible developments. The two sides agreed to closely coordinate their responses to various possible scenarios on the Korean Peninsula, he added. \"The possibility is not ruled out, but I do not think we are in a situation where a meeting is imminent or there are signs of one,\" Wi said when asked about the prospects of a summit between U.S. President Donald Trump and North Korean leader Kim Jong-un. When asked about the state of intelligence sharing between Seoul and Washington, Wi said cooperation was progressing well, adding that the two sides would continue efforts to establish a comprehensive system of coordination. On the possibility of a South Korea-U.S. bilateral summit on the sidelines of next week's Group of 20 (G20) summit, Wi said the two sides were looking into the matter but that it was too early to provide details given the tight schedule of the multilateral gathering",
+   "bodyLevel": "fulltext",
+   "country": [
+    "kr",
+    "in"
+   ],
+   "topic": [
+    "ene",
+    "sec"
+   ],
+   "tier": 2,
+   "actor": "美国",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": true,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_koreatimes",
+   "title_zh": "韩国与美国将重启核潜艇谈判；美朝对话仍无进展",
+   "body_zh": "华盛顿——韩国和美国已同意迅速恢复就核动力潜艇、铀浓缩及乏核燃料后处理进行磋商，韩国国家安全顾问 Wi Sung-lac 周四表示。Wi 在华盛顿对记者说：“我们同意近期迅速恢复根据联合事实清单举行的安全相关磋商，重点讨论浓缩、后处理和核动力潜艇等议题。”首轮磋商于6月在首尔举行，第二轮将在华盛顿举行。Wi 表示，各方正努力尽快安排会谈，但具体日期尚未确定。Wi 周二抵达华盛顿，他说自己会见了美国国家安全顾问 Marco Rubio 和美国国家安全委员会其他官员，以及白宫管理和预算办公室、国务院、五角大楼和海军部的官员。他说，双方还讨论了将战时作战指挥权从华盛顿移交给首尔的设想、造船合作及情报合作。Wi 认为，双边关系总体正朝理想方向发展。关于美国最新《国防授权法案》（NDAA）草案中旨在加强国会对拟议作战指挥权移交的监督 provisions，Wi 表示，此类担忧并非全新出现，并相信它们不会对移交的总体进程产生重大影响。Wi 说：“我认为它们不会对总体进程产生重大影响。”他补充称，自己已就此问题与美国国会官员进行了富有成效的磋商。谈及华盛顿与平壤恢复对话的前景，Wi 表示，此访期间双方讨论了这一问题，但没有取得实质性进展。他补充说，双方同意就朝鲜半岛可能出现的各种情形密切协调应对措施。当被问及美国总统 Donald Trump 与朝鲜领导人 Kim Jong-un 举行首脑会谈的前景时，Wi 说：“这种可能性并未被排除，但我认为我们尚未处于会晤即将举行的状态，也没有迹象表明会晤即将到来。”当被问及首尔与华盛顿之间的情报共享情况时，Wi 表示合作进展顺利，并补充说，双方将继续努力建立全面的协调体系。关于韩国和美国在下周二十国集团（G20）峰会期间举行双边首脑会谈的可能性，Wi 表示双方正在研究此事，但鉴于多边会议日程安排紧张，目前提供具体细节尚为过早",
+   "snippet_zh": ""
+  },
+  {
+   "title": "Foreigners sell Korean stocks for 3rd month in Nov.",
+   "url": "https://www.koreatimes.co.kr/economy/20261211/foreigners-sell-korean-stocks-for-3rd-month-in-nov",
+   "domain": "koreatimes.co.kr",
+   "source": "koreatimes.co.kr",
+   "published": "Fri, 11 Dec 2026 04:17:02 GMT",
+   "_dt": 1796962622.0,
+   "ageDays": 0.02,
+   "summary": "Foreign investors remained net sellers of South Korean stocks for the third consecutive month in November on concerns over artificial intelligence-related investment, central bank data showed Friday. Offshore investors offloaded a net $14.89 billion worth of local stocks last month, compared with a net selling of $19.31 billion in October and a sell-off of $14.16 billion in September, according to the data from the Bank of Korea (BOK).",
+   "summary_zh": "韩国中央银行周五公布的数据显示，11月，外国投资者连续第三个月净卖出韩国股票，原因之一是市场对人工智能相关投资的担忧。数据显示，上个月离岸投资者净抛售了价值14.89 billion?美元的韩国本地股票，而10月净卖出额为19.31 billion?美元，9月遭遇抛售的金额为14.16 billion?美元。",
+   "summarySource": "fulltext",
+   "body": "Foreign investors remained net sellers of South Korean stocks for the third consecutive month in November on concerns over artificial intelligence-related investment, central bank data showed Friday. Offshore investors offloaded a net $14.89 billion worth of local stocks last month, compared with a net selling of $19.31 billion in October and a sell-off of $14.16 billion in September, according to the data from the Bank of Korea (BOK). Foreign investors had been net sellers of local stocks since January this year but turned to net buyers in August. The BOK said foreign investors sold local stocks amid lingering concerns over excessive investment in AI infrastructure. For the first 11 months of the year, foreigners sold a net $179.22 billion worth of Korean stocks. They also sold $3.7 billion worth of local bonds last month, reversing from a net buying of $5.61 billion. The won was trading at 1,324.8 won per dollar at the end of November, compared with 1,334.3 won a month earlier",
+   "bodyLevel": "fulltext",
+   "country": [
+    "kr"
+   ],
+   "topic": [
+    "eco"
+   ],
+   "tier": 4,
+   "actor": "第三方",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_koreatimes",
+   "title_zh": "外国投资者 11 月连续第 3 个月卖出韩国股票",
+   "body_zh": "韩国央行周五公布的数据显示，受有关人工智能相关投资的担忧影响，外国投资者11月连续第三个月净卖出韩国股票。韩国央行（BOK）的数据表明，上月境外投资者净卖出价值148.9亿美元的韩国股票，而10月净卖出193.1亿美元，9月抛售141.6亿美元。今年以来，外国投资者一直净卖出韩国股票，但8月曾转为净买入。韩国央行表示，外国投资者因持续担忧人工智能基础设施投资过度而抛售韩国股票。今年前11个月，外国投资者净卖出价值1792.2亿美元的韩国股票。上月他们还卖出了价值37亿美元的韩国国债，扭转了净买入56.1亿美元的局面。11月底，韩元兑美元汇率为1324.8韩元兑1美元，而一个月前为1334.3韩元兑1美元",
+   "snippet_zh": ""
+  },
+  {
+   "title": "India czech republic elevate ties to strategic partnership aim to triple trade in 5 years 101796956476456",
+   "url": "https://www.hindustantimes.com/india-news/india-czech-republic-elevate-ties-to-strategic-partnership-aim-to-triple-trade-in-5-years-101796956476456.html",
+   "domain": "hindustantimes.com",
+   "source": "hindustantimes.com",
+   "published": "Fri, 11 Dec 2026 09:23:41 +0530",
+   "_dt": 1796961221.0,
+   "ageDays": 0.03,
+   "summary": "Share via Copy link India and the Czech Republic on Thursday elevated their relations to a strategic partnership as Prime Minister Narendra Modi and his counterpart Andrej Babiš discussed ways to enhance cooperation in areas ranging from trade to technology and defence. Following his talks with Babiš, Modi told a joint media interaction that the two sides had decided to upgrade their ties to a strategic partnership to impart new energy to cooperation in trade, technology, education and people-to-people ties.",
+   "summary_zh": "通过复制链接分享。印度与捷克共和国于星期四将双边关系提升为战略伙伴关系。总理Narendra Modi与捷克 counterpart Andrej Babiš讨论了加强贸易、技术和国防等领域合作的办法。Modi与Babiš会谈后，在联合媒体见面会上表示，双方决定将两国关系升级为战略伙伴关系，为贸易、技术、教育和民间交流领域的合作注入新活力。",
+   "summarySource": "fulltext",
+   "body": "Share via Copy link India and the Czech Republic on Thursday elevated their relations to a strategic partnership as Prime Minister Narendra Modi and his counterpart Andrej Babiš discussed ways to enhance cooperation in areas ranging from trade to technology and defence. The Czech Republic was the first stop in Modi’s four-nation tour and he is the first Indian PM to travel to the country since its independence in 1993. Following his talks with Babiš, Modi told a joint media interaction that the two sides had decided to upgrade their ties to a strategic partnership to impart new energy to cooperation in trade, technology, education and people-to-people ties. “Both India and the Czech Republic are committed to strengthen democratic values, global peace stability and rules-based international order,” Modi said, speaking in Hindi. Babiš added that his country perceives India as one of its most important partners in the Indo-Pacific. The two sides, Modi said, are opening a new chapter in bilateral relations and his visit reflects the importance of Central Europe in India’s foreign policy. Modi noted the role played by Czech firms in India’s industrial development – ranging from Bata shoes from the pre-independence era to Skoda’s automobiles in the contemporary era – and said the Czech Republic will be an important partner for the Viksit Bharat initiative. The India-European Union (EU) free trade agreement will open new opportunities for Czech engineering and machinery, and simultaneously allow India’s electronics, pharmaceuticals, textiles, IT and digital services to benefit the people of the Czech Republic, he said. With trade having doubled in the past five years, the two sides have set a target to triple the figure in the next five years, he added. Modi emphasised the need to bolster defence cooperation with Europe, including the joint development of military gear. “India wants to be a trusted and long-term defence partner for the Czech Republic and Europe,” he said. The defence industry associations of the two sides concluded an agreement for cooperation in areas such as aerospace, and the two countries also finalised a bilateral defence cooperation plan. Babiš said the defence industries of the Czech Republic can offer technology to modernise India’s armed forces. The two sides concluded five agreements, including a declaration on security mobility, a memorandum of understanding (MoU) for cooperation in nuclear energy, an MoU for cooperation in environmental issues, and two letters of intent on sports and healthcare cooperation. They also finalised a joint action plan for the strategic partnership that includes matching Czech expertise and Indian talent for research in digital, quantum and cyber technology, and agreed to work together on clean energy, including batteries, smart grids and nuclear energy. The two sides also unveiled a dialogue on cybersecurity and an arrangement for cooperation in counter-terrorism initiatives. Rezaul Hasan Laskar is Foreign Editor with the Hindustan Times, which he joined in 2015. He began as a journalist in his hometown of Shillong in northeast India and has worked in newspapers and wire services over the years. He moved to New Delhi in 1997 and initially focused on defence, national security, Jammu and Kashmir and the northeast, while also working of foreign policy and international relations. He has been part of the media delegation accompanying PMs on foreign visits and has reported from destinations ranging from Tibet to Ukraine. Between 2007 and 2013, he was the Press Trust of India correspondent in Pakistan, one of only two Indian journalists allowed to report from the country. He extensively covered Pakistan’s domestic politics and the life of the common people, as well as the fallout of the 2008 Mumbai attacks on India-Pakistan relations and the subsequent trial in Pakistan of the suspects involved in the attack. As part of his reportage in Pakistan, he travelled the breadth of the country, from the Swat Valley to Balochistan. Reza’s first gig in journalism was writing a weekly music column, and music – especially classic rock – remains a keen interest. He is also a movie buff and a keen photographer",
+   "bodyLevel": "fulltext",
+   "country": [
+    "in",
+    "eu"
+   ],
+   "topic": [
+    "eco",
+    "pol"
+   ],
+   "tier": 4,
+   "actor": "第三方",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_htrss",
+   "title_zh": "印度与捷克共和国将双边关系提升为战略伙伴关系，力争5年内贸易额增至3倍 101796956476456",
+   "body_zh": "通过复制链接分享：印度与捷克共和国周四将双边关系提升为战略伙伴关系。总理纳伦德拉·莫迪与捷克总理安德烈·巴比什讨论了加强贸易、技术和国防等领域合作的方法。捷克共和国是莫迪四国之行的第一站。自1993年独立以来，莫迪是首位访问该国的印度总理。莫迪与巴比什会谈后，在联合媒体见面会上表示，双方决定将双边关系升级为战略伙伴关系，为贸易、技术、教育和民间交流合作注入新动力。莫迪用印地语说：“印度和捷克共和国都致力于加强民主价值观、全球和平稳定以及基于规则的国际秩序。”巴比什补充说，捷克共和国将印度视为印太地区最重要的合作伙伴之一。莫迪表示，双方正在开启双边关系的新篇章，此访反映出中欧在印度外交政策中的重要地位。莫迪指出，捷克企业在印度工业发展中发挥了重要作用，既有独立前时期的Bata鞋，也有当代的Skoda汽车；他说，捷克共和国将成为“Viksit Bharat”倡议的重要合作伙伴。他说，印度—欧盟自由贸易协定将为捷克工程和机械行业开辟新机遇，同时也将使印度电子产品、药品、纺织品、信息技术和数字服务惠及捷克民众。他补充说，过去5年双方贸易额已翻番，并设定了未来5年再翻两番的目标。莫迪强调，有必要加强与欧洲的国防合作，包括联合开发军事装备。他说：“印度希望成为捷克共和国和欧洲值得信赖的长期国防合作伙伴。”双方国防工业协会签署了涵盖航空航天等领域的合作协议，两国还敲定了一项双边国防合作计划。巴比什说，捷克共和国的国防工业能够提供技术，帮助印度武装力量实现现代化。双方共达成5项协议，包括安全与流动联合声明、核能合作谅解备忘录、环境问题合作谅解备忘录，以及体育和医疗合作意向书各一份。双方还敲定了战略伙伴关系联合行动计划，内容包括整合捷克专业知识与印度人才，开展数字、量子和网络技术研究，并同意在包括电池、智能电网和核能在内的清洁能源领域携手合作。双方还启动了网络安全对话，并就反恐倡议合作作出安排。Rezaul Hasan Laskar是《Hindustan Times》的外籍新闻编辑，2015年加入该报。他最初在印度东北部家乡Shillong担任记者，多年来一直在报纸和通讯社工作。1997年，他迁至新德里，最初主要报道国防、国家安全、查谟和克什米尔以及东北地区，同时从事外交政策和国际关系报道。他曾作为媒体代表团成员随行历任总理进行外事访问，并从西藏到乌克兰等各地发回报道。2007年至2013年间，他是印度新闻社驻巴基斯坦记者，也是仅有的两名获准从该国报道的印度记者之一。他广泛报道了巴基斯坦国内政治和普通民众的生活，以及2008年孟买袭击事件对印巴关系造成的影响和随后在巴基斯坦对涉案嫌疑人的审判。在巴基斯坦采访期间，他走遍全国各地，从斯瓦特河谷到俾路支斯坦。Reza从事新闻工作的第一份工作是撰写每周音乐专栏，音乐，尤其是经典摇滚，仍是他的一大兴趣。他还是一名电影迷和热衷的摄影者",
+   "snippet_zh": ""
+  },
+  {
+   "title": "ASEAN chief calls on Korea to play bigger role in regional connectivity",
+   "url": "https://www.koreatimes.co.kr/foreignaffairs/20261211/asean-chief-calls-on-korea-to-play-bigger-role-in-regional-connectivity",
+   "domain": "koreatimes.co.kr",
+   "source": "koreatimes.co.kr",
+   "published": "Fri, 11 Dec 2026 04:17:02 GMT",
+   "_dt": 1796962622.0,
+   "ageDays": 0.02,
+   "summary": "The Association of Southeast Asian Nations (ASEAN) is seeking a bigger role for Korea in strengthening regional connectivity as the bloc turns to partners across the Indo-Pacific under a new 10-year strategy. The call came at the 14th ASEAN Connectivity Forum at Mondrian Seoul Itaewon, Thursday, an annual flagship event hosted by the ASEAN-Korea Centre since 2013 for representatives of ASEAN member states to gather in Seoul to discuss ways to advance regional connectivity.",
+   "summary_zh": "东南亚国家联盟（ASEAN）正在寻求韩国在加强区域互联互通方面发挥更大作用。随着该联盟根据一项新的10年战略转向印太地区的合作伙伴，这一倡议在周四于首尔月亮林伊泰厄温酒店举行的第14届东盟互联互通论坛上提出。自2013年以来，东盟—韩国中心每年都会主办这一年度旗舰活动，邀请东盟成员国的代表齐聚首尔，讨论推进区域互联互通的方法。",
+   "summarySource": "fulltext",
+   "body": "The Association of Southeast Asian Nations (ASEAN) is seeking a bigger role for Korea in strengthening regional connectivity as the bloc turns to partners across the Indo-Pacific under a new 10-year strategy. The call came at the 14th ASEAN Connectivity Forum at Mondrian Seoul Itaewon, Thursday, an annual flagship event hosted by the ASEAN-Korea Centre since 2013 for representatives of ASEAN member states to gather in Seoul to discuss ways to advance regional connectivity. The bloc's Master Plan on ASEAN Connectivity (MPAC), which ran from 2016 to 2025, aimed to bring member states closer together. The initiative was succeeded by the recent ASEAN Connectivity Strategic Plan (ACSP) 2026-2035, expanding the agenda into six strategic areas: sustainable infrastructure; smart and sustainable urban development; digital innovation; seamless logistics and supply chains; regulatory excellence and cooperation; and people-to-people connectivity. The new plan places greater emphasis on cooperation with partners beyond the bloc as well, particularly those across the Indo-Pacific. ASEAN's economy has been resilient, growing by 4.9 percent in 2025. But he noted that the performance comes amid a period of profound change where geopolitical and geoeconomic tensions are reshaping production networks. \"Climate risks are testing our infrastructure and communities. Artificial intelligence (AI) is changing how economies create value and how businesses compete,\" Kao said. \"Recent volatility in global energy markets has also shown again how quickly disruption can spread across borders and affect the region. These developments remind us that connectivity is a strategic capability.\" While highlighting that Korea is well positioned to contribute to ASEAN's connectivity agenda, given its status as an ASEAN dialogue partner and Comprehensive Strategic Partner, Kao outlined four areas in which Korea could contribute: digital economy, supply chain connectivity, energy connectivity, and smart and sustainable urban development. Kao said Korea could support the implementation of ASEAN's Digital Economy Framework Agreement (DEFA), which aims to facilitate cross-border flows of goods, services and data, by sharing its expertise in the field of digital economy. He also highlighted AI as a key enabler of the broader connectivity agenda. On supply chain connectivity, Kao stressed that investment and production alone are not enough to ensure resilience, highlighting the need for collective preparedness and coordinated responses to supply chain disruptions. \"The steady progress in negotiations to upgrade the ASEAN-Korea Free Trade Area will further strengthen this foundation,\" he said, expressing hope that negotiations could be concluded by the end of 2027. Korea could share its energy connectivity expertise in grid modernization and cross-border power transmission to support the ASEAN Power Grid, as regional energy demand is projected to rise significantly by 2060. Korea could also contribute to smart and sustainable urban development through city-to-city partnerships and pilot projects, Kao added, drawing on its experience in digital technologies, urban planning, disaster resilience and energy efficiency. \"These four areas are closely interconnected,\" Kao said. \"Digital innovation can make our supply chains more efficient and resilient, and our cities smarter. Sustainable infrastructure can support both industrial competitiveness and urban resilience.\" The forum also highlighted institutional and operational shortcomings that need to be addressed to strengthen regional connectivity. Aladdin Rillo, managing director for policy and operations at the Economic Research Institute for ASEAN and East Asia, said ASEAN had completed around 83 percent of the key measures under MPAC. Though the number seems high, he cautioned that this progress did not necessarily reflect the scale of connectivity improvements needed across the region. According to Rillo, remaining challenges include limited capacity to design and coordinate infrastructure projects across sectors, as projects are often listed by individual sector. He underlined the need for a more holistic approach, treating connectivity initiatives as part of one system and linking them across sectors and dimensions. Having no dedicated fund for connectivity is another challenge to deal with. \"Funding is treated sector by sector, and sometimes this becomes problematic because priorities also differ from project to project,\" he said. With financing generally being secured on a project-by-project basis, Rillo called for stronger governance and institutional capacity. He suggested ASEAN reconsider the role of the ASEAN Connectivity Coordinating Committee, established in 2010 under the ASEAN Coordinating Council, to improve coordination among the various bodies responsible for regional connectivity. \"It is about time to strengthen the technical capacity of bodies. ... In the absence of technical expertise, I don't think ASEAN and the secretariat would be in the best position to implement all these different projects and monitor them effectively,\" Rillo said",
+   "bodyLevel": "fulltext",
+   "country": [
+    "kr"
+   ],
+   "topic": [
+    "eco"
+   ],
+   "tier": 4,
+   "actor": "第三方",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_koreatimes",
+   "title_zh": "东盟秘书长呼吁韩国在区域互联互通中发挥更大作用",
+   "body_zh": "东盟寻求让韩国在加强区域互联互通方面发挥更大作用。随着该集团在新十年战略下转向印太地区的伙伴，东盟正积极争取韩国参与区域互联互通建设。这一呼吁在星期四举行的第14届东盟互联互通论坛上传出。论坛在首尔梨泰院蒙德里安酒店举行，是东盟—韩国中心自2013年以来主办的年度旗舰活动，供东盟成员国代表齐聚首尔，共商推进区域互联互通的办法。该集团的《东盟互联互通总体规划》（MPAC）于2016年至2025年实施，旨在拉近成员国之间的关系。此后推出的《东盟互联互通战略计划》（ACSP）2026—2035将议程拓展至六大战略领域：可持续基础设施；智慧与可持续城市发展；数字创新；无缝物流与供应链；卓越监管与合作；以及人与人之间的互联互通。新计划也更加重视与该集团之外伙伴的合作，尤其是印太地区的伙伴。东盟经济表现出较强韧性，2025年增长4.9%。但他指出，这一成绩是在深刻变局之际取得的，地缘政治和地缘经济紧张局势正在重塑生产网络。高说：“气候风险正在考验我们的基础设施和社区。人工智能（AI）正在改变 economies创造价值的方式以及企业竞争的方式。全球能源市场近期剧烈波动也再次表明，中断能够多迅速地跨越边界并影响本地区。这些发展提醒我们，互联互通是一项战略能力。”在强调韩国凭借其东盟对话伙伴和全面战略伙伴身份，能够为东盟互联互通议程作出贡献的同时，高列出了韩国可以贡献的四个领域：数字经济、供应链互联互通、能源互联互通，以及智慧与可持续城市发展。高表示，韩国可以分享其在数字经济领域的专业知识，支持《东盟数字经济框架协定》（DEFA）的实施；该协定旨在促进货物、服务和数据的跨境流动。他还强调，人工智能是推动更广泛互联互通议程的关键力量。在供应链互联互通方面，高强调，仅靠投资和生产不足以确保韧性，必须为供应链中断做好集体准备并采取协调应对措施。他说：“升级东盟—韩国自由贸易区的谈判若稳步推进，将进一步夯实这一基础。”他希望谈判能在2027年底前完成。随着预计到2060年区域能源需求将显著上升，韩国可以分享其在电网现代化和跨境输电方面的能源互联互通专长，为东盟电网提供支持。高补充说，韩国还可以在智慧与可持续城市发展方面，通过城市间伙伴关系和试点项目作出贡献，并借鉴其在数字技术、城市规划、灾害韧性和能源效率方面的经验。高说：“这四个领域彼此紧密相连。数字创新可以让我们的供应链更高效、更有韧性，也让城市更加智慧。可持续基础设施既可以支撑产业竞争力，也可以增强城市韧性。”论坛还指出，加强区域互联互通需要解决一些制度和运营方面的短板。东盟及东亚经济研究所政策与运营董事总经理阿拉丁·里洛表示，东盟已经完成MPAC约83%的关键措施。尽管这一比例看似很高，但他警告，这一进展未必反映出全区域互联互通改善的实际规模。据里洛称，剩余挑战包括跨部门设计和协调基础设施项目的能力有限，因为项目往往由各部门分别列示。他强调需要采取更整体的方法，将各项互联互通举措视为同一体系的一部分，并在不同部门和维度之间建立联系。互联互通没有专项资金是另一项需要处理的挑战。他说：“资金按部门分别安排，有时这会成为问题，因为不同项目的优先事项也不尽相同。”鉴于融资通常以逐个项目的方式落实，里洛呼吁加强治理和机构能力。他建议东盟重新审视2010年在东盟协调理事会下成立的东盟互联互通协调委员会的作用，以改善负责区域互联互通的不同机构之间的协调。里洛说：“现在该加强各机构的技术能力了……如果缺乏技术专长，我认为东盟及其秘书处就不太可能处于最佳位置，无法有效实施并监测所有这些不同项目”",
+   "snippet_zh": ""
+  },
+  {
+   "title": "Lee visits community center to register new residence at Cheong Wa Dae",
+   "url": "https://www.koreatimes.co.kr/southkorea/politics/20261211/lee-visits-community-center-to-register-new-residence-at-cheong-wa-dae",
+   "domain": "koreatimes.co.kr",
+   "source": "koreatimes.co.kr",
+   "published": "Fri, 11 Dec 2026 04:17:02 GMT",
+   "_dt": 1796962622.0,
+   "ageDays": 0.02,
+   "summary": "President Lee Jae Myung visited a community center near Cheong Wa Dae on Friday to register his new residence at the presidential office compound. Lee moved into the official presidential residence on the Cheong Wa Dae compound Sunday from the Yongsan district. At the community center located just west of Cheong Wa Dae, he submitted a document declaring his new residence and was issued stickers bearing his new address to be affixed to his resident registration card.",
+   "summary_zh": "李在明总统周五访问了青瓦台附近的一家社区中心，在总统府区内登记其新住址。李从首尔龙山区迁入青瓦台园区内的官方总统官邸，并于周日在社区中心提交申报新住址的文件，随后获发印有新地址的贴纸，用于贴在居民身份证上。",
+   "summarySource": "fulltext",
+   "body": "President Lee Jae Myung visited a community center near Cheong Wa Dae on Friday to register his new residence at the presidential office compound. Lee moved into the official presidential residence on the Cheong Wa Dae compound Sunday from the Yongsan district. Since taking office in June last year, Lee and first lady Kim Hea Kyung had been living at the presidential residence in Seoul's Yongsan Ward, which was used by former President Yoon Suk Yeol, who relocated both the presidential office and residence out of Cheong Wa Dae. At the community center located just west of Cheong Wa Dae, he submitted a document declaring his new residence and was issued stickers bearing his new address to be affixed to his resident registration card. An employee at the community center welcomed Lee's move to Jongno Ward",
+   "bodyLevel": "fulltext",
+   "country": [
+    "kr"
+   ],
+   "topic": [
+    "pol"
+   ],
+   "tier": 4,
+   "actor": "第三方",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_koreatimes",
+   "title_zh": "李在明前往社区中心登记新住址，该社区中心位于青瓦台",
+   "body_zh": "李在明总统周五前往青瓦台附近的社区中心，登记其在总统府园区内的新住址。周日，李从龙山区迁入青瓦台园区内的官方总统官邸。自去年6月就任以来，李和第一夫人金惠贞一直居住在首尔龙山区的总统官邸；该处曾由前总统尹锡悦使用，而尹锡悦已将总统办公室和官邸迁出青瓦台。在位于青瓦台正西侧的社区中心，他提交了申报新住址的文件，并获发印有其新地址的贴纸，用于贴在居民登录证上。社区中心的一名工作人员对李搬入钟路区表示欢迎……",
+   "snippet_zh": ""
+  },
+  {
+   "title": "Incheon airport sets new annual int'l passenger record, eyes world's No. 2 spot",
+   "url": "https://www.koreatimes.co.kr/southkorea/20261211/incheon-airport-sets-new-annual-intl-passenger-record-eyes-worlds-no-2-spot",
+   "domain": "koreatimes.co.kr",
+   "source": "koreatimes.co.kr",
+   "published": "Fri, 11 Dec 2026 04:17:02 GMT",
+   "_dt": 1796962622.0,
+   "ageDays": 0.02,
+   "summary": "Incheon International Airport has already broken its all-time annual record for international passenger traffic and is on track to become the world's second-busiest airport this year, trailing a British airport, its operator said Friday. As of Thursday, 73.71 million international passengers had passed through the country's main gateway in Incheon, just west of Seoul, this year, surpassing last year's full-year record of 73.55 million, according to Incheon International Airport Corp. (IIAC).",
+   "summary_zh": "仁川国际机场运营方周五表示，该机场国际旅客吞吐量已打破历史年度纪录，并有望于今年成为全球客流第二繁忙的机场，仅次于英国的一座机场。据仁川国际机场株式会社（IIAC）称，截至周四，今年已有7371万名国际旅客经由位于首尔以西的该国主要门户仁川进出，超过去年全年7355万人的纪录。",
+   "summarySource": "fulltext",
+   "body": "Incheon International Airport has already broken its all-time annual record for international passenger traffic and is on track to become the world's second-busiest airport this year, trailing a British airport, its operator said Friday. As of Thursday, 73.71 million international passengers had passed through the country's main gateway in Incheon, just west of Seoul, this year, surpassing last year's full-year record of 73.55 million, according to Incheon International Airport Corp. (IIAC). IIAC projects the total number of international travelers to rise to some 78 million by the end of the year — a growth expected to lift the Incheon airport by one notch from third place globally last year to second place this year. The Korean airport briefly held the world's No. 1 spot in the first half of this year, handling 38.39 million international passengers, according to data from Airports Council International, before yielding the top position to London Heathrow Airport in the third quarter. The operator attributed the surge in passenger volume to shifting global flight routes. Ongoing military tensions in the Middle East, including the war between the United States and Iran, have redirected traditional air travel demand toward Incheon as a safer transit hub. The number of transfer passengers at Incheon reached 8.04 million between January and November, surpassing the previous full-year record of 7.25 million transfer passengers set in 2024",
+   "bodyLevel": "fulltext",
+   "country": [
+    "kr"
+   ],
+   "topic": [
+    "sec",
+    "eco"
+   ],
+   "tier": 4,
+   "actor": "第三方",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_koreatimes",
+   "title_zh": "仁川机场创下新的年度国际旅客纪录，冲击全球第二",
+   "body_zh": "仁川国际机场已经打破国际旅客吞吐量年度最高纪录，并有望于今年成为全球客流第二繁忙的机场，仅次于英国的一座机场。该机场运营方周五表示，截至周四，今年已有7371万名国际旅客途经位于首尔以西的韩国主要门户仁川国际机场，超过去年全年7355万人的纪录。据仁川国际机场公社（IIAC）预计，到年底国际旅客总数将增至约7800万人。这一增长预计将推动仁川机场的全球排名从去年的第三位升至今年的世界第二。根据国际机场协会的数据，这座韩国机场今年上半年曾短暂位居全球第一，共处理3839万名国际旅客，随后在第三季度将榜首位置让给伦敦希思罗机场。运营方将旅客量激增归因于全球航线调整。中东持续紧张的局势，包括美国与伊朗之间的战争，已使传统航空旅行需求转向仁川，将其视为更安全的中转枢纽。1月至11月，仁川机场的中转旅客达到804万人，超过2024年创下的全年725万名中转旅客纪录……",
+   "snippet_zh": ""
+  },
+  {
+   "title": "Anthropic rolls out AI agent Claude Duet in 150 nations, including S. Korea",
+   "url": "https://www.koreatimes.co.kr/business/20261211/anthropic-rolls-out-ai-agent-claude-duet-in-150-nations-including-s-korea",
+   "domain": "koreatimes.co.kr",
+   "source": "koreatimes.co.kr",
+   "published": "Fri, 11 Dec 2026 04:17:02 GMT",
+   "_dt": 1796962622.0,
+   "ageDays": 0.02,
+   "summary": "Anthropic, the developer behind artificial intelligence (AI) Claude, launched an AI agent in South Korea on Friday, the company said. The U.S. tech company said it officially launched Claude Duet, a proactive AI agent for professionals, in over 150 countries. Anthropic's launch of its AI agent comes a day after Meta Platforms Inc., the company behind Facebook and Instagram, unveiled its AI agent Muse in South Korea.",
+   "summary_zh": "人工智能公司 Anthropic 是人工智能助手 Claude 的开发商。该公司周五宣布，已在韩国推出人工智能代理产品。这家美国科技公司表示，面向专业人士、能够主动执行任务的人工智能代理 Claude Duet 已在150多个国家正式推出。就在 Anthropic 推出人工智能代理的第二天，Facebook 和 Instagram 的母公司 Meta Platforms Inc. 也在韩国发布了人工智能代理 Muse。",
+   "summarySource": "fulltext",
+   "body": "Anthropic, the developer behind artificial intelligence (AI) Claude, launched an AI agent in South Korea on Friday, the company said. The U.S. tech company said it officially launched Claude Duet, a proactive AI agent for professionals, in over 150 countries. The standalone app checks connected tools, like email and calendars, throughout the day and picks up tasks without waiting to be asked, according to a description on the company's website. It is included in Pro, Max, Ultra and Team plans, the company added. Anthropic's launch of its AI agent comes a day after Meta Platforms Inc., the company behind Facebook and Instagram, unveiled its AI agent Muse in South Korea. Early this month, OpenAI also introduced its AI agent Dots, available on its AI model ChatGPT",
+   "bodyLevel": "fulltext",
+   "country": [
+    "kr"
+   ],
+   "topic": [
+    "pol"
+   ],
+   "tier": 4,
+   "actor": "第三方",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_koreatimes",
+   "title_zh": "Anthropic 在包括韩国在内的 150 个国家推出 AI 智能体 Claude Duet",
+   "body_zh": "据公司消息，人工智能公司Anthropic于周五在韩国推出了一款人工智能代理。Anthropic是人工智能模型Claude背后的开发公司。这家美国科技公司表示，已在150多个国家正式推出面向专业人士、具备主动执行能力的AI代理Claude Duet。据该公司网站介绍，这款独立应用会全天检查电子邮件和日历等已连接工具，无需等待用户下达指令便会接手任务。该公司补充称，此应用包含在Pro、Max、Ultra和Team套餐中。Anthropic推出其AI代理的次日，Facebook和Instagram背后的公司Meta Platforms Inc.也在韩国发布了其AI代理Muse。本月初，OpenAI还推出了AI代理Dots，可在人工智能模型ChatGPT上使用……",
+   "snippet_zh": ""
+  },
+  {
+   "title": "Exports up 83% in first 10 days of Dec.",
+   "url": "https://www.koreatimes.co.kr/economy/others/20261211/exports-up-83-in-first-10-days-of-dec",
+   "domain": "koreatimes.co.kr",
+   "source": "koreatimes.co.kr",
+   "published": "Fri, 11 Dec 2026 04:17:02 GMT",
+   "_dt": 1796962622.0,
+   "ageDays": 0.02,
+   "summary": "Korea's exports jumped 83.4 percent from a year earlier during the first 10 days of December, data showed Friday, on the back of solid shipments of semiconductor products. By sector, exports of chips soared 243.8 percent to $18.1 billion. Semiconductors accounted for 48.1 percent of the total exports during the period, up 22.4 percentage points from a year earlier.",
+   "summary_zh": "周五公布的数据显示，12月前10天，韩国出口较上年同期增长83.4%，主要得益于半导体产品出口强劲。按行业划分，芯片出口猛增243.8%，达到181亿美元。半导体占同期出口总额的48.1%，较上年同期上升22.4个百分点。",
+   "summarySource": "fulltext",
+   "body": "Korea's exports jumped 83.4 percent from a year earlier during the first 10 days of December, data showed Friday, on the back of solid shipments of semiconductor products. Outbound shipments reached $37.7 billion in the Dec. 1-10 period, according to the data from the Korea Customs Service, soaring from $20.5 billion posted a year earlier. Imports went up 28.7 percent on-year to $26.5 billion over the cited period, resulting in a trade surplus of $11.1 billion. It marked the highest amount for any 10-day period. The previous record was $35.1 billion posted in September. By sector, exports of chips soared 243.8 percent to $18.1 billion. Semiconductors accounted for 48.1 percent of the total exports during the period, up 22.4 percentage points from a year earlier. Outbound shipments of petroleum products moved up 30.4 percent to $1.94 billion, and those of computer accessories gained 251.7 percent to $1.69 billion. By destination, exports to China jumped 135.7 percent to $9.9 billion, and those to the United States added 81 percent to $6.46 billion. Outbound shipments to Vietnam and the European Union added 55.3 percent and 95.5 percent, respectively, to $3.3 billion and $3.11 billion. Korea's annual exports through Thursday came to $1.08 trillion, up 65 percent from a year earlier. The trade surplus over the period came to $354 billion",
+   "bodyLevel": "fulltext",
+   "country": [
+    "vn",
+    "eu"
+   ],
+   "topic": [
+    "eco",
+    "ene"
+   ],
+   "tier": 4,
+   "actor": "第三方",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_koreatimes",
+   "title_zh": "12月前10天出口增长83%",
+   "body_zh": "数据显示，韩国出口额在12月前10天较上年同期增长83.4%，主要得益于半导体产品出口强劲。韩国关税厅数据显示，12月1日至10日期间，韩国出口额达到377亿美元，较上年同期的205亿美元大幅上升。同期进口额同比增长28.7%，达到265亿美元，顺差为111亿美元。这创下任何一个10天period的最高金额。此前纪录是9月创下的351亿美元。按行业划分，芯片出口额增长243.8%，达到181亿美元。半导体在该期间出口总额中的占比为48.1%，较上年同期提高22.4个百分点。石油产品出口额增长30.4%，达到19.4亿美元；计算机配件出口额增长251.7%，达到16.9亿美元。按目的地划分，对中国出口额增长135.7%，达到99亿美元；对美国出口额增长81%，达到64.6亿美元。对越南和欧盟的出口额分别增长55.3%和95.5%，分别达到33亿美元和31.1亿美元。截至周四，韩国年度出口额达到1.08万亿美元，较上年同期增长65%。同期贸易顺差达到3540亿美元",
+   "snippet_zh": ""
+  },
+  {
+   "title": "Bourse operator activates sell-side sidecar for KOSPI on sharp fall",
+   "url": "https://www.koreatimes.co.kr/economy/20261211/bourse-operator-activates-sell-side-sidecar-for-kospi-on-sharp-fall",
+   "domain": "koreatimes.co.kr",
+   "source": "koreatimes.co.kr",
+   "published": "Fri, 11 Dec 2026 04:17:02 GMT",
+   "_dt": 1796962622.0,
+   "ageDays": 0.02,
+   "summary": "Korea's bourse operator on Friday activated a sell-side sidecar for the benchmark Korea Composite Stock Price Index (KOSPI) as the index sank sharply. Program trading for the KOSPI-listed shares was suspended for five minutes from 9:08 a.m., according to the Korea Exchange (KRX). The KOSPI shed 227.59 points, or 4.25 percent, to 5,123.50 as of 9:10 a.m. The decline came as fears emerged over the funding of artificial intelligence (AI) projects and more rate hikes by the Federal Reserve.",
+   "summary_zh": "韩国交易所周五对基准韩国综合股价指数（KOSPI）启动卖出侧临时停牌机制，以应对指数大幅下挫。据韩国交易所（KRX）消息，KOSPI上市股票的程序化交易自上午9时08分起暂停5分钟。截至上午9时10分，KOSPI下跌227.59点，跌幅4.25%，报5,123.50点。此次下跌之际，市场出现了对人工智能（AI）项目融资以及美联储进一步加息的担忧。",
+   "summarySource": "fulltext",
+   "body": "Korea's bourse operator on Friday activated a sell-side sidecar for the benchmark Korea Composite Stock Price Index (KOSPI) as the index sank sharply. Program trading for the KOSPI-listed shares was suspended for five minutes from 9:08 a.m., according to the Korea Exchange (KRX). The KOSPI shed 227.59 points, or 4.25 percent, to 5,123.50 as of 9:10 a.m. The decline came as fears emerged over the funding of artificial intelligence (AI) projects and more rate hikes by the Federal Reserve. A sell-side sidecar is triggered when the KOSPI 200 Futures Index falls 5 percent or more for at least one minute",
+   "bodyLevel": "fulltext",
+   "country": [
+    "af"
+   ],
+   "topic": [
+    "pol"
+   ],
+   "tier": 4,
+   "actor": "第三方",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_koreatimes",
+   "title_zh": "韩国综合股价指数大幅下跌之际，交易所启动卖出侧临时停牌机制",
+   "body_zh": "韩国交易所运营商周五针对基准的韩国综合股价指数（KOSPI）启动卖出侧临时停牌机制，原因是该指数大幅下挫。据韩国交易所（KRX）消息，在KOSPI上市股票的程序化交易自上午9时08分起暂停5分钟。截至上午9时10分，KOSPI下跌227.59点，跌幅4.25%，报5,123.50点。此次下跌之际，市场对人工智能（AI）项目的融资以及美联储进一步加息的担忧升温。当KOSPI 200期货指数下跌至少5%并持续至少1分钟时，即触发卖出侧临时停牌机制",
+   "snippet_zh": ""
+  },
+  {
+   "title": "Seoul stocks sharply down late Friday morning amid woes over AI funding, Fed rates",
+   "url": "https://www.koreatimes.co.kr/economy/20261211/seoul-stocks-sharply-down-late-friday-morning-amid-woes-over-ai-funding-fed-rates",
+   "domain": "koreatimes.co.kr",
+   "source": "koreatimes.co.kr",
+   "published": "Fri, 11 Dec 2026 04:17:02 GMT",
+   "_dt": 1796962622.0,
+   "ageDays": 0.02,
+   "summary": "Seoul stocks widened their losses late Friday morning, as investors dumped tech heavyweights amid continued woes over artificial intelligence (AI) funding and more rate hikes by the Federal Reserve. Overnight, major stock indexes closed sharply lower, as a recent halt in a major AI data center project sapped investor appetite. Though price increases slowed for the month of November, the annual rate was still higher than the Fed's target level, suggesting the U.S. central bank could hike rates again going forward.",
+   "summary_zh": "周五上午临近收盘时，首尔股市跌幅扩大；随着人工智能（AI）融资持续面临困境，加之美联储可能进一步加息，投资者纷纷抛售科技权重股。隔夜，主要股指大幅收低，原因是近期一个大型AI数据中心项目暂停，削弱了投资者的热情。尽管11月份的物价涨幅放缓，但年率仍高于美联储的目标水平，表明美国央行今后可能再次加息。",
+   "summarySource": "fulltext",
+   "body": "Seoul stocks widened their losses late Friday morning, as investors dumped tech heavyweights amid continued woes over artificial intelligence (AI) funding and more rate hikes by the Federal Reserve. After opening nearly 4 percent lower, the benchmark Korea Composite Stock Price Index (KOSPI) fell 232.16 points, or 4.34 percent, to 5,118.93, as of 11:25 a.m. The sharp drop had triggered the Korea Exchange to issue a sell-side sidecar soon after the opening bell, suspending program trading for five minutes. Overnight, major stock indexes closed sharply lower, as a recent halt in a major AI data center project sapped investor appetite. Investors are also concerned over the latest inflation data in the United States. Though price increases slowed for the month of November, the annual rate was still higher than the Fed's target level, suggesting the U.S. central bank could hike rates again going forward. Chip behemoths Samsung Electronics and SK hynix sank 5.35 percent and 7.26 percent, respectively. Carmaker Hyundai Motor slid 2.07 percent, defense giant Hanwha Aerospace lost 3.46 percent, and battery maker LG Energy Solution retreated 0.44 percent. The Korean won was trading at 1,333.2 won against the U.S. dollar as of 11:20 a.m., down 1.1 won from the previous stock trading session's close",
+   "bodyLevel": "fulltext",
+   "country": [
+    "kr"
+   ],
+   "topic": [
+    "eco",
+    "sec"
+   ],
+   "tier": 4,
+   "actor": "第三方",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_koreatimes",
+   "title_zh": "周五上午首尔股市大幅下跌，AI 融资及美联储利率问题引发担忧",
+   "body_zh": "首尔股市周五上午扩大跌幅。随着人工智能（AI）融资困境持续，且美联储可能进一步加息，投资者抛售科技权重股。开盘后，韩国综合股价指数（KOSPI）一度下跌近4%；截至上午11时25分，该指数下跌232.16点，跌幅为4.34%，报5,118.93点。股市大跌促使韩国交易所开盘后不久启动卖出侧边机制，暂停程序化交易5分钟。隔夜，主要股指大幅收低，因为一个大型人工智能数据中心项目近期暂停，削弱了投资者的投资热情。投资者还担忧美国最新的通胀数据。尽管11月份的物价涨幅放缓，但年通胀率仍高于美联储的目标水平，表明美国央行未来可能再次加息。芯片巨头Samsung Electronics和SK hynix分别下跌5.35%和7.26%。汽车制造商Hyundai Motor下跌2.07%，防务巨头Hanwha Aerospace下跌3.46%，电池制造商LG Energy Solution下跌0.44%。截至上午11时20分，韩元兑美元汇率为1,333.2韩元，较上一交易日收盘时下跌1.1韩元",
+   "snippet_zh": ""
+  },
+  {
+   "title": "N. Korea silent on missile launches for 2nd day",
+   "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261211/n-korea-silent-on-missile-launches-for-2nd-day",
+   "domain": "koreatimes.co.kr",
+   "source": "koreatimes.co.kr",
+   "published": "Fri, 11 Dec 2026 04:17:02 GMT",
+   "_dt": 1796962622.0,
+   "ageDays": 0.02,
+   "summary": "North Korea stayed silent for a second straight day early Friday about this week's back-to-back launches of ballistic missiles toward the East Sea. South Korea's military said it detected multiple short-range ballistic missiles fired from the Pyongyang area toward its eastern waters on both Wednesday and Thursday.",
+   "summary_zh": "朝鲜周五清晨连续第二天对本周连续向东海发射弹道导弹一事保持沉默。韩国军方表示，韩国军方探测到周三和周四均有多枚从平壤地区发射、飞向韩国东部水域的短程弹道导弹。",
+   "summarySource": "fulltext",
+   "body": "North Korea stayed silent for a second straight day early Friday about this week's back-to-back launches of ballistic missiles toward the East Sea. South Korea's military said it detected multiple short-range ballistic missiles fired from the Pyongyang area toward its eastern waters on both Wednesday and Thursday. Neither the state-run Korean Central News Agency (KCNA) nor the Rodong Sinmun, one of the North's most widely read newspapers, had mentioned the launches as of 7 a.m. North Korean state media usually report the country's missile tests the following morning, though that pattern has been inconsistent this year. The launches were widely seen as a protest against Seoul and Washington's denuclearization push. South Korean and U.S. officials met for nuclear deterrence talks in Washington on Monday and Tuesday, where they reaffirmed their shared goal of denuclearizing the North. Kim Yo-jong, the powerful sister of North Korean leader Kim Jong-un, and the North's foreign ministry have both since denounced the denuclearization call, saying the North's nuclear arsenal is not up for negotiation",
+   "bodyLevel": "fulltext",
+   "country": [
+    "kr"
+   ],
+   "topic": [
+    "pol",
+    "ene"
+   ],
+   "tier": 4,
+   "actor": "第三方",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_koreatimes",
+   "title_zh": "朝鲜连续第 2 天对导弹发射保持沉默",
+   "body_zh": "朝鲜连续第二天保持沉默，没有就本周连续两天向东海发射弹道导弹一事发表评论。韩国军方称，周三和周四均侦测到从平壤地区射向其东部水域的多枚短程弹道导弹。截至美国东部时间上午7时，朝鲜官方的朝鲜中央通讯社（KCNA）和朝鲜最受欢迎的报纸之一《劳动新闻》均未提及此次发射。朝鲜官方媒体通常会在次日清晨报道该国的导弹试射，但今年这一做法并不稳定。外界普遍认为，此次发射是对首尔和华盛顿推动无核化的抗议。韩国和美国官员周一和周二在华盛顿举行核威慑会谈，重申共同实现朝鲜无核化的目标。朝鲜领导人金正恩权势强大的妹妹金与正以及朝鲜外交部此后均谴责了无核化呼吁，称朝鲜的核武库不在谈判之列",
+   "snippet_zh": ""
+  },
+  {
+   "title": "Argentine IT giant Globant sees S. Korea as key hub for AI transformation: executive",
+   "url": "https://www.koreatimes.co.kr/business/20261211/argentine-it-giant-globant-sees-s-korea-as-key-hub-for-ai-transformation-executive",
+   "domain": "koreatimes.co.kr",
+   "source": "koreatimes.co.kr",
+   "published": "Fri, 11 Dec 2026 04:17:02 GMT",
+   "_dt": 1796962622.0,
+   "ageDays": 0.02,
+   "summary": "Argentine tech outsourcing specialist Globant sees South Korea as one of the most attractive countries to increase its presence in, as it looks to expand its footprint in Asia, an executive from the company said. Kevin Janzen, the chief executive officer (CEO) of Games & EdTech AI Studio at Globant, made the remarks in an exclusive interview with Yonhap News Agency in Seoul on Wednesday.",
+   "summary_zh": "阿根廷科技外包企业Globant的一名高管表示，在扩大亚洲业务布局的过程中，Globant认为韩国是最值得加大业务存在的国家之一。Globant旗下Games & EdTech AI Studio首席执行官Kevin Janzen周三在首尔接受韩联社独家采访时发表了上述言论。",
+   "summarySource": "fulltext",
+   "body": "Argentine tech outsourcing specialist Globant sees South Korea as one of the most attractive countries to increase its presence in, as it looks to expand its footprint in Asia, an executive from the company said. Kevin Janzen, the chief executive officer (CEO) of Games & EdTech AI Studio at Globant, made the remarks in an exclusive interview with Yonhap News Agency in Seoul on Wednesday. The executive was visiting Seoul as one of the main speakers at COMEUP 2026, a startup event hosted by South Korea's Ministry of SMEs and Startups. \"That means coming often and showing a presence and building relationships (in South Korea),\" he said. \"And as we find more traction, we will certainly invest in having local teams as well.\" Founded in 2003, Globant is the first Latin American software company to go public on the New York Stock Exchange. It builds custom software, digital products and enterprise artificial intelligence (AI) systems for large corporations, such as Walt Disney, Google and game publisher Riot Games. The company divides its workforce into individual \"studios\" that act like a boutique firm dedicated to a specific industry, such as financial services, media, games and healthcare. Globant has recently diversified its business model with the launch of Glob.AI in August, an AI-native services platform. The platform has specialized AI agents -- operating in units called \"AI Pods\" -- that execute software engineering and digital transformation tasks across hundreds of large language models (LLMs) under the supervision of Globant engineers. South Korea is expected to become an important market for such an AI transformation that Globant is embarking on, due to its openness to new technologies, Janzen said. Especially in the gaming space, which his studio specializes in, AI could help improve various stages of the game development pipeline from test automation to game engineering, such as remastering old games, and even to expediting the prototyping of ideas so that studios could become more experimental, he explained. AI could help expedite the development of game IPs here in South Korea too, he said, noting the company has started talking to firms, especially on the video game side, to explore how it can help local companies bring great IP to a global audience. The executive hoped Globant could build a portfolio of clients and expand into services here, similar to how the company expanded its footprint in Spain, where one very large client became what he described as a \"gravitational force,\" and allowed Globant to open an office and hire hundreds of people to work in Madrid. \"We would love to have offices here, and to eventually have large teams here as well,\" Janzen said, noting the company is based in 35 different countries with some 50 offices. For Globant, the appeal of expanding to South Korea goes beyond business metrics. It stems from a shared sense of momentum between the two countries, the executive said. Argentina and South Korea share a common history of shifting from being under the shadow of larger economic powers in their respective regions, to becoming the \"protagonist,\" now dictating trends, Janzen said. \"We plan to continue that path of a presence, learning from every meeting that we have, and hopefully when we have a clearer presence here, that it's one that's meaningful for the market, and one that will last for many years,\" the executive commented",
+   "bodyLevel": "fulltext",
+   "country": [
+    "kr"
+   ],
+   "topic": [
+    "pol",
+    "eco"
+   ],
+   "tier": 4,
+   "actor": "第三方",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_koreatimes",
+   "title_zh": "阿根廷 IT 巨头 Globant 高管称，韩国将成为 AI 转型的关键枢纽",
+   "body_zh": "阿根廷科技外包专家Globant首席执行官表示，随着公司寻求扩大在亚洲的业务布局，韩国是其增加业务存在最具吸引力的国家之一。Globant旗下Games & EdTech AI Studio首席执行官Kevin Janzen周三在首尔接受韩联社独家采访时表示了上述看法。他此次访问首尔，担任由韩国中小企业和初创企业部主办的创业活动COMEUP 2026的主要演讲嘉宾之一。\n\n他说：“这意味着要经常来到这里，展现业务存在感，并在韩国建立关系。随着我们获得更大的发展势头，我们也一定会投资组建本地团队。”\n\nGlobant成立于2003年，是首家在纽约证券交易所上市的拉丁美洲软件公司。公司为Walt Disney、Google和游戏发行商Riot Games等大型企业开发定制软件、数字产品和企业人工智能系统。该公司将员工划分为各个独立的“工作室”，每个工作室都像一家专注于特定行业的精品公司，涵盖金融服务、媒体、游戏和医疗保健等领域。\n\nGlobant最近通过在8月推出人工智能原生服务平台Glob.AI，实现了业务模式的多元化。该平台配备专业人工智能智能体，以“AI Pods”为单位运行，在Globant工程师的监督下，利用数百种大型语言模型执行软件工程和数字化转型任务。\n\nJanzen表示，由于韩国对新技术持开放态度，预计韩国将成为Globant正在推进的人工智能转型的重要市场。他解释道，特别是在其工作室所专注的游戏领域，人工智能可以帮助改进游戏开发流程的各个环节，从测试自动化到游戏工程，例如重制经典游戏，甚至加快创意原型开发，让工作室能够开展更多创新试验。\n\n他还表示，人工智能同样可以帮助加快韩国游戏知识产权的开发。公司已开始与韩国企业，尤其是电子游戏领域的企业展开洽谈，探索如何帮助本土公司将优秀知识产权推向全球受众。\n\n这位高管希望Globant能够在韩国建立客户组合并拓展相关业务，就像公司此前在西班牙扩大业务版图一样。Janzen称，西班牙一家大型客户发挥了引力作用，使Globant得以在马德里开设办公室并招募数百名员工。他说：“我们非常希望能在韩国设立办公室，并最终在这里建立大型团队。”他指出，Globant的业务遍及35个国家，设有约50个办公室。\n\n对Globant而言，拓展韩国业务的吸引力不仅体现在商业指标上，还源于两国共同的发展势头。Janzen表示，阿根廷和韩国都曾处于各自地区更大经济势力的阴影之下，如今已成为引领趋势的“主角”。\n\n这位高管评论道：“我们计划继续推进在韩国的布局，从每一次会面中汲取经验；希望当我们在韩国建立更清晰的业务存在感时，它能够对市场产生真正意义，并持续多年。”",
+   "snippet_zh": ""
+  },
+  {
+   "title": "Korea's abortion pill approval reignites debate over access, safety",
+   "url": "https://www.koreatimes.co.kr/southkorea/society/20261211/koreas-abortion-pill-approval-reignites-debate-over-access-safety",
+   "domain": "koreatimes.co.kr",
+   "source": "koreatimes.co.kr",
+   "published": "Fri, 11 Dec 2026 04:17:02 GMT",
+   "_dt": 1796962622.0,
+   "ageDays": 0.02,
+   "summary": "Doctors seek legal safeguards, while women's groups call for insurance coverage Korea's approval of an abortion pill is drawing calls for caution from doctors, support from women's groups and opposition from religious groups. The mixed response highlights a broader debate over whether legal safeguards or wider access should come first.",
+   "summary_zh": "医生寻求法律保障，而妇女团体则呼吁将堕胎药纳入韩国批准使用的保险保障范围。韩国批准一种堕胎药，正引发医生呼吁谨慎对待、妇女团体表示支持以及宗教团体表示反对。各方反应不一凸显出一场更广泛的辩论：法律保障与扩大药物可及性，究竟何者应优先。",
+   "summarySource": "fulltext",
+   "body": "Doctors seek legal safeguards, while women's groups call for insurance coverage Korea's approval of an abortion pill is drawing calls for caution from doctors, support from women's groups and opposition from religious groups. The mixed response highlights a broader debate over whether legal safeguards or wider access should come first. The Ministry of Food and Drug Safety on Wednesday announced its authorization of Mifegymiso, an imported drug for terminating pregnancies, in line with the government's September plan to introduce abortion medication. The move comes amid a prolonged legislative vacuum following the Constitutional Court’s 2019 ruling that the criminalization of abortion was unconstitutional. Lawmakers have remained gridlocked over the issue, leaving follow-up legislation on matters such as permissible gestational limits stalled for years. In the absence of a clear regulatory framework, abortion pills have circulated illicitly, fueling calls for their formal introduction into the medical system. During a Cabinet meeting in July, President Lee Jae Myung instructed officials to discuss allowing such drugs. Mifegymiso is approved for terminating intrauterine pregnancies of up to nine weeks and must not be used if an ectopic pregnancy is suspected or confirmed. While there is no age restriction, the Ministry of Gender Equality and Family is considering whether to require parental or guardian consent for minors. Only medical institutions that complete required training and submit a safe-use agreement can receive the drug. For the first two years, doctors must prescribe and dispense it in person at the facility. They must also observe patients on site for up to three hours after dosing to check for adverse reactions. Doctors warned that introducing the drug before related legislation is in place could create further legal and ethical uncertainty in clinical practice. Lee Sang-hoon, a professor of obstetrics and gynecology at Korea University Anam Hospital, acknowledged that the government appears to be proceeding with caution, but stressed the need for a legal framework. \"There are difficulties because the drug is being rolled out before related laws are in place, leaving no standards. For example, there is no age limit on prescriptions. Minors should obviously come with a guardian, but in practice they may not. Such matters need to be set by law,\" Lee said. Lee added that doctors are also concerned because the drug has never been introduced in Korea and its efficacy and side effects remain unclear. \"Overseas cases and studies exist, but with no domestic research, we do not really know how it will work for Korean patients. So even with approval, I doubt doctors will be quick to prescribe it,\" Lee said. Lee Jae-kwan, chairman of the Korean Society of Obstetrics and Gynecology, also said the society wants the relevant laws revised before the drug is distributed. Lee said a safe management system will be the key concern once the drug is in use, citing Mifegymiso's distinctive characteristics. \"For most drugs, side effects and individual properties are crucial. With this one, I believe how it is used and managed matters more than its pharmacology. That includes age requirements and the system for handling complications. So, it should be distributed only after thorough management guidelines are in place,\" Lee added. The Korean Association of Obstetricians and Gynecologists said Wednesday that complications such as heavy bleeding, incomplete abortion and infection can arise even after patients go home, calling for follow-up care linked to emergency services available at night and on weekends. Women's groups, however, welcomed the decision. The Korea Women's Political Network on Wednesday called the approval a hard-won achievement by women and civil society. \"Access to the approved drug must be guaranteed without delay, exclusion or discrimination based on cost, region or how medical institutions operate,\" the network said, calling for a 12-week usage window, expanded public health care and national health insurance coverage. Meanwhile, religious groups opposed the approval. The Catholic Bishops' Conference of Korea expressed deep concern Thursday, saying the decision disregards fetal life. \"At nine weeks, a fetus is a unique human being with a beating heart and growing limbs,\" the conference said, adding that the church teaches that human life must be absolutely respected and protected from conception. It also noted the drug was approved before related laws and systems were in place",
+   "bodyLevel": "fulltext",
+   "country": [
+    "af"
+   ],
+   "topic": [
+    "pol"
+   ],
+   "tier": 4,
+   "actor": "第三方",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_koreatimes",
+   "title_zh": "韩国批准堕胎药，再次引发有关获取途径和安全性的争论",
+   "body_zh": "医生寻求法律保障，妇女团体则呼吁将堕胎药纳入医保。韩国批准堕胎药之际，医生呼吁谨慎行事，妇女团体表示支持，宗教团体则反对这一决定。各方反应不一，反映出围绕应优先确立法律保障还是扩大药物可及性的更广泛争论。韩国食品药品安全部周三宣布，批准进口终止妊娠药物Mifegymiso，此举符合政府9月提出的引入堕胎药物计划。自宪法法院2019年裁定将堕胎刑事化违宪后，韩国长期出现立法真空，议员在该问题上始终僵持不下，有关允许堕胎的孕周上限等后续立法已停滞多年。在缺乏明确监管框架的情况下，堕胎药一直通过非正规渠道流通，促成了将其正式纳入医疗体系的呼声。7月举行内阁会议时，李在明总统指示官员讨论允许使用此类药物。Mifegymiso获准用于终止孕龄不超过9周的宫内妊娠；如果怀疑或确认异位妊娠，则不得使用。虽然该药没有年龄限制，但韩国性别平等与家庭部正研究是否要求未成年人取得父母或监护人同意。只有完成规定培训并提交安全使用协议的医疗机构才能获得该药。在最初两年内，医生必须在医疗机构面对面开处方并发放药物，还须在患者服药后于院内观察最长3小时，以检查不良反应。医生警告称，在相关立法出台前引入这种药物，可能给临床实践带来更多法律和伦理不确定性。高丽大学安岩医院妇产科教授李相勋表示，政府似乎正谨慎推进，但强调必须建立法律框架。李说：“目前存在困难，因为相关法律尚未出台就推广这种药物，导致没有统一标准。例如，处方没有年龄限制。未成年人显然应由监护人陪同，但实际上可能并非如此。这类事项需要法律规定。”他补充道，医生也对此感到担忧，因为这种药物从未在韩国引入，其疗效和副作用仍不明确。李说：“海外已有相关案例和研究，但由于没有国内研究，我们并不真正了解它对韩国患者的效果。因此，即使已经获批，我也怀疑医生不会很快开具处方。”韩国妇产科学会会长李在官也表示，该会希望在药物发放前修订相关法律。李指出，一旦该药投入使用，安全管理体系将是关键问题，Mifegymiso具有一些不同寻常的特点。李说：“对大多数药物而言，副作用和个体差异至关重要。但对于这种药，我认为如何使用和管理比其药理特性更重要，其中包括年龄要求和并发症处理体系。因此，只有在完善的管理指南出台后才能发放。”韩国妇产科医师协会周三表示，即使患者回家后，仍可能出现大出血、不完全流产和感染等并发症，因此需要与夜间及周末可提供的急诊服务衔接的后续护理。不过，妇女团体对这一决定表示欢迎。韩国女性政治网络周三称，批准该药是妇女和公民社会来之不易的成果。该网络说：“必须确保所有人均能获得获批药物，不应因费用、地区或医疗机构运营方式而延迟、排斥或歧视任何群体。”该网络呼吁设置12周的使用期限、扩大公共医疗覆盖，并将该药纳入国民健康保险。与此同时，宗教团体反对批准该药。韩国天主教主教会议周四表示深切担忧，称这一决定无视胎儿生命。会议说：“怀孕9周时，胎儿已是具有跳动心脏和正在发育四肢的独特生命。”会议还指出，教会的教义要求从受孕开始就绝对尊重并保护人的生命，并强调该药是在相关法律和制度尚未建立前获批的……",
+   "snippet_zh": ""
+  },
+  {
+   "title": "[WEEKENDER] How did National Museum of Korea's MU:DS turn seated Bodhisattva into sales hit?",
+   "url": "https://www.koreatimes.co.kr/southkorea/20261211/weekender-how-did-national-museum-of-koreas-muds-turn-seated-bodhisattva-into-sales-hit",
+   "domain": "koreatimes.co.kr",
+   "source": "koreatimes.co.kr",
+   "published": "Fri, 11 Dec 2026 04:17:02 GMT",
+   "_dt": 1796962622.0,
+   "ageDays": 0.02,
+   "summary": "New York’s Museum of Modern Art boasts Vincent van Gogh’s \"The Starry Night.\" What, then, is the signature collection of the National Museum of Korea (NMK)? Many would readily point to its two gilt-bronze Pensive Bodhisattva statues, which are National Treasures No. 78 and No. 83.",
+   "summary_zh": "纽约现代艺术博物馆拥有文森特·梵高的《星月夜》。那么，韩国国立博物馆（NMK）的标志性藏品是什么？许多人会毫不犹豫地指出其两尊鎏金铜沉思菩萨像，它们分别是第78号和第83号国宝。",
+   "summarySource": "fulltext",
+   "body": "The Louvre Museum in France has Leonardo da Vinci’s \"Mona Lisa,\" while the British Museum in the U.K. is home to the Rosetta stone. New York’s Museum of Modern Art boasts Vincent van Gogh’s \"The Starry Night.\" What, then, is the signature collection of the National Museum of Korea (NMK)? Many would readily point to its two gilt-bronze Pensive Bodhisattva statues, which are National Treasures No. 78 and No. 83. With their gently lowered eyes and subtle smiles, the statues seem at once benevolent and deeply immersed in thought. Their extraordinary sculptural beauty is awe-inspiring even to those unfamiliar with their historical significance. A major factor in establishing the Pensive Bodhisattva as the face of the NMK has been MU:DS, the museum’s merchandise brand. The name combines “museum” and “goods,” and its miniature Pensive Bodhisattva figurine, launched in December 2020, became a runaway hit. Today, the statue has found its way into the homes of countless museum visitors, sitting on shelves and desks as a decorative object that transforms the atmosphere of a space. The miniature sparked a buying frenzy after it became known that BTS member RM owned one. Six years after its release, it remains one of MU:DS’ signature best-selling items. Kim Mi-kyung, head of the merchandise business division at the National Museum Foundation of Korea, who spearheaded the project, shares the story and strategies behind the transformation of museum souvenirs into products that can even draw customers into overnight queues in her book \"The Sensibility of Today,\" published in September. Kim, a product planner with 25 years of experience who joined the foundation in 2016 after working at Woongjin Foods and Samyang Group, told Hankook Ilbo in a telephone interview on Nov. 9 that museum souvenirs had evolved beyond simple “proof that someone had visited a museum” into “objects that express one’s personal taste.” In other words, they had acquired the value of special collectibles rather than remaining predictable, formulaic souvenirs. The success of MU:DS is reflected in the numbers. Its sales reached 41.337 billion won ($28.5 million) in 2025, nearly doubling from the previous year. The Magpie and Tiger Badge, selected through a 2024 design competition, sold approximately 90,000 units last year, generating 1.3 billion won in revenue. The Three Tipsy Scholars Color-Changing Shot Glass Set also sold 60,000 units, bringing in 1.5 billion won. Industry observers largely agree that MU:DS contributed to the NMK’s record-breaking attendance of 6.5 million visitors during the same period, as well as the increase in foreign visitors. The brand is also seen as proof that public institutions can develop appealing merchandise brands just as successfully as private companies. Kim identifies the runaway success of the miniature Pensive Bodhisattva as the turning point in changing public perceptions of museum merchandise. What was the secret? The starting point was the need to create a product with intrinsic value. After conducting consumer research, Kim concluded that successful merchandise needed to meet three criteria: meaningfulness, by bringing Korean culture closer to everyday life; rarity, by offering something not commonly found on the market; and marketability, by making consumers want to use the product themselves. The miniature Pensive Bodhisattva was designed with all three in mind, with particular attention paid to its marketability. The result was a phenomenal success, and its impact went beyond the popularity of a single item. “People who had never been interested in museums began learning about artifacts through MU:DS, and that created a cycle in which they subsequently visited the museum to see the original works for themselves,” Kim said. Scenes that would once have been unimaginable have become increasingly common: people in their 20s and 30s lining up before opening time to buy the Magpie and Tiger Badge, or choosing museums as dating destinations. A new cultural trend has taken shape. The Three Tipsy Scholars Color-Changing Mini Shot Glass Set, developed through a 2023 competition, is another example of reinterpreting the value of cultural artifacts to appeal to contemporary tastes. The glasses are made with thermochromic pigment that changes color according to temperature. When a cold drink is poured into them, the scholars’ faces printed on the glasses turn red, making them look as if they are getting drunk. Kim said she sensed the product's potential when the scholars' flushed faces prompted laughter during the judging process. “I don't think treating artifacts with solemnity is the only way to show respect for them. Our ancestors must also have laughed, enjoyed themselves and surrounded themselves with beautiful objects,” she said. “One of the principles I consider important is that we can be free in how we present an artifact while remaining faithful to its essence.” Even if a product planner wants to simplify or alter certain features to make an item more entertaining, historical context and academic accuracy must not be compromised. Kim said this often requires balancing the perspectives of curators and researchers with those of museum visitors. “Historical facts must be thoroughly examined, but we need to take a more flexible approach to how we express them,” she said. “Ultimately, curators and our team share the same goal: helping more people discover the value of our cultural heritage and feel closer to it.” With a focus on the idea that consumers are buying products with value rather than simply inexpensive items, the foundation has also embarked on bolder ventures. This has included developing high-end merchandise in collaboration with regional museums, with some items priced at more than 1 million won. The most expensive item currently available on the MU:DS website is the Mythical Animal Mirror Guarding a Tomb, priced at 1.1 million won ($825). Inspired by the Jinmyosu, a mythical animal believed to guard tombs and one of the signature artifacts of the Gongju National Museum, the item is a wooden mirror. The Daedongyeojido Scroll, priced at well over 500,000 won, proved so popular that it sold out even during its second online release. Other items, including the Tiger Print Intaglio and the Hoja Object, priced in the upper 400,000 won range, are also currently sold out. Of course, merchandise priced between 300,000 won and 1 million won does not sell as rapidly as items costing less than 100,000 won. Nevertheless, Kim said the customer base spans a broad range of age groups, including consumers in their 20s and 30s. “People are not buying these items simply because they are expensive or rare. They are drawn to the way artists reinterpret artifacts through their own distinctive sensibilities,” she said. While products that offer an accessible introduction to cultural heritage are important, Kim believes there should also be merchandise that allows people to experience the artistic value of cultural heritage more deeply through contemporary craftsmanship. MU:DS is also expanding overseas. The foundation opened permanent MU:DS exhibition spaces in Hong Kong in October last year, Los Angeles in May this year and Malaysia in October. In the first half of next year, it plans to continue its collaboration with the Korean Cultural Center in Sweden. It is also considering entering the Swedish market through local retail outlets. Until now, MU:DS products have primarily been introduced overseas through exhibitions and trade fairs. Going forward, however, the foundation plans to pursue a more systematic expansion into international markets through partnerships with foreign museums, collaborations with global brands and the expansion of overseas distribution channels. Kim is confident that MU:DS has considerable potential to succeed internationally. “Even if overseas consumers are unfamiliar with the historical background of the artifacts, they can still appreciate the forms, colors and designs of MU:DS products,” she said. “The ability to recognize beauty can transcend national boundaries, even when people come from different cultural backgrounds.” Ultimately, she said, the goal is to communicate the stories embedded in cultural heritage through museum merchandise. In the early stages of its overseas expansion, the brand plans to focus on products whose designs are likely to appeal to international consumers, while exploring ways to naturally introduce the stories of Korean history and culture behind them. “We want to develop MU:DS beyond a souvenir brand that people buy when visiting Korea into a cultural brand that people anywhere in the world can choose simply because it reflects their personal taste,” Kim said. This article by Lee So-ra of the Hankook Ilbo, the sister publication of The Korea Times, was translated by a generative AI system and edited by The Korea Times",
+   "bodyLevel": "fulltext",
+   "country": [
+    "eu"
+   ],
+   "topic": [
+    "pol"
+   ],
+   "tier": 4,
+   "actor": "第三方",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_koreatimes",
+   "title_zh": "[周末特辑] 韩国国立中央博物馆的 MU:DS 如何将坐姿菩萨塑像打造为销售爆款？",
+   "body_zh": "法国卢浮宫收藏着列奥纳多·达·芬奇的《蒙娜丽莎》，英国大英博物馆则拥有罗塞塔石碑。纽约现代艺术博物馆以文森特·梵高的《星夜》闻名。那么，韩国国立博物馆（NMK）的代表性藏品究竟是什么？许多人不假思索便会指出其两尊鎏金铜坐佛，它们分别是国宝第78号和第83号。这两尊雕像双目低垂、微笑含蓄，既显得慈悲，又仿佛陷入沉思。即使不了解其历史意义，其非凡的雕塑之美也足以令人惊叹。推动坐佛成为NMK门面代表的重要因素，是博物馆的文创品牌MU:DS。这个名称结合了“museum”和“goods”，其迷你坐佛手办于2020年12月推出后迅速走红。如今，这尊雕像已经进入无数博物馆参观者的家中，作为摆放在书架和书桌上的装饰品，为空间增添别样氛围。在得知BTS成员RM拥有一尊后，迷你坐佛手办引发了抢购热。发行六年后，它仍是MU:DS的代表性畅销商品之一。主导这一项目的韩国国立博物馆财团商品业务部门负责人金美京，在9月出版的著作《今日的感性》中，分享了将博物馆纪念品转变为令顾客甚至愿意彻夜排队的商品背后的故事与策略。金美京是一位拥有25年经验的产品企划人员。她曾在Woongjin Foods和Samyang Group工作，2016年加入财团。11月9日，她接受《韩民族日报》电话采访时表示，博物馆纪念品已经超越单纯证明“有人到访过博物馆”的功能，转变为“表达个人品味的物件”。换言之，它们已经具备特殊收藏品的价值，不再是千篇一律、可预测的纪念品。MU:DS的成功反映在一系列数据上。2025年，其销售额达到413.37亿韩元（2850万美元），较上一年接近翻倍。通过2024年设计竞赛选拔的《喜鹊与虎徽章》去年售出约9万件，营收13亿韩元。《三位醉儒变色shot杯套装》也售出6万套，营收15亿韩元。业内人士普遍认为，在同一时期，MU:DS推动NMK访客人数创下650万人次的纪录，也促进了外国访客增长。该品牌还被视为一种证明，说明公共机构同样可以像私人企业一样成功打造颇具吸引力的文创品牌。金美京将迷你坐佛手办的超凡成功视为扭转公众对博物馆商品看法的转折点。秘诀是什么？起点在于创造一件具备内在价值的产品。在开展消费者调研后，金美京得出结论：成功的商品必须满足三项标准，即通过拉近韩国文化与日常生活的关系来赋予意义；通过提供市场上不常见的物品来体现稀缺性；通过让消费者想亲自使用商品来营造市场吸引力。迷你坐佛手办的设计兼顾了所有三项标准，尤其重视市场吸引力。结果，它取得了非凡的成功，影响也超出了单一商品的热度。金美京说：“过去从未对博物馆感兴趣的人开始通过MU:DS了解文物，由此形成一种循环：他们随后前往博物馆，亲眼观看原作。”过去难以想象的场景如今越来越常见：20多岁和30多岁的年轻人赶在开门前排队购买《喜鹊与虎徽章》，或将博物馆选为约会目的地。一种新的文化潮流已经形成。通过2023年竞赛开发出的《三位醉儒变色迷你shot杯套装》，是重新诠释文化文物价值、迎合当代品味的又一例证。这些杯子采用热致变色颜料制作，会随温度变化而改变颜色。倒入冷饮后，杯上印刷的儒生面孔会变红，看起来仿佛喝醉了。金美京说，评委看到儒生涨红的脸庞并哄堂大笑时，她便察觉到了这款产品的潜力。她说：“我不认为只有以庄重态度对待文物，才是尊重文物的唯一方式。我们的祖先也必定会欢笑、享乐，并让美丽物件环绕在身边。我认为的一项重要原则是，在忠实于文物本质的前提下，我们可以自由地呈现文物。”即使产品企划人员想简化或改变某些特征，让商品更具趣味，也绝不能牺牲历史背景和学术准确性。金美京说，这往往需要协调策展人和研究人员的视角与博物馆参观者的视角。她说：“历史事实必须经过充分审查，但我们需要采用更灵活的方式来表达它们。归根结底，策展人和我们的团队目标一致：帮助更多人发现文化遗产的价值，并与之产生更亲近的联系。”在着重强调消费者购买的是具有价值的产品，而非单纯低价商品的同时，财团也开始推进更大胆的业务。这包括与地方博物馆合作开发高端商品，部分商品定价超过100万韩元。目前MU:DS网站上价格最高的商品是售价110万韩元（825美元）的《守墓神兽镜》。这是一面木镜，其灵感来自Jinmyosu——一种被认为能够守护陵墓的神话动物，也是公州国立博物馆的代表性文物之一。售价超过50万韩元的《大东 yeojido卷轴》极为畅销，即使在线上第二次发售时也很快售罄。包括《虎纹凹版》和《Hoja Objects》在内的其他商品，定价处于40万韩元中段，目前也已售罄。当然，定价在30万韩元至100万韩元之间的商品，销量远不及价格低于10万韩元的商品。尽管如此，金美京表示，顾客群体涵盖各个年龄层，包括20多岁和30多岁的消费者。她说：“人们购买这些商品，并非仅仅因为它们昂贵或稀有；真正吸引他们的是艺术家以自身独特感知重新诠释文物的方式。”金美京认为，既要提供让人们轻松接触文化遗产的商品，也应有其他商品，让人通过当代工艺更深入地体验文化遗产的艺术价值。MU:DS也在向海外拓展。财团于去年10月在香港、今年5月在洛杉矶以及10月在马来西亚开设了MU:DS常设展览空间。明年上半年，财团计划继续与韩国文化中心在瑞典展开合作，也在考虑通过当地零售渠道进入瑞典市场。迄今为止，MU:DS产品主要通过展览和贸易博览会向海外推出。今后，财团计划通过与外国博物馆合作、与全球品牌联手以及拓展海外分销渠道，更系统地进军国际市场。金美京相信，MU:DS在国际市场取得成功的潜力可观。她说：“即便海外消费者不熟悉文物的历史背景，他们仍然可以欣赏MU:DS产品的造型、色彩和设计。识别美的能力能够跨越国界，即使人们来自不同的文化背景。归根结底，她表示，目标是借助博物馆商品传达文化蕴含的故事。在海外扩张初期，该品牌计划重点开发设计可能吸引国际消费者的商品，同时探索如何自然地介绍其背后的韩国历史与文化故事。金美京说：“我们希望把MU:DS发展成一种文化品牌，而不只是人们到访韩国时购买的纪念品品牌，让世界各地的人仅仅因为它体现个人品味就可以选择它。”这篇由《韩国时报》的姊妹刊物《韩民族日报》记者李素拉撰写、由生成式AI系统翻译并经《韩国时报》编辑的文章。",
+   "snippet_zh": ""
+  },
+  {
+   "title": "강금실 \"정치적 중립 확고히…취임하면 방미부터 추진\"(종합)",
+   "url": "https://www.yna.co.kr/view/AKR20261211068551504",
+   "domain": "yna.co.kr",
+   "source": "yna.co.kr",
+   "published": "Fri, 11 Dec 2026 13:16:06 +0900",
+   "_dt": 1796962566.0,
+   "ageDays": 0.02,
+   "summary": "(서울=연합뉴스) 하채림 기자 = 강금실 국가정보원장 후보자는 11일 \"그 어느 때보다도 조직(국정원)의 수장은 헌법 수호 의지를 분명히 하고 정치적 중립을 확고히 지켜내야 한다\"고 말했다. 강 후보자는 이날 국회 정보위원회에서 진행된 인사청문회 모두발언에서 국정원 운영 방향에 관해 '12·3 내란'을 언급하며 \"청산 과정이 있었지만 아직 과도기를 겪고 있다\"며 헌법 가치 수호와 정치적 중립의 중요성을 이같이 강조했다. 그는 \"정부 업무에 있어 중립은 타협할 수 없는 기본 원칙\"이라며 \"권력의 기관이 아니라 오직 실력으로 인정받는 정보기관을 지향하겠다\"고 다짐했다.",
+   "summary_zh": "（首尔＝韩联社）记者河彩林报道：国家情报院院长候选人姜金实11日表示：“国家情报院院长无论何时都应明确守护宪法的决心，并坚定维护政治中立。”姜候选人在当天下午举行的国会情报委员会人事听证会上就国家情报院的运营方向发表全部发言，提及“12·3内乱”，并强调：“尽管经历了清算过程，但国家仍在经历过渡阶段。”他同时强调守护宪法价值和坚持政治中立的重要性，并表示：“在政府工作中，中立是不可妥协的基本原则。我们将努力打造一个不再是权力机构、而是仅凭实力赢得认可的情报机构。”",
+   "summarySource": "fulltext",
+   "body": "(서울=연합뉴스) 하채림 기자 = 강금실 국가정보원장 후보자는 11일 \"그 어느 때보다도 조직(국정원)의 수장은 헌법 수호 의지를 분명히 하고 정치적 중립을 확고히 지켜내야 한다\"고 말했다. 강 후보자는 이날 국회 정보위원회에서 진행된 인사청문회 모두발언에서 국정원 운영 방향에 관해 '12·3 내란'을 언급하며 \"청산 과정이 있었지만 아직 과도기를 겪고 있다\"며 헌법 가치 수호와 정치적 중립의 중요성을 이같이 강조했다. 그는 \"정부 업무에 있어 중립은 타협할 수 없는 기본 원칙\"이라며 \"권력의 기관이 아니라 오직 실력으로 인정받는 정보기관을 지향하겠다\"고 다짐했다. 앞서 청와대는 강 후보자를 이종석 국정원장의 후임으로 발표하면서 \"권력기관의 중립을 지켜온 소신으로 국정원에 대한 민주적 통제를 강화\"할 적임자라고 소개한 바 있다. 강 후보자는 \"청문회를 준비하면서 국정원이 법무부보다 오히려 더 법과 원칙에 예민해야 하는 조직임을 인식했다\"며 \"국정원에 있는 수많은 전문가들과 함께 국정원을 헌법 수호 원칙과 법률에 기반하여 국가와 국민께 헌신하는 더욱 유능한 조직으로 발전시키겠다\"고 거듭 강조했다. 강 후보자는 \"안보 수호는 헌법적 가치를 실현하는 일\"이라고 전제한 뒤 \"우리 헌법은 평화통일을 지향하며 침략전쟁을 부인한다\"며 \"이러한 토대 위에서 한반도 비핵화는 포기할 수 없는 목표\"라고 강조했다. 북한에 대해서는 \"핵, 미사일 등으로 우리 안보를 위협하지만 평화 공존을 위해 대화와 협력해야 할 대상이라는 사실도 부인할 수 없다\"며 \"이 같은 북한의 이중적 지위 때문에 대북 관계는 더욱 균형된 시각으로 국익 중심의 실용주의 관점에서 접근해야 된다\"는 소신을 피력했다. 강 후보자는 야권을 중심으로 '친중 성향' 우려를 의식한 듯 한미동맹의 가치를 역설하고, 미국이 설립한 아시아재단 이사 활동 이력 등 미국과 접점을 강조하는 데 공을 들였다. 모두발언에서 '한미동맹의 가치'를 안보에 관한 소신으로 함께 꼽으면서 \"국익 중심의 실용적 관점에서 한미 정보 협력을 더욱 강화하고 양국이 공동 이익을 키우고 넓혀갈 수 있도록 적극 지원해야 한다\"고 말했다. 이어진 질의에서도 \"한미 간의 정보협력 강화야말로 한반도 평화를 지키는 키(key)라고 본다\"며 \"만일에 국정원장이 되면 맨 처음 미국 방문부터 추진하고자 한다\"고 말했다. 국민의힘 소속 한기호 의원이 한미 간 정보 공유가 회복돼야 한다고 지적한 데 대해 수긍하면서 나온 답변이다. 강 후보자는 또 \"지금 국정원에서 미국을 방문해 정보협력 강화 협의를 하고 있고, (위성락) 국가안보실장도 (미국에) 가 있다\"고 설명했다. 더불어민주당 소속 박지원 의원이 북미대화 성사 전망을 묻자 강 후보자는 \"(북미) 양쪽이 좀 수요도 있고, 여러 가지 행보를 보면 조금 적극적인 모습들이 나타나고 있어서 가능성이 있다고 본다\"고 답변했다. 그는 북미 정상회담과 함께 남북 정상회담이 이뤄져야 한다는 박 의원의 의견에도 공감하면서 \"그렇게 되는 것이 가장 이상적\"이라고 밝혔다. 이달 1일 베이징에서 열린 북중 정상회담의 결과로 볼 때 시진핑 중국 국가주석이 북핵을 사실상 인정했다는 박 의원의 평가에는 \"정상회담에서 군사 안건이 다뤄지지 않았기 때문에, 그것만 가지고 핵에 대해 (중국의) 태도가 바뀌었다고는 생각하지 않는다\"고 말했다. 제보는 카카오톡 okjebo <저작권자(c) 연합뉴스, 무단 전재-재배포, AI 학습 및 활용 금지> 2026/12/11 13:16 송고 2026년12월11일 13시16분 송고 (서울=연합뉴스) 이동해 기자 = 강금실 국가정보원장 후보자가 11일 국회 정보위원회에서 열린 인사청문회에서 선서하고 있다. 2026.12.11 eastsea@yna.co.kr (서울=연합뉴스) 이동해 기자 = 강금실 국가정보원장 후보자가 11일 국회 정보위원회에서 열린 인사청문회에서 선서를 마친 뒤 이양수 위원장에게 선서문을 전달하고 있다. 2026.12.11 eastsea@yna.co.kr (서울=연합뉴스) 이동해 기자 = 강금실 국가정보원장 후보자가 11일 국회 정보위원회에서 열린 인사청문회에서 발언하고 있다. 2026.12.11 eastsea@yna.co.kr (서울=연합뉴스) 이동해 기자 = 강금실 국가정보원장 후보자가 11일 국회 정보위원회에서 열린 인사청문회에서 발언하고 있다. 2026.12.11 eastsea@yna.co.kr",
+   "bodyLevel": "fulltext",
+   "country": [
+    "kr"
+   ],
+   "topic": [
+    "pol"
+   ],
+   "tier": 4,
+   "actor": "第三方",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_yonhap_kr",
+   "title_zh": "韩国企划财政部长官金起士：“将坚定维护政治中立……若就任，将优先推进访美行程”（综合报道）",
+   "body_zh": "（首尔=韩联社）哈采林记者 = 国家情报院院长候选人姜金实11日表示：“国家情报院负责人无论何时都要明确守护宪法的决心，并坚定维护政治中立。”姜候选人在当天的国会情报委员会人事听证会上发表全部发言时，就国家情报院的运营方向提及“12·3内乱”，并表示：“虽然经历了清场过程，但目前仍处于过渡期。”他强调，守护宪法价值与坚持政治中立至关重要。他说：“在政府工作中，中立是不可妥协的基本原则。”他还承诺：“我们将努力打造的不是权力机构，而是一个仅凭实力获得认可的情报机构。”此前，青瓦台宣布姜候选人出任国家情报院院长李钟锡的继任者，并介绍称，他是“始终维护权力机构中立、具有坚定信念的合适人选，将加强对国家情报院的民主监督”。姜候选人说：“在准备听证会的过程中，我认识到，国家情报院这个组织甚至要比法务部更加重视法律与原则。”他再次强调：“我将与国家情报院的众多专家一道，把国家情报院发展成以守护宪法原则、遵守法律为基础，奉献国家和人民的更有效能的机构。”姜候选人强调：“维护国家安全是实现宪法价值的工作。”随后表示：“我们的宪法以和平统一为目标，并否认侵略战争。”他强调：“在这一基础上，朝鲜半岛无核化是不能放弃的目标。”谈及朝鲜，他说：“不可否认，朝鲜通过核、导弹等手段威胁我国安全，但同时也是为了和平共处而必须进行对话与合作的对象。”他表达了这样的信念：“鉴于朝鲜具有这种双重属性，对朝关系应从更加平衡的视角出发，以国家利益为中心的务实主义原则加以处理。”姜候选人似乎顾及到了以在野党为中心的“亲华倾向”担忧，因此着力强调韩美同盟的价值，突出自己曾任美国创立的亚洲基金会理事等经历，以强调与美国之间的联系。在全部发言中，他将“韩美同盟的价值”同时列为涉及国家安全的信念，并表示：“应从以国家利益为中心的务实角度出发，进一步加强韩美情报合作，并积极支持两国扩大共同利益。”在随后的问答中，他又说：“我认为，加强韩美情报合作正是维护朝鲜半岛和平的关键。”他说：“如果我出任国家情报院院长，首先就要推动访问美国。”对于国民力量党议员韩基浩指出韩美之间应恢复情报共享，他表示赞同并作出上述回答。姜候选人还解释说：“目前国家情报院正在访问美国，商讨加强情报合作事宜，（卫星乐）国家安全室长也已经（前往美国）。”当民主劳动党议员朴智勋询问北美对话取得成果的前景时，姜候选人回答说：“从（北美）双方都有一些需求，以及近期动向来看，已经显现出一些更积极的态度，因此我认为是有可能的。”他也赞同朴议员关于应举行北美首脑会谈和南北首脑会谈的意见，并表示：“那样才是最理想的结果。”朴议员根据本月1日在北京举行的北中首脑会谈结果评价称，中国国家主席习近平实际上承认了朝核问题。对此，姜候选人表示：“由于首脑会谈没有讨论军事议题，不能仅凭这一点就认为（中国）对核问题的态度发生了变化。”请通过KakaoTalk okjebo联系 <copyright(c) 韩联社，禁止擅自转载和再分发，禁止用于AI学习及使用> 2026/12/11 13:16发送 2026年12月11日13时16分发送（首尔=韩联社）李东海记者 = 国家情报院院长候选人姜金实11日在国会情报委员会举行的人事听证会上宣誓。2026.12.11 eastsea@yna.co.kr（首尔=韩联社）李东海记者 = 国家情报院院长候选人姜金实11日在国会情报委员会举行的人事听证会上完成宣誓后，向委员长李良秀递交誓词。2026.12.11 eastsea@yna.co.kr（首尔=韩联社）李东海记者 = 国家情报院院长候选人姜金实11日在国会情报委员会举行的人事听证会上发言。2026.12.11 eastsea@yna.co.kr（首尔=韩联社）李东海记者 = 国家情报院院长候选人姜金实11日在国会情报委员会举行的人事听证会上发言。2026.12.11 eastsea@yna.co.kr",
+   "snippet_zh": ""
+  },
+  {
+   "title": "Jobs, not GDP figures, should measure Ghana’s growth",
+   "url": "https://www.myjoyonline.com/jobs-not-gdp-figures-should-measure-ghanas-growth-kareweh/",
+   "domain": "myjoyonline.com",
+   "source": "MyJoyOnline（加纳）",
+   "published": "Fri, 11 Dec 2026 04:14:52 +0000",
+   "_dt": 1796962492.0,
+   "ageDays": 0.02,
+   "summary": "General Secretary of the Ghana Agricultural Workers Union (GAWU), Mr Edward Kareweh, has challenged the government to measure the country’s economic performance by the jobs it creates rather than relying mainly on headline growth figures. Mr Kareweh argued that the country needed to rethink the type of growth it was pursuing and identify the sectors capable of absorbing the growing number of people entering the labour market.",
+   "summary_zh": "加纳农业工人联合会（GAWU）秘书长老爱德华·卡雷瓦先生质疑政府应以创造的就业岗位衡量国家经济表现，而非主要依赖总体增长数据。卡雷瓦先生认为，尼日利亚? 抱歉，尼日利亚? 抱歉，该国? 抱歉：该国需要重新思考所追求的增长类型，并确定能够吸纳越来越多进入劳动力市场人员的行业。",
+   "summarySource": "fulltext",
+   "body": "General Secretary of the Ghana Agricultural Workers Union (GAWU), Mr Edward Kareweh, has challenged the government to measure the country’s economic performance by the jobs it creates rather than relying mainly on headline growth figures. He said economic expansion would have little meaning for ordinary Ghanaians if it did not translate into employment opportunities, particularly in productive sectors such as agriculture and manufacturing. Mr Kareweh argued that the country needed to rethink the type of growth it was pursuing and identify the sectors capable of absorbing the growing number of people entering the labour market. “Whenever we don't see jobs coming out, then we don't have growth,” he said on JoyNews’ PM Express on Thursday, December 10. He maintained that job creation should be treated as a key measure of economic progress, rather than depending on figures that did not clearly reflect expansion in manufacturing, agriculture and employment. Mr Kareweh said policymakers must also take account of the educational and skills profile of the Ghanaian workforce when designing employment programmes. He observed that the workforce included people with basic and senior high school education, as well as university graduates, and questioned whether the jobs being created matched their qualifications and capabilities. “What type of jobs are you going to create for them?” he asked. His comments come amid renewed debate about the quality and inclusiveness of Ghana’s economic recovery, following the release of the latest national accounts figures. The Ghana Statistical Service (GSS) reported that the economy expanded by 6.9 per cent in the third quarter of 2026, up from 5.3 per cent in the corresponding period of 2025. The services sector grew by nine per cent, while industry recorded 5.7 per cent growth. Agriculture, however, expanded by 3.8 per cent, down from 8.6 per cent a year earlier. The labour market figures present a further challenge. GSS data for the first three quarters of 2025 put the national unemployment rate at an average of 12.8 per cent, while unemployment among people aged 15 to 24 averaged 32.4 per cent. About 19.1 per cent of young people in that age group were not in employment, education or training. The statistics also show that more than 70 per cent of employed people were working in the informal sector, highlighting concerns about the availability of secure and decent jobs. For Mr Kareweh, the central question is therefore not simply how fast the economy is expanding, but whether that expansion is generating work and opportunities for people across different educational and skills backgrounds. His call places particular emphasis on agriculture and manufacturing, sectors he identified as important components of economic growth and potential sources of employment",
+   "bodyLevel": "fulltext",
+   "country": [
+    "gh"
+   ],
+   "topic": [
+    "eco"
+   ],
+   "tier": 4,
+   "actor": "第三方",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_myjoyonline",
+   "title_zh": "衡量加纳增长应看就业，而非GDP数字",
+   "body_zh": "加纳农业工人工会（GAWU）秘书长爱德华·卡雷瓦先生呼吁政府，以就业岗位的创造情况衡量该国经济表现，而不是主要依赖表面上的增长数字。他说，如果经济增长未能转化为就业机会，特别是农业和制造业等生产部门的就业机会，那么经济扩张对普通加纳民众而言便没有多大意义。卡雷瓦先生认为，该国需要重新思考所追求的增长模式，并找出能够吸纳不断增加的劳动力 entrants 的部门。他于12月10日星期四在JoyNews《PM Express》节目中表示：“每当我们看不到就业岗位增加时，就说明我们没有增长。”他坚持认为，创造就业应被视为衡量经济进展的关键指标，而不应依赖那些无法清楚反映制造业、农业和就业扩张情况的数字。卡雷瓦先生表示，政策制定者在设计就业项目时，也必须考虑加纳劳动力的教育程度和技能结构。他指出，劳动力群体中既有接受基础中等教育和高中学历教育的人，也有大学毕业生，并质疑正在创造的岗位是否与他们的资历和能力相匹配。他问道：“你们打算为他们创造什么样的就业岗位？”在最新国民账户数据公布后，加纳围绕经济复苏的质量和包容性再次展开讨论。加纳统计局（GSS）报告称，2026年第三季度经济同比增长6.9%，高于2025年同期的5.3%。服务业增长9%，工业增长5.7%。然而，农业增长3.8%，低于一年前的8.6%。劳动力市场数据带来了进一步挑战。GSS数据显示，2025年前三个季度全国失业率平均为12.8%，15至24岁人群的失业率平均为32.4%。该年龄段约有19.1%的年轻人没有就业，也没有接受教育或培训。统计数据还显示，超过70%的就业人口在非正规部门工作，这凸显了人们对稳定、体面岗位可获得性的担忧。因此，对卡雷瓦先生而言，核心问题不只是经济扩张速度有多快，而是这种扩张是否为不同教育和技能背景的人创造了工作岗位和机会。他的呼吁特别强调农业和制造业，并将这两个领域列为经济增长的重要组成部分以及潜在的就业来源。",
+   "snippet_zh": ""
+  },
+  {
+   "title": "In New Fiscal Audit, NEITI Uncovers N9.9tn Gap in Revenue Remittances to Federation",
+   "url": "https://www.thisdaylive.com/2026/12/11/in-new-fiscal-audit-neiti-uncovers-n9-9tn-gap-in-revenue-remittances-to-federation/",
+   "domain": "thisdaylive.com",
+   "source": "ThisDay（尼日利亚）",
+   "published": "Fri, 11 Dec 2026 04:12:10 +0000",
+   "_dt": 1796962330.0,
+   "ageDays": 0.02,
+   "summary": "According to NEITI, of the N9.91 trillion revenue variance, the report identified NNPC’s 2024 dividend of N4.33 trillion, of which only N243.5 billion, representing 5.6 per cent, was actually remitted to the Federation Account. NEITI recommended a coordinated revenue recovery and reconciliation framework, with public disclosure of corrective measures and recoveries made since the audit period.",
+   "summary_zh": "据尼日利亚国家石油公司（NNPC）向尼日尔经济与可持续发展研究院（NEITI）提交的数据，在9.91万亿奈拉的收入差额中，该报告查明尼日利亚国家石油公司2024年的股息为4.33万亿奈拉，其中实际汇入联邦账户的仅有2435亿奈拉，占5.6%。尼日尔经济与可持续发展研究院建议建立协调一致的收入追缴与核对框架，并公开审计期以来采取的整改措施及追缴款项。",
+   "summarySource": "fulltext",
+   "body": "• Says despite increased revenues, states underspending on education, healthcare • Questions utilisation of funds earmarked for economic diversification The Nigeria Extractive Industries Transparency Initiative (NEITI) yesterday announced that it uncovered a N9.91 trillion gap between revenues generated by key federal government agencies and amounts actually remitted into the Federation Account in 2024. The findings, contained in the sixth cycle of the statutory audit conducted under the NEITI Act 2007 and the global Extractive Industries Transparency Initiative (EITI) Standard, also exposed what it described as questionable deductions from NNPC’s declared dividend. It further raised questions over substantial consultancy and legal expenses from the Excess Crude Account (ECA), and the diversion of resources earmarked for economic diversification to other purposes. According to NEITI, of the N9.91 trillion revenue variance, the report identified NNPC’s 2024 dividend of N4.33 trillion, of which only N243.5 billion, representing 5.6 per cent, was actually remitted to the Federation Account. While N3.73 trillion was reportedly settled through a net-off arrangement, another N332 billion was deducted as withholding tax. NEITI said the documentation made available to its auditors did not establish the propriety of the deductions. The remaining N29.5 billion related to timing differences in Nigeria Customs Service remittances. NEITI said the observations had been communicated to NNPC, which undertook to respond, but no response had been received before the audit was concluded. NEITI’s Executive Secretary, Sarkin Adar, said the audit was designed to move the national conversation beyond the amounts allocated to governments to how the funds were spent and whether they delivered tangible improvements in citizens’ lives. “The conversation on public revenue management in Nigeria must move beyond how much money governments receive to what they do with the money. Increased revenue allocations must translate into functional schools, accessible healthcare, better roads, employment opportunities and improved living conditions. Ultimately, the true measure of our natural resource wealth is the quality of life of our citizens,” he said. NEITI recommended a coordinated revenue recovery and reconciliation framework, with public disclosure of corrective measures and recoveries made since the audit period. Another major concern, according to NEITI, was the utilisation of the Excess Crude Account (ECA), from which N3.599 trillion was disbursed during the period under review. Of this amount, N536.3 billion, representing 14.9 per cent of total disbursements, it said, was classified as consultancy fees, while another N240 billion went into legal and mediation costs. NEITI questioned the basis for the consultancy payments and urged the Office of the Accountant General of the Federation to disclose the underlying contracts, beneficiaries and approving authorities. The audit also found that disbursements from the account exceeded receipts, leaving a closing balance of approximately N200 billion. It called for stronger expenditure controls and a sustainable replenishment framework to preserve the ECA’s original purpose of cushioning the economy against revenue shocks. At the subnational level, the audit found that the 20 states examined, including the Federal Capital Territory (FCT), recorded aggregate Federation Account receipts of N8.72 trillion, representing 147.5 per cent of their budgetary projections. However, the increased inflows, it pointed out, did not translate into corresponding implementation of development budgets, particularly in education and healthcare. Aggregate capital expenditure stood at N5.25 trillion, representing 68.4 per cent of the N7.68 trillion capital budget, with several states recording weak execution in critical social sectors. The report also identified significant weaknesses in fiscal planning, noting that 17 of the 20 states either made no provision or inadequate provisions for statutory deductions. It attributed the challenges partly to overdependence on Federation Account allocations, weak internally generated revenue and unrealistic financing projections. Osun State emerged as the best performer among the states reviewed, recording a capital budget implementation rate of 99.7 per cent. Adar warned that increased allocations and financial autonomy would mean little without transparency and accountability, particularly at the state and local government levels. “Financial autonomy without transparency and accountability cannot deliver the development Nigerians expect. Every citizen has a right to know how much their state and local governments receive, how these resources are spent and what projects and services they finance,” he said. The audit also examined allocations to the country’s 774 local government councils, with N3.39 trillion recorded in the annual gross allocation schedule reviewed. Lagos State’s 20 councils accounted for N344.94 billion, Kano’s 44 councils received N181.50 billion, Rivers’ 23 councils got N163.57 billion, while Oyo’s 33 councils accounted for N143 billion. NEITI called for regular public disclosure of local government revenues, budgets, expenditure, procurement and project implementation records, particularly against the backdrop of ongoing reforms to strengthen financial autonomy at the grassroots. The report also raised concerns over the management of the Development of Natural Resources Fund, established to support mineral resource development and reduce the country’s dependence on petroleum revenues. Of the N268.63 billion disbursed by the fund, only N28.81 billion, representing 10.73 per cent, went directly to the Solid Minerals Development Fund. Other disbursements included N51.1 billion to the National Emergency Management Agency (NEMA) and N35 billion for overhead expenditure by government agencies. NEITI said the expenditure pattern was inconsistent with the fund’s core mandate, questioning the extent to which resources intended to promote mineral development and economic diversification were being deployed for those purposes. It recommended stronger legislative safeguards and expenditure controls to protect the fund from spending unrelated to its statutory objectives. On the constitutionally prescribed 13 per cent derivation revenue, the audit confirmed that the N714.94 billion shared among the nine oil-producing states agreed with aggregate Federation Account Allocation Committee (FAAC) schedules. However, it maintained that discrepancies emerged in the financial records of some beneficiary states. According to NEITI, Edo State reported N93.5 billion more in derivation receipts than the FAAC records, while Anambra State recorded an excess of N22.2 billion. NEITI said it could not provide assurance on Edo State’s derivation receipts pending reconciliation of the figures. It called for the reconciliation of discrepancies, public disclosure of derivation receipts and expenditure, and greater accountability for projects and development in oil-producing communities. The audit also identified gaps in the utilisation and disclosure of funds by statutory beneficiary agencies. In the tertiary education sector, the report found that of the N704.6 billion available to the Tertiary Education Trust Fund (TETFund), only N556.1 billion, representing 78.9 per cent, was disbursed, leaving N148.5 billion undisbursed. Given the infrastructure, research and human capital development needs of Nigerian tertiary institutions, NEITI recommended that TETFund develop a disbursement acceleration and utilisation plan within 90 days of receiving formal notification to address institutional bottlenecks and outstanding interventions. Similarly, it stated that the Niger Delta Development Commission (NDDC) recorded receipts of N1.05 trillion and expenditure of N933.9 billion, comprising N643.7 billion for development projects and N290.2 billion for operational costs. However, the audit identified disclosure gaps relating to emergency projects, scholarship programmes and beneficiary monitoring. Similarly, N79.5 billion classified as other administrative expenses by the Nigerian Content Development and Monitoring Board (NCDMB), it said lacked sufficient itemised disclosures. According to the report, the Nigeria Sovereign Investment Authority (NSIA), however, recorded positive investment performance across its three statutory funds. On the overall management of statutory beneficiary agencies, NEITI called for stronger expenditure controls, project monitoring, financial disclosures and performance evaluation. The audit, which also examined the distribution of revenues across the three tiers of government and five federal statutory beneficiary agencies, was intended to establish whether public resources were being managed in accordance with statutory obligations and translated into development outcomes. Adar stressed that publication of the findings would be meaningless without concrete action by the relevant authorities. “NEITI’s responsibility does not end with the publication of audit reports. These findings must lead to corrective actions, recovery of outstanding revenues where applicable, stronger institutions and better public expenditure decisions. “We call on the federal government, states, local governments, the legislature and statutory beneficiary agencies to act on these recommendations. Transparency without accountability and measurable development outcomes is an unfinished assignment,” he said. Founded on January 22, 1995, THISDAY is published by THISDAY NEWSPAPERS LTD., 35 Creek Road Apapa, Lagos, Nigeria with offices in 36 states of Nigeria , the Federal Capital Territory and around the world. It is Nigeria’s most authoritative news media available on all platforms for the political, business, professional and diplomatic elite and broader middle classes while serving as the meeting point of new ideas, culture and technology for the aspirationals and millennials. The newspaper is a public trust dedicated to the pursuit of truth and reason covering a range of issues from breaking news to politics, business, the markets, the arts, sports and community to the crossroads of people and society. You can email us at: hello@thisdaylive.com or visit our contact us page",
+   "bodyLevel": "fulltext",
+   "country": [
+    "ng"
+   ],
+   "topic": [
+    "eco",
+    "ene"
+   ],
+   "tier": 3,
+   "actor": "当事国政府",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_thisday",
+   "title_zh": "最新财政审计中，尼日利亚经济透明度委员会发现向联邦政府解缴收入的款项存在 9.9 万亿奈拉缺口",
+   "body_zh": "• 表示尽管收入增加，各州在教育和医疗保健方面仍存在支出不足的情况 • 质疑指定用于经济多元化的资金使用情况\n\n尼日利亚采掘业透明度倡议（NEITI）昨日宣布，在2024年主要联邦政府机构产生的收入与实际汇入联邦账户的金额之间，发现了9.91万亿奈拉的差额。\n\n此次调查结果包含在依据《2007年NEITI法》和全球采掘业透明度倡议（EITI）标准开展的第六轮法定审计中，还揭露了其所称的尼日利亚国家石油公司（NNPC）申报股息中存在的可疑扣减。报告进一步对超额原油账户（ECA）的大额咨询和法律支出，以及将指定用于经济多元化的资源转作他用提出质疑。\n\nNEITI表示，在9.91万亿奈拉的收入差额中，报告确认了尼日利亚国家石油公司2024年4.33万亿奈拉的股息，但实际汇入联邦账户的只有2435亿奈拉，占5.6%。据报道，3.73万亿奈拉通过抵销安排结算，另有3320亿奈拉作为预提税被扣除。NEITI称，向其审计人员提供的文件未能证明这些扣减是否恰当。其余295亿奈拉与尼日利亚海关服务汇款的时间差异有关。\n\nNEITI表示，已将有关情况告知尼日利亚国家石油公司。该公司承诺作出回应，但在审计结束前尚未收到任何回复。\n\nNEITI执行秘书Sarkin Adar表示，本次审计旨在推动全国讨论超越政府获拨资金规模的层面，转而关注资金如何使用，以及资金是否切实改善了公民的生活。\n\n他说：“尼日利亚公共收入管理的讨论，必须从政府收到多少资金，推进到政府如何使用这些资金。增加收入拨款，必须转化为正常运转的学校、便利可及的医疗保健、更好的道路、就业机会和改善的生活条件。归根结底，衡量我国自然资源财富的真正标准，是公民的生活质量。”\n\nNEITI建议建立协调一致的收入追缴与核对框架，并公开披露自审计期以来采取的整改措施以及追回的资金。\n\nNEITI称，另一个主要关注点是超额原油账户（ECA）的使用情况。在受审查期间，该账户共拨付3.599万亿奈拉。其中，5363亿奈拉被列为咨询费，占总拨付额的14.9%，另有2400亿奈拉用于法律和调解费用。NEITI质疑这些咨询付款的依据，并敦促联邦总会计师办公室披露相关合同、受益方和审批机构。\n\n审计还发现，该账户的拨付款超过收入，结余约为2000亿奈拉。报告呼吁加强支出控制，并建立可持续的补充机制，以维护超额原油账户缓冲经济、抵御收入冲击的原始宗旨。\n\n在次国家级层面，审计发现，接受审查的20个州，包括联邦首都特区（FCT），合计收到联邦账户收入8.72万亿奈拉，相当于其预算预测的147.5%。但报告指出，流入资金的增加并未转化为发展预算的相应落实，尤其是在教育和医疗保健方面。资本支出合计5.25万亿奈拉，占76.8万亿奈拉资本预算的68.4%，多个州在关键社会领域的预算执行情况不佳。\n\n报告还指出，财政规划存在明显薄弱环节，20个州中有17个州未对法定扣减款作出拨备，或拨备不足。报告认为，造成这些问题的部分原因是过度依赖联邦账户拨款、内部创收能力薄弱以及不切实际的融资预测。\n\n奥孙州在接受审查的各州中表现最佳，资本预算执行率达到99.7%。\n\nAdar警告称，若没有透明度和问责制，增加拨款和扩大财政自主权将收效甚微，尤其是在州和地方政府层面。\n\n他说：“没有透明度和问责制的财政自主权，无法带来尼日利亚人民所期待的发展。每位公民都有权知道其所在州和地方政府获得了多少资金、这些资源如何使用，以及它们资助了哪些项目和服务。”\n\n审计还审查了全国774个地方政府的拨款情况，所审查的年度拨款总额为3.39万亿奈拉。拉各斯州20个地方政府获得3449.4亿奈拉，卡诺州44个地方政府获得1815亿奈拉，河流州23个地方政府获得1635.7亿奈拉，奥约州33个地方政府获得1430亿奈拉。\n\nNEITI呼吁定期公开地方政府的收入、预算、支出、采购和项目落实记录，尤其是在持续推进改革、增强基层财政自主权的背景下。\n\n报告还对自然资源开发基金的 管理提出担忧。该基金旨在支持矿产资源开发，并减少国家对石油收入的依赖。基金共拨付2686.3亿奈拉，其中只有288.1亿奈拉直接拨付给固体矿产开发基金，占10.73%。其他拨付款包括向国家紧急事务管理局（NEMA）拨付511亿奈拉，以及用于政府机构经常性支出的350亿奈拉。\n\nNEITI表示，这种支出模式与该基金的核心使命不符，并质疑用于促进矿产开发和经济多元化的资源在多大程度上确被用于这些目的。报告建议加强立法保障和支出控制，防止该基金支出与其法定目标无关的项目。\n\n关于宪法规定的13%归地方收益，审计确认，在9个产油州之间分配的7149.4亿奈拉与联邦账户拨款委员会（FAAC）的汇总安排一致。不过，报告坚持指出，一些受益州的财务记录存在差异。\n\nNEITI称，埃多州申报的归地方收益比FAAC记录高出935亿奈拉，阿南布拉州则多出222亿奈拉。NEITI表示，在相关数字完成核对之前，无法就埃多州的归地方收益提供保证。报告呼吁核对差异、公开披露归地方收益和支出情况，并加强对产油社区项目和发展的问责。\n\n审计还发现，法定受益机构在资金使用和披露方面存在缺口。在高等教育领域，报告发现，高等教育信托基金（TETFund）可用的7046亿奈拉中，实际仅拨付5561亿奈拉，占78.9%，尚有1485亿奈拉未拨付。\n\n考虑到尼日利亚高等教育机构在基础设施、科研和人力资本发展方面的需求，NEITI建议TETFund在收到正式通知后90天内制定加快拨付和资金使用计划，以解决机构堵点和尚未落实的干预措施。\n\n同样，报告指出，尼日尔河三角洲发展委员会（NDDC）收到资金1.05万亿奈拉，支出9339亿奈拉，其中6437亿奈拉用于发展项目，2902亿奈拉用于运营成本。然而，审计发现，在紧急项目、奖学金计划和受益人监督方面存在披露缺口。\n\n报告还称，尼日利亚本地内容开发与监督委员会（NCDMB）列为其他行政费用的795亿奈拉，缺乏充分的项目明细披露。\n\n不过，报告指出，尼日利亚主权投资局（NSIA）的三只法定基金均取得了良好的投资业绩。\n\n在法定受益机构总体管理方面，NEITI呼吁加强支出控制、项目监督、财务披露和绩效评估。此次审计还审查了三级政府之间的收入分配，以及五个联邦法定受益机构的情况，旨在确定公共资源是否依据法定义务得到管理，并转化为发展成果。\n\nAdar强调，若相关主管部门不采取切实行动，公布调查结果将毫无意义。\n\n他说：“NEITI的职责并非止于公布审计报告。这些调查结果必须推动采取整改措施，在适用情况下追回未缴收入，强化相关机构，并改善公共支出决策。\n“我们呼吁联邦政府、各州、地方政府、立法机构和法定受益机构落实这些建议。没有问责制和可衡量发展成果的透明度，仍是一项未完成的任务。”\n\nTHISDAY于1995年1月22日创刊，由THISDAY NEWSPAPERS LTD.出版，地址为尼日利亚拉各斯阿帕帕溪路35号，在尼日利亚36个州、联邦首都特区和世界各地设有办事处。作为尼日利亚最权威的新闻媒体，THISDAY通过所有平台面向政治、商业、专业和外交精英以及更广泛的中产阶层提供服务，同时充当有抱负者和千禧一代探索新思想、文化与技术的交汇点。该报秉持公共信托精神，致力于追求真理与理性，报道范围涵盖突发新闻、政治、商业、市场、艺术、体育和社区等议题，直至个人与社会的交汇点。您可以发送邮件至：hello@thisdaylive.com，或访问我们的联系我们页面",
+   "snippet_zh": ""
+  },
+  {
+   "title": "Tax Ombud Targets Rural Taxpayers, Traders in Potential NIPOST Partnership",
+   "url": "https://www.thisdaylive.com/2026/12/11/tax-ombud-targets-rural-taxpayers-traders-in-potential-nipost-partnership/",
+   "domain": "thisdaylive.com",
+   "source": "ThisDay（尼日利亚）",
+   "published": "Fri, 11 Dec 2026 04:10:25 +0000",
+   "_dt": 1796962225.0,
+   "ageDays": 0.02,
+   "summary": "The Tax Ombud/Chief Executive, Office of the Tax Ombud, Dr. John Nwabueze, yesterday disclosed a proposed collaboration with the Nigerian Postal Service (NIPOST) to extend its complaint-handling and dispute-resolution services to market traders and taxpayers in rural communities. Nwabueze said the office was on the verge of formalising the arrangement with NIPOST, which would provide an additional channel for traders and rural taxpayers to access its services without the constraints of geographical distance.",
+   "summary_zh": "税务监察专员办公室首席执行专员兼税务监察专员John Nwabueze博士昨日透露，该办公室拟与尼日利亚邮政（NIPOST）合作，将其投诉处理和争议解决服务延伸至市场 traders 和农村社区纳税人。Nwabueze表示，该办公室即将与NIPOST正式敲定这项安排，届时 traders 和农村纳税人便可在不受地理距离限制的情况下，通过新增渠道获得相关服务。",
+   "summarySource": "fulltext",
+   "body": "The Tax Ombud/Chief Executive, Office of the Tax Ombud, Dr. John Nwabueze, yesterday disclosed a proposed collaboration with the Nigerian Postal Service (NIPOST) to extend its complaint-handling and dispute-resolution services to market traders and taxpayers in rural communities. The move seeks to widen access to independent redress in tax administration system. Speaking at a town hall meeting in Abuja, he said the proposed collaboration would make it easier for underserved taxpayers to seek redress over grievances arising from tax and revenue administration. Nwabueze said the office was on the verge of formalising the arrangement with NIPOST, which would provide an additional channel for traders and rural taxpayers to access its services without the constraints of geographical distance. The initiative is expected to bring the office’s complaint-resolution mechanism closer to small businesses and informal-sector operators, who may otherwise face difficulties accessing formal grievance-redress institutions. He said the tax ombud was established to promote fairness, transparency and accountability in revenue administration, stressing that an accessible and predictable tax system was critical to economic growth, investor confidence and voluntary compliance. According to him, the office provides an independent, impartial and non-judicial mechanism for addressing operational, procedural and administrative grievances involving tax and revenue authorities. The tax ombud, however, cautioned against misconceptions about its mandate, insisting that its intervention was not intended to provide an escape route for taxpayers unwilling to discharge their legitimate obligations. “We do not make tax policy. We do not encourage non-compliance, shield taxpayers from their lawful obligations, or perform the functions of the courts. Our role is to facilitate the fair and impartial resolution of eligible complaints within our statutory mandate,” he explained. Nwabueze commended President Bola Tinubu for establishing the office, noting that its creation provided taxpayers with an independent avenue to challenge administrative grievances without fear. He also acknowledged the contributions of the Minister of Finance and Coordinating Minister of the Economy, Mr. Taiwo Oyedele, and other stakeholders to the establishment of the institution. The tax ombud said it was also seeking to address systemic weaknesses in revenue administration, particularly inadequate transparency and inefficient complaint-resolution mechanisms, through sustained engagement with relevant stakeholders. He called for a shift from adversarial relationships between taxpayers and revenue authorities to constructive engagement, arguing that effective grievance resolution would help rebuild trust and improve compliance. “Our collective objective must be to move from disputes to solutions, from administrative friction to constructive engagement, and from distrust to confidence,” he said. The office also reiterated its commitment to expanding access to its services and ensuring that the protection of taxpayers’ rights did not undermine the lawful responsibilities and powers of revenue authorities. Stakeholders at the event emphasised the need for effective channels through which businesses and individuals could challenge disputed assessments and other administrative decisions. They stressed that addressing these concerns would strengthen taxpayer confidence and encourage compliance, particularly among small businesses and operators in the informal sector. Founded on January 22, 1995, THISDAY is published by THISDAY NEWSPAPERS LTD., 35 Creek Road Apapa, Lagos, Nigeria with offices in 36 states of Nigeria , the Federal Capital Territory and around the world. It is Nigeria’s most authoritative news media available on all platforms for the political, business, professional and diplomatic elite and broader middle classes while serving as the meeting point of new ideas, culture and technology for the aspirationals and millennials. The newspaper is a public trust dedicated to the pursuit of truth and reason covering a range of issues from breaking news to politics, business, the markets, the arts, sports and community to the crossroads of people and society. You can email us at: hello@thisdaylive.com or visit our contact us page",
+   "bodyLevel": "fulltext",
+   "country": [
+    "ng"
+   ],
+   "topic": [
+    "eco"
+   ],
+   "tier": 4,
+   "actor": "第三方",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_thisday",
+   "title_zh": "税务监察专员盯上农村纳税人和商人，或与NIPOST开展合作",
+   "body_zh": "税务监察专员办公室首席执行专员John Nwabueze博士昨日披露，该办公室拟与Nigerian Postal Service（NIPOST）合作，将其投诉受理和争议解决服务延伸至农村社区的市场商贩和纳税人。此举旨在扩大纳税人获取独立救济渠道的机会，惠及税收征管体系。他在阿布贾举行的市民大会上表示，拟议中的合作将使服务不足地区的纳税人更容易就税收和财政收入管理中产生的申诉寻求救济。Nwabueze称，该办公室即将与NIPOST正式敲定合作协议；NIPOST将为商贩和农村纳税人提供另一条服务渠道，使他们不受地理距离限制地获得办公室服务。预计此举将拉近该办公室的投诉解决机制与小型企业及非正规经济从业者的距离；这些群体否则可能难以接触正式的申诉救济机构。他说，设立税务监察专员办公室旨在促进税收管理公平、透明和问责，并强调，便捷且可预见的税收制度对经济增长、投资者信心和自愿遵守税法至关重要。据他介绍，该办公室提供独立、公正且非司法性质的机制，用于处理涉及税务和财政收入机构的业务、程序及行政申诉。不过，税务监察专员也警告不要对其职责范围产生误解，坚持其介入并非为了给不愿履行合法义务的纳税人提供逃避途径。他解释道：“我们不制定税收政策，不鼓励拒不遵守规定，也不帮助纳税人逃避合法义务，更不履行法院的职能。我们的职责是在法定职责范围内推动公平、公正地解决符合条件的投诉。”Nwabueze赞扬总统Bola Tinubu设立该办公室，并指出，办公室的成立为纳税人提供了独立申诉行政不当行为的渠道，使他们不必有所顾虑。他还肯定了财政部长兼经济协调部长Taiwo Oyedele先生及其他利益相关方对该机构成立所作的贡献。税务监察专员表示，该办公室还致力于解决财政收入管理中的系统性薄弱环节，特别是透明度不足和投诉解决机制效率低下问题，并计划持续与相关利益相关方沟通。他呼吁改变纳税人与财政收入机构之间的对立关系，转向建设性沟通，并认为有效解决申诉有助于重建信任和提升纳税遵从度。他说：“我们的共同目标必须是从争端转向解决方案，从行政摩擦转向建设性沟通，从不信任转向信心。”该办公室还重申，将扩大服务可及性，并确保保护纳税人权利不会削弱财政收入机构依法承担的责任和拥有的权力。活动上的利益相关方强调，需要建立有效渠道，让企业和个人能够对有争议的税务评定及其他行政决定提出异议。他们指出，解决这些问题将增强纳税人信心并促进守法，特别是在小型企业和非正规经济从业者之中。THISDAY于1995年1月22日创办，由THISDAY NEWSPAPERS LTD.出版，地址为35 Creek Road Apapa, Lagos, Nigeria，在尼日利亚36个州、联邦首都 territory及世界各地设有办公室。作为尼日利亚最具权威性的新闻媒体，该报通过所有平台面向政界、商业界、专业人士和外交人士精英以及更广泛的中产阶层，同时充当抱负人士和千禧一代探索新思想、文化与技术的交汇点。这份报纸是一项公共信托，致力于追求真相与理性，报道范围涵盖突发新闻、政治、商业、金融市场、艺术、体育和社区等议题，触及人与社会的交汇点。您可以发送邮件至：hello@thisdaylive.com，或访问我们的联系我们页面",
+   "snippet_zh": ""
+  },
+  {
+   "title": "Receivership Dispute: Union Bank Produces Loan Documents to Challenge EFCC’s N71bn Debt Claim",
+   "url": "https://www.thisdaylive.com/2026/12/11/receivership-dispute-union-bank-produces-loan-documents-to-challenge-efccs-n71bn-debt-claim-2/",
+   "domain": "thisdaylive.com",
+   "source": "ThisDay（尼日利亚）",
+   "published": "Fri, 11 Dec 2026 04:09:32 +0000",
+   "_dt": 1796962172.0,
+   "ageDays": 0.02,
+   "summary": "Union Bank of Nigeria Plc has confronted the Economic and Financial Crimes Commission’s (EFCC) claim that Arik Air was not indebted to the bank with documentary evidence detailing millions of dollars in aircraft financing, extensive guarantees and other credit arrangements between the financial institution and the airline.",
+   "summary_zh": "尼日利亚联合银行股份公司以文件证据反驳经济和金融犯罪委员会（EFCC）关于 Arik Air 未对银行负有债务的说法。这些证据详细列明了该银行与这家航空公司之间数百万美元的飞机融资、广泛担保及其他信贷安排。",
+   "summarySource": "fulltext",
+   "body": "Union Bank of Nigeria Plc has confronted the Economic and Financial Crimes Commission’s (EFCC) claim that Arik Air was not indebted to the bank with documentary evidence detailing millions of dollars in aircraft financing, extensive guarantees and other credit arrangements between the financial institution and the airline. The documents were presented at the resumed hearing of the controversial Arik Air receivership trial before the Special Offences Court in Ikeja, Lagos, where the bank’s counsel, Olalekan Ojo, SAN, cross-examined the fourth prosecution witness, Bawa Usman Kaltungo, with a 14-page collection of banking records. Comprising facility letters dated November 30, 2007, October 8, 2008, and April 22, 2009, the documents outlined various credit facilities extended to support Arik Air’s aircraft acquisition and other operations, as well as the guarantees, indemnities and security arrangements backing the transactions. They also contained provisions governing the airline’s ticket revenue, repayment obligations and circumstances that could constitute events of default. At the resumed proceedings, Whab Shittu, SAN, appeared for the EFCC, while Adetola Ogunlewe represented the first and third defendants. Olasupo Shasore, SAN, appeared for the second defendant, while Ojo represented Union Bank. The presentation was part of Union Bank’s effort to establish the nature and extent of its financial dealings with Arik Air, in response to the EFCC’s contention that the alleged debt exposure underpinning the airline’s receivership was unfounded. Kaltungo, Director of the Lagos Zonal Directorate 2 of the EFCC, had maintained in his testimony that Arik Air was not indebted to Union Bank and that the purported bad debt used to justify the appointment of a receiver-manager did not exist. One of the notable provisions in the documents required Arik Air to route ticket sales proceeds of not less than N12bn every six months through its current account with Union Bank. The April 22, 2009 facility letter and accompanying covenants also identified collection points at the airline’s operational locations, including the old domestic airport in Ikeja, Lagos, and the Nnamdi Azikiwe International Airport, Abuja. The documents further detailed guarantees and indemnities involving a facility line of about $209m, comprising separate guarantee commitments of $109m and $100m. An additional $109m guarantee was also reflected in the April 2009 addendum. The banking records outlined a $178.54m commercial paper facility and term-loan arrangement, comprising $112.54m earmarked for the procurement of Boeing 737 aircraft and $66m for deposits relating to Airbus A340-500 aircraft. They also provided for a N150m aviation fuel guarantee in favour of African Petroleum Plc. Other financial arrangements included counter-indemnities valued at N24.812bn in the 2008 documentation and N46.263bn in the 2009 records. The documents also referred to guarantees, letters of credit and other financing arrangements involving aircraft manufacturers and international export-credit and financing institutions, including the United States Export-Import Bank, Hermes, Coface, ECGD, Afreximbank and HSBC. As part of the security arrangements, the records identified charges and chattel mortgages over aircraft, including Boeing 737 and Airbus A340-500 aircraft, as well as Aloha jets. They also outlined a loan and lease special-purpose vehicle structure involving two Boeing 737-700 aircraft and other agreements connected with the financing arrangements. Another significant provision was the personal guarantee of Arik Air’s chairman, Sir Johnson Arumemi-Ikhide, which the November 2007 facility letter described as unlimited. The facility letters identified several circumstances that could trigger an event of default, including breaches of covenants not remedied within 10 days of notice, the suspension or withdrawal of licences or approvals capable of affecting the airline’s operations, and negotiations with creditors arising from financial difficulties. They also referred to an inability to pay debts within the meaning of the Companies and Allied Matters Act 1990. A foreign-exchange provision stipulated that a term loan would automatically be converted into naira if the exchange rate rose by more than 10 per cent above the rate applicable at the time of approval. The presentation of the documents came against the background of Kaltungo’s earlier testimony that Union Bank sold the disputed Arik Air loan to the Asset Management Corporation of Nigeria (AMCON) on December 31, 2010. The witness had said Arik Air was not aware of the transaction when it occurred but was subsequently notified through a letter. When Ojo drew his attention to minutes of a meeting held in London on February 4, 2011, Kaltungo acknowledged that the meeting took place after the sale of the loan to AMCON. The witness had also described the receivership as fraudulent, maintaining that the EFCC’s investigation found the purported bad debt used as the basis for appointing a receiver-manager to be without foundation. The case arose from a six-count charge filed by the EFCC against the former Managing Director of AMCON, Ahmed Kuru; former Arik Air receiver-manager, Kamilu Alaba Omokide; the airline’s Chief Executive Officer, Captain Roy Ilegbodu; Union Bank of Nigeria Plc; and Super Bravo Limited. The defendants are facing allegations bordering on conspiracy, stealing and abuse of office in connection with the handling of Arik Air’s financial obligations and receivership, involving sums put at N76bn and $31.5m. The prosecution alleges, among other things, that Union Bank made false representations to AMCON concerning Arik Air’s performing loans, thereby facilitating the transfer of what it describes as a bogus debt exposure of about N71bn. The charge also alleged that Kuru, Omokide and Ilegbodu converted N4.9bn belonging to Arik Air for the benefit of NG Eagle Limited. The case followed a petition by human rights lawyer, Femi Falana, SAN, on behalf of the promoters and shareholders of Arik Air. The defendants, who were arraigned on January 20, 2025, pleaded not guilty to the charges. Justice Mojisola Dada adjourned the case till March 1, 15 and 22, 2027, for continuation of trial. Founded on January 22, 1995, THISDAY is published by THISDAY NEWSPAPERS LTD., 35 Creek Road Apapa, Lagos, Nigeria with offices in 36 states of Nigeria , the Federal Capital Territory and around the world. It is Nigeria’s most authoritative news media available on all platforms for the political, business, professional and diplomatic elite and broader middle classes while serving as the meeting point of new ideas, culture and technology for the aspirationals and millennials. The newspaper is a public trust dedicated to the pursuit of truth and reason covering a range of issues from breaking news to politics, business, the markets, the arts, sports and community to the crossroads of people and society. You can email us at: hello@thisdaylive.com or visit our contact us page",
+   "bodyLevel": "fulltext",
+   "country": [
+    "ng"
+   ],
+   "topic": [
+    "eco",
+    "sec"
+   ],
+   "tier": 4,
+   "actor": "第三方",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_thisday",
+   "title_zh": "接管权争议：联合银行提交贷款文件，反驳经济和金融犯罪委员会提出的 710 亿奈拉债务索赔",
+   "body_zh": "尼日利亚联合银行 Plc 以文件证据反驳经济和金融犯罪委员会（EFCC）关于 Arik Air 不欠该行债务的说法。这些文件详细列明了该金融机构与这家航空公司之间价值数百万美元的飞机融资、广泛担保及其他信贷安排。文件在拉各斯伊科贾特别罪行法庭举行的 Arik Air 接管权争议审判复庭聆讯中提交。该行律师 Olalekan Ojo、SAN 使用一套14页的银行记录，对控方第四名证人 Bawa Usman Kaltungo 进行盘问。这些文件包括分别日期为2007年11月30日、2008年10月8日和2009年4月22日的授信函，列明为支持 Arik Air 购买飞机及开展其他业务而提供的各项信贷安排，以及为这些交易提供担保的保证、赔偿和担保安排。文件还载有管理该航空公司票款收入、偿还义务以及可能构成违约事件的相关条款。复庭聆讯中，Whab Shittu、SAN 代表 EFCC 出庭，Adetola Ogunlewe 代表第一和第三名被告，Olasupo Shasore、SAN 代表第二名被告，Ojo 代表尼日利亚联合银行。提交这些文件是尼日利亚联合银行为说明其与 Arik Air 之间金融交易的性质和范围所作努力的一部分，以回应 EFCC 关于导致该航空公司被接管的所谓债务风险毫无依据的指控。EFCC 拉各斯第二分区主任 Kaltungo 在证词中一直坚称，Arik Air 不欠尼日利亚联合银行的债务，为任命接管管理人而提出的所谓坏账并不存在。这些文件中的一项显著条款要求 Arik Air 每六个月将其不少于 N12bn 的机票销售所得转入其在尼日利亚联合银行的现有账户。2009年4月22日的授信函及其附随契约还列明了该航空公司各运营地点的收款点，包括拉各斯伊科贾旧国内机场和阿布贾 Nnamdi Azikiwe 国际机场。文件进一步详细说明了与约 $209m 授信额度有关的担保和赔偿安排，其中包括分别作出的 $109m 和 $100m 担保承诺。2009年4月的附录中还反映了另一笔 $109m 担保。银行记录列明了一项 $178.54m 的商业票据额度和定期贷款安排，其中 $112.54m 指定用于采购波音737飞机，$66m 用于 Airbus A340-500 飞机相关保证金。文件还规定提供一项以 African Petroleum Plc 为受益人的 N150m 航空燃油担保。其他金融安排包括2008年文件中价值 N24.812bn 的反赔偿，以及2009年记录中的 N46.263bn 反赔偿。文件还提到涉及飞机制造商以及国际出口信贷和融资机构的担保、信用证及其他融资安排，包括美国进出口银行、Hermes、Coface、ECGD、Afreximbank 和 HSBC。作为担保安排的一部分，记录列明对飞机，包括波音737和 Airbus A340-500 飞机以及 Aloha 喷气式飞机，设定的抵押和动产抵押。文件还概述了一项涉及两架波音737-700 飞机的贷款租赁特殊目的载体结构，以及与这些融资安排相关的其他协议。另一项重要条款是 Arik Air 董事长 Sir Johnson Arumemi-Ikhide 提供的个人担保，2007年11月的授信函将其描述为无限担保。授信函列明了多种可能触发违约事件的情况，包括收到通知后10日内未予补救的契约违约、暂停或撤销可能影响该航空公司运营的牌照或批准，以及因财务困难而与债权人展开谈判。文件还提到《1990年公司及相关事务法》所指无法偿还债务的情形。一项外汇条款规定，如果汇率较批准时适用的汇率上涨超过10%，定期贷款将自动转换为奈拉。提交这些文件之前，Kaltungo 早前曾作证称，尼日利亚联合银行于2010年12月31日将争议中的 Arik Air 贷款出售给尼日利亚资产管理公司（AMCON）。该证人称，交易发生时 Arik Air 并不知情，但后来通过一封信获知。当 Ojo 提请他注意2011年2月4日在伦敦举行的会议纪要时，Kaltungo 承认该会议是在贷款出售给 AMCON 之后举行的。该证人还把接管程序描述为欺诈行为，坚称 EFCC 的调查发现，作为任命接管管理人依据的所谓坏账毫无根据。本案源于 EFCC 对以下被告提出的六项指控：AMCON 前董事总经理 Ahmed Kuru；Arik Air 前接管管理人 Kamilu Alaba Omokide；该航空公司首席执行官 Captain Roy Ilegbodu；尼日利亚联合银行 Plc；以及 Super Bravo Limited。被告面临的指控涉及与处理 Arik Air 财务义务和接管权有关的合谋、盗窃和滥用职权行为，涉及金额据称分别为 N76bn 和 $31.5m。控方除其他事项外指控称，尼日利亚联合银行就 Arik Air 正常履行的贷款向 AMCON 作虚假陈述，从而促成了其所称的约 N71bn 虚假债务风险的转让。指控还称，Kuru、Omokide 和 Ilegbodu 将属于 Arik Air 的 N4.9bn 转换给 NG Eagle Limited，以使其受益。本案源于人权律师 Femi Falana、SAN 代表 Arik Air 的发起人和股东提交的请愿。被告于2025年1月20日被提堂，对各项指控均表示不认罪。Mojisola Dada 法官将案件延至2027年3月1日、15日和22日继续审理。THISDAY 创办于1995年1月22日，由 THISDAY NEWSPAPERS LTD. 出版，地址为尼日利亚拉各斯 Apapa Creek Road 35号，在尼日利亚36个州、联邦首都辖区及世界各地设有办公室。作为尼日利亚最权威的新闻媒体，THISDAY 在所有平台上服务于政治、商业、专业和外交精英以及更广泛的中产阶层，同时充当抱负者、千禧一代探索新思想、文化和技术的交汇点。该报是一项公共信托，致力于追求真相和理性，报道范围涵盖突发新闻、政治、商业、金融市场、艺术、体育和社区，以及人与社会的交汇点。您可以发送邮件至：hello@thisdaylive.com，或访问我们的联系我们页面",
+   "snippet_zh": ""
+  },
+  {
+   "title": "Umahi Faults Amaechi, Lists Tinubu’s over 3,300km Road Projects in South-south",
+   "url": "https://www.thisdaylive.com/2026/12/11/umahi-faults-amaechi-lists-tinubus-over-3300km-road-projects-in-south-south/",
+   "domain": "thisdaylive.com",
+   "source": "ThisDay（尼日利亚）",
+   "published": "Fri, 11 Dec 2026 04:08:03 +0000",
+   "_dt": 1796962083.0,
+   "ageDays": 0.02,
+   "summary": "Minister of Works, Senator David Umahi, has faulted former Minister of Transportation, Rotimi Amaechi, over what he described as historical inaccuracies and misleading claims about his political career and the infrastructure achievements of President Bola Tinubu’s administration in the South-south.",
+   "summary_zh": "工程部长、参议员David Umahi指责前交通部长Rotimi Amaechi，称后者对其政治生涯以及Bola Tinubu总统政府在尼日利亚西南部地区的基础设施成就作出了不实陈述并散布误导性说法。",
+   "summarySource": "fulltext",
+   "body": "Minister of Works, Senator David Umahi, has faulted former Minister of Transportation, Rotimi Amaechi, over what he described as historical inaccuracies and misleading claims about his political career and the infrastructure achievements of President Bola Tinubu’s administration in the South-south. Umahi, in a statement issued yesterday by his Senior Special Assistant on Media, Francis Nwaze, said Amaechi was wrong to describe him as a local government chairman during his tenure as Rivers State governor, stressing that the records showed that both men occupied governorship positions by May 2015. Amaechi governed Rivers State from 2007 to 2015, while Umahi served as Deputy Governor of Ebonyi State from 2011 to 2015, having previously been chairman of the Peoples Democratic Party (PDP) in the state. “By May 2015, both men were governors of their respective states,” the statement said. It described Amaechi’s attempt to make their personal relationship a subject of public debate as immaterial to the substantive issues of governance and national development, accusing the former governor of making sweeping allegations without regard for historical facts. On Amaechi’s criticism of Tinubu’s infrastructure performance in the South-south, Umahi said the administration had delivered 1,027.1 kilometres of completed and partially completed federal road projects, with another 2,387.2 kilometres currently under construction across the region. He said the figures represented actual federal government investments and ongoing projects rather than campaign promises, adding that the projects were transforming transportation and economic activities in the region. Among the landmark projects cited was the 37.9-kilometre Bodo-Bonny Road in Rivers State, constructed at approximately N280 billion, with bridges across the Opobo Channel. According to the statement, the project has connected Bonny Island to the Nigerian mainland by road for the first time, ending decades of dependence on water transportation for mainland access and opening up new economic opportunities for residents. On ongoing projects, Umahi listed the 142-kilometre Lagos-Calabar Coastal Highway, Sections 3A and 3B, in Cross River State, as well as the 165.6-kilometre Phase I, Section 5, in Akwa Ibom State. The statement added that the 34-kilometre Yenegwe-Okaki-Kolo Road in Bayelsa State had attained 70 per cent completion, while the 21.4-kilometre Nembe-Brass Road had reached 40 per cent completion. It further disclosed that the Tinubu administration had completed six major projects, was executing 32 others and had delivered more than 101 emergency and special intervention projects across the geopolitical zone. Beyond road construction, Umahi said Tinubu had demonstrated commitment to the South-south through the establishment of the South-South Development Commission under the South-South Development Commission (Establishment) Act, 2025, providing an institutional framework for addressing the region’s developmental challenges and economic potential. The minister also challenged Amaechi, who served as Rivers State governor for eight years and Minister of Transportation for another eight years under former President Muhammadu Buhari, to subject his own record in public office to similar scrutiny. According to the statement, accountability should not be a one-sided exercise, arguing that a former transportation minister questioning the performance of another administration should equally be prepared to account for his years in public service. “The South-south is witnessing major federal infrastructure investments under President Tinubu,” the statement said, adding that the projects and figures provided evidence of the administration’s commitment to the region. Founded on January 22, 1995, THISDAY is published by THISDAY NEWSPAPERS LTD., 35 Creek Road Apapa, Lagos, Nigeria with offices in 36 states of Nigeria , the Federal Capital Territory and around the world. It is Nigeria’s most authoritative news media available on all platforms for the political, business, professional and diplomatic elite and broader middle classes while serving as the meeting point of new ideas, culture and technology for the aspirationals and millennials. The newspaper is a public trust dedicated to the pursuit of truth and reason covering a range of issues from breaking news to politics, business, the markets, the arts, sports and community to the crossroads of people and society. You can email us at: hello@thisdaylive.com or visit our contact us page",
+   "bodyLevel": "fulltext",
+   "country": [
+    "ng"
+   ],
+   "topic": [
+    "pol"
+   ],
+   "tier": 3,
+   "actor": "当事国政府",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_thisday",
+   "title_zh": "乌马希指责阿马奇，并列出蒂努布在尼日利亚南部地区实施的逾 3,300 公里公路项目",
+   "body_zh": "工程部长、参议员David Umahi指责前交通部长Rotimi Amaechi就其政治生涯以及Bola Tinubu总统政府在南南地区的基础设施成就作出所谓历史失实和误导性陈述。Umahi昨天通过其媒体高级特别助理Francis Nwaze发表的声明称，Amaechi错误地将其描述为地方政府主席，而事实是，在其担任Rivers州州长期间，Umahi曾任地方政府主席。声明强调，记录显示，截至2015年5月，两人均已担任州长职务。Amaechi于2007年至2015年担任Rivers州州长；Umahi则于2011年至2015年担任Ebonyi州副州长，此前曾任该州人民民主党（PDP）主席。声明称：“截至2015年5月，两人均担任各自州的州长。”声明将Amaechi试图把两人的私人关系变成公众争论对象的行为，形容为与治理和国家发展的实质问题无关，并指责这位前州长不顾历史事实，提出笼统指控。针对Amaechi对Tinubu政府在南南地区基础设施表现的批评，Umahi表示，该政府已完成和部分完成总长1,027.1公里的联邦公路项目，另有总长2,387.2公里的项目正在该地区施工。他说，这些数字代表联邦政府的实际投资和在建项目，而非竞选承诺；这些项目正在改变该地区的交通状况和经济活动。所列举的标志性项目包括位于Rivers州、全长37.9公里的Bodo-Bonny公路，建设成本约N280 billion，并包括跨Opobo Channel的桥梁。声明称，该项目首次通过公路将Bonny Island与尼日利亚本土连接起来，结束了当地数十年来进出本土地区对水路运输的依赖，并为居民开辟了新的经济机会。在建项目方面，Umahi列出了位于Cross River州、全长142公里的Lagos-Calabar沿海公路3A和3B标段，以及位于Akwa Ibom州、全长165.6公里的第一期第五标段。声明补充说，位于Bayelsa州、全长34公里的Yenegwe-Okaki-Kolo公路已完成70 per cent，全长21.4公里的Nembe-Brass公路已完成40 per cent。声明进一步披露，Tinubu政府已完成6个大型项目，正在实施32个其他项目，并已在该地缘政治区交付101个以上的紧急和特别干预项目。Umahi说，除道路建设外，Tinubu还通过依据《南南发展委员会（设立）法》（2025年）设立南南发展委员会，展示了推动南南地区发展的决心，为解决该地区的发展挑战和经济潜力提供了制度框架。部长还要求Amaechi接受同样的审查。Amaechi曾担任Rivers州州长8年，并在前总统Muhammadu Buhari任内担任交通部长8年。声明称，问责不应成为单方面的行动；一位前交通部长质疑另一届政府的表现，也应同样准备好为自己的公共服务经历作出说明。声明说：“在Tinubu总统领导下，南南地区正在见证联邦政府的大规模基础设施投资。”上述项目和数字为政府对该地区的投入提供了证据。THISDAY创刊于1995年1月22日，由THISDAY NEWSPAPERS LTD.出版，地址为尼日利亚拉各斯Apapa的35 Creek Road，在尼日利亚36个州、联邦首都辖区及世界各地设有办公室。作为尼日利亚最权威的新闻媒体，THISDAY通过所有平台面向政治、商业、专业和外交精英以及更广泛的中产阶级，服务于有志之士和千禧一代，成为新思想、文化和技术的交汇点。该报秉持公众信任， dedicated to追求真相与理性，报道范围涵盖突发新闻、政治、商业、金融市场、艺术、体育和社区，以及个人与社会的交汇点。您可以发送邮件至：hello@thisdaylive.com，或访问我们的联系我们页面",
+   "snippet_zh": ""
+  },
+  {
+   "title": "NDC: Tinubu’s Early US Trip Amid Plateau Killings Shows His Lack of Empathy",
+   "url": "https://www.thisdaylive.com/2026/12/11/ndc-tinubus-early-us-trip-amid-plateau-killings-shows-his-lack-of-empathy/",
+   "domain": "thisdaylive.com",
+   "source": "ThisDay（尼日利亚）",
+   "published": "Fri, 11 Dec 2026 04:07:31 +0000",
+   "_dt": 1796962051.0,
+   "ageDays": 0.02,
+   "summary": "National Campaign Council (NCC) of Nigeria Democratic Congress (NDC) has condemned President Bola Tinubu’s early departure for the United States ahead of the G20 Leaders’ Summit, describing the trip as an insensitive demonstration of misplaced priorities amid the killing of citizens in Plateau State. The opposition campaign council accused Tinubu of abandoning urgent domestic responsibilities at a critical moment.",
+   "summary_zh": "尼日利亚民主党（NDC）全国竞选委员会（NCC）谴责总统博拉·蒂努布在二十国集团领导人峰会之前提前赴美，称此行是在普拉托州公民遭杀害之际，对执政重点错置作出的缺乏同理心的表演。反对党竞选委员会指控蒂努布在关键时刻抛下紧迫的国内职责。",
+   "summarySource": "fulltext",
+   "body": "National Campaign Council (NCC) of Nigeria Democratic Congress (NDC) has condemned President Bola Tinubu’s early departure for the United States ahead of the G20 Leaders’ Summit, describing the trip as an insensitive demonstration of misplaced priorities amid the killing of citizens in Plateau State. The opposition campaign council accused Tinubu of abandoning urgent domestic responsibilities at a critical moment. It insisted that his decision to travel abroad while communities in Barkin Ladi and Bokkos mourned victims of recent attacks raised serious questions about his administration’s commitment to public safety. In a statement by its spokesperson, Dr. Chiogo Constance Ikokwu, the council described Tinubu’s foreign trip as “a holiday disguised as statecraft”. It said there was no compelling official reason for the president to have arrived in Florida several days before the commencement of the summit. The campaign council maintained that the G20 Leaders’ Summit, scheduled to hold in Doral, Florida, from December 14 to 15, did not require the physical presence of heads of state during the preliminary technical meetings scheduled ahead of the main gathering. According to the council, Nigeria is not a member of the G20, but is attending the summit as an invited guest, making the president’s early departure particularly difficult to justify against the backdrop of the security emergency at home. Ikokwu said, “What he is doing is a holiday disguised as statecraft, and we can explain. The G20 Leaders’ Summit in Doral, Florida, does not begin until Monday, December 14, yet the president departed Abuja on December 9, a full five days early. “While preliminary sessions take place from December 10 to 12, those meetings are strictly for appointed technical envoys and diplomats, not heads of state. NDC-NCC questioned what it described as a contradiction between Tinubu’s decision to attend the international engagement and his repeated absence from the United Nations General Assembly, where Nigeria enjoyed full membership and institutional representation. It recalled that the president had stayed away from the UN General Assembly in 2024, 2025 and 2026, with his administration citing the need to concentrate on pressing domestic security and economic challenges. The council stated that the apparent difference in the president’s approach to the two international engagements amounted to selective diplomacy. “It is an insult to Nigerians that the president repeatedly shunned the UN, where Nigeria holds institutional weight, only to rush to Florida as a guest attendee while communities in Barkin Ladi and Bokkos are burying over 90 citizens,” it stated. Founded on January 22, 1995, THISDAY is published by THISDAY NEWSPAPERS LTD., 35 Creek Road Apapa, Lagos, Nigeria with offices in 36 states of Nigeria , the Federal Capital Territory and around the world. It is Nigeria’s most authoritative news media available on all platforms for the political, business, professional and diplomatic elite and broader middle classes while serving as the meeting point of new ideas, culture and technology for the aspirationals and millennials. The newspaper is a public trust dedicated to the pursuit of truth and reason covering a range of issues from breaking news to politics, business, the markets, the arts, sports and community to the crossroads of people and society. You can email us at: hello@thisdaylive.com or visit our contact us page",
+   "bodyLevel": "fulltext",
+   "country": [
+    "ng"
+   ],
+   "topic": [
+    "sec",
+    "pol"
+   ],
+   "tier": 2,
+   "actor": "美国",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": true,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_thisday",
+   "title_zh": "NDC：Tinubu在Plateau地区发生杀戮事件期间提前访美，显示他缺乏同理心",
+   "body_zh": "尼日利亚民主党（NDC）全国竞选委员会谴责总统博拉·蒂努布在二十国集团领导人峰会前夕提前赴美，称在普拉托州公民遭杀害之际，此行冷漠地反映了优先级错置。反对派竞选委员会指责蒂努布在关键时刻抛下紧迫的国内职责。委员会坚持认为，在巴克金拉迪和博科斯的各个社区仍在悼念近期袭击遇难者之际，蒂努布决定出国，引发了对其政府是否致力于公共安全的严重疑问。委员会发言人奇奥戈·康斯坦丝·伊科库武博士在声明中称，蒂努布的海外行程是“伪装成国事活动的度假”。声明称，没有令人信服的官方理由解释总统为何在峰会开始前数日便抵达佛罗里达州。竞选委员会坚持认为，定于12月14日至15日在佛罗里达州多拉尔举行的二十国集团领导人峰会，并不要求国家元首亲自出席峰会前举行的预备技术会议。委员会表示，尼日利亚并非二十国集团成员，而是作为受邀嘉宾参加峰会，因此在国内面临安全紧急状况的背景下，总统提前出发尤其难以辩解。伊科库武说：“他的所作所为就是一场伪装成国事活动的度假，而且我们可以作出解释。佛罗里达州多拉尔的二十国集团领导人峰会要到12月14日星期一才开始，但总统早在12月9日便离开阿布贾，整整提前了五天。‘虽然预备会议于12月10日至12日举行，但这些会议严格面向获任的技术特使和外交官，而非国家元首。’尼日利亚民主党全国竞选委员会质疑，蒂努布决定参加这场国际活动，却屡次缺席联合国大会，这构成其所称的矛盾；尼日利亚在联合国拥有正式成员资格和机构代表权。委员会回顾称，总统曾于2024年、2025年和2026年缺席联合国大会，其政府每次均称需要专注于紧迫的国内安全和经济挑战。委员会表示，总统对待这两场国际活动的方式明显不同，等同于选择性外交。委员会称：“总统屡次回避给予尼日利亚机构分量的联合国，如今却以嘉宾身份匆忙赶往佛罗里达，而巴克金拉迪和博科斯的各个社区正在埋葬90多名公民，这对尼日利亚人而言是一种侮辱。”THISDAY于1995年1月22日创办，由THISDAY NEWSPAPERS LTD.出版，地址为尼日利亚拉各斯阿帕帕溪路35号，在尼日利亚36个州、联邦首都辖区及世界各地设有办公室。该报是面向政治、商业、专业和外交精英以及更广泛中产阶级的尼日利亚权威新闻媒体，通过所有平台提供服务，同时充当抱负青年和千禧一代探索新思想、文化与技术的交汇点。这份报纸秉持公共信托精神，致力于追求真相与理性，报道范围涵盖突发新闻、政治、商业、金融市场、艺术、体育和社区生活，直抵人与社会的交汇点。您可以发送电子邮件至：hello@thisdaylive.com，或访问我们的联系我们页面",
+   "snippet_zh": ""
+  },
+  {
+   "title": "SDP Accuses APC of Mortgaging Nigeria’s Future with Excessive Taxes and Borrowing",
+   "url": "https://www.thisdaylive.com/2026/12/11/sdp-accuses-apc-of-mortgaging-nigerias-future-with-excessive-taxes-and-borrowing/",
+   "domain": "thisdaylive.com",
+   "source": "ThisDay（尼日利亚）",
+   "published": "Fri, 11 Dec 2026 04:06:27 +0000",
+   "_dt": 1796961987.0,
+   "ageDays": 0.03,
+   "summary": "Social Democratic Party (SDP) has accused the governing All Progressives Congress (APC) of mortgaging the future of Nigerians with excessive borrowing and taxes. Gombe said, “You know the number of taxes, they mortgage our future, whereby our mineral resources have been licensed and have been given to some countries for the next 30 or more years.",
+   "summary_zh": "社会民主党（SDP）指责执政的进步大会党（APC）通过过度借贷和税收抵押尼日利亚人的未来。Gombe说：“你们看看这些税收的数量，他们抵押了我们的未来，把我们的矿产资源发放许可，并将其交给一些国家，为期30年或更久。",
+   "summarySource": "fulltext",
+   "body": "Social Democratic Party (SDP) has accused the governing All Progressives Congress (APC) of mortgaging the future of Nigerians with excessive borrowing and taxes. SDP National Chairman, Professor Sadiq Gombe, made the allegation yesterday in Abuja at a press conference on topical national issues, including the forthcoming 2027 general election. Gombe said, “You know the number of taxes, they mortgage our future, whereby our mineral resources have been licensed and have been given to some countries for the next 30 or more years. “The rate of indebtedness that is unprecedented in our history; what was borrowed from independence to 2023, including the eight years of the APC misrule under the last administration is nothing to what was borrowed before yesterday. So, I don’t need to say much about this. “If you see the life expectancy, the maternal mortality, the out-of-school children, the insecurity level that is going on, even in an election year, I don’t need to tell you much about that. Nigerians know what is happening and they have started to respond to them.” On the party’s presidential candidate, Gombe said, “The issue in respect of our candidates; it’s only in Nigeria that you have this kind of courts or judges. Referring to the certified true copy of the judgement of Justice S.O. Ibrahim on pages 32 and 33, the SDP chairman stated that the judge by himself said, “The order I shall make does not set aside his publication, does not declare his nomination invalid, and does not direct the removal of his name. It’s a threat prospectively just on the first defender.” Founded on January 22, 1995, THISDAY is published by THISDAY NEWSPAPERS LTD., 35 Creek Road Apapa, Lagos, Nigeria with offices in 36 states of Nigeria , the Federal Capital Territory and around the world. It is Nigeria’s most authoritative news media available on all platforms for the political, business, professional and diplomatic elite and broader middle classes while serving as the meeting point of new ideas, culture and technology for the aspirationals and millennials. The newspaper is a public trust dedicated to the pursuit of truth and reason covering a range of issues from breaking news to politics, business, the markets, the arts, sports and community to the crossroads of people and society. You can email us at: hello@thisdaylive.com or visit our contact us page",
+   "bodyLevel": "fulltext",
+   "country": [
+    "ng"
+   ],
+   "topic": [
+    "eco",
+    "pol"
+   ],
+   "tier": 4,
+   "actor": "第三方",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_thisday",
+   "title_zh": "社会民主党指责全尼日利亚进步大会党以过度征税和举债透支尼日利亚的未来",
+   "body_zh": "社会民主党（SDP）指责执政的进步大会党（APC）过度举债和征税，抵押了尼日利亚人的未来。SDP全国主席萨迪克·贡布教授昨日在阿布贾就热门国内议题（包括即将举行的2027年大选）举行新闻发布会时提出这一指控。贡布说：“你们看看税收的数字，他们抵押了我们的未来，我们的矿产资源已被发放许可，并被让予某些国家，为期30年或更久。“这种债务水平在我们历史上前所未有；从独立到2023年，包括上届政府APC乱政的八年所借的钱，与前天之前借的相比根本不算什么。所以，我不需要多说什么。“如果你看看预期寿命、孕产妇死亡率、失学儿童数量、持续的不安全程度，即便是在选举年，我也不需要多告诉你。尼日利亚人知道正在发生什么，他们已经开始作出回应。”谈及该党的总统候选人，贡布说：“关于我们的候选人的问题；只有尼日利亚才会有这种法院或法官。SDP主席引用了法官S.O.易卜拉欣判决书第32页和第33页的经认证真实副本，指出该法官本人说：“我将要作出的命令不撤销他的提名公告，不宣布其提名无效，也不指示删除他的姓名。这只是对第一被告的一项前瞻性威胁。”THISDAY创刊于1995年1月22日，由THISDAY NEWSPAPERS LTD.（地址：尼日利亚拉各斯阿帕帕溪路35号）出版，在尼日利亚36个州、联邦首都领地以及世界各地设有办公室。它是尼日利亚最具权威性的新闻媒体，覆盖所有平台，服务于政治、商业、专业和外交精英以及更广泛的中产阶级，同时为有志向者和千禧一代提供新思想、文化与技术的交汇点。这份报纸是一份致力于追求真理与理性的公共信托，报道范围从突发新闻到政治、商业、金融市场、艺术、体育和社区，直至人与社会的交汇点。您可以给我们发邮件至：hello@thisdaylive.com，或访问我们的联系我们页面",
+   "snippet_zh": ""
+  },
+  {
+   "title": "Plateau Killing: Shettima Visits State Today as Famadewa Leads President’s Delegation",
+   "url": "https://www.thisdaylive.com/2026/12/11/plateau-killing-shettima-visits-state-today-as-famadewa-leads-presidents-delegation/",
+   "domain": "thisdaylive.com",
+   "source": "ThisDay（尼日利亚）",
+   "published": "Fri, 11 Dec 2026 04:05:27 +0000",
+   "_dt": 1796961927.0,
+   "ageDays": 0.03,
+   "summary": "President Bola Tinubu dispatched a high-powered federal government delegation to the state, led by his Adviser on Homeland Security, Major-General Adeyinka Famadewa, with a view to finding a solution to the recurring killings and mayhem in the state.",
+   "summary_zh": "博拉·提努布总统派遣了一个由其国土安全事务顾问阿德因卡·法马德瓦少将率领的高级联邦政府代表团前往该州，旨在为解决该州反复发生的杀戮事件和动乱寻找办法。",
+   "summarySource": "fulltext",
+   "body": "•Sultan, CAN president visit Mutfwang, seek end to bloodshed • UK-based Plateau indigenes seek security overhaul, accountability •PLAC demands protection for communities, justice for victims Deji Elumoye, Onyebuchi Ezigbo in Abuja and Yemi Kosoko in Jos Vice President Kashim Shettima will today, Friday, December 11, visit Jos, the Plateau State capital, for an on-the-spot assessment of the situation in parts of the state following the recent attacks that claimed many lives and left several families bereaved. President Bola Tinubu dispatched a high-powered federal government delegation to the state, led by his Adviser on Homeland Security, Major-General Adeyinka Famadewa, with a view to finding a solution to the recurring killings and mayhem in the state. At the same time, Nigerian Inter-Religious Council (NIREC) demanded urgent and decisive action to halt the killings in Plateau State, where recent attacks had reportedly claimed more than 100 lives and displaced over 10,000 residents. NIREC’s co-chairmen, Sultan of Sokoto, Alhaji Muhammadu Sa’ad Abubakar III, and President of Christian Association of Nigeria (CAN), Archbishop Daniel Okoh, made the call during a solidarity visit to Governor Caleb Mutfwang in Jos, during which they sought an end to the bloodshed. Plateau State Association UK (PSA-UK) also called for an urgent overhaul of the state’s security architecture, urging Mutfwang to prioritise security over politics and adopt a comprehensive strategy to halt recurring violence across Plateau communities. Equally, Policy and Legal Advocacy Centre (PLAC) called on the authorities to protect communities facing repeated attacks, hold public officials accountable for abuses, provide remedies to victims, and end the criminalisation of dissent. Shettima, according to a release by his spokesperson, Stanley Nkwocha, will on behalf of Tinubu, commiserate with the government and people of Plateau State, particularly the families of those who lost their lives, as well as survivors, and communities affected by the attacks. The statement said the visit was in furtherance of the federal government’s commitment to addressing security challenges, restoring peace to troubled communities, and ensuring the protection of life and property across the country. The Tinubu administration, Shettima said, remained resolute in its determination to tackle insecurity and address the underlying factors fuelling violence in affected communities. While in Plateau, the vice president will visit families of the victims as well as attend the graduation ceremony of National Institute for Policy and Strategic Studies (NIPSS), Kuru. President Bola Tinubu sent a high-powered Federal Government delegation to Jos as part of efforts to find lasting solutions to the recurring killings in the state. This followed Monday’s meeting at State House, Abuja, between Tinubu, the defence minister, General Christopher Musa (rtd), and Plateau State Governor, Caleb Mutfwang, over last week’s killings in Barkin Ladi Local Government Area of the state. The presidential team, led by Homeland Security Adviser to the president, Major-General Adeyinka Famadewa, will arrive Jos on Monday. The team, including Senior Special Assistant to the President on Community Engagement for North-Central region, Dr Abiodun Essiet, is expected to hold consultations with affected communities and critical stakeholders following renewed deadly attacks in Plateau State. The latest move was part of a renewed federal government initiative to address the deteriorating security situation and prevent further escalation of violence. The involvement of the presidential aides is expected to complement ongoing security operations with grassroots consultations and political engagement, particularly in communities where distrust, fear and competing narratives have continued to undermine reconciliation efforts. Nigerian Inter-Religious Council (NIREC) demanded urgent and decisive action to halt the killings in Plateau State. NIREC’s co-chairmen, the Sultan of Sokoto, Alhaji Muhammadu Sa’ad Abubakar III, and President of the Christian Association of Nigeria (CAN), Archbishop Daniel Okoh, made the call during a visit to Governor Caleb Mutfwang in Jos. The Sultan said the council extensively reviewed the Plateau crisis at its recent meeting in Abuja and resolved to intensify efforts towards restoring peace. He stated, “We are willing and ready to work with the governors to ensure that peace returns to Plateau and the country. We must take very decisive steps to bring an end to this.” Okoh described the recurring attacks as an assault on humanity and lamented that visits to Plateau had increasingly become occasions for mourning rather than celebrating peaceful coexistence. Responding, Mutfwang thanked NIREC for identifying with the people of Plateau and reiterated his administration’s commitment to promoting peace across the state. The governor, however, said the authorities must uncover those behind the attacks and their sponsors, disclosing that concerns have been raised with Tinubu over the prolonged deployment of some security personnel in specific locations. According to him, the president has ordered redeployments within the security architecture, while the state government is engaging military authorities to address any personnel suspected of compromising neutrality. Mutfwang also urged religious leaders and political actors to avoid inflammatory statements capable of deepening divisions and fuelling tension. Plateau State Association UK (PSA-UK) called for urgent overhaul of the state’s security architecture. The group advised Mutfwang to prioritise security over politics and adopt a comprehensive strategy to halt incessant violence across Plateau communities. In an open letter to the governor, the association expressed concern over renewed attacks in Barkin Ladi, Bokkos, Mangu, Qua’an Pan and other parts of the state, saying the persistent killings, destruction of property, and displacement of residents demand more than sympathy visits and temporary security deployments. The group urged the government to embrace intelligence-led and technology-driven security measures, including enhanced surveillance, stronger inter-agency coordination, early-warning mechanisms, and rapid-response systems to protect vulnerable communities. PSA-UK also sought clarification on the status of the federal government’s reported plan to provide 5,000 surveillance cameras for Plateau State. It called on the state government to consider its own phased security technology programme if the federal initiative had stalled. The association advocated the establishment of a security advisory council comprising retired military officers, intelligence experts, and community leaders, while urging government to develop a comprehensive recovery and resettlement programme for displaced persons. It also demanded accountability on the reported N5 billion federal intervention fund announced in 2018 for the resettlement of internally displaced persons in Plateau State, asking authorities to disclose its status and utilisation. Policy and Legal Advocacy Centre (PLAC) called on the authorities to protect communities from repeated attacks, hold public officials accountable, provide remedies to victims, and end the criminalisation of dissent. Speaking to journalists in Abuja, yesterday, to mark Human Rights Day, PLAC’s Executive Director, Mr. Clement Nwankwo, said Nigerians must be free to speak, organise, and campaign without fear of intimidation or prosecution ahead of the 2027 general election. PLAC’s 2026 Annual Human Rights Report, titled, “When the State Fails to Protect,” documented 1,666 incidents across the 36 states and the Federal Capital Territory between December 1, 2025 and November 30, 2026. The report recorded 3,747 deaths, including 3,394 civilians and 353 security personnel, and 3,380 people abducted across 474 incidents. The North-central and North-west accounted for 74 per cent of recorded civilian deaths. It also documented allegations of torture, unlawful detention, deaths in custody, civilian casualties during security operations, attacks on journalists and peaceful protesters, violence against women and children, and forced evictions. Nwankwo said government responses or official statements were recorded in only 34.9 per cent of incidents involving fatalities, with little public information on investigations, prosecutions, sanctions, or compensation. On civic freedoms, PLAC documented 91 incidents of political and election-related violence, resulting in 30 civilian deaths and 140 injuries, with 64 incidents occurring in the last four months of the reporting period. State actors were implicated in 59 of the 73 documented incidents relating to freedom of expression and press freedom. PLAC condemned the prosecution of African Action Congress presidential candidate, Omoyele Sowore, by Department of State Services under the Cybercrimes Act over a social media post allegedly describing President Bola Tinubu as a “criminal”. He called on the Attorney-General of the Federation to review and discontinue charges founded solely on protected political expression. Founded on January 22, 1995, THISDAY is published by THISDAY NEWSPAPERS LTD., 35 Creek Road Apapa, Lagos, Nigeria with offices in 36 states of Nigeria , the Federal Capital Territory and around the world. It is Nigeria’s most authoritative news media available on all platforms for the political, business, professional and diplomatic elite and broader middle classes while serving as the meeting point of new ideas, culture and technology for the aspirationals and millennials. The newspaper is a public trust dedicated to the pursuit of truth and reason covering a range of issues from breaking news to politics, business, the markets, the arts, sports and community to the crossroads of people and society. You can email us at: hello@thisdaylive.com or visit our contact us page",
+   "bodyLevel": "fulltext",
+   "country": [
+    "ng"
+   ],
+   "topic": [
+    "sec",
+    "pol"
+   ],
+   "tier": 3,
+   "actor": "当事国政府",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_thisday",
+   "title_zh": "高原州发生杀戮事件：谢蒂马今日访问该州，法马德瓦率领总统代表团",
+   "body_zh": "•索科托苏丹与基督徒协会会长访问穆特福安，呼吁结束流血事件 • 总部位于英国的高原州土著组织要求全面改革安全机制并追究责任 • 政策与法律倡导中心要求保护社区并为受害者伸张正义\n\nDeji Elumoye、Onyebuchi Ezigbo在阿布贾以及Yemi Kosoko在乔斯报道，副总统Kashim Shettima将于今天，即12月11日星期五，访问高原州首府乔斯，现场评估该州部分地区在近期袭击事件后的局势。袭击造成多人死亡，并使多个家庭痛失亲人。总统Bola Tinubu派出一个高级别联邦政府代表团前往该州，由他的国土安全事务顾问、少将Adeyinka Famadewa率领，旨在寻找解决该州反复发生的杀戮和混乱局面的办法。与此同时，尼日利亚宗教间理事会（NIREC）要求采取紧急而果断的行动，制止高原州的杀戮事件。据报道，近期袭击已造成100多人死亡，逾1万名居民流离失所。NIREC共同主席索科托苏丹Alhaji Muhammadu Sa’ad Abubakar III和尼日利亚基督徒协会（CAN）会长、大主教Daniel Okoh在乔斯慰问州长Caleb Mutfwang期间发出呼吁，寻求结束流血事件。\n\n英国高原州协会（PSA-UK）也呼吁立即全面改革该州的安全架构，敦促Mutfwang把安全置于政治之上，并采取综合战略，制止高原州各社区持续发生的暴力事件。同样，政策与法律倡导中心（PLAC）呼吁当局保护屡遭袭击的社区，追究公职人员滥权行为的责任，为受害者提供补救，并终止将持不同意见定为犯罪的行为。\n\n据其发言人Stanley Nkwocha发布的声明，Shettima将代表Tinubu慰问高原州政府和人民，尤其包括死者家属、幸存者以及受袭击影响的社区。声明称，此次访问旨在推进联邦政府解决安全挑战、恢复陷入动荡社区的和平，并确保全国生命和财产安全的承诺。Shettima表示，Tinubu政府仍决心应对安全问题，并处理助长受影响社区暴力活动的深层因素。\n\n在高原州期间，副总统将拜访遇难者家属，并出席库鲁国家政策与战略研究所（NIPSS）的毕业典礼。\n\n总统Bola Tinubu派出高级别联邦政府代表团前往乔斯，作为寻找持久解决方案、应对该州反复杀戮事件努力的一部分。此前，Tinubu、国防部长Christopher Musa将军（已退役）和高原州州长Caleb Mutfwang于星期一在阿布贾州政府官邸会面，讨论了该州上周发生于 Barkin Ladi地方政府区域的杀戮事件。由总统国土安全事务顾问、少将Adeyinka Famadewa率领的总统团队将于星期一抵达乔斯。该团队包括总统负责北中部地区社区互动的资深特别助理Abiodun Essiet博士，预计将在高原州再次发生致命袭击后，与受影响社区及关键利益相关方举行磋商。\n\n最新举措是联邦政府为应对不断恶化的安全局势、防止暴力进一步升级而重新采取行动的一部分。总统助手的参与预计将通过基层磋商和政治互动，补充正在开展的安全行动，尤其是在不信任、恐惧和相互矛盾的叙事持续削弱和解努力的社区。\n\n尼日利亚宗教间理事会（NIREC）要求采取紧急而果断的行动，制止高原州的杀戮事件。NIREC共同主席索科托苏丹Alhaji Muhammadu Sa’ad Abubakar III和尼日利亚基督徒协会（CAN）会长、大主教Daniel Okoh在乔斯拜访州长Caleb Mutfwang期间发出呼吁。苏丹表示，该理事会在阿布贾举行的最近会议上全面审视了高原州危机，并决定加大恢复和平的努力。他说：“我们愿意并准备与各位州长合作，确保高原州和全国恢复和平。我们必须采取非常果断的措施，结束这一切。”\n\nOkoh形容反复发生的袭击是对人性的攻击，并哀叹，如今前往高原州越来越多地成为哀悼rather than庆祝和平共处的时刻。\n\nMutfwang回应时感谢NIREC与高原州人民站在一起，并重申其政府致力于推动全州和平。然而，这位州长表示，当局必须查明袭击幕后主使及其支持者，并透露已就某些安全人员长期部署在特定地点的问题向Tinubu提出关切。据他说，总统已下令在安全体系内重新调配人员，同时州政府正与军事当局交涉，处理任何被怀疑破坏中立立场的人员问题。\n\nMutfwang还敦促宗教领袖和政治人士避免发表可能加剧分裂、煽动紧张局势的煽动性言论。\n\n英国高原州协会（PSA-UK）呼吁立即全面改革该州的安全架构。该组织建议Mutfwang把安全置于政治之上，并采取综合战略，制止高原州各社区无休止的暴力事件。在致州长的公开信中，该协会对Barkin Ladi、Bokkos、Mangu、Qua’an Pan及该州其他地区再次发生袭击表示担忧，称持续不断的杀戮、财产破坏和居民流离失所，所需的不只是慰问访问和临时部署安全人员。该组织敦促政府采取以情报为主导、以技术为驱动的安全措施，包括加强监控、强化跨机构协调、建立预警机制和快速响应系统，以保护脆弱社区。\n\nPSA-UK还要求澄清据报联邦政府拟向高原州提供5,000个监控摄像头计划的实际进展。该组织呼吁，如果联邦举措陷入停滞，州政府应考虑自行实施分阶段安全技术计划。该协会主张成立由退役军官、情报专家和社区领袖组成的安全咨询委员会，同时敦促政府为流离失所者制定全面的恢复与安置计划。\n\n该组织还要求就2018年宣布用于安置高原州境内流离失所者的50亿奈拉联邦干预基金追究责任，要求当局披露其资金状况和使用情况。\n\n政策与法律倡导中心（PLAC）呼吁当局保护社区免受反复袭击，追究公职人员责任，为受害者提供补救，并终止将持不同意见定为犯罪的行为。PLAC执行主任Clement Nwankwo先生昨天在阿布贾接受记者采访时表示，在2027年大选前夕，尼日利亚人应能自由发表意见、组织活动和开展竞选，不应担心遭到恐吓或起诉。\n\nPLAC的2026年《年度人权报告》题为《当国家未能履行保护责任时》，记录了2025年12月1日至2026年11月30日期间，尼日利亚36个州和联邦首都地区发生的1,666起事件。报告记录了3,747人死亡，其中包括3,394名平民和353名安全人员；另有3,380人在474起事件中遭绑架。北中部和西北部占记录在案的平民死亡人数的74%。报告还记录了酷刑、非法拘押、在押期间死亡、安全行动造成平民伤亡、针对记者和和平抗议者的袭击、对妇女和儿童的暴力以及强行驱逐等指控。\n\nNwankwo表示，在涉及死亡的事件中，政府作出回应或发布官方声明的仅占34.9%，有关调查、起诉、制裁或赔偿的公开信息极少。关于公民自由，PLAC记录了91起政治和选举相关暴力事件，造成30名平民死亡、140人受伤，其中64起发生在报告期最后四个月。在有关言论自由和新闻自由的73起事件中，有59起涉及国家行为者。\n\nPLAC谴责尼日利亚国家情报局依据《网络犯罪法》起诉非洲行动大会 presidential candidate Omoyele Sowore，原因是其在一篇社交媒体帖子中据称将总统Bola Tinubu称为“罪犯”。他呼吁联邦总检察长审查并终止仅以受保护的政治表达为依据的指控。\n\nTHISDAY于1995年1月22日创刊，由THISDAY NEWSPAPERS LTD.出版，地址为尼日利亚拉各斯阿帕帕溪路35号，在尼日利亚36个州、联邦首都地区及世界各地设有办公室。该报是尼日利亚最具权威性的新闻媒体，在所有平台上覆盖政治、商业、专业和外交精英群体以及更广泛的中产阶级，同时充当有抱之士和千禧一代的新思想、文化与技术的交汇点。该报是一项公共信托，秉持追求真理与理性的宗旨，报道范围涵盖突发新闻、政治、商业、金融市场、艺术、体育和社区等议题，直至人与社会的交汇点。您可以发送电子邮件至：hello@thisdaylive.com，或访问我们的联系我们页面",
+   "snippet_zh": ""
+  },
+  {
+   "title": "ECOWAS President Demands Enforcement of Regional Court Judgments, Says Justice Must Translate into Action",
+   "url": "https://www.thisdaylive.com/2026/12/11/ecowas-president-demands-enforcement-of-regional-court-judgments-says-justice-must-translate-into-action/",
+   "domain": "thisdaylive.com",
+   "source": "ThisDay（尼日利亚）",
+   "published": "Fri, 11 Dec 2026 04:00:43 +0000",
+   "_dt": 1796961643.0,
+   "ageDays": 0.03,
+   "summary": "The President of the ECOWAS Commission, General Biram Diop (Rtd) has called on member states to strengthen the enforcement of judgments of the ECOWAS Community Court of Justice, warning that human rights protection would remain incomplete unless judicial decisions translated into tangible improvements in the lives of citizens.",
+   "summary_zh": "西非国家经济共同体委员会主席比拉姆·迪奥普将军（退役）呼吁成员国加强执行西非国家经济共同体司法法院的判决，并警告称，除非司法裁决能转化为公民生活的切实改善，否则人权保护仍不完整。",
+   "summarySource": "fulltext",
+   "body": "The President of the ECOWAS Commission, General Biram Diop (Rtd) has called on member states to strengthen the enforcement of judgments of the ECOWAS Community Court of Justice, warning that human rights protection would remain incomplete unless judicial decisions translated into tangible improvements in the lives of citizens. Diop said the credibility of the regional justice system depended not only on the quality of its judgments but also on the willingness of governments and relevant institutions to implement them. He made the call in a statement delivered on his behalf at the 2026 International Human Rights Day commemoration organised by the ECOWAS Community Court of Justice in Abuja on Thursday. Diop, who was unable to attend because of a Council of Ministers session, stressed the protection of human rights must remain central to regional integration, democratic governance, peace and sustainable development. He noted that despite the progress made in establishing regional human rights standards and judicial mechanisms, citizens continued to face insecurity, displacement, economic hardship, discrimination and other violations that undermined their fundamental freedoms. The Commission President emphasised that vulnerable populations, particularly women, children and displaced persons, required stronger institutional protection and access to justice. He called for greater accountability by member states and improved cooperation among regional institutions to ensure that human rights commitments were not confined to declarations and policy documents. The President of the ECOWAS Community Court of Justice, Justice Charlyne M. Brumskine, also called for stronger implementation of international and regional human rights obligations, insisting that the true measure of commitment to human dignity lay in how people experienced their rights in everyday life. Brumskine, in her opening remarks, said the 60th anniversary of the International Covenants on Civil and Political Rights and Economic, Social and Cultural Rights offered an opportunity to assess how far the promises contained in the instruments had translated into meaningful realities for individuals and communities. She recalled that the Universal Declaration of Human Rights, adopted by the United Nations General Assembly 78 years ago, established the fundamental principle that all human beings are born free and equal in dignity and rights. She noted the two International Covenants, adopted on December 16, 1966, together with the Universal Declaration, formed the foundation of the International Bill of Human Rights, transforming fundamental human rights aspirations into legally binding obligations for states parties. She stressed the two categories of rights were interconnected, warning that human dignity could not be fully realised where civil and political freedoms were guaranteed but citizens remained deprived of basic necessities. Similarly, economic and social development could not provide a complete foundation for human dignity where fundamental freedoms, equality and access to justice were denied. Brumskine said the ECOWAS Court occupied a distinctive position in the region’s human rights protection framework, particularly following the extension of its jurisdiction to human rights matters in 2005. She explained the development provided individuals with an additional judicial avenue to seek redress for alleged violations of their fundamental rights. The Court’s mechanism, she said, allowed individuals to approach it directly in human rights matters without first exhausting domestic remedies, subject to applicable admissibility requirements. She added that the Court had developed substantial jurisprudence covering arbitrary arrest and detention, fair trial, freedom of expression, discrimination, the right to life, human dignity, slavery and related practices, as well as economic, social and environmental rights. According to her, the Court’s decisions had helped clarify the human rights obligations of member states, strengthen accountability and provide remedies to victims of established violations. However, she warned that significant challenges remained despite the development of international and regional human rights standards. She identified poverty, inequality, discrimination, insecurity, displacement, restrictions on fundamental freedoms and barriers to access to justice as persistent obstacles to the full enjoyment of human rights across the world, including West Africa. Brumskine also drew attention to emerging challenges associated with technological developments, digital surveillance, artificial intelligence and environmental degradation, saying they raised important questions about the effective protection of fundamental rights. She maintained the adoption of legal instruments alone could not guarantee the enjoyment of the rights they recognised. “The true measure of our commitment lies in the effective implementation of human rights obligations, the availability of accessible remedies and the willingness of institutions to translate legal guarantees into practical protection,” she said. The Court President further identified the effective implementation of judicial decisions as fundamental to the credibility and effectiveness of human rights protection mechanisms. She said judgments recognising violations and granting appropriate remedies must be accompanied by necessary measures to ensure that victims obtained practical relief. Brumskine described human rights protection as a shared responsibility requiring commitment from member states, national institutions, regional organisations, judicial bodies, civil society and other stakeholders. She also called for stronger partnerships and public engagement, stressing the need to improve public awareness of citizens’ rights and the mechanisms available for their protection. She said legal practitioners needed the requisite knowledge to engage effectively with the human rights system, while national institutions, academia, civil society and the media had important roles to play in promoting human rights education, informed public discourse and accountability. The Court President reaffirmed the institution’s commitment to discharging its judicial mandate independently and impartially, in accordance with applicable Community legal instruments. She said the commemoration should renew collective determination to build societies where justice was accessible, equality respected, fundamental freedoms protected and human dignity upheld without discrimination. Earlier, the Acting Chief Registrar of the Court, Dr Ousmane Diallo, in the welcome address, highlighted the significance of the 60th anniversary of the International Covenants and the need to strengthen public understanding of the ECOWAS Court’s mandate. The Registrar underscored the importance of sustained collaboration among judicial institutions, governments, development partners, civil society and other stakeholders in advancing human rights protection across West Africa. He noted the year also marked six decades since the adoption of the two international covenants, describing the anniversary as an important opportunity for reflection, dialogue and renewed engagement among institutions and stakeholders responsible for advancing human rights. According to him, the commemoration was not merely a ceremonial observance but an important platform for strengthening public awareness of the Court’s mandate, promoting engagement with stakeholders and bringing the institution closer to the citizens it serves. He stressed that effective human rights protection required more than the existence of judicial mechanisms, adding that public awareness, confidence in the effectiveness of those mechanisms and meaningful collaboration among institutions were equally important. The Acting Chief Registrar said the programme was designed to bring together representatives of ECOWAS member states, Community institutions, national human rights institutions, the diplomatic community, academia, the legal profession, civil society organisations and the media. He explained the gathering would provide an opportunity for participants to exchange perspectives, deepen understanding of the Court’s contribution to human rights protection and explore ways of strengthening institutional collaboration across the region. The programme featured a keynote address on the significance of the two International Covenants and their contribution to advancing human dignity. It also included a panel discussion on “Advancing Human Rights Protection in West Africa: The Achievements of the ECOWAS Court of Justice”, providing an opportunity for academic and professional discussions on the Court’s jurisprudence, institutional achievements, challenges and prospects for human rights protection in the sub-region. The Court also organised an exhibition of human rights publications and other relevant resources from its Library and Documentation Division to showcase available research materials and highlight the importance of documentation and knowledge dissemination in promoting human rights education. A documentary screening on the Court’s human rights activities was also scheduled to showcase the institution’s history, achievements and contributions to the protection of human rights. The Acting Chief Registrar said the activities were intended to strengthen appreciation of the Court’s human rights mandate, reinforce existing institutional partnerships and stimulate constructive discussions on improving human rights protection in West Africa. He urged participants to engage actively in the deliberations and take advantage of the opportunities for dialogue, knowledge-sharing and networking provided by the commemoration. The event comes against the backdrop of continuing concerns over human rights protection, access to justice and the enforcement of judicial decisions across the West African region. The two International Covenants, adopted in 1966, remain central instruments of the international human rights framework, providing guarantees relating to civil and political rights, as well as economic, social and cultural rights. Their 60th anniversary offered the ECOWAS Court an opportunity to reaffirm the importance of protecting human dignity through effective judicial institutions, public participation and stronger cooperation among regional and national stakeholders. The commemoration was designed to provide an opportunity for reflection on the achievements of the regional court, deepen public engagement with its jurisprudence and strengthen confidence in regional judicial mechanisms. Founded on January 22, 1995, THISDAY is published by THISDAY NEWSPAPERS LTD., 35 Creek Road Apapa, Lagos, Nigeria with offices in 36 states of Nigeria , the Federal Capital Territory and around the world. It is Nigeria’s most authoritative news media available on all platforms for the political, business, professional and diplomatic elite and broader middle classes while serving as the meeting point of new ideas, culture and technology for the aspirationals and millennials. The newspaper is a public trust dedicated to the pursuit of truth and reason covering a range of issues from breaking news to politics, business, the markets, the arts, sports and community to the crossroads of people and society. You can email us at: hello@thisdaylive.com or visit our contact us page",
+   "bodyLevel": "fulltext",
+   "country": [
+    "ng",
+    "wa"
+   ],
+   "topic": [
+    "pol",
+    "sec"
+   ],
+   "tier": 4,
+   "actor": "第三方",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_thisday",
+   "title_zh": "西非国家经济共同体主席要求执行地区法院判决，并称司法必须转化为行动",
+   "body_zh": "西非国家经济共同体委员会主席比拉姆·迪奥普将军（退役）呼吁成员国加强执行西非国家经济共同体司法法院的判决，并警告称，除非司法裁决能够转化为公民生活中的切实改善，否则人权保护仍 将不完整。迪奥普表示，地区司法体系的可信度不仅取决于判决质量，也取决于各国政府和相关机构执行判决的意愿。他是在周四于阿布贾举行的2026年国际人权日纪念活动上代其宣读声明时提出这一呼吁的。此次活动由西非国家经济共同体司法法院组织。迪奥普因出席部长理事会会议而无法到场，但他强调，保护人权必须继续作为地区一体化、民主治理、和平与可持续发展的核心。他指出，尽管制定地区人权标准和司法机制已取得进展，公民仍持续面临不安全、流离失所、经济困境、歧视及其他侵害基本自由的问题。委员会主席强调，弱势群体，尤其是妇女、儿童和流离失所者，需要更强有力的机构保护，并需要获得司法救济。他呼吁成员国加强问责，改善地区各机构之间的合作，确保人权承诺不只停留在宣言和政策文件中。西非国家经济共同体司法法院院长查琳·M·布鲁斯金法官也呼吁更有力地履行国际和地区人权义务，坚持认为，衡量对人的尊严作出承诺的真正标准，在于人们如何在日常生活中体验其权利。布鲁斯金在开幕致辞中说，《公民权利和政治权利国际公约》与《经济、社会和文化权利国际公约》颁布60周年，为各方提供了一个机会，以评估这些文书所载承诺在多大程度上已转化为个人和社区切实可感的现实。她回顾说，联合国大会于78年前通过的《世界人权宣言》确立了所有人生而自由、在尊严和权利上一律平等这一基本原则。她指出，两项国际公约于1966年12月16日通过，与《世界人权宣言》共同构成《世界人权法案》的基础，将基本人权愿景转化为缔约国具有法律约束力的义务。她强调，两类权利相互关联，并警告称，在公民和政治自由受到保障、基本生活必需品却仍然匮乏的情况下，人的尊严无法得到充分实现。同样，如果基本自由、平等和司法救济渠道均被剥夺，经济和社会发展也无法为人的尊严奠定完整基础。布鲁斯金表示，尤其自2005年将管辖范围扩大至人权事务后，西非国家经济共同体司法法院在该地区人权保护框架中占据独特地位。她解释说，这一发展使个人在基本权利 allegedly 受到侵害时，额外获得了一条寻求司法补救的途径。她说，法院的相关机制允许个人就人权事务直接向法院起诉，无须先行穷尽国内救济措施，但须遵守适用的受理条件。她补充称，法院已经形成大量判例，涉及任意逮捕和拘留、公平审判、言论自由、歧视、生命权、人的尊严、奴役及相关做法，以及经济、社会和环境权利。据她介绍，法院的判决有助于明确成员国的人权义务、强化问责，并为已获确认的侵权行为的受害者提供救济。然而，她警告称，尽管国际和地区人权标准不断发展，仍有重大挑战存在。她列举了贫困、不平等、歧视、不安全、流离失所、基本自由受限以及获取司法救济的障碍，认为这些仍是全世界，包括西非地区，充分享有人权的持续障碍。布鲁斯金还提请关注技术发展、数字监控、人工智能和环境恶化带来的新挑战，称这些问题对有效保护基本权利提出了重要疑问。她坚持认为，仅通过法律文书无法保障人们享有其中确认的权利。她说：“衡量我们作出承诺的真正标准，在于切实履行人权义务、提供可获取的救济渠道，以及各机构是否愿意将法律保障转化为实际保护。”法院院长进一步指出，有效执行司法判决是维护人权保护机制可信度和有效性的根本。她说，确认存在侵权行为并给予适当救济的判决，必须配套必要措施，确保受害者获得实际救济。布鲁斯金将人权保护描述为一项共同责任，需要成员国、国家机构、地区组织、司法机关、公民社会及其他利益相关方共同投入。她还呼吁加强伙伴关系和公众参与，强调需要提高公众对公民权利及其保护机制的认识。她说，法律从业者需要具备相应知识，才能有效参与人权体系，而国家机构、学术界、公民社会和媒体在推动人权教育、促成 informed 公共讨论和加强问责方面也发挥着重要作用。法院院长重申，该机构将依照适用的共同体法律文书，独立、公正地履行司法职责。她说，此次纪念活动应重新凝聚共同决心，建设一个司法救济可及、平等受到尊重、基本自由得到保护、人的尊严在不受歧视的情况下得到维护的社会。此前，法院代理首席 registrar 乌曼·迪亚洛博士在欢迎辞中强调了两项国际公约颁布60周年的重要意义，并提出需要加强公众对西非国家经济共同体司法法院职责范围的理解。首席 registrar 强调，司法机关、各国政府、发展伙伴、公民社会及其他利益相关方持续协作，对推进整个西非地区的人权保护至关重要。他指出，今年也是两项国际公约通过60周年，并将这一周年纪念称为反思、对话以及重新推动相关机构和利益相关方参与人权工作的重要机会。据他介绍，此次纪念活动并非只是一场仪式性活动，更是一个加强公众对法院职责范围认识、促进利益相关方参与以及拉近该机构与所服务公民之间距离的重要平台。他强调，有效保护人权不仅需要有司法机制，公众认知、对这些机制有效性的信心以及各机构之间富有意义的协作同样重要。首席 registrar 表示，该活动旨在汇聚西非国家经济共同体成员国代表、共同体各机构、国家人权机构、外交界、学术界、法律界、公民社会组织和媒体代表。他解释说，与会者将借此交流观点，深化对法院在人权保护方面贡献的理解，并探讨加强全地区机构协作的途径。活动安排了一场主旨演讲，主题是两项国际公约的重要意义及其对推进人的尊严所发挥的作用。活动还包括一场题为“推进西非地区人权保护：西非国家经济共同体司法法院的成就”的专题讨论，为学术界和专业人士交流法院判例、制度成就、面临的挑战及次区域人权保护前景提供机会。法院还组织展览，展示其图书馆和文献部门收藏的人权出版物及其他相关资料，以展示现有研究材料，并突出文献资料和知识传播在促进人权教育方面的重要性。法院还安排放映一部关于其人权活动的纪录片，以展示该机构的历史、成就及其对保护人权的贡献。首席 registrar 表示，这些活动旨在加强各方对法院人权职责范围的认识、巩固现有机构伙伴关系，并推动有关改善西非地区人权保护的建设性讨论。他敦促与会者积极参与各项议程活动，充分利用此次周年纪念提供的对话、知识分享和建立联系的机会。此次活动是在西非地区持续关注人权保护、司法救济渠道和司法判决执行问题的背景下举行的。两项国际公约于1966年通过，至今仍是国际人权框架的核心文书，为公民和政治权利以及经济、社会和文化权利提供保障。值其颁布60周年之际，西非国家经济共同体司法法院借此重申，应通过有效的司法机构、公众参与以及地区和国家利益相关方之间更紧密的合作来保护人的尊严。此次纪念活动旨在提供反思地区法院成就的机会，深化公众对其判例的理解，并增强人们对地区司法机制的信心。THISDAY于1995年1月22日创刊，由THISDAY NEWSPAPERS LTD.出版，社址位于尼日利亚（国家，首都阿布贾）拉各斯阿帕帕克里克路35号，并在尼日利亚（国家，首都阿布贾）36个州、联邦首都 territory 及世界各地设有办公室。它是尼日利亚（国家，首都阿布贾）最具权威性的新闻媒体，通过所有平台面向政治、商业、专业和外交精英以及更广泛的中产阶层报道，同时为有志青年和千禧一代提供新思想、文化与技术的交汇点。该报秉持公共信托精神，专门追求真相与理性，报道范围从突发新闻、政治、商业、市场、艺术、体育和社区议题延伸至人与社会的交汇点。您可以发送电子邮件至hello@thisdaylive.com，或访问我们的联系我们页面",
+   "snippet_zh": ""
+  },
+  {
+   "title": "Why Myanmar's military comeback is weaker than it looks",
+   "url": "https://asiatimes.com/2026/12/why-myanmars-military-comeback-is-weaker-than-it-looks",
+   "domain": "asiatimes.com",
+   "source": "asiatimes.com",
+   "published": "Fri, 11 Dec 2026 04:00:00 GMT",
+   "_dt": 1796961600.0,
+   "ageDays": 0.03,
+   "summary": "For Myanmar’s generals, it has been business as usual: military airstrikes have killed more than 100 civilians since the November 19 judgment, according to independent conflict monitors . Resistance forces now control about 16% of Ahnyar, Myanmar’s central Dry Zone – the very heartland that historically supplied the military with recruits. Lashio in Shan State returned to military hands in April 2025 under a Chinese-brokered ceasefire with the Myanmar National Democratic Alliance Army (MNDAA).",
+   "summary_zh": "对缅甸军方将领而言，一切照旧：据独立冲突监测机构统计，自11月19日判决以来，军事空袭已造成100多名平民死亡。抵抗力量目前控制着缅甸中部“干区”阿尼亚尔约16%的地区；这里正是历史上为军方输送新兵的核心地带。根据中国斡旋达成的停火协议，缅甸民族民主联盟军（MNDAA）于2025年4月将掸邦 Lashio 交由军方控制。",
+   "summarySource": "fulltext",
+   "body": "Support us China and Russia defended Naypyidaw at the UN Security Council on December 7 amid international calls for Myanmar to comply with the International Court of Justice’s Rohingya genocide ruling. For Myanmar’s generals, it has been business as usual: military airstrikes have killed more than 100 civilians since the November 19 judgment, according to independent conflict monitors . Coup leader Senior General Min Aung Hlaing shed his uniform to become president in April after stage-managed elections in December and January. His visits to China, India and Southeast Asian capitals, along with the recapture of several towns, have fed the impression that the military is recovering. That reading mistakes diplomatic theater and limited territorial gains for strategic victory. Nearly six years after the coup, the military has failed to defeat the resistance and remains heavily dependent on bombing and foreign support to sustain its war. Myanmar’s civil war is often described as the world’s longest-running. After the decline of the communist insurgency, fighting was concentrated largely in ethnic minority borderlands. The 2021 coup changed that. After the military crushed peaceful protests, a new generation of fighters, many from the Bamar ethnic majority, took up arms alongside established ethnic armies. Resistance forces now control about 16% of Ahnyar, Myanmar’s central Dry Zone – the very heartland that historically supplied the military with recruits. The weapons changed too. In 2021, new resistance fighters carried homemade rifles known locally as tu-mee. Today they fight with drones. The military still enjoys overwhelming advantages in air power and artillery, supplemented by drone technology from China and Russia. Yet an uprising that began with improvised weapons and evolved to use drones as war weapons has helped bring an established military to a standstill. The military’s recent battlefield gains are undeniable. Since April 2025, it has recovered sections of major trade corridors linking Myanmar with China, India and Thailand, the Mawtaung border crossing and the Chinese-backed Tagaung nickel project, among others. Their strategic value exceeds their geographical size. Some of the biggest gains, however, came through Chinese pressure and mediation rather than battlefield victories. Lashio in Shan State returned to military hands in April 2025 under a Chinese-brokered ceasefire with the Myanmar National Democratic Alliance Army (MNDAA). Chinese pressure on the Ta’ang National Liberation Army (TNLA) later secured the return of Mogok and neighboring Momeik. The army has also won battles of its own. Resistance forces withdrew from Falam, in Chin State, in April 2026 after six months of shelling, airstrikes and ground assaults. The battle illustrates how hard the resistance has fought back and the cost to the military of recovering even a single town. Research by the Institute for Strategy and Policy-Myanmar shows that by June 2026, the military had recovered less than a tenth of the territory lost following Operation 1027, a major joint offensive by three ethnic armies in October 2023. Nearly 40% of Myanmar’s territory remained outside military control in May this year – an area larger than the entire country of Laos – according to the institute’s data. In Rakhine State, the Arakan Army still dominates 14 of 17 townships, while the military retains its stronghold pockets in Sittwe, Kyaukphyu and Manaung. Offensive power, territorial control and political authority are three separate measures. The military’s recovery in the first has not been matched by comparable gains in the other two. Where the military struggles to establish control, it increasingly relies on airstrikes and arson. By late November, conflict monitors had recorded more than 3,600 military airstrikes and over 4,400 civilian deaths from aerial attacks since the February 1, 2021, coup. In November, military offensives caused a massacre roughly every five days, according to ISP-Myanmar. According to a new report by Data for Myanmar, more than 136,000 civilian homes had been destroyed by arson, with about 97% of the losses attributed to the military and its affiliates. UN figures show more than four million people internally displaced. These figures reveal the military’s capacity to destroy far more clearly than its capacity to govern. Forced conscription, which has brought in an estimated 150,000 recruits since 2024, has enabled the military to resume offensives. But more recruits do not necessarily mean better morale or greater combat effectiveness. Forced recruitment has also fueled human trafficking and extortion. Young people flee abroad or go into hiding to avoid joining the military, businesses struggle to find workers and families pay to keep their children out of uniform. The wider economy is also struggling mightily. On December 8, the World Bank halved Myanmar’s growth forecast for the 2026–27 fiscal year to 1%. Annual inflation averaged 21.6% between April and October, the bank’s data shows. The military is replenishing its ranks at the expense of the economy and society that must sustain it. The resistance faces ammunition shortages, territorial and taxation disputes, and no agreed-upon transitional constitution. Yet the resistance is more than a collection of armed groups. In Sagaing, local administrations collect taxes and run schools and clinics. Unlike the national democratic opposition of the 1990s and early 2000s, today’s resistance controls territory, maintains armed forces, and runs governing institutions. The Steering Council for the Emergence of a Federal Democratic Union, formed in March 2026 by the National Unity Government and four ethnic organizations, is an effort to bring the opposition together. The resistance’s challenge is not simply to capture territory but to govern it effectively, inclusively and accountably, while protecting civilians from the military’s indiscriminate attacks. A prolonged war of attrition remains the most likely scenario. But this is not the kind of stalemate Myanmar’s generals managed for decades, when they could fight insurgencies along the frontiers while governing much of the country’s heartland. Nor is time necessarily on the resistance’s side. The military has foreign arms, diplomatic support and economic lifelines, while its opponents must sustain an exhausted population with far fewer resources. The generals do not need to win every battle to remain in power. For the resistance, the mounting human cost of a prolonged war makes building a much more united front increasingly urgent. As international patience wears thin, foreign governments may settle for ceasefires and superficial political dialogue rather than a genuine political settlement that ends military dominance in politics and establishes a federal democracy under civilian rule. Myanmar’s neighbors may find it more convenient to deal with one government in Naypyidaw than with dozens of political and armed organizations. But engaging the generals is obviously not the same thing as helping Myanmar achieve peace. Ultimately, progress in Myanmar should be measured not by how many towns change hands or how many foreign leaders shake Min Aung Hlaing’s hand, but by whether people can return home, send their children to school and live without fear of persecution or forced recruitment. Nyein Chan Aye is a Washington, DC-based journalist writing on Myanmar, China, the US and regional affairs",
+   "bodyLevel": "fulltext",
+   "country": [
+    "mm",
+    "ru",
+    "in"
+   ],
+   "topic": [
+    "sec",
+    "pol"
+   ],
+   "tier": 4,
+   "actor": "第三方",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.0,
+   "tag": "mm_wide",
+   "title_zh": "为什么缅甸军政府的回归显得弱于实际",
+   "body_zh": "支持我们。中国和俄罗斯于12月7日在联合国安理会为内比都辩护，此前国际社会呼吁缅甸遵守国际法院关于罗兴亚人种族灭绝的裁决。对缅甸军方来说，一切照旧：据独立冲突监测机构统计，自11月19日裁决以来，军方空袭已造成100多名平民死亡。政变领导人敏昂莱大将脱下军装，于4月出任总统，此前他在12月和1月举行了受到严密操纵的选举。他访问中国、印度和东南亚各国首都，以及重新夺回数座城镇，让外界产生军方正在恢复元气的印象。这种看法把外交场面的表演和有限的领土进展误当成战略胜利。政变近六年后，军方仍未能击败抵抗力量，其战争持续仍严重依赖轰炸和外国支持。缅甸内战常被称为世界上持续时间最长的内战。共产主义叛乱衰退后，战斗主要集中在少数民族边境地区。2021年政变改变了这一局面。军方镇压和平抗议后，新一代战斗人员拿起武器，其中许多人来自占人口多数的缅族，与既有民族武装并肩作战。如今，抵抗力量控制着缅甸中部干燥地区Ahnyar约16%的土地——这里历来是军方征兵的核心腹地。武器装备也发生了变化。2021年，新加入抵抗力量的人携带当地称为tu-mee的自制步枪。如今，他们使用无人机作战。军方仍拥有压倒性的空中力量和炮兵优势，并得到中国和俄罗斯无人机技术的支援。然而，一场从临时自制武器起步、发展到将无人机用作战争武器的起义，确实让一支久经战阵的军队陷入停滞。军方近期在战场上取得的进展不可否认。自2025年4月以来，军方已收复连接缅甸与中国、印度和泰国的多条主要贸易通道的部分路段，以及Mawtaung边境口岸和获中国支持的Tagaung镍矿项目等。它们的战略价值大于实际面积。然而，其中一些最大进展来自中国的施压与调解，而非战场胜利。2025年4月，掸邦 Lashio在中国斡旋的停火协议下重新落入军方之手，缅甸民族民主联盟军（MNDAA）参与了该协议。中国随后施压德昂民族解放军（TNLA），促成Mogok和邻近的Momeik回归。军方也通过自身战斗取得了胜利。2026年4月，抵抗力量在经历6个月炮击、空袭和地面进攻后，从钦邦Falam撤离。这场战斗显示，抵抗力量进行了艰苦反击，而军方即使收复一座城镇也付出了沉重代价。Institute for Strategy and Policy-Myanmar的研究显示，截至2026年6月，军方收复的领土不到2023年10月三支民族武装发动“1027行动”大规模联合攻势后失地的一十分之一。该研究所数据显示，今年5月，缅甸近40%的领土仍不在军方控制之下，其面积比老挝全国还大。在若开邦，Arakan Army仍控制17个镇区中的14个，军方则保有实兑、Kyaukphyu和Manaung等要塞据点。进攻能力、领土控制和政治权力是三个不同的衡量标准。军方在第一项上的恢复，并未在后两项上取得同等进展。在难以建立控制的地方，军方越来越依赖空袭和纵火。截至11月下旬，冲突监测机构记录到自2021年2月1日政变以来，军方发动了3,600多次空袭，空中袭击造成4,400多名平民死亡。ISP-Myanmar称，仅11月份，军方攻势平均约每5天就引发一次屠杀。Data for Myanmar的一份新报告称，超过13.6万栋平民住宅被纵火摧毁，其中约97%的损失归咎于军方及其关联组织。联合国数据显示，逾400万人流离失所。这些数字清楚揭示了军方摧毁的能力远远强于其治理的能力。自2024年以来，强制征兵估计为军方补充了15万名新兵，使军方得以重启攻势。但补充兵员更多，并不意味着士气更高或战斗能力更强。强制征募还助长了人口贩运和敲诈。年轻人逃往国外或躲藏起来，以避免参军；企业苦于招不到工人；家庭则花钱让子女免于入伍。更广泛的经济也正艰难挣扎。12月8日，世界银行将缅甸2026—27财年的经济增长预期削减一半，降至1%。该行数据显示，4月至10月的年平均通胀率为21.6%。军方以经济和社会为代价补充兵源，而这些经济和社会终究必须支撑战争。抵抗力量面临弹药短缺、领土与税收争端，也没有各方认可的过渡宪法。然而，抵抗力量并不只是武装团体的集合。在Sagaing，地方行政机构征税并运营学校和诊所。与20世纪90年代和21世纪初的全国民主反对派不同，如今的抵抗力量控制领土、维持武装力量并管理治理机构。由民族团结政府和四个民族组织于2026年3月组建的“联邦民主联盟兴起指导委员会”，旨在把反对派凝聚起来。抵抗力量面临的挑战不只是夺取领土，还要有效、包容且负责任地治理领土，同时保护平民免遭军方无差别攻击。长期消耗战仍是最可能出现的情景。但这并非缅甸将军们数十年来所维持的那种僵局，当时他们可以在边疆地区应对叛乱，同时治理国家大部分腹地。时间也未必站在抵抗力量一边。军方拥有外国武器、外交支持和经济生命线，而其对手必须以少得多的资源维持一个疲惫不堪的人口群体。将军们无需赢得每一场战斗，便可继续掌权。对抵抗力量而言，持久战争不断上升的人命代价，使得建立一个团结程度高得多的统一阵线变得愈发紧迫。随着国际社会耐心逐渐耗尽，外国政府可能满足于达成停火协议和开展表面上的政治对话，而非推动真正结束军方政治支配、建立文人统治下联邦民主的全面政治解决方案。缅甸邻国也许会觉得，与内比都的一个政府打交道，比面对数十个政治和武装组织更为方便。但与将军们接触，显然不等于帮助缅甸实现和平。归根结底，衡量缅甸进展的标准，不应是多少城镇易手，也不是多少外国领导人同敏昂莱握手，而应是人们能否返回家园、送孩子上学，并在无须担心迫害或强制征兵的情况下生活。Nyein Chan Aye是一名常驻Washington, DC的记者，撰写有关缅甸、中国、美国和地区事务的报道。",
+   "snippet_zh": ""
+  },
+  {
+   "title": "France likely to integrate indian weapons on rafale jets in rs 3 25 lakh crore deal 101796961295914",
+   "url": "https://www.hindustantimes.com/india-news/france-likely-to-integrate-indian-weapons-on-rafale-jets-in-rs-3-25-lakh-crore-deal-101796961295914.html",
+   "domain": "hindustantimes.com",
+   "source": "hindustantimes.com",
+   "published": "Fri, 11 Dec 2026 09:29:25 +0530",
+   "_dt": 1796961565.0,
+   "ageDays": 0.03,
+   "summary": "Share via Copy link France is likely to integrate local weapons on Rafale fighter jets that the Indian Air Force (IAF) is negotiating to buy under a deal valued at around ₹ 3.25 lakh crore, with both sides reporting progress in the discussions, officials aware of the matter said on Thursday. It refers to the proposed purchase of 114 Rafale fighter jets from France. The IAF already operates 36 Rafale fighter jets bought from France for ₹ 59,000 crore.",
+   "summary_zh": "知情官员周四表示，在一项价值约32.5万亿卢比的交易中，法国很可能将本地武器整合到印度空军（IAF）正洽谈采购的“阵风”战斗机上，双方均称谈判取得进展。该交易涉及拟向法国采购114架“阵风”战斗机。印度空军已经装备36架从法国购买的“阵风”战斗机，总价5.9万亿卢比。",
+   "summarySource": "fulltext",
+   "body": "Share via Copy link France is likely to integrate local weapons on Rafale fighter jets that the Indian Air Force (IAF) is negotiating to buy under a deal valued at around ₹ 3.25 lakh crore, with both sides reporting progress in the discussions, officials aware of the matter said on Thursday. India has made the integration of indigenous weapons on the fighter jet a prerequisite for the deal, the officials said, asking not to be named. The IAF could finalise the multi-role fighter aircraft (MRFA) contract by the end of the 2026-27 financial year, as earlier reported by Hindustan Times. It refers to the proposed purchase of 114 Rafale fighter jets from France. Under the MRFA model being considered, French aircraft maker Dassault Aviation and a local partner will manufacture the Rafales in India. France is expected to supply 18 jets in fly-away condition while the remaining aircraft will be made in India. Twelve Rafales are expected to be built annually in India under the government-to-government deal. The Indian weapons that could be fitted on the Rafale include the Astra beyond-visual-range air-to-air missiles, Rudram anti-radiation missiles and laser-guided bombs, the officials added. The IAF already operates 36 Rafale fighter jets bought from France for ₹ 59,000 crore. Also, India ordered 26 Rafale Marine fighter jets from France in April 2025 for the navy, which will operate them from its two aircraft carriers. The first deliveries of the Rafale-Ms under the ₹ 63,000-crore contract will take place in 2029 and be completed by 2031. Dassault Aviation has set up a maintenance, repair and overhaul (MRO) facility near Noida for the IAF’s Rafale and Mirage 2000 fighter jets. The new company, Dassault Aviation Maintenance, Repair and Overhaul India (DAMROI), was set up in 2025. The IAF's fighter squadron strength stands at 29, significantly short of the authorised 42.5. The IAF is counting on the timely induction of the MRFA, Tejas LCA Mk-1A, and LCA Mk-2 to shore up its fighter fleet. The stealth fighter being built under the AMCA (advanced medium combat aircraft) programme also ranks among the IAF’s top priorities. The Chief of Air Staff Air Chief Marshal Ashutosh Dixit has placed AMCA at the forefront of the air force’s modernisation drive. The imperative for its induction is also shaped by the capability gap vis-à-vis China. This has been a concern for a while now as the neighbour has already deployed the J-20 fifth-generation fighters, is rolling out the J-35 stealth fighters, and has tested two sixth-generation platforms designated J-36 and J-50. Rahul Singh is Defence Editor at Hindustan Times and has covered military affairs and national security for nearly 25 years. Apart from extensive and deep reporting on the Indian military, including several newsbreaks that have set the national news agenda over the years, Rahul has reported from conflict zones including Jammu & Kashmir, India’s North-east and the Democratic Republic of Congo. Rahul has co-authored the bestselling 'India's Most Fearless' series of books on recent Indian military operations. Widely read and translated into multiple languages, the books place an emphasis on firsthand accounts of daring missions across the three services. His work has been adapted into web series and films including the National Award-winning Amaran. Rahul comes from an Army background and attended schools across the country before completing his education from Panjab University, Chandigarh. Grew up playing tennis, now mostly cheers from the sidelines. Works in Delhi, heart in the mountains",
+   "bodyLevel": "fulltext",
+   "country": [
+    "in"
+   ],
+   "topic": [
+    "pol"
+   ],
+   "tier": 4,
+   "actor": "第三方",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_htrss",
+   "title_zh": "法国可能在价值3.25万亿卢比的交易中把印度武器整合到阵风战斗机上 101796961295914",
+   "body_zh": "通过复制链接分享 知情官员周四表示，印度空军（IAF）正就一笔价值约₹ 3.25 lakh crore的交易与法国谈判购买“阵风”战斗机，法国很可能将国产武器整合到这些战机上，双方均称谈判取得进展。官员称，印度已把在这款战斗机上整合国产武器作为交易的前提条件，并要求不透露姓名。据《Hindustan Times》早前报道，IAF最早可在2026-27财年末敲定多用途战斗机（MRFA）合同。合同涉及拟从法国购买114架“阵风”战斗机。按照正在考虑的MRFA模式，法国飞机制造商Dassault Aviation将与一家当地合作伙伴在印度生产“阵风”战斗机。预计法国将直接交付18架已具备飞行条件的战机，其余飞机将在印度制造。根据这项政府间协议，印度预计每年组装12架“阵风”战斗机。官员补充说，可能安装在“阵风”上的印度武器包括Astra超视距空空导弹、Rudram反辐射导弹和激光制导炸弹。IAF已经使用从法国购买的36架“阵风”战斗机，价值为₹ 59,000 crore。印度还在2025年4月向法国订购了26架海军型“阵风”战斗机，供印度海军使用，这两型战机将由海军从两艘航空母舰上操作。价值₹ 63,000 crore的合同项下，“阵风-M”战斗机将于2029年首次交付，并于2031年完成交付。Dassault Aviation已在诺伊达附近为IAF的“阵风”和“幻影2000”战斗机设立维修与大修（MRO）设施。新公司Dassault Aviation Maintenance, Repair and Overhaul India（DAMROI）于2025年成立。IAF目前拥有29个战斗机中队，明显低于核定编制42.5个。IAF指望及时列装MRFA、“光辉”LCA Mk-1A和LCA Mk-2，以加强其战斗机机队。AMCA（先进中型战斗机）项目下正在研制的隐身战斗机，也是IAF的首要任务之一。空军参谋长Ashutosh Dixit空军上将已把AMCA置于空军现代化建设的核心位置。推动其列装的迫切性还受到与中国之间的能力差距影响。这一担忧已存在一段时间，因为这个邻国已经部署了J-20第五代战斗机，正在推出J-35隐身战斗机，并测试了J-36和J-50两个第六代平台。Rahul Singh是《Hindustan Times》的国防编辑，近25年来报道军事事务和国家安全。除了对印度军方进行大量深入报道，包括多年来多次率先披露并推动全国新闻议程的消息外，Rahul还曾从查谟和克什米尔、印度东北部以及刚果民主共和国等冲突地区发回报道。Rahul还与人合著了关于印度近期军事行动的畅销书系列《India's Most Fearless》。这些书广泛受到读者欢迎，并已被翻译成多种语言，重点记述了三大军种大胆执行任务的亲历故事。他的作品已被改编为网络剧和电影，其中包括获得国家奖的《Amaran》。Rahul有陆军背景，曾在全国多所学校就读，之后毕业于昌迪加尔Panjab大学。他从小练习网球，如今主要在场边为比赛助威。他在德里工作，心系群山。",
+   "snippet_zh": ""
+  },
+  {
+   "title": "Me ya sa Trump ya gayyaci Tinubu Amurka, kuma me hakan ke nufi ga Najeriya?",
+   "url": "https://www.bbc.com/hausa/articles/c623jy00dxndo?at_medium=RSS&at_campaign=rss",
+   "domain": "bbc.com",
+   "source": "BBC News Africa",
+   "published": "Fri, 11 Dec 2026 03:57:47 GMT",
+   "_dt": 1796961467.0,
+   "ageDays": 0.03,
+   "summary": "A daidai lokacin da ake ci gaba da tattaunawa kan yanayin dangantakar Najeriya da Amurka, tafiyar Shugaba Bola Ahmed Tinubu zuwa Amurka domin halartar taron ƙasashe masu ƙarfin tattalin arziki na G20 ta sake jawo hankali da muhawara a tsakanin masana harkokin siyasa da diflomasiyya. Wannan na zuwa ne bayan lokaci da aka ɗauka ana kai-komo kan yanayin alaƙar Najeriya da Amurka, musamman ma alaƙar Bola Tinubu da Donald Trump kan zargin kisan kiyashi.",
+   "summary_zh": "据Daily Trust报道，尼日利亚与美国之间的紧张关系持续发酵之际，总统Bola Ahmed Tinubu启程赴美，参加G20经济体领导人峰会，以重振全球经济政治与外交审议中的讨论和共识。此次访问发生在尼日利亚与美国紧张局势加剧之际，尤其是Bola Tinubu与Donald Trump就“农业是否遭到胁迫”一事相互指责。",
+   "summarySource": "fulltext",
+   "body": "A daidai lokacin da ake ci gaba da tattaunawa kan yanayin dangantakar Najeriya da Amurka, tafiyar Shugaba Bola Ahmed Tinubu zuwa Amurka domin halartar taron ƙasashe masu ƙarfin tattalin arziki na G20 ta sake jawo hankali da muhawara a tsakanin masana harkokin siyasa da diflomasiyya. Tafiyar ta zo ne bayan watanni da aka yi ta hasashen cewa akwai wani yanayi na rashin fahimtar juna tsakanin gwamnatocin ƙasashen biyu kan batutuwa daban-daban, musamman kan zargin yi wa Kiristoci kisan kiyashi a ƙasar. Masu sharhi na ganin cewa gayyatar Najeriya zuwa irin wannan babban taro a wani lokaci da ake hasashen akwai ɗan tsaiko a dangantakar ƙasashen biyu na iya zama wata alama ta canjin salo a hulɗar diflomasiyya. Sai dai akwai masu kallon lamarin da ido biyu, suna masu gargaɗin cewa dole ne Najeriya ta yi taka-tsantsan wajen tunkarar duk wani sabon yanayi na siyasa da dangantaka da manyan ƙasashen duniya. Wannan na zuwa ne bayan lokaci da aka ɗauka ana kai-komo kan yanayin alaƙar Najeriya da Amurka, musamman ma alaƙar Bola Tinubu da Donald Trump kan zargin kisan kiyashi. Zargin ne ma sa Amurka ta ƙaddamar da wasu hare-hare a wasu yankunan Najeriya, inda ta yi iƙirarin cewa ta samu nasarar fatattakar ƴanbindiga. Ɗaya daga cikin waɗanda suka bayyana ra'ayinsu a kan lamarin shi ne Farfesa Tukur Abdulƙadir na Jami'ar Jihar Kaduna. A cewarsa, ya kamata a duba gayyatar da kuma taron cikin zurfin fahimta, ba wai kawai a matsayin wata nasara ta diflomasiyya ba. Ya ce akwai tambayoyi da dama da ya kamata a yi game da dalilan da ke bayan irin wannan kusanci da kuma abin da manyan ƙasashen duniya ke nema daga Najeriya. Yanzu za ku iya samun labaran BBC Hausa kai-tsaye a wayoyinku. Farfesan ya bayyana cewa tarihin manufofin ƙasashen yamma, musamman Amurka a wasu lokuta, ya nuna cewa galibi suna fifita muradunsu na siyasa da tattalin arziki a duk inda suke hulɗa da ƙasashe masu tasowa. Saboda haka, ya ce wajibi ne Najeriya ta tabbatar da cewa duk wata hulɗa da ƙasashen ƙetare tana kare muradun al'ummarta da kuma martabarta a matsayin ƙasa mai cin gashin kanta. Haka kuma, ya yi tsokaci kan wasu zarge-zargen da suka taɓa tasowa dangane da kisan Kiristoci a Najeriya da kuma yadda a baya-bayan nan jami'an gwamnatin Amurka suka bayyana cewa babu wata shaida da ke nuna gwamnatin Najeriya tana da hannu a irin waɗannan hare-hare. A ganinsa, wannan ma na iya zama wata alama ta sauyin fahimtar da wasu ke yi game da matsalolin tsaron Najeriya da kuma yadda ake kallon su a matakin duniya. Da yake magana kan ma'anar gayyatar Shugaba Tinubu zuwa taron G20, Farfesa Tukur Abdulƙadir ya ce akwai buƙatar a yi nazari sosai kan manufar da ke bayan gayyatar. Ya ce duk da kasancewar Najeriya ƙasa ce mai muhimmanci a Afirka, yana da muhimmanci a tambayi dalilin da ya sa ake nuna irin wannan kusanci a wannan lokaci. A cewarsa, bai kamata Najeriya ta ɗauki duk wata gayyata daga ƙasashen ƙetare a matsayin wata alamar nasara kai tsaye ba tare da yin cikakken nazari ba. Farfesan ya jaddada cewa dole Najeriya ta tabbatar da cewa babu wani abu da zai tauye ƴancinta ko mutuncinta na ƙasa a sakamakon sabbin alaƙoƙin diflomasiyya. \"Shugaban ƙasa da tawagarsa su yi tunani sosai. Ya kamata Najeriya ta kare muradun al'ummarta da mutuncinta a cikin duk wata hulɗa da ake yi da manyan ƙasashen duniya.\" Ya ƙara da cewa Najeriya ba ta cikin halin da za ta dogara ga ƙasa guda wajen cimma manufofinta. A cewarsa, ƙarfin Najeriya na yawan jama'a, albarkatun ƙasa da matsayinta a Afirka ya kamata su ba ta damar tattaunawa da kowace ƙasa cikin mutunci da daidaito. Da aka tambaye shi abin da yake nufi da cewa akwai \"abin ban tsoro\" a cikin irin wannan alaƙar, Farfesa Tukur ya ce yana magana ne kan wasu zarge-zarge da ake ta yi, duk da cewa gwamnati ta musanta su. \"Abin da nake cewa shi ne a yi taka-tsantsan. Najeriya ta tabbatar da cewa duk wata hulɗa da ake yi tana amfanar da ita ne, ba wai tana amfanar da wasu a kanta ba.\" Ya ƙara da cewa tarihi ya nuna manyan ƙasashe suna ƙoƙarin kare muradunsu kafin komai. A wata mahanga ta daban, Farfesan ya ce mutane da yawa suna kallon lamarin kamar Najeriya ce ke neman amincewar Amurka, alhali shi yana ganin Amurka ma tana buƙatar Najeriya. \"Amurka take buƙatar Najeriya yanzu ba Najeriya ke buƙatar Amurka ba.\" Ya bayyana cewa matsayin Najeriya a Afirka, ƙarfin tattalin arzikinta da kuma muhimmancinta a batutuwan tsaro da tattalin arziki na yankin suna sanya ta zama muhimmiyar ƙasa ga duk wanda ke son tasiri a nahiyar. Farfesa Tukur ya kuma yi tsokaci kan batun da ya jawo ce-ce-ku-ce na zarge-zargen cewa ana kai hare-hare kan Kiristoci a Najeriya. \"Duk wanda ya san matsalar Najeriya zai fahimci cewa ba matsalar addini ce kawai ba. Matsala ce da ta shafi kowane ɓangare na al'umma.\" Ya ce hare-haren da ake gani a wurare da dama sun shafi Musulmi da Kiristoci baki ɗaya. A ƙarshe, Farfesa Tukur Abdulƙadir ya yi kira ga shugabanni a cikin gida da ƙasashen waje da su guji duk wani mataki da zai iya haddasa rarrabuwar kawuna a Najeriya. A cewarsa, duk wata alaƙa ta diflomasiyya da za a ƙulla tsakanin Najeriya da sauran ƙasashen duniya ya kamata ta kasance bisa muradun al'ummar Najeriya, tare da kare martaba, ƴanci da ci gaban ƙasar",
+   "bodyLevel": "fulltext",
+   "country": [
+    "ng"
+   ],
+   "topic": [
+    "pol"
+   ],
+   "tier": 2,
+   "actor": "美国",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": true,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_bbc_hausa",
+   "title_zh": "Tinubu到美国会见到特朗普吗，这对尼日利亚有何意义？",
+   "body_zh": "针对尼日利亚与美国紧张关系持续发酵之际的讨论，以及总统博拉·艾哈迈德·蒂努布赴美国参加二十国集团经济峰会之际的局势，正重新点燃政界与外交界之间的讨论和辩论。这次访问是在外界数月来一直揣测两国政府就若干不同议题存在某种相互误解之后进行的，尤其是围绕指称尼日利亚迫害基督徒的问题。分析人士认为，尼日利亚在此时参加如此重要的峰会，有时会被视为两国紧张关系可能发生外交转折的迹象。然而，也有人持谨慎看法，警告称尼日利亚必须采取果断行动，应对所有涉及与世界大国的政治关系和互动的新局势。此前，尼日利亚与美国之间的紧张气氛曾一度缓和，尤其是博拉·蒂努布与唐纳德·特朗普之间围绕宗教迫害指控的紧张关系有所缓解。正是这些指控促使美国在尼日利亚部分地区发动军事行动，并宣称取得了清除武装分子的成功。在就此事发表看法的人中，卡杜纳州大学的法尔费萨·图库尔·阿卜杜勒卡迪尔教授是其中之一。他说，应该深入审视这次访问以及会晤的实质内容，而不能仅仅把它视为一场外交胜利。他说，有许多问题需要认真思考，包括导致双方如此接近的原因，以及世界各国希望从尼日利亚得到什么。现在，您可以在自己的设备上收听完整的豪萨语版BBC报道。法尔费萨表示，西方大国、尤其是美国在某些时期的历史表明，这些国家在与发展中国家接触时，往往会优先追求自身的政治与经济利益。因此，他说，尼日利亚有责任确保与任何国家的每次接触都能维护国家利益和尊严。他还批评了一些有关宗教迫害的指控，尤其是涉及尼日利亚基督徒遭遇迫害的指控，以及美国政府后来宣称没有证据表明尼日利亚政府参与此类行动。他认为，这或许也是一些人如何看待尼日利亚问题以及如何在全球范围内评价该国的一个迹象。在谈及总统蒂努布参加二十国集团峰会的意义时，法尔费萨·图库尔·阿卜杜勒卡迪尔表示，需要认真考察此次访问背后的目的。他说，尽管尼日利亚是非洲的重要国家，但人们仍需了解导致当前如此接近局面的原因。他认为，尼日利亚不应在未经过充分审视的情况下，将与任何国家的接触直接视为成功的标志。法尔费萨强调，尼日利亚必须确保，新的外交举措不会以牺牲国家尊严或完整性为代价。“国家元首及其顾问必须深入思考。尼日利亚在与世界大国开展的所有接触中，都应维护国家利益和完整性。”他还表示，尼日利亚不应处于那种依赖国家境内力量来推行自身政策的状态。他认为，尼日利亚的人口优势及其在非洲的地位，应当赋予其同任何国家平等而体面地开展谈判的能力。当被问及如何看待这种局势中的“可怕之处”时，法尔费萨·图库尔表示，他所谈的是针对尼日利亚提出的一些指控，尽管政府否认了这些指控。“我的意思是，应当采取果断行动。尼日利亚必须确保，所有与它开展接触的国家都尊重它，而不是反过来支配它。”他还表示，历史表明，大国在任何接触中都会优先保护自身利益。在另一个问题上，法尔费萨说，许多人认为，是尼日利亚在寻求美国的认可，但他认为美国同样需要尼日利亚。“现在需要尼日利亚的是美国，而不是尼日利亚需要美国。”他表示，尼日利亚在非洲的地位、经济实力以及在地区安全和經濟议题上的重要性，使其成为任何希望影响本地区事务者眼中的重要国家。法尔费萨·图库尔还批评了围绕尼日利亚基督徒遭迫害指控引发的持续骚动。“任何了解尼日利亚问题的人都会明白，这不只是宗教问题，而是涉及社会各方的问题。”他说，许多地方发生的袭击不分穆斯林和基督徒，一视同仁。最后，法尔费萨·图库尔·阿卜杜勒卡迪尔敦促国内及国外各国领导人避免采取任何可能加剧尼日利亚社会分裂的行动。他认为，尼日利亚与世界其他国家之间的任何外交安排，都应基于尼日利亚人民的意愿，同时维护国家尊严、完整性与发展。",
+   "snippet_zh": ""
+  },
+  {
+   "title": "Live: French FM calls on China to help avoid Ukraine war escalation",
+   "url": "https://www.france24.com/en/europe/20261211-live-french-fm-calls-on-china-to-help-avoid-ukraine-war-escalation",
+   "domain": "france24.com",
+   "source": "france24.com",
+   "published": "Fri, 11 Dec 2026 03:57:03 GMT",
+   "_dt": 1796961423.0,
+   "ageDays": 0.03,
+   "summary": "French Foreign Minister Jean-Noël Barrot called on China on Friday in Beijing to help avoid an \"escalation\" in the war in Ukraine.",
+   "summary_zh": "法国外交部长让-诺埃尔·巴罗周五在北京呼吁中国协助避免乌克兰战争“升级”。",
+   "summarySource": "index",
+   "body": "French Foreign Minister Jean-Noël Barrot called on China on Friday in Beijing to help avoid an \"escalation\" in the war in Ukraine. Ukrainian President Volodymyr Zelensky said on Thursday evening that Russia had hit Kiev and Dnipro with 16 ballistic missiles and hit other Ukrainian cities a few hours after the annual press conference of his Russian counterpart Vladimir Putin. Follow our liveblog for the latest updates",
+   "bodyLevel": "excerpt",
+   "country": [
+    "ru",
+    "eu"
+   ],
+   "topic": [
+    "pol"
+   ],
+   "tier": 1,
+   "actor": "中国",
+   "alsoUS": false,
+   "cnHit": true,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_france24",
+   "title_zh": "实时：法国外交部长呼吁中国协助避免乌克兰战争升级",
+   "body_zh": "法国外交部长让-诺埃尔·巴罗周五在北京呼吁中国协助避免乌克兰战争“升级”。乌克兰总统弗拉基米尔·泽连斯基周四晚表示，俄罗斯在其俄罗斯 counterpart弗拉基米尔·普京年度记者会结束数小时后，以16枚弹道导弹袭击基辅和第聂伯罗，并袭击了乌克兰其他城市。请关注我们的实时博客，了解最新动态",
+   "snippet_zh": ""
+  },
+  {
+   "title": "Forced listing of Tata Sons is coerced transfer of control: Rahul Gandhi",
+   "url": "https://www.thehindu.com/news/national/forced-listing-of-tata-sons-is-coerced-transfer-of-control-rahul-gandhi/article71802657.ece",
+   "domain": "thehindu.com",
+   "source": "thehindu.com",
+   "published": "Fri, 11 Dec 2026 09:26:12 +0530",
+   "_dt": 1796961372.0,
+   "ageDays": 0.03,
+   "summary": "Unlock these with Subscription Congress leader Rahul Gandhi on Friday (December 11, 2026) alleged that the \"forced listing\" of Tata Sons is a \"coerced\" transfer of control of India's most trusted company between private hands. The forced listing of Tata Sons is a coerced transfer of control of India's most trusted company between private hands.",
+   "summary_zh": "订阅即可解锁这些内容。国会领导人Rahul Gandhi于星期五（2026年12月11日）指控称，强制将Tata Sons上市是“被迫”将印度最受信赖公司的控制权从私人手中转移。强制将Tata Sons上市，是把印度最受信赖公司的控制权在私人手中之间进行胁迫性转移。",
+   "summarySource": "fulltext",
+   "body": "Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription Congress leader Rahul Gandhi on Friday (December 11, 2026) alleged that the \"forced listing\" of Tata Sons is a \"coerced\" transfer of control of India's most trusted company between private hands. The Leader of Opposition in the Lok Sabha also said that stunningly, corporate India sits and watches in silence, like \"lambs to the slaughter\". The forced listing of Tata Sons is a coerced transfer of control of India's most trusted company between private hands. And, stunningly, corporate India sits and watches in silence, like lambs to the slaughter. In case it hasn't struck you yet - you're next, guys. Mr. Gandhi's remarks come after Tata Sons wrote to the Reserve Bank of India (RBI) on Thursday (December 10, 2026), committing to meet the listing mandate within 180 days of receiving shareholder approval for the move. \"The forced listing of Tata Sons is a coerced transfer of control of India's most trusted company between private hands. And, stunningly, corporate India sits and watches in silence, like lambs to the slaughter,\" Mr. Gandhi said on X . \"In case it hasn't struck you yet - you're next, guys,\" he added. In a letter to the central bank a day before the three-month deadline, Tata Sons flagged challenges in convening a general meeting due to certain \"quasi-judicial orders\". Tata Sons assured the RBI that it would \"comply with the requirement to list\" in accordance with the timelines set out, and marked the status of the same as a matter in progress. Giving an indicative timeline for the listing, it promised to undertake an IPO within 180 days of getting the shareholder nod and marked the same as in progress. Noel Tata, chairman of Tata Trusts, which collectively owns two-thirds of Tata Sons, has opposed the listing as he fears that it will alter the 'Tata way' of working which has endured for 158 years. The management of Tata Sons, led by Chairman N. Chandrasekaran, feels it will have to comply with the RBI's mandate and execute the IPO. The RBI classified Tata Sons as an upper-layer Non-Banking Financial Company, which attracts the listing requirement and also refused a plea from the company for de-registration as a core investment company on September 11, triggering the need to comply with RBI norms. In October, Mr. Gandhi had alleged that the Tata Group was being criminally destroyed, and no business leader dared say a word. He had asserted that \"we will ensure justice for these crimes\". Mr. Gandhi's remarks had come amid the Tata Group's bitter dispute over Tata Sons' leadership. The conflict has already split trustees and spilled into the Tata Sons boardroom as well. Comments have to be in English, and in full sentences. They cannot be abusive or personal. Please abide by our community guidelines for posting your comments. We have migrated to a new commenting platform. If you are already a registered user of The Hindu and logged in, you may continue to engage with our articles. If you do not have an account please register and login to post comments. Users can access their older comments by logging into their accounts on Vuukle",
+   "bodyLevel": "fulltext",
+   "country": [
+    "in"
+   ],
+   "topic": [
+    "eco",
+    "pol"
+   ],
+   "tier": 4,
+   "actor": "第三方",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_thehindu",
+   "title_zh": "拉胡尔·甘地称，强制上市 Tata Sons 是对控制权的胁迫性转移",
+   "body_zh": "订阅可解锁独家报道、社论、观点文章等更多内容。订阅者大会领袖拉胡尔·甘地于2026年12月11日星期五声称，塔塔 sons 的“强制上市”是对印度最受信任企业控制权在私人手中之间被“胁迫”转移的产物。人民院反对党领袖还称，令人震惊的是，印度企业界坐视沉默，如同“待宰羔羊”。塔塔 sons 的强制上市意味着将印度最受信任企业的控制权在私人手中之间进行胁迫性转移。更令人震惊的是，印度企业界坐视沉默，如同待宰羔羊。各位，如果你们还没意识到——下一个就是你们了。甘地先生的言论出台前，塔塔 sons 于2026年12月10日星期四致函印度储备银行（RBI），承诺在就该举措获得股东批准后的180天内满足上市要求。甘地先生在X上表示：“塔塔 sons 的强制上市是对印度最受信任企业控制权在私人手中之间被胁迫转移的产物。更令人震惊的是，印度企业界坐视沉默，如同待宰羔羊。”“如果你们还没意识到——下一个就是你们了，”他补充道。在三个月期限届满前一天致函这家中央银行的信中，塔塔 sons 指出，由于某些“准司法命令”，召集股东特别大会面临困难。塔塔 sons 向印度储备银行保证，将按照规定时间表“遵守上市要求”，并将该事项标记为正在进行。公司就上市给出了指示性时间表，承诺在获得股东批准后180天内启动首次公开募股（IPO），并将其标记为正在进行。集体持有塔塔 sons 三分之二股份的塔塔信托主席诺埃尔·塔塔反对上市，因为他担心这会改变延续了158年的“塔塔式”行事方式。由主席N. 钱德拉谢卡兰领导的塔塔 sons 管理层认为，公司将不得不遵守印度储备银行的上市要求并实施IPO。印度储备银行将塔塔 sons 归类为上层非银行金融公司，因此触发了上市要求；该行还于9月11日驳回了公司将其重新登记为核心投资公司的请求，从而使其必须遵守印度储备银行的规范。10月，甘地先生曾声称塔塔集团正遭到犯罪性摧毁，而没有哪位商界领袖敢说一句话。他断言：“我们将确保为这些犯罪伸张正义。”甘地先生的言论出台时，塔塔集团正围绕塔塔 sons 的领导权陷入激烈争端。这场冲突已导致受托人分裂，并蔓延至塔塔 sons 董事会。评论必须使用英文，并且必须是完整句子。评论不得包含辱骂性或针对个人的内容。发布评论时请遵守我们的社区准则。我们已迁移至新的评论平台。如果你已经是《The Hindu》的注册用户并已登录，可以继续参与我们的文章讨论。如果你没有账户，请注册并登录后发表评论。用户登录自己的账户后，可以查看以前的评论，评论托管于Vuukle。",
+   "snippet_zh": ""
+  },
+  {
+   "title": "李대통령 \"외국 군대가 안 도와주면 어쩌나 걱정안해도 돼\"",
+   "url": "https://www.yna.co.kr/view/AKR20261211087500001",
+   "domain": "yna.co.kr",
+   "source": "yna.co.kr",
+   "published": "Fri, 11 Dec 2026 12:50:26 +0900",
+   "_dt": 1796961026.0,
+   "ageDays": 0.04,
+   "summary": "(서울=연합뉴스) 임형섭 기자 = 이재명 대통령은 11일 일각에서 미국의 핵추진 항공모함 등 전략 자산이 한반도 인근에 오지 않는다는 우려가 나",
+   "summary_zh": "（首尔＝联合新闻）记者林亨燮＝李在明总统11日表示，当天一度出现有关美国的核动力航空母舰等战略资产不会进入朝鲜半岛附近地区的忧虑。",
+   "summarySource": "index",
+   "body": "(서울=연합뉴스) 임형섭 기자 = 이재명 대통령은 11일 일각에서 미국의 핵추진 항공모함 등 전략 자산이 한반도 인근에 오지 않는다는 우려가 나",
+   "bodyLevel": "excerpt",
+   "country": [
+    "kr"
+   ],
+   "topic": [
+    "pol"
+   ],
+   "tier": 4,
+   "actor": "第三方",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_yonhap_kr",
+   "title_zh": "李总统：“不必担心没有外国军队援助会怎样”",
+   "body_zh": "（首尔＝联合新闻）记者林亨燮＝李在明总统11日表示，当天一度出现有关美国的核动力航空母舰等战略资产不会进入朝鲜半岛附近地区的忧虑。",
+   "snippet_zh": ""
+  },
+  {
+   "title": "India-Canada ties, a new normal and opportunity",
+   "url": "https://www.thehindu.com/opinion/lead/india-canada-ties-a-new-normal-and-opportunity/article71800996.ece",
+   "domain": "thehindu.com",
+   "source": "thehindu.com",
+   "published": "Fri, 11 Dec 2026 09:19:29 +0530",
+   "_dt": 1796960969.0,
+   "ageDays": 0.04,
+   "summary": "Trade, technology and security cooperation can help rebuild trust between the two countries",
+   "summary_zh": "贸易、技术与安全合作有助于重建两国之间的信任。",
+   "summarySource": "index",
+   "body": "Trade, technology and security cooperation can help rebuild trust between the two countries",
+   "bodyLevel": "excerpt",
+   "country": [
+    "in"
+   ],
+   "topic": [
+    "sec",
+    "eco"
+   ],
+   "tier": 4,
+   "actor": "第三方",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_thehindu",
+   "title_zh": "印度与加拿大的关系：新常态与新机遇",
+   "body_zh": "贸易、技术与安全合作有助于重建两国之间的信任。",
+   "snippet_zh": ""
+  },
+  {
+   "title": "Is Tinubu Rehoboam?",
+   "url": "https://www.thisdaylive.com/2026/12/11/is-tinubu-rehoboam/",
+   "domain": "thisdaylive.com",
+   "source": "ThisDay（尼日利亚）",
+   "published": "Fri, 11 Dec 2026 03:33:48 +0000",
+   "_dt": 1796960028.0,
+   "ageDays": 0.05,
+   "summary": "DIALOGUE WITH NIGERIA AKIN OSUNTOKUN “My little finger is thicker than my father’s loins. Now, whereas my father laid on you a heavy yoke, I will add to your yoke.",
+   "summary_zh": "与尼日利亚对话 阿金·奥孙托昆：“我那根小指头都比父亲的腰杆粗。我父亲给你们套上了沉重的轭，我还要在你们的轭上再加……",
+   "summarySource": "index",
+   "body": "DIALOGUE WITH NIGERIA AKIN OSUNTOKUN “My little finger is thicker than my father’s loins. Now, whereas my father laid on you a heavy yoke, I will add to your yoke.",
+   "bodyLevel": "excerpt",
+   "country": [
+    "ng"
+   ],
+   "topic": [
+    "pol"
+   ],
+   "tier": 4,
+   "actor": "第三方",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_thisday",
+   "title_zh": "蒂努布是罗波安吗？",
+   "body_zh": "与尼日利亚对话 阿金·奥孙托昆：“我那根小指头都比父亲的腰杆粗。我父亲给你们套上了沉重的轭，我还要在你们的轭上再加……",
+   "snippet_zh": ""
+  },
+  {
+   "title": "GoldBod selling dollars below market rate in breach of IMF commitments",
+   "url": "https://www.myjoyonline.com/goldbod-selling-dollars-below-market-rate-in-breach-of-imf-commitments-amin-adam/",
+   "domain": "myjoyonline.com",
+   "source": "MyJoyOnline（加纳）",
+   "published": "Fri, 11 Dec 2026 03:13:43 +0000",
+   "_dt": 1796958823.0,
+   "ageDays": 0.06,
+   "summary": "Former Finance Minister Dr. Mohammed Amin Adam has accused GoldBod of selling dollars to banks at its own below prevailing market rates, and in breach of Ghana’s commitments under the International Monetary Fund (IMF) Policy Coordination Instrument (PCI). In a statement, Dr. Amin Adam said the practice has continued while GoldBod avoids transparent reporting. “While it avoids transparent reporting, GoldBod continues to sell dollars to banks at rates it sets itself, below the prevailing market rate.",
+   "summary_zh": "前财政部长穆罕默德·阿明·亚当博士指控，加纳黄金局以低于现行市场利率的价格向银行出售美元，并违反了加纳在国际货币基金组织（IMF）政策协调工具（PCI）框架下作出的承诺。阿明·亚当博士在一份声明中表示，加纳黄金局一方面避免进行透明报告，另一方面仍继续按照自行设定、低于现行市场利率的价格向银行出售美元。",
+   "summarySource": "index",
+   "body": "Former Finance Minister Dr. Mohammed Amin Adam has accused GoldBod of selling dollars to banks at its own below prevailing market rates, and in breach of Ghana’s commitments under the International Monetary Fund (IMF) Policy Coordination Instrument (PCI). In a statement, Dr. Amin Adam said the practice has continued while GoldBod avoids transparent reporting. “While it avoids transparent reporting, GoldBod continues to sell dollars to banks at rates it sets itself, below the prevailing market rate. The IMF has long frowned upon this practice, and Ghana remains under an IMF Policy Coordination Instrument (PCI), approved by the IMF Executive Board on 27 July 2026,” he said",
+   "bodyLevel": "excerpt",
+   "country": [
+    "gh"
+   ],
+   "topic": [
+    "eco",
+    "pol"
+   ],
+   "tier": 3,
+   "actor": "当事国政府",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_myjoyonline",
+   "title_zh": "加纳黄金局以低于市场汇率出售美元，违反对国际货币基金组织的承诺",
+   "body_zh": "前财政部长穆罕默德·阿明·亚当博士指控，加纳黄金局以低于当前市场利率的价格向银行出售美元，并违反了加纳在国际货币基金组织（IMF）政策协调工具（PCI）框架下作出的承诺。亚当博士在一份声明中表示，加纳黄金局一直沿用这种做法，同时回避透明报告。他表示：“加纳黄金局在回避透明报告的同时，仍以自行设定且低于当前市场利率的价格向银行出售美元。国际货币基金组织长期以来就不赞成这种做法，而加纳仍处于国际货币基金组织政策协调工具（PCI）框架之下，该工具于2026年7月27日获国际货币基金组织执行董事会批准。”",
+   "snippet_zh": ""
+  },
+  {
+   "title": "Modi congratulates Israel’s new Prime Minister Eisenkot, hails India’s ‘enduring friendship’",
+   "url": "https://www.thehindu.com/news/national/modi-congratulates-israels-new-prime-minister-eisenkot-hails-indias-enduring-friendship/article71801664.ece",
+   "domain": "thehindu.com",
+   "source": "thehindu.com",
+   "published": "Fri, 11 Dec 2026 08:40:03 +0530",
+   "_dt": 1796958603.0,
+   "ageDays": 0.06,
+   "summary": "“I look forward to working with him to take our Special Strategic Partnership to new heights for the benefit of our peoples and for regional peace and stability,” Prime Minister Narendra Modi wrote in a post on X.",
+   "summary_zh": "“我期待与他携手合作，将我们的特别战略伙伴关系推向新的高度，为两国人民以及地区和平与稳定带来福祉。”印度总理纳伦德拉·莫迪在X平台的一则帖子中写道。",
+   "summarySource": "index",
+   "body": "“I look forward to working with him to take our Special Strategic Partnership to new heights for the benefit of our peoples and for regional peace and stability,” Prime Minister Narendra Modi wrote in a post on X.",
+   "bodyLevel": "excerpt",
+   "country": [
+    "in"
+   ],
+   "topic": [
+    "pol"
+   ],
+   "tier": 4,
+   "actor": "第三方",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_thehindu",
+   "title_zh": "莫迪祝贺以色列新任总理埃森科特，称印度与以色列拥有“持久的友谊”",
+   "body_zh": "“我期待与他携手合作，将我们的特别战略伙伴关系推向新的高度，为两国人民以及地区和平与稳定带来福祉。”印度总理纳伦德拉·莫迪在X平台的一则帖子中写道。",
+   "snippet_zh": ""
+  },
+  {
+   "title": "野, 강금실 인사청문회서 안보관·전문성 공세…與는 방어",
+   "url": "https://www.yna.co.kr/view/AKR20261211084200001",
+   "domain": "yna.co.kr",
+   "source": "yna.co.kr",
+   "published": "Fri, 11 Dec 2026 12:06:54 +0900",
+   "_dt": 1796958414.0,
+   "ageDays": 0.07,
+   "summary": "(서울=연합뉴스) 박형빈 기자 = 여야는 11일 강금실 국가정보원장 후보자에 대한 국회 인사청문회에서 강 후보자의 안보관 및 정보기관 수장으로서",
+   "summary_zh": "（首尔＝韩联社）记者朴炯彬＝韩国执政党和在野党11日在国会人事听证会上，就国家情报院院长候选人姜金实的安保顾问及情报机构负责人资格展开审查……",
+   "summarySource": "index",
+   "body": "(서울=연합뉴스) 박형빈 기자 = 여야는 11일 강금실 국가정보원장 후보자에 대한 국회 인사청문회에서 강 후보자의 안보관 및 정보기관 수장으로서",
+   "bodyLevel": "excerpt",
+   "country": [
+    "kr"
+   ],
+   "topic": [
+    "pol"
+   ],
+   "tier": 4,
+   "actor": "第三方",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_yonhap_kr",
+   "title_zh": "野党在国会人事听证会上攻击国安官员与专业性，安哲润展开防御",
+   "body_zh": "（首尔＝韩联社）记者朴炯彬＝韩国执政党和在野党11日在国会人事听证会上，就国家情报院院长候选人姜金实的安保顾问及情报机构负责人资格展开审查……",
+   "snippet_zh": ""
+  },
+  {
+   "title": "Congress sounds 2029 Lok Sabha poll bugle, plans pan-India campaign against delimitation",
+   "url": "https://www.hindustantimes.com/india-news/congress-sounds-2029-lok-sabha-poll-bugle-plans-pan-india-campaign-against-delimitation-101796957557235.html",
+   "domain": "hindustantimes.com",
+   "source": "hindustantimes.com",
+   "published": "Fri, 11 Dec 2026 08:35:45 +0530",
+   "_dt": 1796958345.0,
+   "ageDays": 0.07,
+   "summary": "Party leaders warned the process could enable gerrymandering and alleged the future commission would act as a rubber stamp for the government.",
+   "summary_zh": "各党领导人警告称，这一程序可能为操纵选区划分提供便利，并指责未来的委员会将成为政府的橡皮图章。",
+   "summarySource": "index",
+   "body": "Party leaders warned the process could enable gerrymandering and alleged the future commission would act as a rubber stamp for the government.",
+   "bodyLevel": "excerpt",
+   "country": [
+    "in"
+   ],
+   "topic": [
+    "pol"
+   ],
+   "tier": 4,
+   "actor": "第三方",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_htrss",
+   "title_zh": "印度国会为2029年人民院选举鸣响号角，计划在全国范围内反对重新划分选区",
+   "body_zh": "各党领导人警告称，这一程序可能为操纵选区划分提供便利，并指责未来的委员会将成为政府的橡皮图章。",
+   "snippet_zh": ""
+  },
+  {
+   "title": "GSS explains why Ghanaians are not feeling the economic growth",
+   "url": "https://www.myjoyonline.com/gss-explains-why-ghanaians-are-not-feeling-the-economic-growth/",
+   "domain": "myjoyonline.com",
+   "source": "MyJoyOnline（加纳）",
+   "published": "Fri, 11 Dec 2026 02:43:00 +0000",
+   "_dt": 1796956980.0,
+   "ageDays": 0.08,
+   "summary": "The Ghana Statistical Service (GSS) has explained why the country's strong economic growth figures are not translating into improved living conditions for many Ghanaians.",
+   "summary_zh": "加纳统计局（GSS）解释了为何该国强劲的经济增长数据未能转化为许多加纳人生活条件的改善。",
+   "summarySource": "index",
+   "body": "The Ghana Statistical Service (GSS) has explained why the country's strong economic growth figures are not translating into improved living conditions for many Ghanaians.",
+   "bodyLevel": "excerpt",
+   "country": [
+    "gh"
+   ],
+   "topic": [
+    "eco"
+   ],
+   "tier": 4,
+   "actor": "第三方",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_myjoyonline",
+   "title_zh": "GSS解释加纳人为何感受不到经济增长",
+   "body_zh": "加纳统计局（GSS）解释了为何该国强劲的经济增长数据未能转化为许多加纳人生活条件的改善。",
+   "snippet_zh": ""
+  },
+  {
+   "title": "Differences in INDIA bloc: Congress eyes RJD, NCP(SP) exit; CPI(M) pushes for unity",
+   "url": "https://www.hindustantimes.com/india-news/differences-in-india-bloc-congress-eyes-rjd-ncp-sp-exit-cpi-m-pushes-for-unity-delimitation-bjp-cross-voting-101796956022363.html",
+   "domain": "hindustantimes.com",
+   "source": "hindustantimes.com",
+   "published": "Fri, 11 Dec 2026 08:03:18 +0530",
+   "_dt": 1796956398.0,
+   "ageDays": 0.09,
+   "summary": "The developments come against the backdrop of a majority of NCP(SP) and RJD lawmakers cross-voting in favour of the delimitation bill last week.",
+   "summary_zh": "这些进展的背景是，上周多数 NCP(SP) 和 RJD 议员在支持划界法案时跨党投票。",
+   "summarySource": "index",
+   "body": "The developments come against the backdrop of a majority of NCP(SP) and RJD lawmakers cross-voting in favour of the delimitation bill last week.",
+   "bodyLevel": "excerpt",
+   "country": [
+    "in"
+   ],
+   "topic": [
+    "pol"
+   ],
+   "tier": 4,
+   "actor": "第三方",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_htrss",
+   "title_zh": "INDIA联盟内部分歧：国大党拉拢RJD和NCP(SP)退盟；印度共产党（马克思主义）主张团结",
+   "body_zh": "这些进展的背景是，上周多数 NCP(SP) 和 RJD 议员在支持划界法案时跨党投票。",
+   "snippet_zh": ""
+  },
+  {
+   "title": "India drops plan mandating WhatsApp, other apps to stop when SIM card removed",
+   "url": "https://www.thehindu.com/news/national/india-drops-plan-mandating-whatsapp-other-apps-to-stop-when-sim-card-removed/article71800860.ece",
+   "domain": "thehindu.com",
+   "source": "thehindu.com",
+   "published": "Fri, 11 Dec 2026 08:00:19 +0530",
+   "_dt": 1796956219.0,
+   "ageDays": 0.09,
+   "summary": "The Telecoms Ministry ​introduced the SIM-binding ‌rules in November 2025, aiming to curb online fraud, and platforms had until the end of this year to comply",
+   "summary_zh": "电信部于2025年11月推出手机卡实名绑定规定，旨在遏制网络欺诈，各平台须在年底前完成合规整改。",
+   "summarySource": "index",
+   "body": "The Telecoms Ministry ​introduced the SIM-binding ‌rules in November 2025, aiming to curb online fraud, and platforms had until the end of this year to comply",
+   "bodyLevel": "excerpt",
+   "country": [
+    "in"
+   ],
+   "topic": [
+    "pol"
+   ],
+   "tier": 4,
+   "actor": "第三方",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_thehindu",
+   "title_zh": "印度放弃要求用户在SIM卡停用后停止使用WhatsApp等应用的规定",
+   "body_zh": "电信部于2025年11月推出手机卡实名绑定规定，旨在遏制网络欺诈，各平台须在年底前完成合规整改。",
+   "snippet_zh": ""
+  },
+  {
+   "title": "Ukraine 'a core security interest' for Europe: 'Growing asymmetry’ between US & European support",
+   "url": "https://www.france24.com/en/tv-shows/spotlight/20261210-ukraine-a-core-security-interest-for-europe-growing-asymmetry-between-us-european-support",
+   "domain": "france24.com",
+   "source": "france24.com",
+   "published": "Thu, 10 Dec 2026 08:08:11 GMT",
+   "_dt": 1796890091.0,
+   "ageDays": 0.86,
+   "summary": "François Picard is pleased to welcome Ondrej Ditrych, Senior Analyst at the European Union Institute for Security Studies (EUISS).",
+   "summary_zh": "弗朗索瓦·皮卡德高兴地欢迎欧盟安全研究所（EUISS）高级分析师翁德列·迪特里赫。",
+   "summarySource": "index",
+   "body": "François Picard is pleased to welcome Ondrej Ditrych, Senior Analyst at the European Union Institute for Security Studies (EUISS). “As Europeans, we don't always have full confidence in the United States and their position in the talks.” explains Ditrych. He joins France 24 to discuss Washington's position on Ukraine, Europe's growing role in supporting Kyiv and Russia's reluctance to negotiate with Europeans",
+   "bodyLevel": "excerpt",
+   "country": [
+    "ru",
+    "eu"
+   ],
+   "topic": [
+    "sec"
+   ],
+   "tier": 2,
+   "actor": "美国",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": true,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_france24",
+   "title_zh": "欧洲称乌克兰是“核心安全利益所在”：美国与欧洲的支持力度“日益失衡”",
+   "body_zh": "François Picard欣然迎来欧盟安全研究所（EUISS）高级分析师Ondrej Ditrych。Ditrych解释道：“作为欧洲人，我们并不总是完全信任美国及其在谈判中的立场。”他加入France 24节目，讨论华盛顿在乌克兰问题上的立场、欧洲在支持基辅方面日益重要的作用，以及俄罗斯不愿与欧洲人谈判的态度。",
+   "snippet_zh": ""
+  },
+  {
+   "title": "2027: Atiku’s Wife, Titi, Urges Edo Women To Vote Out Tinubu, APC Over Hardship",
+   "url": "https://www.thisdaylive.com/2026/12/10/2027-atikus-wife-titi-urges-edo-women-to-vote-out-tinubu-apc-over-hardship/",
+   "domain": "thisdaylive.com",
+   "source": "ThisDay（尼日利亚）",
+   "published": "Thu, 10 Dec 2026 08:48:43 +0000",
+   "_dt": 1796892523.0,
+   "ageDays": 0.83,
+   "summary": "Titi, who spoke on Wednesday evening during a town hall meeting with women in Ewohimi, Esan South-East Local Government Area of Edo State, urged them to use their Permanent Voter Cards (PVCs) to vote for her husband and his running mate, former Minister of Transportation, Rotimi Amaechi, on the platform of the African Democratic Congress (ADC).",
+   "summary_zh": "蒂蒂周三晚在埃多州东南部地方政府辖区埃沃希米与妇女举行的城镇会议上发言，敦促她们使用永久选民卡（PVC），以非洲民主大会（ADC）的竞选纲领投票支持她的丈夫及其竞选搭档、前交通部长罗蒂米·阿梅奇。",
+   "summarySource": "fulltext",
+   "body": "Titi, who spoke on Wednesday evening during a town hall meeting with women in Ewohimi, Esan South-East Local Government Area of Edo State, urged them to use their Permanent Voter Cards (PVCs) to vote for her husband and his running mate, former Minister of Transportation, Rotimi Amaechi, on the platform of the African Democratic Congress (ADC). The meeting, held at the palatial country home of the Edo State Director General and Coordinator of the Atiku/Amaechi Presidential Campaign Council, Ken Imansuagbon, attracted a large gathering of ADC women and supporters from Edo Central Senatorial District. She said her journey from Asaba Airport to Ewohimi exposed her to the deplorable condition of roads in the area, promising that the experience would be brought to her husband’s attention. “I want to thank you, Mr and Mrs Imansuagbon, for this gathering. We are sorry to have kept you for so long due to the delayed flight. It took us over three hours from Asaba Airport to Ewohimi because of the deplorable state of the roads. “I have come, I have seen, and we are going to do something about it. When I go home, I will tell my husband. Maybe that was why God wanted me to come and see the way you are living here,” she said. Describing Atiku as a credible alternative to the APC-led administration, she told the women that her husband had the experience and capacity to address the country’s challenges. “I have come to sell my husband to you because he is a sellable material. My husband has done it before, and he knows the road. Follow who knows the road. All these things the APC are doing are just deceit,” she said. She lamented that Nigerian women and children were bearing the greatest burden of the country’s economic difficulties, noting that many families could no longer afford basic necessities, while children were being forced out of school because of financial constraints. “In times of struggle, it is the women that suffer the most. Today, many of our children cannot go to school because they cannot afford it. Insecurity is killing us, inflation is at its peak, and the things you buy today, you cannot afford the next day,” she said. Mrs Abubakar also criticised the Federal Government’s handling of the economy, insisting that the removal of fuel subsidy had increased the hardship faced by ordinary Nigerians. “My husband has told you that he will bring back subsidy. They took away subsidy, and that brought suffering. Fuel is expensive, and many homes today cannot afford a square meal,” she said. She also dismissed the Federal Government’s student loan initiative, describing the NELFUND scheme as inadequate in addressing the education challenges confronting Nigerian families. “NelFund is just a receipt. They went to copy the Europeans, but they are not copying it well. In other climes, children go to school for free, but there is nothing like that here. Our women and children are suffering. The N70,000 is not a living wage,” she added. Recalling her experience as a university lecturer and her intervention against human trafficking through the Women Trafficking and Child Labour Eradication Foundation (WOTCLEF), Mrs Abubakar said she was particularly concerned about the exploitation of Nigerian girls trafficked to Europe. She said her encounters with female students whose education and future had been disrupted by trafficking motivated her to establish interventions for vulnerable women and children. “When I was a lecturer, some of my girls would come to school looking so bad. When you asked them, they would tell you they had gone to Italy. They could hardly learn and understand what you taught them. “When I went to Italy, I saw many of our girls on the streets. I saw them in skimpy clothes, prostituting. I said to myself that one day, when my husband is in a position of authority, I will take care of them, which I did,” she said. She recalled that following her husband’s election as vice-president in 1999, WOTCLEF intensified interventions for vulnerable girls through rehabilitation, education and support programmes. “With my organisation, WOTCLEF, I started taking care of them, giving them succour and education. So, if my husband comes back to power, more will be done to cater for our women and children,” she added. She cautioned the women against exchanging their votes for temporary financial inducements, urging them to protect their political future and that of their children. “Don’t, because of N50,000, sell your birthright,” she warned. Mrs Abubakar further alleged that the APC-led administration had undermined democratic institutions, the rule of law and constitutional governance, assuring the audience that an Atiku-led government would restore due process and the country’s lost glory. “In Nigeria today, we don’t have a constitution, no rule of law, no electoral process. Everything is in shambles. The APC government is a trial government, and our people are dying every day. “Under Atiku’s administration, the lost glory will be restored. Don’t sell your votes. Come out on January 16 and vote for Atiku and Amaechi of the ADC. Cast your votes, and when they are counted, snap them and defend them,” she charged. Also speaking, former First Lady of Rivers State, Dame Judith Obiajulu Amaechi, urged Edo women to support the ADC presidential ticket, expressing optimism that the January 2027 election would usher in a new political direction for the country. “By January 2027, history will change. I am very happy to be here in Edo Central. Edo don’t carry last. The daughters of the Niger Delta are here. Some of you don’t know that my grandmother is Esan, but Rivers State captured me completely,” she said. Amaechi, who called on women to mobilise support for Atiku and Amaechi, said the prevailing hunger and economic hardship made a change of government necessary. “There is hunger in the land. Show them that women will and can make the difference. I trust you women that you will bring us to power and a government that cares for the people,” she said. She urged the women to extend the campaign to their respective wards and local government areas, assuring them that the ADC presidential ticket would address the infrastructure deficit in the area. “When Atiku, Amaechi and Titi get into power, your roads will be fixed. Talk to women in your wards and local governments to support Atiku and Amaechi. They will bring about the desired change. Nigeria belongs to all of us,” she added. Earlier, the chief host and wife of the Edo State ADC Presidential Campaign Council Director General, Mrs Kate Imansuagbon, expressed confidence that women in Edo State, particularly those from the Central Senatorial District, would deliver their votes for the ADC presidential candidates. She described the visit by Mrs Abubakar and Amaechi as a significant boost to the party’s mobilisation efforts, saying the visitors had personally witnessed the condition of roads in the area. “We are confident that Edo women will win this election for Atiku and Amaechi come January 2027. I am so excited that Mummy Titi Abubakar came herself to Ewohimi in the company of Mrs Amaechi. “Driving through the roads was horrible, and they saw it for themselves. The women are convinced that the hardship, poverty and hunger are enough reasons to vote out the APC,” she said. She added that the inability of parents to send their children to school and the growing difficulty of providing even one meal daily had further strengthened the resolve of women in the area to demand political change. Founded on January 22, 1995, THISDAY is published by THISDAY NEWSPAPERS LTD., 35 Creek Road Apapa, Lagos, Nigeria with offices in 36 states of Nigeria , the Federal Capital Territory and around the world. It is Nigeria’s most authoritative news media available on all platforms for the political, business, professional and diplomatic elite and broader middle classes while serving as the meeting point of new ideas, culture and technology for the aspirationals and millennials. The newspaper is a public trust dedicated to the pursuit of truth and reason covering a range of issues from breaking news to politics, business, the markets, the arts, sports and community to the crossroads of people and society. You can email us at: hello@thisdaylive.com or visit our contact us page",
+   "bodyLevel": "fulltext",
+   "country": [
+    "ng"
+   ],
+   "topic": [
+    "pol"
+   ],
+   "tier": 3,
+   "actor": "当事国政府",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_thisday",
+   "title_zh": "2027年：阿蒂库的妻子蒂蒂敦促埃多州女性因生活困苦而投票罢免蒂努布和全尼日利亚进步大会党",
+   "body_zh": "蒂蒂周三晚上在埃多州埃桑东南地方政府辖区埃沃希米与女性举行的市民大会上发言，敦促她们使用永久选民证（PVC），在非洲民主大会（ADC）的旗帜下投票支持她的丈夫及其竞选搭档、前交通部长罗蒂米·阿梅奇。这次会议在埃多州阿提库/阿梅奇总统竞选委员会主任兼协调员肯·伊曼苏阿格邦位于乡下的豪华宅邸举行，吸引了大批来自埃多中部选区的非洲民主大会女性和支持者。她说，从阿萨巴机场前往埃沃希米的途中，她目睹了当地道路破败不堪的状况，并承诺会向丈夫反映此次经历。“我要感谢伊曼苏阿格邦先生和夫人举办这次聚会。由于航班延误，让你们久等了，我们深表歉意。由于道路状况糟糕透顶，我们从阿萨巴机场到埃沃希米花了三个多小时。“我已经来了，也亲眼看了，我们将采取行动解决这一问题。我回家后会告诉我的丈夫。或许这就是上帝让我来这里看看你们生活状况的原因。”她说。她形容阿提库是执政党APC主导的政府之外一个值得信赖的选择，并告诉与会女性，她的丈夫拥有解决国家各项挑战的经验和能力。“我今天来是要向你们推介我的丈夫，因为他是一个值得推销的人。我丈夫以前做过类似的事，而且他懂得如何铺路。要追随懂得道路的人。APC现在做的所有事情都只是欺骗。”她说。她感叹尼日利亚妇女和儿童承受着国家经济困难带来的最大重担，并指出许多家庭已无力负担基本生活必需品，而儿童则因经济拮据被迫辍学。“在艰难时期，受苦最多的是女性。如今，我们许多孩子无法上学，因为家里负担不起。治安问题正在夺走我们的生命，通货膨胀达到顶峰，今天买得起的商品，明天就再也负担不起了。”她说。阿布巴卡尔夫人还批评联邦政府处理经济事务的方式，坚持认为取消燃油补贴加剧了普通尼日利亚民众的困境。“我丈夫已经告诉你们，他会恢复补贴。他们取消补贴，带来了苦难。燃油价格很高，如今许多家庭连一顿饱饭都负担不起。”她说。她还否定联邦政府的学生贷款计划，称NELFUND方案不足以应对尼日利亚家庭面临的教育挑战。“NelFund不过是一张收据。他们照搬欧洲人的做法，但又没有抄好。在其他国家，儿童可以免费上学，但这里根本没有这样的事。我们的妇女和儿童正在受苦。N70,000根本不是维持生活的工资。”她补充道。阿布巴卡尔夫人回顾了自己担任大学讲师的经历，以及她通过妇女贩运与童工根除基金会（WOTCLEF）打击人口贩运的介入工作，并表示她尤其担忧被贩运到欧洲的尼日利亚女孩遭受剥削。她说，自己曾接触一些女学生，她们的学业和未来因人口贩运而中断，这促使她为弱势妇女和儿童建立援助项目。“我当讲师时，有些我的女学生来上学时模样糟得很。你问她们，她们会说自己去了意大利。她们几乎无法学习和理解你传授的知识。“我去意大利时，看到许多我们的女孩流落街头。我看到她们穿着暴露的衣服卖淫。我当时对自己说，总有一天，等我丈夫掌握权力后，我要照顾她们，后来我也确实这样做了。”她说。她回顾道，1999年丈夫当选副总统后，WOTCLEF通过康复、教育和扶持计划，加强了对弱势女孩的援助。“在我的组织WOTCLEF帮助下，我开始照顾她们，为她们提供救济和教育。因此，如果我丈夫再次执政，将会采取更多措施关照我们的妇女和儿童。”她补充说。她告诫女性不要为了一时经济诱惑而出卖选票，敦促她们保护自己的政治未来和孩子的未来。“不要因为N50,000就出卖自己的与生俱来的权利。”她警告道。阿布巴卡尔夫人进一步指控，APC主导的政府破坏了民主制度、法治和宪政治理，并向与会者保证，阿提库领导的政府将恢复正当程序和国家失去的荣光。“如今在尼日利亚，我们没有宪法，没有法治，没有选举程序，一切都陷入混乱。APC政府是一个充满磨难的政府，我们的人民每天都在死去。“在阿提库执政时期，失去的荣光将会恢复。不要出卖选票。1月16日出来投票给非洲民主大会的阿提库和阿梅奇。投下选票，待选票统计后，捍卫并保护它们。”她号召道。尼日利亚河州前夫人、达梅·朱迪思·奥比亚朱卢·阿梅奇也发表讲话，敦促埃多州女性支持非洲民主大会的总统候选组合，并乐观表示，2027年1月举行的选举将为国家带来新的政治方向。“到2027年1月，历史将会改变。我很高兴来到埃多中部。埃多人绝不会掉队。尼日尔河三角洲的女儿们都来了。你们有些人不知道我的祖母是埃桑人，但河州已完全俘获了我的心。”她说。阿梅奇呼吁女性动员支持阿提库和阿梅奇，并表示，目前的饥饿和经济困境使更换政府成为必要。“这片土地上有饥饿。向她们表明，女性愿意而且能够带来改变。我相信你们女性，会帮助我们赢得政权，建立一个关心民众的政府。”她说。她敦促女性将竞选活动延伸至各自所在的选区和地方政府辖区，并向她们保证，非洲民主大会的总统候选组合将解决当地基础设施短缺的问题。“等阿提库、阿梅奇和蒂蒂执政后，你们的道路会得到修缮。要与你们选区和地方政府中的女性交谈，让她们支持阿提库和阿梅奇。他们会带来人们期盼的改变。尼日利亚属于我们所有人。”她补充道。此前，埃多州非洲民主大会总统竞选委员会主任兼首席东道主肯·伊曼苏阿格邦的妻子凯特·伊曼苏阿格邦夫人表示相信，埃多州女性，特别是来自中部选区的女性，会在2027年1月把选票投给非洲民主大会的总统候选人。她称，阿布巴卡尔夫人和阿梅奇的到访显著提振了该党的动员工作，并说来访者亲眼见证了当地道路的状况。“我们相信，2027年1月，埃多女性会为阿提库和阿梅奇赢得这次选举。我非常激动，蒂蒂·阿布巴卡尔妈妈亲自来到埃沃希米，并与阿梅奇夫人同行。“沿途的道路糟糕透顶，她们都亲眼看到了。女性们深信，困苦、贫困和饥饿足以成为把APC选下台的充分理由。”她说。她还补充道，许多父母无力送孩子上学，连每日提供一顿饭都日益困难，这些情况进一步坚定了当地女性要求政治变革的决心。THISDAY于1995年1月22日创刊，由THISDAY NEWSPAPERS LTD.出版，报社位于尼日利亚拉各斯阿帕帕溪路35号，在尼日利亚36个州、联邦首都辖区及世界各地设有办公室。该报是尼日利亚最具权威性的新闻媒体，通过所有平台为政治、商业、专业和外交精英以及更广泛的中产阶层服务，同时充当抱负者和千禧一代探索新思想、文化与技术的交汇点。该报是一项公共信托，致力于追求真理与理性，报道范围涵盖突发新闻、政治、商业、金融市场、艺术、体育、社区，以及个人与社会交叉领域的各类议题。您可以发送电子邮件至：hello@thisdaylive.com，或访问我们的联系我们页面",
+   "snippet_zh": ""
+  },
+  {
+   "title": "Ghanaians justified in questioning impact of economic growth – Deputy Government Statistician",
+   "url": "https://www.myjoyonline.com/ghanaians-justified-in-questioning-impact-of-economic-growth-deputy-government-statistician/",
+   "domain": "myjoyonline.com",
+   "source": "MyJoyOnline（加纳）",
+   "published": "Fri, 11 Dec 2026 02:21:00 +0000",
+   "_dt": 1796955660.0,
+   "ageDays": 0.1,
+   "summary": "Deputy Government Statistician Francis Mensah says Ghanaians are justified in questioning the impact of the country's economic growth on their livelihoods, particularly when the expansion does not translate into jobs and improved incomes.",
+   "summary_zh": "政府副统计师弗朗西斯·门萨表示，在经济增长未能转化为就业机会和收入改善的情况下，加纳人质疑国家经济增长对自身生计的影响是有道理的。",
+   "summarySource": "index",
+   "body": "Deputy Government Statistician Francis Mensah says Ghanaians are justified in questioning the impact of the country's economic growth on their livelihoods, particularly when the expansion does not translate into jobs and improved incomes.",
+   "bodyLevel": "excerpt",
+   "country": [
+    "gh"
+   ],
+   "topic": [
+    "eco"
+   ],
+   "tier": 4,
+   "actor": "第三方",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_myjoyonline",
+   "title_zh": "加纳副政府统计师称，加纳人质疑经济增长的影响是有道理的",
+   "body_zh": "政府副统计师弗朗西斯·门萨表示，在经济增长未能转化为就业机会和收入改善的情况下，加纳人质疑国家经济增长对自身生计的影响是有道理的。",
+   "snippet_zh": ""
+  },
+  {
+   "title": "Trump says US will extend trade truce with China",
+   "url": "https://www.myjoyonline.com/trump-says-us-will-extend-trade-truce-with-china/",
+   "domain": "myjoyonline.com",
+   "source": "MyJoyOnline（加纳）",
+   "published": "Fri, 11 Dec 2026 01:56:00 +0000",
+   "_dt": 1796954160.0,
+   "ageDays": 0.12,
+   "summary": "President Donald Trump said on Thursday that the US will extend the trade truce with China, ahead ​of a meeting with President Xi Jinping next week.",
+   "summary_zh": "美国总统唐纳德·特朗普周四表示，在下周与习近平主席会晤之前，美国将延长与中国的贸易休战安排。",
+   "summarySource": "index",
+   "body": "President Donald Trump said on Thursday that the US will extend the trade truce with China, ahead ​of a meeting with President Xi Jinping next week.",
+   "bodyLevel": "excerpt",
+   "country": [
+    "af",
+    "wa"
+   ],
+   "topic": [
+    "eco",
+    "pol"
+   ],
+   "tier": 1,
+   "actor": "中国",
+   "alsoUS": true,
+   "cnHit": true,
+   "usHit": true,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_myjoyonline",
+   "title_zh": "特朗普称，美国将延长与中国的贸易休战期",
+   "body_zh": "美国总统唐纳德·特朗普周四表示，在下周与习近平主席会晤之前，美国将延长与中国的贸易休战安排。",
+   "snippet_zh": ""
+  },
+  {
+   "title": "Nigeria exits reform shock as economy grows 5%",
+   "url": "https://punchng.com/nigeria-exits-reform-shock-as-economy-grows-5-afrinvest/",
+   "domain": "punchng.com",
+   "source": "Punch（尼日利亚）",
+   "published": "Fri, 11 Dec 2026 01:52:08 +0000",
+   "_dt": 1796953928.0,
+   "ageDays": 0.12,
+   "summary": "Nigeria’s economy grew 5% in Q3 2026, its strongest quarterly showing since 2015, as the country enters a stabilisation phase after reforms, Afrinvest says Read More: https://punchng.com/nigeria-exits-reform-shock-as-economy-grows-5-afrinvest/",
+   "summary_zh": "据 Afrinvest 报道，尼日利亚经济在2026年第三季度增长5%，创2015年以来最强劲的单季表现。经历改革后，该国正进入稳定阶段。阅读更多：https://punchng.com/nigeria-exits-reform-shock-as-economy-grows-5-afrinvest/",
+   "summarySource": "index",
+   "body": "Nigeria’s economy grew 5% in Q3 2026, its strongest quarterly showing since 2015, as the country enters a stabilisation phase after reforms, Afrinvest says Read More: https://punchng.com/nigeria-exits-reform-shock-as-economy-grows-5-afrinvest/",
+   "bodyLevel": "excerpt",
+   "country": [
+    "ng"
+   ],
+   "topic": [
+    "pol",
+    "eco"
+   ],
+   "tier": 4,
+   "actor": "第三方",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_punchng",
+   "title_zh": "尼日利亚走出改革阵痛，经济增长5%",
+   "body_zh": "据 Afrinvest 报道，尼日利亚经济在2026年第三季度增长5%，创2015年以来最强劲的单季表现。经历改革后，该国正进入稳定阶段。阅读更多：https://punchng.com/nigeria-exits-reform-shock-as-economy-grows-5-afrinvest/",
+   "snippet_zh": ""
+  },
+  {
+   "title": "India, Czech Republic elevate ties to strategic partnership, set five-year goal to triple bilateral trade",
+   "url": "https://www.thehindu.com/news/national/india-czech-republic-elevate-ties-to-strategic-partnership-set-five-year-goal-to-triple-bilateral-trade/article71802506.ece",
+   "domain": "thehindu.com",
+   "source": "thehindu.com",
+   "published": "Fri, 11 Dec 2026 07:21:51 +0530",
+   "_dt": 1796953911.0,
+   "ageDays": 0.12,
+   "summary": "The two sides also signed seven agreements covering nuclear energy, health, sports, defence and people-to-people mobility; in addition, they announced plans for a joint working group on mining, a bilateral defence cooperation plan and a working group on education.",
+   "summary_zh": "双方还签署了涵盖核能、卫生、体育、国防和人员往来等领域的七项协议；此外，双方宣布计划成立矿业联合工作组、双边国防合作计划工作组以及教育工作组。",
+   "summarySource": "index",
+   "body": "The two sides also signed seven agreements covering nuclear energy, health, sports, defence and people-to-people mobility; in addition, they announced plans for a joint working group on mining, a bilateral defence cooperation plan and a working group on education.",
+   "bodyLevel": "excerpt",
+   "country": [
+    "in"
+   ],
+   "topic": [
+    "eco",
+    "sec"
+   ],
+   "tier": 4,
+   "actor": "第三方",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_thehindu",
+   "title_zh": "印度与捷克共和国将双边关系提升为战略伙伴关系，并制定五年目标，将双边贸易额增至三倍",
+   "body_zh": "双方还签署了涵盖核能、卫生、体育、国防和人员往来等领域的七项协议；此外，双方宣布计划成立矿业联合工作组、双边国防合作计划工作组以及教育工作组。",
+   "snippet_zh": ""
+  },
+  {
+   "title": "India, UK move to resolve Scotch whisky tariff row, 50,000 litres to be released",
+   "url": "https://www.hindustantimes.com/india-news/india-uk-move-to-resolve-scotch-whisky-tariff-row-50-000-litres-to-be-released-101796953540404.html",
+   "domain": "hindustantimes.com",
+   "source": "hindustantimes.com",
+   "published": "Fri, 11 Dec 2026 07:21:13 +0530",
+   "_dt": 1796953873.0,
+   "ageDays": 0.12,
+   "summary": "CETA, which came into force on July 15 this year after 14 rounds of negotiations since 2022, slashed import duty on ready-to-drink whisky from 150% to 75%",
+   "summary_zh": "《全面经济与贸易协定》自今年7月15日起生效，此前双方自2022年以来进行了14轮谈判；该协定将即饮威士忌的进口关税从150%大幅降至75%。",
+   "summarySource": "index",
+   "body": "CETA, which came into force on July 15 this year after 14 rounds of negotiations since 2022, slashed import duty on ready-to-drink whisky from 150% to 75%",
+   "bodyLevel": "excerpt",
+   "country": [
+    "in"
+   ],
+   "topic": [
+    "eco"
+   ],
+   "tier": 4,
+   "actor": "第三方",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_htrss",
+   "title_zh": "印度与英国着手解决苏格兰威士忌关税争端，将放行5万升威士忌",
+   "body_zh": "《全面经济与贸易协定》自今年7月15日起生效，此前双方自2022年以来进行了14轮谈判；该协定将即饮威士忌的进口关税从150%大幅降至75%。",
+   "snippet_zh": ""
+  },
+  {
+   "title": "4 for pigs 6 for donkeys archaic levies still linger on delhi civic body tax books 101796952709185",
+   "url": "https://www.hindustantimes.com/india-news/4-for-pigs-6-for-donkeys-archaic-levies-still-linger-on-delhi-civic-body-tax-books-101796952709185.html",
+   "domain": "hindustantimes.com",
+   "source": "hindustantimes.com",
+   "published": "Fri, 11 Dec 2026 07:18:55 +0530",
+   "_dt": 1796953735.0,
+   "ageDays": 0.12,
+   "summary": "Most are no longer collected, officials say, but striking them from the books requires amending the Delhi Municipal Corporation Act with Parliament’s approval.",
+   "summary_zh": "官员表示，大多数税种已不再征收，但要从账目中删除这些税种，必须经议会批准修订《德里市政公司法》。",
+   "summarySource": "index",
+   "body": "Most are no longer collected, officials say, but striking them from the books requires amending the Delhi Municipal Corporation Act with Parliament’s approval.",
+   "bodyLevel": "excerpt",
+   "country": [
+    "in"
+   ],
+   "topic": [
+    "eco",
+    "pol"
+   ],
+   "tier": 4,
+   "actor": "第三方",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_htrss",
+   "title_zh": "向猪征4、向驴征6：德里的古老杂税仍留在市政机构税册上 101796952709185",
+   "body_zh": "官员表示，大多数税种已不再征收，但要从账目中删除这些税种，必须经议会批准修订《德里市政公司法》。",
+   "snippet_zh": ""
+  },
+  {
+   "title": "First Ally leads Nigeria’s money market funds with 20.79% yield",
+   "url": "https://punchng.com/first-ally-leads-nigerias-money-market-funds-with-20-79-yield/",
+   "domain": "punchng.com",
+   "source": "Punch（尼日利亚）",
+   "published": "Fri, 11 Dec 2026 01:47:41 +0000",
+   "_dt": 1796953661.0,
+   "ageDays": 0.12,
+   "summary": "First Ally Money Market Fund topped Nigeria’s money market funds for a third month with a 20.79% yield, ahead of DLM and Coronation, SEC data shows. Read More: https://punchng.com/first-ally-leads-nigerias-money-market-funds-with-20-79-yield/",
+   "summary_zh": "证券交易委员会（SEC）数据显示，First Ally货币市场基金以20.79%的收益率连续第三个月位居尼日利亚货币市场基金榜首，领先于DLM和Coronation。阅读更多：https://punchng.com/first-ally-leads-nigerias-money-market-funds-with-20-79-yield/",
+   "summarySource": "index",
+   "body": "First Ally Money Market Fund topped Nigeria’s money market funds for a third month with a 20.79% yield, ahead of DLM and Coronation, SEC data shows. Read More: https://punchng.com/first-ally-leads-nigerias-money-market-funds-with-20-79-yield/",
+   "bodyLevel": "excerpt",
+   "country": [
+    "ng"
+   ],
+   "topic": [
+    "pol"
+   ],
+   "tier": 4,
+   "actor": "第三方",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_punchng",
+   "title_zh": "First Ally以20.79%的收益率领跑尼日利亚货币市场基金",
+   "body_zh": "证券交易委员会（SEC）数据显示，First Ally货币市场基金以20.79%的收益率连续第三个月位居尼日利亚货币市场基金榜首，领先于DLM和Coronation。阅读更多：https://punchng.com/first-ally-leads-nigerias-money-market-funds-with-20-79-yield/",
+   "snippet_zh": ""
+  },
+  {
+   "title": "Stock Market Down N6.1tn, Highest Decline Since Dangote Refinery Listing",
+   "url": "https://www.thisdaylive.com/2026/12/11/stock-market-down-n6-1tn-highest-decline-since-dangote-refinery-listing/",
+   "domain": "thisdaylive.com",
+   "source": "ThisDay（尼日利亚）",
+   "published": "Fri, 11 Dec 2026 01:43:00 +0000",
+   "_dt": 1796953380.0,
+   "ageDays": 0.12,
+   "summary": "Kayode Tokede Investors on the Nigerian Exchange Limited (NGX) lost about N6.1 trillion in a single trading session yesterday, the biggest one-day loss since the listing of Dangote Petroleum Refinery",
+   "summary_zh": "尼日利亚证券交易所有限公司（NGX）上市的投资者昨日在单个交易时段内损失约6.1万亿奈拉，这是丹格特石油精炼厂上市以来的最大单日损失。",
+   "summarySource": "index",
+   "body": "Kayode Tokede Investors on the Nigerian Exchange Limited (NGX) lost about N6.1 trillion in a single trading session yesterday, the biggest one-day loss since the listing of Dangote Petroleum Refinery",
+   "bodyLevel": "excerpt",
+   "country": [
+    "ng"
+   ],
+   "topic": [
+    "ene"
+   ],
+   "tier": 4,
+   "actor": "第三方",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_thisday",
+   "title_zh": "股市下跌6.1万亿奈拉，创丹格特炼油厂上市以来最大跌幅",
+   "body_zh": "尼日利亚证券交易所有限公司（NGX）上市的投资者昨日在单个交易时段内损失约6.1万亿奈拉，这是丹格特石油精炼厂上市以来的最大单日损失。",
+   "snippet_zh": ""
+  },
+  {
+   "title": "[Market Rider] Who really pays for the Philippines’ port congestion problem?",
+   "url": "https://www.rappler.com/business/market-rider-who-really-pays-philippines-port-congestion-problem/",
+   "domain": "rappler.com",
+   "source": "rappler.com",
+   "published": "Fri, 11 Dec 2026 09:40:29 +0800",
+   "_dt": 1796953229.0,
+   "ageDays": 0.13,
+   "summary": "A container port is not a warehouse but is figuratively like a conveyor belt.",
+   "summary_zh": "集装箱码头不是仓库，但从比喻意义上说，它就像一条传送带。",
+   "summarySource": "index",
+   "body": "A container port is not a warehouse but is figuratively like a conveyor belt. Every box follows a tightly linked sequence. When any single step stalls, the entire belt jams",
    "bodyLevel": "excerpt",
    "country": [
     "ph"
    ],
    "topic": [
-    "pol"
+    "cor"
    ],
    "tier": 4,
    "actor": "第三方",
@@ -71,23 +1854,156 @@ window.SITE_DATA = {
    "riskHit": false,
    "riskKind": "",
    "score": 0.6,
-   "tag": "rss_inquirer",
-   "title_zh": "实时更新：Rodrigo Duterte就国际刑事法院审判作出回应",
-   "body_zh": "菲律宾马尼拉——检方定于周四在国际刑事法院（ICC）审理前总统罗德里戈·杜特尔特涉嫌危害人类一案时传唤第五名证人。阅读：ICYMI：罗德里戈·杜特尔特的ICC审判第一周——警察曾要求记者签署虚假突击搜查文件，摄影记者向ICC陈述，2026年12月10日——",
+   "tag": "rss_rappler",
+   "title_zh": "【市场观察】菲律宾港口拥堵问题究竟由谁买单？",
+   "body_zh": "集装箱港口不是仓库，但从比喻意义上说，它就像一条传送带。每个集装箱都遵循着紧密衔接的作业流程。任何一道工序停滞，整条传送带都会陷入堵塞……",
    "snippet_zh": ""
   },
   {
-   "title": "Afenifere faction hails Tinubu over historic assent to state police bill",
-   "url": "https://punchng.com/afenifere-faction-hails-tinubu-over-historic-assent-to-state-police-bill/",
-   "domain": "punchng.com",
-   "source": "Punch（尼日利亚）",
-   "published": "Thu, 10 Dec 2026 09:36:51 +0000",
-   "_dt": 1796895411.0,
-   "ageDays": 0.0,
-   "summary": "The Adebanjo-led Afenifere faction praised Tinubu for assenting to the state police bill and urged a National Policing Law that gives states sufficient pow Read More: https://punchng.com/afenifere-faction-hails-tinubu-over-historic-assent-to-state-police-bill/",
-   "summary_zh": "阿德班乔领导的Afenifere派别赞扬蒂努布同意签署州警察法案，并敦促制定《国家警务法》，赋予各州充分的权力。阅读更多：https://punchng.com/afenifere-faction-hails-tinubu-over-historic-assent-to-state-police-bill/",
-   "summarySource": "fulltext",
-   "body": "The Adebanjo-led Afenifere faction praised Tinubu for assenting to the state police bill and urged a National Policing Law that gives states sufficient pow Read More: https://punchng.com/afenifere-faction-hails-tinubu-over-historic-assent-to-state-police-bill/",
+   "title": "EU aims new trade tools at China as critics doubt effectiveness",
+   "url": "https://asia.nikkei.com/economy/trade/eu-aims-new-trade-tools-at-china-as-critics-doubt-effectiveness",
+   "domain": "asia.nikkei.com",
+   "source": "asia.nikkei.com",
+   "published": "Fri, 11 Dec 2026 00:00:00 GMT",
+   "_dt": 1796947200.0,
+   "ageDays": 0.2,
+   "summary": "据 asia.nikkei.com 报道：EU aims new trade tools at China as critics doubt effectiveness。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summary_zh": "据 asia.nikkei.com 报道：欧盟拟推出对华新贸易工具，批评者怀疑其有效性。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summarySource": "index",
+   "body": "",
+   "bodyLevel": "excerpt",
+   "country": [
+    "eu"
+   ],
+   "topic": [
+    "eco"
+   ],
+   "tier": 1,
+   "actor": "中国",
+   "alsoUS": false,
+   "cnHit": true,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.0,
+   "tag": "eu_cn_policy",
+   "title_zh": "欧盟拟推出对华新贸易工具，批评者怀疑其有效性",
+   "snippet_zh": "",
+   "body_zh": ""
+  },
+  {
+   "title": "Nigeria’s economic outlook for 2027 positive",
+   "url": "https://www.vanguardngr.com/2026/12/nigerias-economic-outlook-for-2027-positive-cbn/",
+   "domain": "vanguardngr.com",
+   "source": "vanguardngr.com",
+   "published": "Thu, 10 Dec 2026 21:11:15 +0000",
+   "_dt": 1796937075.0,
+   "ageDays": 0.31,
+   "summary": "Mr Olayemi Cardoso, governor of the Central Bank of Nigeria (CBN), says the country’s economic outlook for 2027 is positive, driven by emerging improvements in key macroeconomic indicators and renewed investor confidence.",
+   "summary_zh": "尼日利亚中央银行（CBN）行长奥拉耶米·卡多索表示，得益于主要宏观经济指标逐步改善以及投资者信心恢复，该国2027年的经济前景乐观。",
+   "summarySource": "index",
+   "body": "Mr Olayemi Cardoso, governor of the Central Bank of Nigeria (CBN), says the country’s economic outlook for 2027 is positive, driven by emerging improvements in key macroeconomic indicators and renewed investor confidence. The post appeared first on Vanguard News",
+   "bodyLevel": "excerpt",
+   "country": [
+    "ng"
+   ],
+   "topic": [
+    "eco",
+    "pol"
+   ],
+   "tier": 3,
+   "actor": "当事国政府",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_vanguard",
+   "title_zh": "尼日利亚2027年经济前景向好",
+   "body_zh": "尼日利亚中央银行（CBN）行长奥拉耶米·卡多索表示，受关键宏观经济指标逐步改善及投资者信心回升推动，尼日利亚2027年的经济前景乐观。该消息最初刊登于Vanguard News。",
+   "snippet_zh": ""
+  },
+  {
+   "title": "Myanmar-China Expo 2026 expects to gain 3 wins in economic growth - Global New Light Of Myanmar",
+   "url": "https://www.gnlm.com.mm/myanmar-china-expo-2026-expects-to-gain-3-wins-in-economic-growth",
+   "domain": "gnlm.com.mm",
+   "source": "gnlm.com.mm",
+   "published": "Thu, 10 Dec 2026 21:50:29 GMT",
+   "_dt": 1796939429.0,
+   "ageDays": 0.29,
+   "summary": "据 gnlm.com.mm 报道：Myanmar-China Expo 2026 expects to gain 3 wins in economic growth - Global New Light Of Myanmar。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summary_zh": "据 gnlm.com.mm 报道：《2026年缅甸—中国博览会》预计将取得三项经济增长成果——《缅甸环球新光报》。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summarySource": "index",
+   "body": "",
+   "bodyLevel": "excerpt",
+   "country": [
+    "mm"
+   ],
+   "topic": [
+    "eco"
+   ],
+   "tier": 1,
+   "actor": "中国",
+   "alsoUS": false,
+   "cnHit": true,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.0,
+   "tag": "mm_wide",
+   "title_zh": "《2026年缅甸—中国博览会》预计将取得三项经济增长成果——《缅甸环球新光报》",
+   "snippet_zh": "",
+   "body_zh": ""
+  },
+  {
+   "title": "Prez Mahama Assures Burkina Faso of Ghana’s Continued Support Against Terrorism",
+   "url": "https://www.modernghana.com/videonews/cititv/1/769678",
+   "domain": "modernghana.com",
+   "source": "modernghana.com",
+   "published": "Thu, 10 Dec 2026 21:00:00 GMT",
+   "_dt": 1796936400.0,
+   "ageDays": 0.32,
+   "summary": "据 modernghana.com 报道：Prez Mahama Assures Burkina Faso of Ghana’s Continued Support Against Terrorism。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summary_zh": "据 modernghana.com 报道：马哈马总统向布基纳法索 assures 加纳继续提供打击恐怖主义的支持。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summarySource": "index",
+   "body": "",
+   "bodyLevel": "excerpt",
+   "country": [
+    "gh"
+   ],
+   "topic": [
+    "sec"
+   ],
+   "tier": 4,
+   "actor": "第三方",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": true,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.0,
+   "tag": "gh_extra",
+   "title_zh": "马哈马总统向布基纳法索 assures 加纳继续提供打击恐怖主义的支持",
+   "snippet_zh": "",
+   "body_zh": ""
+  },
+  {
+   "title": "Why US warships operate in Nigerian waters",
+   "url": "https://dailytrust.com/why-us-warships-operate-in-nigerian-waters-navy/",
+   "domain": "dailytrust.com",
+   "source": "Daily Trust（尼日利亚）",
+   "published": "Thu, 10 Dec 2026 19:07:28 +0000",
+   "_dt": 1796929648.0,
+   "ageDays": 0.4,
+   "summary": "Authorities of the Nigerian Navy on Thursday explained reasons behind the presence of United States warships in the Nigeria’s maritime domain. The Navy maintained that their operations are based on official approval and collaboration to combat maritime crimes in the Gulf of Guinea, insisting their presence does not violate the country’s sovereignty or territorial integrity.",
+   "summary_zh": "尼日利亚海军当局周四解释了美国军舰出现在尼日利亚海域的原因。海军表示，相关行动均获正式批准，并与有关方面合作打击几内亚湾海上犯罪；海军强调，美国军舰的存在不侵犯尼日利亚的主权或领土完整。",
+   "summarySource": "index",
+   "body": "Authorities of the Nigerian Navy on Thursday explained reasons behind the presence of United States warships in the Nigeria’s maritime domain. The Navy maintained that their operations are based on official approval and collaboration to combat maritime crimes in the Gulf of Guinea, insisting their presence does not violate the country’s sovereignty or territorial integrity. […]",
    "bodyLevel": "excerpt",
    "country": [
     "ng"
@@ -95,6 +2011,239 @@ window.SITE_DATA = {
    "topic": [
     "pol"
    ],
+   "tier": 2,
+   "actor": "美国",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": true,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_dailytrust",
+   "title_zh": "美国军舰为何在尼日利亚水域活动",
+   "body_zh": "尼日利亚海军当局周四解释了美国军舰出现在尼日利亚海域的原因。海军表示，美国军舰的行动建立在官方批准以及为打击几内亚湾海上犯罪而开展的协作基础上，并坚称其存在不侵犯尼日利亚的主权或领土完整。[…]",
+   "snippet_zh": ""
+  },
+  {
+   "title": "Poland Unveiled on Facebook: \"America's Congress is moving to keep at least 76,000 US troops in Europe. The new US defense bill, a…\"",
+   "url": "https://www.facebook.com/polandunveiled/posts/americas-congress-is-moving-to-keep-at-least-76000-us-troops-in-europethe-new-us/122233639928529586",
+   "domain": "facebook.com",
+   "source": "facebook.com",
+   "published": "Thu, 10 Dec 2026 19:07:08 GMT",
+   "_dt": 1796929628.0,
+   "ageDays": 0.4,
+   "summary": "据 facebook.com 报道：Poland Unveiled on Facebook: \"America's Congress is moving to keep at least 76,000 US troops in Europe. The new US defense bill, a…\"。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summary_zh": "据 facebook.com 报道：《波兰》Facebook页面：“美国国会正推动至少将7.6万名美军留在欧洲。新的美国国防法案……”。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summarySource": "index",
+   "body": "",
+   "bodyLevel": "excerpt",
+   "country": [
+    "eu"
+   ],
+   "topic": [
+    "sec",
+    "pol"
+   ],
+   "tier": 2,
+   "actor": "美国",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": true,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.0,
+   "tag": "eu_us_nato",
+   "title_zh": "《波兰》Facebook页面：“美国国会正推动至少将7.6万名美军留在欧洲。新的美国国防法案……”",
+   "snippet_zh": "",
+   "body_zh": ""
+  },
+  {
+   "title": "Rubio declines to rule out withdrawing US troops from Europe over funding",
+   "url": "https://www.foxnews.com/politics/us-troops-could-leave-europe-even-shutdown-crisis-averted-rubio-says",
+   "domain": "foxnews.com",
+   "source": "foxnews.com",
+   "published": "Thu, 10 Dec 2026 16:35:03 GMT",
+   "_dt": 1796920503.0,
+   "ageDays": 0.51,
+   "summary": "据 foxnews.com 报道：Rubio declines to rule out withdrawing US troops from Europe over funding。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summary_zh": "据 foxnews.com 报道：鲁比奥拒绝排除因经费问题从欧洲撤出美军的可能。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summarySource": "index",
+   "body": "",
+   "bodyLevel": "excerpt",
+   "country": [
+    "eu"
+   ],
+   "topic": [
+    "sec"
+   ],
+   "tier": 2,
+   "actor": "美国",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": true,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.0,
+   "tag": "eu_us_nato",
+   "title_zh": "鲁比奥拒绝排除因经费问题从欧洲撤出美军的可能",
+   "snippet_zh": "",
+   "body_zh": ""
+  },
+  {
+   "title": "China Daily on Facebook: \"China is ready to share its market and development opportunities with the European Union and resolve…\"",
+   "url": "https://www.facebook.com/chinadaily/posts/china-is-ready-to-share-its-market-and-development-opportunities-with-the-europe/1646395894184649",
+   "domain": "facebook.com",
+   "source": "facebook.com",
+   "published": "Thu, 10 Dec 2026 17:27:17 GMT",
+   "_dt": 1796923637.0,
+   "ageDays": 0.47,
+   "summary": "据 facebook.com 报道：China Daily on Facebook: \"China is ready to share its market and development opportunities with the European Union and resolve…\"。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summary_zh": "据 facebook.com 报道：《中国日报》Facebook账号：“中国愿与欧盟分享市场和发展机遇，并解决……”。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summarySource": "index",
+   "body": "",
+   "bodyLevel": "excerpt",
+   "country": [
+    "eu"
+   ],
+   "topic": [
+    "pol"
+   ],
+   "tier": 1,
+   "actor": "中国",
+   "alsoUS": false,
+   "cnHit": true,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.0,
+   "tag": "eu_cn_invest",
+   "title_zh": "《中国日报》Facebook账号：“中国愿与欧盟分享市场和发展机遇，并解决……”",
+   "snippet_zh": "",
+   "body_zh": ""
+  },
+  {
+   "title": "Figures of the week: Chinese investment in Africa",
+   "url": "https://www.brookings.edu/articles/figures-of-the-week-chinese-investment-in-africa",
+   "domain": "brookings.edu",
+   "source": "brookings.edu",
+   "published": "Thu, 10 Dec 2026 17:00:00 GMT",
+   "_dt": 1796922000.0,
+   "ageDays": 0.49,
+   "summary": "据 brookings.edu 报道：Figures of the week: Chinese investment in Africa。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summary_zh": "据 brookings.edu 报道：本周数据：中國在非洲的投资。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summarySource": "index",
+   "body": "",
+   "bodyLevel": "excerpt",
+   "country": [
+    "af",
+    "wa"
+   ],
+   "topic": [
+    "eco"
+   ],
+   "tier": 1,
+   "actor": "中国",
+   "alsoUS": false,
+   "cnHit": true,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.0,
+   "tag": "cn_af",
+   "title_zh": "本周数据：中國在非洲的投资",
+   "snippet_zh": "",
+   "body_zh": ""
+  },
+  {
+   "title": "Europe wants to break its mineral dependence on china but risks falling into an american trap 297373",
+   "url": "https://theconversation.com/europe-wants-to-break-its-mineral-dependence-on-china-but-risks-falling-into-an-american-trap-297373",
+   "domain": "theconversation.com",
+   "source": "theconversation.com",
+   "published": "Thu, 10 Dec 2026 16:47:02 GMT",
+   "_dt": 1796921222.0,
+   "ageDays": 0.5,
+   "summary": "据 theconversation.com 报道：Europe wants to break its mineral dependence on china but risks falling into an american trap 297373。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summary_zh": "据 theconversation.com 报道：欧洲希望摆脱对中国矿物的依赖，却可能陷入美国的陷阱 297373。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summarySource": "index",
+   "body": "",
+   "bodyLevel": "excerpt",
+   "country": [
+    "eu"
+   ],
+   "topic": [
+    "min"
+   ],
+   "tier": 1,
+   "actor": "中国",
+   "alsoUS": true,
+   "cnHit": true,
+   "usHit": true,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.0,
+   "tag": "eu_cn_rare",
+   "title_zh": "欧洲希望摆脱对中国矿物的依赖，却可能陷入美国的陷阱 297373",
+   "snippet_zh": "",
+   "body_zh": ""
+  },
+  {
+   "title": "Offu Aya Ebirigor on Facebook: \"NIGER SAID \"BRING OUR MÖÑĒY BACK.\" CHINA HAD TO PICK UP THE PHONE. This is not the old Africa. This …\"",
+   "url": "https://www.facebook.com/groups/275114380263865/posts/1852437629198191",
+   "domain": "facebook.com",
+   "source": "facebook.com",
+   "published": "Thu, 10 Dec 2026 15:23:46 GMT",
+   "_dt": 1796916226.0,
+   "ageDays": 0.55,
+   "summary": "据 facebook.com 报道：Offu Aya Ebirigor on Facebook: \"NIGER SAID \"BRING OUR MÖÑĒY BACK.\" CHINA HAD TO PICK UP THE PHONE. This is not the old Africa. This …\"。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summary_zh": "据 facebook.com 报道：Offu Aya Ebirigor在Facebook上表示：“尼日尔说‘把我们的钱拿回来。’中国只好接电话。这已不是过去的非洲。这……”。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summarySource": "index",
+   "body": "",
+   "bodyLevel": "excerpt",
+   "country": [
+    "ne"
+   ],
+   "topic": [
+    "pol"
+   ],
+   "tier": 1,
+   "actor": "中国",
+   "alsoUS": false,
+   "cnHit": true,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.0,
+   "tag": "cn_ne",
+   "title_zh": "Offu Aya Ebirigor在Facebook上表示：“尼日尔说‘把我们的钱拿回来。’中国只好接电话。这已不是过去的非洲。这……”",
+   "snippet_zh": "",
+   "body_zh": ""
+  },
+  {
+   "title": "Africa Has the Dangote Refinery, but Jet Fuel Shortages Remain a Threat in 2027",
+   "url": "https://www.ecofinagency.com/news/1012-61719-africa-has-the-dangote-refinery-but-jet-fuel-shortages-remain-a-threat-in-2027",
+   "domain": "ecofinagency.com",
+   "source": "Ecofin Agency（非洲法语区财经）",
+   "published": "Thu, 10 Dec 2026 14:00:00 GMT",
+   "_dt": 1796911200.0,
+   "ageDays": 0.61,
+   "summary": "据 Ecofin Agency（非洲法语区财经） 报道：Africa Has the Dangote Refinery, but Jet Fuel Shortages Remain a Threat in 2027。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summary_zh": "据 Ecofin Agency（非洲法语区财经） 报道：非洲拥有丹戈托炼油厂，但喷气燃料短缺在 2027 年仍将构成威胁。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summarySource": "index",
+   "body": "",
+   "bodyLevel": "excerpt",
+   "country": [
+    "ng"
+   ],
+   "topic": [
+    "ene"
+   ],
    "tier": 4,
    "actor": "第三方",
    "alsoUS": false,
@@ -103,24 +2252,258 @@ window.SITE_DATA = {
    "terrHit": false,
    "riskHit": false,
    "riskKind": "",
+   "score": 0.0,
+   "tag": "ne_oil",
+   "title_zh": "非洲拥有丹戈托炼油厂，但喷气燃料短缺在 2027 年仍将构成威胁",
+   "snippet_zh": "",
+   "body_zh": ""
+  },
+  {
+   "title": "Aiyedatiwa presents N937bn 2027 budget to Ondo Assembly",
+   "url": "https://dailytrust.com/aiyedatiwa-presents-n937bn-2027-budget-to-ondo-assembly/",
+   "domain": "dailytrust.com",
+   "source": "Daily Trust（尼日利亚）",
+   "published": "Thu, 10 Dec 2026 13:39:50 +0000",
+   "_dt": 1796909990.0,
+   "ageDays": 0.63,
+   "summary": "Ondo State Governor, Lucky Aiyedatiwa, has presented a proposed budget of ₦937.24 billion for the 2027 fiscal year to the state House of Assembly.",
+   "summary_zh": "Ondo州州长Lucky Aiyedatiwa已向州议会提交2027财年拟议预算，总额为₦937.24 billion。",
+   "summarySource": "index",
+   "body": "Ondo State Governor, Lucky Aiyedatiwa, has presented a proposed budget of ₦937.24 billion for the 2027 fiscal year to the state House of Assembly. The proposed appropriation bill, valued at ₦937,242,172,000, is aimed at driving the administration’s development agenda through increased investment in infrastructure and other critical sectors of the state. Presenting the estimates before […]",
+   "bodyLevel": "excerpt",
+   "country": [
+    "ng"
+   ],
+   "topic": [
+    "eco",
+    "pol"
+   ],
+   "tier": 3,
+   "actor": "当事国政府",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
    "score": 0.6,
-   "tag": "rss_punchng",
-   "title_zh": "Afenifere 派系赞扬蒂努布历史性地批准州警察法案",
-   "body_zh": "阿德班乔领导的Afenifere派别赞扬蒂努布同意签署州警察法案，并敦促制定《国家警务法》，赋予各州充分的权力。阅读更多：https://punchng.com/afenifere-faction-hails-tinubu-over-historic-assent-to-state-police-bill/",
+   "tag": "rss_dailytrust",
+   "title_zh": "Aiyedatiwa向Ondo州议会提交2027年9370亿奈拉预算案",
+   "body_zh": "翁多州州长拉基·艾耶达蒂瓦已向该州议会提交2027财年拟议预算，规模为₦937.24 billion。价值₦937,242,172,000的拟议拨款法案，旨在通过增加对基础设施及该州其他关键部门的投资，推动政府的发展议程。在提交预算估算时，……",
    "snippet_zh": ""
   },
   {
-   "title": "Oyo slams APC gov candidate over Circular Road criticism",
-   "url": "https://punchng.com/oyo-slams-apc-gov-candidate-over-circular-road-criticism/",
-   "domain": "punchng.com",
-   "source": "Punch（尼日利亚）",
-   "published": "Thu, 10 Dec 2026 09:21:03 +0000",
-   "_dt": 1796894463.0,
-   "ageDays": 0.0,
-   "summary": "Oyo govt says APC governorship candidate Sharafadeen Alli lacks understanding of governance over his criticism of the first segment of Ibadan Circular Road Read More: https://punchng.com/oyo-slams-apc-gov-candidate-over-circular-road-criticism/",
-   "summary_zh": "奥约州政府表示，APC 州长候选人 Sharafadeen Alli 批评 Ibadan Circular Road 第一路段时，暴露出其对治理缺乏了解。阅读更多：https://punchng.com/oyo-slams-apc-gov-candidate-over-circular-road-criticism/",
-   "summarySource": "fulltext",
-   "body": "Oyo govt says APC governorship candidate Sharafadeen Alli lacks understanding of governance over his criticism of the first segment of Ibadan Circular Road Read More: https://punchng.com/oyo-slams-apc-gov-candidate-over-circular-road-criticism/",
+   "title": "China-Laos Railway at five: from transit route to economic corridor",
+   "url": "https://eng.yidaiyilu.gov.cn/p/0R6C05KV.html",
+   "domain": "eng.yidaiyilu.gov.cn",
+   "source": "eng.yidaiyilu.gov.cn",
+   "published": "Thu, 10 Dec 2026 06:00:00 GMT",
+   "_dt": 1796882400.0,
+   "ageDays": 0.95,
+   "summary": "据 eng.yidaiyilu.gov.cn 报道：China-Laos Railway at five: from transit route to economic corridor。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summary_zh": "据 eng.yidaiyilu.gov.cn 报道：中老铁路开通五周年：从运输通道走向经济走廊。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summarySource": "index",
+   "body": "",
+   "bodyLevel": "excerpt",
+   "country": [
+    "la"
+   ],
+   "topic": [
+    "cor",
+    "eco"
+   ],
+   "tier": 1,
+   "actor": "中国",
+   "alsoUS": false,
+   "cnHit": true,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.0,
+   "tag": "la_wide",
+   "title_zh": "中老铁路开通五周年：从运输通道走向经济走廊",
+   "snippet_zh": "",
+   "body_zh": ""
+  },
+  {
+   "title": "Opinion | Who is winning in the EU-Russia ‘energy divorce’? China",
+   "url": "https://www.scmp.com/opinion/china-opinion/article/3377437/who-winning-eu-russia-energy-divorce-china",
+   "domain": "scmp.com",
+   "source": "scmp.com",
+   "published": "Thu, 10 Dec 2026 12:30:07 GMT",
+   "_dt": 1796905807.0,
+   "ageDays": 0.68,
+   "summary": "据 scmp.com 报道：Opinion | Who is winning in the EU-Russia ‘energy divorce’? China | South China Morning Post。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summary_zh": "据 scmp.com 报道：观点 | 谁在这场欧盟与俄罗斯的“能源分手”中占上风？中国。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summarySource": "index",
+   "body": "",
+   "bodyLevel": "excerpt",
+   "country": [
+    "ru"
+   ],
+   "topic": [
+    "ene"
+   ],
+   "tier": 1,
+   "actor": "中国",
+   "alsoUS": false,
+   "cnHit": true,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.0,
+   "tag": "cn_ru",
+   "title_zh": "观点 | 谁在这场欧盟与俄罗斯的“能源分手”中占上风？中国",
+   "snippet_zh": "",
+   "body_zh": ""
+  },
+  {
+   "title": "United States and Nigeria Drive Commercial and Investment Partnership to Mobilize Capital and Accelerate Bankable Projects",
+   "url": "https://news.frontierafricareports.com/article/united-states-nigeria-drive-commercial-investment-mobilize",
+   "domain": "news.frontierafricareports.com",
+   "source": "news.frontierafricareports.com",
+   "published": "Thu, 10 Dec 2026 12:00:00 GMT",
+   "_dt": 1796904000.0,
+   "ageDays": 0.7,
+   "summary": "据 news.frontierafricareports.com 报道：United States and Nigeria Drive Commercial and Investment Partnership to Mobilize Capital and Accelerate Bankable Projects。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summary_zh": "据 news.frontierafricareports.com 报道：美国与尼日利亚推动商业和投资伙伴关系。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summarySource": "index",
+   "body": "",
+   "bodyLevel": "excerpt",
+   "country": [
+    "ng"
+   ],
+   "topic": [
+    "eco"
+   ],
+   "tier": 2,
+   "actor": "美国",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": true,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.0,
+   "tag": "us_biz",
+   "title_zh": "美国与尼日利亚推动商业和投资伙伴关系",
+   "snippet_zh": "",
+   "body_zh": ""
+  },
+  {
+   "title": "The FLA and JNIM: Temporary Alignment or a More Enduring Accommodation?",
+   "url": "https://www.africansecurityanalysis.com/reports/the-fla-and-jnim-temporary-alignment-or-a-more-enduring-accommodation",
+   "domain": "africansecurityanalysis.com",
+   "source": "africansecurityanalysis.com",
+   "published": "Thu, 10 Dec 2026 12:00:00 GMT",
+   "_dt": 1796904000.0,
+   "ageDays": 0.7,
+   "summary": "据 africansecurityanalysis.com 报道：The FLA and JNIM: Temporary Alignment or a More Enduring Accommodation? | African Security Analysis。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summary_zh": "据 africansecurityanalysis.com 报道：西非国家经济共同体与支持伊斯兰与穆斯林组织：暂时结盟还是更持久的和解？。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summarySource": "index",
+   "body": "",
+   "bodyLevel": "excerpt",
+   "country": [
+    "ml"
+   ],
+   "topic": [
+    "sec"
+   ],
+   "tier": 4,
+   "actor": "第三方",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": true,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.0,
+   "tag": "ter_jnim_ml2",
+   "title_zh": "西非国家经济共同体与支持伊斯兰与穆斯林组织：暂时结盟还是更持久的和解？",
+   "snippet_zh": "",
+   "body_zh": ""
+  },
+  {
+   "title": "JNIM in Burkina Faso: From Armed Insurgency to Competing Political Authority?",
+   "url": "https://www.africansecurityanalysis.com/reports/jnim-in-burkina-faso-from-armed-insurgency-to-competing-political-authority",
+   "domain": "africansecurityanalysis.com",
+   "source": "africansecurityanalysis.com",
+   "published": "Thu, 10 Dec 2026 12:00:00 GMT",
+   "_dt": 1796904000.0,
+   "ageDays": 0.7,
+   "summary": "据 africansecurityanalysis.com 报道：JNIM in Burkina Faso: From Armed Insurgency to Competing Political Authority? | African Security Analysis。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summary_zh": "据 africansecurityanalysis.com 报道：布基纳法索的JNIM：从武装叛乱组织到竞争性政治权力中心？。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summarySource": "index",
+   "body": "",
+   "bodyLevel": "excerpt",
+   "country": [
+    "ml"
+   ],
+   "topic": [
+    "sec"
+   ],
+   "tier": 4,
+   "actor": "第三方",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": true,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.0,
+   "tag": "ter_jnim_ml2",
+   "title_zh": "布基纳法索的JNIM：从武装叛乱组织到竞争性政治权力中心？",
+   "snippet_zh": "",
+   "body_zh": ""
+  },
+  {
+   "title": "Nigeria-US Mining Investment Framework: Turning Diplomatic Commitments Into Commercial Reality",
+   "url": "https://www.legal500.com/intelligence/nigeria/energy-and-natural-resources/nigeria-us-mining-investment-framework-turning-diplomatic-commitments-into-commercial-reality",
+   "domain": "legal500.com",
+   "source": "legal500.com",
+   "published": "Thu, 10 Dec 2026 10:41:10 GMT",
+   "_dt": 1796899270.0,
+   "ageDays": 0.75,
+   "summary": "据 legal500.com 报道：Nigeria-US Mining Investment Framework: Turning Diplomatic Commitments Into Commercial Reality。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summary_zh": "据 legal500.com 报道：尼日利亚—美国矿业投资框架：将外交承诺转化为商业成果。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summarySource": "index",
+   "body": "",
+   "bodyLevel": "excerpt",
+   "country": [
+    "ng"
+   ],
+   "topic": [
+    "pol",
+    "eco"
+   ],
+   "tier": 2,
+   "actor": "美国",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": true,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.0,
+   "tag": "us_biz",
+   "title_zh": "尼日利亚—美国矿业投资框架：将外交承诺转化为商业成果",
+   "snippet_zh": "",
+   "body_zh": ""
+  },
+  {
+   "title": "Tinubu heads to US for G20 Summit",
+   "url": "https://dailytrust.com/tinubu-heads-to-us-for-g20-summit/",
+   "domain": "dailytrust.com",
+   "source": "Daily Trust（尼日利亚）",
+   "published": "Tue, 08 Dec 2026 11:49:45 +0000",
+   "_dt": 1796730585.0,
+   "ageDays": 2.7,
+   "summary": "President Bola Ahmed Tinubu will depart Abuja on Wednesday for the 21st G20 Leaders’ Summit in Miami, Florida, United States of America. Trump will host the Summit at Trump National Doral in Miami on 14 and 15 December 2026.",
+   "summary_zh": "博拉·艾哈迈德·蒂努布总统将于周三离开阿布贾，前往美国佛罗里达州迈阿密参加第21届二十国集团领导人峰会。特朗普将于2026年12月14日至15日在迈阿密的特朗普国家多拉尔度假酒店主办此次峰会。",
+   "summarySource": "index",
+   "body": "President Bola Ahmed Tinubu will depart Abuja on Wednesday for the 21st G20 Leaders’ Summit in Miami, Florida, United States of America. President Donald J. Trump will host the Summit at Trump National Doral in Miami on 14 and 15 December 2026. Even though Nigeria is not a member of the G20, this is the […]",
    "bodyLevel": "excerpt",
    "country": [
     "ng"
@@ -128,18 +2511,18 @@ window.SITE_DATA = {
    "topic": [
     "pol"
    ],
-   "tier": 4,
-   "actor": "第三方",
+   "tier": 2,
+   "actor": "美国",
    "alsoUS": false,
    "cnHit": false,
-   "usHit": false,
+   "usHit": true,
    "terrHit": false,
    "riskHit": false,
    "riskKind": "",
    "score": 0.6,
-   "tag": "rss_punchng",
-   "title_zh": "奥约州猛烈批评全尼日利亚进步大会党政府候选人贬低环形公路",
-   "body_zh": "奥约州政府表示，APC 州长候选人 Sharafadeen Alli 批评 Ibadan Circular Road 第一路段时，暴露出其对治理缺乏了解。阅读更多：https://punchng.com/oyo-slams-apc-gov-candidate-over-circular-road-criticism/",
+   "tag": "rss_dailytrust",
+   "title_zh": "Tinubu赴美国参加G20峰会",
+   "body_zh": "博拉·艾哈迈德·蒂努布总统将于星期三离开阿布贾，前往美国佛罗里达州迈阿密参加第21届二十国集团领导人峰会。美国总统唐纳德·J·特朗普将于2026年12月14日至15日在迈阿密的特朗普国家多拉尔度假酒店主持此次峰会。尽管尼日利亚不是二十国集团成员，但这并不……",
    "snippet_zh": ""
   },
   {
@@ -149,7 +2532,7 @@ window.SITE_DATA = {
    "source": "Punch（尼日利亚）",
    "published": "Thu, 10 Dec 2026 09:11:53 +0000",
    "_dt": 1796893913.0,
-   "ageDays": 0.0,
+   "ageDays": 0.81,
    "summary": "The US House passed a bill to ban Chinese vehicle imports. Beijing called it protectionist, but the Senate outlook is uncertain as Rand Paul opposes it. Read More: https://punchng.com/us-house-passes-bill-banning-imports-of-chinese-vehicles/",
    "summary_zh": "美国众议院通过了一项禁止进口中国车辆的法案。北京称此举具有保护主义色彩，但参议院的前景尚不确定，因为Rand Paul反对该法案。阅读更多：https://punchng.com/us-house-passes-bill-banning-imports-of-chinese-vehicles/",
    "summarySource": "fulltext",
@@ -178,13 +2561,46 @@ window.SITE_DATA = {
    "snippet_zh": ""
   },
   {
+   "title": "EU Seeks to Impose Tariffs on China More Quickly in Trade Dispute",
+   "url": "https://www.all-about-industries.com/eu-china-trade-dispute-tariffs-and-quotas-a-899f3f5db1c48d180cb7c163241671c4",
+   "domain": "all-about-industries.com",
+   "source": "all-about-industries.com",
+   "published": "Thu, 10 Dec 2026 09:00:00 GMT",
+   "_dt": 1796893200.0,
+   "ageDays": 0.82,
+   "summary": "据 all-about-industries.com 报道：EU Seeks to Impose Tariffs on China More Quickly in Trade Dispute。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summary_zh": "据 all-about-industries.com 报道：欧盟寻求在贸易争端中更快对中国加征关税。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summarySource": "index",
+   "body": "",
+   "bodyLevel": "excerpt",
+   "country": [
+    "eu"
+   ],
+   "topic": [
+    "eco"
+   ],
+   "tier": 1,
+   "actor": "中国",
+   "alsoUS": false,
+   "cnHit": true,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.0,
+   "tag": "eu_cn_policy",
+   "title_zh": "欧盟寻求在贸易争端中更快对中国加征关税",
+   "snippet_zh": "",
+   "body_zh": ""
+  },
+  {
    "title": "Deadly Nigeria attacks prompt fresh appeal for US help",
    "url": "https://www.myjoyonline.com/deadly-nigeria-attacks-prompt-fresh-appeal-for-us-help/",
    "domain": "myjoyonline.com",
    "source": "MyJoyOnline（加纳）",
    "published": "Thu, 10 Dec 2026 08:49:30 +0000",
    "_dt": 1796892570.0,
-   "ageDays": 0.01,
+   "ageDays": 0.83,
    "summary": "Nigeria has asked the United States for help tackling armed groups accused of targeting Christians, US Secretary of State Marco Rubio has said. Christians have been targeted in some attacks, particularly in central Nigeria, where violence involving armed groups has killed people from both Christian and Muslim communities. His comments come days after a wave of deadly attacks on communities in Nigeria's Plateau State, where more than 80 bodies have been counted, according to a local youth organisation.",
    "summary_zh": "美国国务卿马可·鲁比奥表示，尼日利亚已请求美国协助打击被指控针对基督徒的武装团体。在一些袭击中，基督徒成为目标，尤其是在尼日利亚中部，涉及武装团体的暴力行为已造成基督徒和穆斯林社群均有人员死亡。据当地一个青年组织称，他的表态发表在尼日利亚高原州多地遭遇一连串致命袭击的数日之后，目前发现的遇难者遗体已超过80具。",
    "summarySource": "fulltext",
@@ -212,112 +2628,13 @@ window.SITE_DATA = {
    "snippet_zh": ""
   },
   {
-   "title": "'의장실 앞 저지 농성' 국힘 의원 9명 부상…구급차로 병원행",
-   "url": "https://www.yna.co.kr/view/AKR20261210180100001",
-   "domain": "yna.co.kr",
-   "source": "yna.co.kr",
-   "published": "Thu, 10 Dec 2026 17:48:58 +0900",
-   "_dt": 1796892538.0,
-   "ageDays": 0.01,
-   "summary": "(서울=연합뉴스) 김연정 노선웅 이율립 기자 = 조희대 대법원장 탄핵소추안 상정을 막기 위해 10일 조정식 국회의장실 앞에서 농성하던 국민의힘 일부 의원들이 조 의장이 본회의장으로 이동하는 과정에서 부상해 구급차로 병원에 이송됐다. 국민의힘 의원들은 본회의 개의가 예고된 오후 4시께부터 1시간 넘게 국회 본관에 있는 국회의장실 앞에서 구호를 외치며 연좌 농성을 벌였다. 이 과정에서 의장실 앞에 앉아 있던 국민의힘 의원들을 방호과 직원들이 밀고 지나가면서 김희정·김미애·조은희·서천호·조지연·최수진·이달희 의원 등 9명이 크고 작은 부상을 당한 것으로 알려졌다.",
-   "summary_zh": "（首尔＝韩联社记者金연정、노선웅、李율립）＝为阻止法院院长Cho Hui-dae弹劾提案提交国会，部分国民力量党议员于10日在国会院长室前进行静坐抗议；议长前往全体会议厅期间，部分议员在移动过程中受伤，被救护车送往医院。国民力量党议员从预计于下午4时开始的全体会议开幕前起，在国会本馆院长室前高呼口号，持续静坐抗议超过1小时。在此过程中，负责警卫的工作人员推开并经过坐在院长室前的国民力量党议员，据悉，包括金희정、金미애、조은희、서천호、조지연、최수진、이달희议员在内，共有9人受到不同程度的伤害。",
-   "summarySource": "fulltext",
-   "body": "(서울=연합뉴스) 김연정 노선웅 이율립 기자 = 조희대 대법원장 탄핵소추안 상정을 막기 위해 10일 조정식 국회의장실 앞에서 농성하던 국민의힘 일부 의원들이 조 의장이 본회의장으로 이동하는 과정에서 부상해 구급차로 병원에 이송됐다. 국민의힘 의원들은 본회의 개의가 예고된 오후 4시께부터 1시간 넘게 국회 본관에 있는 국회의장실 앞에서 구호를 외치며 연좌 농성을 벌였다. 이 과정에서 의장실 앞에 앉아 있던 국민의힘 의원들을 방호과 직원들이 밀고 지나가면서 김희정·김미애·조은희·서천호·조지연·최수진·이달희 의원 등 9명이 크고 작은 부상을 당한 것으로 알려졌다. 당 대표 비서실장인 박준태 의원은 본회의장 앞에서 긴급 브리핑을 열고 \"조금 전 국회의장실 앞에서 국민의힘이 의원총회 형식의 규탄 활동을 이어가던 중에 조 의장이 본회의장에 입장해야 한다는 이유로 다수의 경호관을 대동해 우리 의원들이 위치한 장소를 지나가던 과정에서 물리력을 행사해 짓밟고 지나가면서 다수의 국민의힘 의원들이 부상했다\"고 말했다. 이어 \"부상 정도를 파악하고 있는데 주로 지나가는 과정에서 발로 밟히거나 밀려 넘어지면서 골절이 의심되는 정도의 통증을 호소하고 있고 다수의 타박상 증세가 있고 육안으로 보이는 상처들도 있다\"고 덧붙였다. 제보는 카카오톡 okjebo <저작권자(c) 연합뉴스, 무단 전재-재배포, AI 학습 및 활용 금지> 2026/12/10 17:48 송고 2026년12월10일 17시48분 송고 (서울=연합뉴스) 배재만 기자 = 조정식 국회의장이 10일 국민의힘 의원들의 저지를 뚫고 국회 본회의장으로 향하고 있다. 2026.12.10 scoop@yna.co.kr",
-   "bodyLevel": "fulltext",
-   "country": [
-    "kr"
-   ],
-   "topic": [
-    "pol"
-   ],
-   "tier": 4,
-   "actor": "第三方",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_yonhap_kr",
-   "title_zh": "“阻止国会在卫生间前召开记者会”，国会议员9人受伤……被送往医院",
-   "body_zh": "（首尔=韩联社）记者金延정、노선웅、李裕립报道：为了阻止对大法院长曹希大提出弹劾案并将其付诸表决，国民力量党部分议员10日聚集在国会调整室议长办公室前进行抗议。在赵议长前往全体会议场的过程中，议员受伤并被救护车送往医院。\n\n国民力量党议员从预计于下午4时举行的全体会议开始前一个多小时起，便在国会主楼议长办公室前高呼口号，进行静坐抗议。在此过程中，安保人员和工作人员推开坐在议长办公室前的国民力量党议员并经过，金熙정、金美爱、赵恩熙、徐天浩、赵智妍、崔秀珍、李达熙等9人据报受到不同程度的伤害。\n\n国民党代表秘书室长朴俊泰议员在全体会议场前举行紧急记者会称：“不久前，国民力量党正在议长办公室前继续举行议员总会形式的谴责活动。赵议长以必须进入全体会议场为由，带着大量警卫经过我们议员所在地点。过程中，他们强行推搡、踩踏，导致多名国民力量党议员受伤。”\n\n他接着说：“目前正在了解受伤程度。议员主要诉称在经过过程中被脚踩到或被推倒，出现疑似骨折的疼痛；许多人还有软组织挫伤的症状，肉眼也能看到一些伤口。”\n\n请通过KakaoTalk的okjebo联系。版权所有(c) 韩联社。未经许可禁止转载、再次发布，禁止用于AI学习及使用。2026/12/10 17:48发布。2026年12月10日17时48分发布。\n\n（首尔=韩联社）记者裴在万报道：调整室议长10日突破国民力量党议员阻拦，前往国会全体会议场。2026.12.10，scoop@yna.co.kr",
-   "snippet_zh": ""
-  },
-  {
-   "title": "2027: Atiku’s Wife, Titi, Urges Edo Women To Vote Out Tinubu, APC Over Hardship",
-   "url": "https://www.thisdaylive.com/2026/12/10/2027-atikus-wife-titi-urges-edo-women-to-vote-out-tinubu-apc-over-hardship/",
-   "domain": "thisdaylive.com",
-   "source": "ThisDay（尼日利亚）",
-   "published": "Thu, 10 Dec 2026 08:48:43 +0000",
-   "_dt": 1796892523.0,
-   "ageDays": 0.02,
-   "summary": "Titi, who spoke on Wednesday evening during a town hall meeting with women in Ewohimi, Esan South-East Local Government Area of Edo State, urged them to use their Permanent Voter Cards (PVCs) to vote for her husband and his running mate, former Minister of Transportation, Rotimi Amaechi, on the platform of the African Democratic Congress (ADC).",
-   "summary_zh": "蒂蒂周三晚在埃多州东南部地方政府辖区埃沃希米与妇女举行的城镇会议上发言，敦促她们使用永久选民卡（PVC），以非洲民主大会（ADC）的竞选纲领投票支持她的丈夫及其竞选搭档、前交通部长罗蒂米·阿梅奇。",
-   "summarySource": "fulltext",
-   "body": "Titi, who spoke on Wednesday evening during a town hall meeting with women in Ewohimi, Esan South-East Local Government Area of Edo State, urged them to use their Permanent Voter Cards (PVCs) to vote for her husband and his running mate, former Minister of Transportation, Rotimi Amaechi, on the platform of the African Democratic Congress (ADC). The meeting, held at the palatial country home of the Edo State Director General and Coordinator of the Atiku/Amaechi Presidential Campaign Council, Ken Imansuagbon, attracted a large gathering of ADC women and supporters from Edo Central Senatorial District. She said her journey from Asaba Airport to Ewohimi exposed her to the deplorable condition of roads in the area, promising that the experience would be brought to her husband’s attention. “I want to thank you, Mr and Mrs Imansuagbon, for this gathering. We are sorry to have kept you for so long due to the delayed flight. It took us over three hours from Asaba Airport to Ewohimi because of the deplorable state of the roads. “I have come, I have seen, and we are going to do something about it. When I go home, I will tell my husband. Maybe that was why God wanted me to come and see the way you are living here,” she said. Describing Atiku as a credible alternative to the APC-led administration, she told the women that her husband had the experience and capacity to address the country’s challenges. “I have come to sell my husband to you because he is a sellable material. My husband has done it before, and he knows the road. Follow who knows the road. All these things the APC are doing are just deceit,” she said. She lamented that Nigerian women and children were bearing the greatest burden of the country’s economic difficulties, noting that many families could no longer afford basic necessities, while children were being forced out of school because of financial constraints. “In times of struggle, it is the women that suffer the most. Today, many of our children cannot go to school because they cannot afford it. Insecurity is killing us, inflation is at its peak, and the things you buy today, you cannot afford the next day,” she said. Mrs Abubakar also criticised the Federal Government’s handling of the economy, insisting that the removal of fuel subsidy had increased the hardship faced by ordinary Nigerians. “My husband has told you that he will bring back subsidy. They took away subsidy, and that brought suffering. Fuel is expensive, and many homes today cannot afford a square meal,” she said. She also dismissed the Federal Government’s student loan initiative, describing the NELFUND scheme as inadequate in addressing the education challenges confronting Nigerian families. “NelFund is just a receipt. They went to copy the Europeans, but they are not copying it well. In other climes, children go to school for free, but there is nothing like that here. Our women and children are suffering. The N70,000 is not a living wage,” she added. Recalling her experience as a university lecturer and her intervention against human trafficking through the Women Trafficking and Child Labour Eradication Foundation (WOTCLEF), Mrs Abubakar said she was particularly concerned about the exploitation of Nigerian girls trafficked to Europe. She said her encounters with female students whose education and future had been disrupted by trafficking motivated her to establish interventions for vulnerable women and children. “When I was a lecturer, some of my girls would come to school looking so bad. When you asked them, they would tell you they had gone to Italy. They could hardly learn and understand what you taught them. “When I went to Italy, I saw many of our girls on the streets. I saw them in skimpy clothes, prostituting. I said to myself that one day, when my husband is in a position of authority, I will take care of them, which I did,” she said. She recalled that following her husband’s election as vice-president in 1999, WOTCLEF intensified interventions for vulnerable girls through rehabilitation, education and support programmes. “With my organisation, WOTCLEF, I started taking care of them, giving them succour and education. So, if my husband comes back to power, more will be done to cater for our women and children,” she added. She cautioned the women against exchanging their votes for temporary financial inducements, urging them to protect their political future and that of their children. “Don’t, because of N50,000, sell your birthright,” she warned. Mrs Abubakar further alleged that the APC-led administration had undermined democratic institutions, the rule of law and constitutional governance, assuring the audience that an Atiku-led government would restore due process and the country’s lost glory. “In Nigeria today, we don’t have a constitution, no rule of law, no electoral process. Everything is in shambles. The APC government is a trial government, and our people are dying every day. “Under Atiku’s administration, the lost glory will be restored. Don’t sell your votes. Come out on January 16 and vote for Atiku and Amaechi of the ADC. Cast your votes, and when they are counted, snap them and defend them,” she charged. Also speaking, former First Lady of Rivers State, Dame Judith Obiajulu Amaechi, urged Edo women to support the ADC presidential ticket, expressing optimism that the January 2027 election would usher in a new political direction for the country. “By January 2027, history will change. I am very happy to be here in Edo Central. Edo don’t carry last. The daughters of the Niger Delta are here. Some of you don’t know that my grandmother is Esan, but Rivers State captured me completely,” she said. Amaechi, who called on women to mobilise support for Atiku and Amaechi, said the prevailing hunger and economic hardship made a change of government necessary. “There is hunger in the land. Show them that women will and can make the difference. I trust you women that you will bring us to power and a government that cares for the people,” she said. She urged the women to extend the campaign to their respective wards and local government areas, assuring them that the ADC presidential ticket would address the infrastructure deficit in the area. “When Atiku, Amaechi and Titi get into power, your roads will be fixed. Talk to women in your wards and local governments to support Atiku and Amaechi. They will bring about the desired change. Nigeria belongs to all of us,” she added. Earlier, the chief host and wife of the Edo State ADC Presidential Campaign Council Director General, Mrs Kate Imansuagbon, expressed confidence that women in Edo State, particularly those from the Central Senatorial District, would deliver their votes for the ADC presidential candidates. She described the visit by Mrs Abubakar and Amaechi as a significant boost to the party’s mobilisation efforts, saying the visitors had personally witnessed the condition of roads in the area. “We are confident that Edo women will win this election for Atiku and Amaechi come January 2027. I am so excited that Mummy Titi Abubakar came herself to Ewohimi in the company of Mrs Amaechi. “Driving through the roads was horrible, and they saw it for themselves. The women are convinced that the hardship, poverty and hunger are enough reasons to vote out the APC,” she said. She added that the inability of parents to send their children to school and the growing difficulty of providing even one meal daily had further strengthened the resolve of women in the area to demand political change. Founded on January 22, 1995, THISDAY is published by THISDAY NEWSPAPERS LTD., 35 Creek Road Apapa, Lagos, Nigeria with offices in 36 states of Nigeria , the Federal Capital Territory and around the world. It is Nigeria’s most authoritative news media available on all platforms for the political, business, professional and diplomatic elite and broader middle classes while serving as the meeting point of new ideas, culture and technology for the aspirationals and millennials. The newspaper is a public trust dedicated to the pursuit of truth and reason covering a range of issues from breaking news to politics, business, the markets, the arts, sports and community to the crossroads of people and society. You can email us at: hello@thisdaylive.com or visit our contact us page",
-   "bodyLevel": "fulltext",
-   "country": [
-    "ng"
-   ],
-   "topic": [
-    "pol"
-   ],
-   "tier": 3,
-   "actor": "当事国政府",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_thisday",
-   "title_zh": "2027年：阿蒂库的妻子蒂蒂敦促埃多州女性因生活困苦而投票罢免蒂努布和全尼日利亚进步大会党",
-   "body_zh": "蒂蒂周三晚上在埃多州埃桑东南地方政府辖区埃沃希米与女性举行的市民大会上发言，敦促她们使用永久选民证（PVC），在非洲民主大会（ADC）的旗帜下投票支持她的丈夫及其竞选搭档、前交通部长罗蒂米·阿梅奇。这次会议在埃多州阿提库/阿梅奇总统竞选委员会主任兼协调员肯·伊曼苏阿格邦位于乡下的豪华宅邸举行，吸引了大批来自埃多中部选区的非洲民主大会女性和支持者。她说，从阿萨巴机场前往埃沃希米的途中，她目睹了当地道路破败不堪的状况，并承诺会向丈夫反映此次经历。“我要感谢伊曼苏阿格邦先生和夫人举办这次聚会。由于航班延误，让你们久等了，我们深表歉意。由于道路状况糟糕透顶，我们从阿萨巴机场到埃沃希米花了三个多小时。“我已经来了，也亲眼看了，我们将采取行动解决这一问题。我回家后会告诉我的丈夫。或许这就是上帝让我来这里看看你们生活状况的原因。”她说。她形容阿提库是执政党APC主导的政府之外一个值得信赖的选择，并告诉与会女性，她的丈夫拥有解决国家各项挑战的经验和能力。“我今天来是要向你们推介我的丈夫，因为他是一个值得推销的人。我丈夫以前做过类似的事，而且他懂得如何铺路。要追随懂得道路的人。APC现在做的所有事情都只是欺骗。”她说。她感叹尼日利亚妇女和儿童承受着国家经济困难带来的最大重担，并指出许多家庭已无力负担基本生活必需品，而儿童则因经济拮据被迫辍学。“在艰难时期，受苦最多的是女性。如今，我们许多孩子无法上学，因为家里负担不起。治安问题正在夺走我们的生命，通货膨胀达到顶峰，今天买得起的商品，明天就再也负担不起了。”她说。阿布巴卡尔夫人还批评联邦政府处理经济事务的方式，坚持认为取消燃油补贴加剧了普通尼日利亚民众的困境。“我丈夫已经告诉你们，他会恢复补贴。他们取消补贴，带来了苦难。燃油价格很高，如今许多家庭连一顿饱饭都负担不起。”她说。她还否定联邦政府的学生贷款计划，称NELFUND方案不足以应对尼日利亚家庭面临的教育挑战。“NelFund不过是一张收据。他们照搬欧洲人的做法，但又没有抄好。在其他国家，儿童可以免费上学，但这里根本没有这样的事。我们的妇女和儿童正在受苦。N70,000根本不是维持生活的工资。”她补充道。阿布巴卡尔夫人回顾了自己担任大学讲师的经历，以及她通过妇女贩运与童工根除基金会（WOTCLEF）打击人口贩运的介入工作，并表示她尤其担忧被贩运到欧洲的尼日利亚女孩遭受剥削。她说，自己曾接触一些女学生，她们的学业和未来因人口贩运而中断，这促使她为弱势妇女和儿童建立援助项目。“我当讲师时，有些我的女学生来上学时模样糟得很。你问她们，她们会说自己去了意大利。她们几乎无法学习和理解你传授的知识。“我去意大利时，看到许多我们的女孩流落街头。我看到她们穿着暴露的衣服卖淫。我当时对自己说，总有一天，等我丈夫掌握权力后，我要照顾她们，后来我也确实这样做了。”她说。她回顾道，1999年丈夫当选副总统后，WOTCLEF通过康复、教育和扶持计划，加强了对弱势女孩的援助。“在我的组织WOTCLEF帮助下，我开始照顾她们，为她们提供救济和教育。因此，如果我丈夫再次执政，将会采取更多措施关照我们的妇女和儿童。”她补充说。她告诫女性不要为了一时经济诱惑而出卖选票，敦促她们保护自己的政治未来和孩子的未来。“不要因为N50,000就出卖自己的与生俱来的权利。”她警告道。阿布巴卡尔夫人进一步指控，APC主导的政府破坏了民主制度、法治和宪政治理，并向与会者保证，阿提库领导的政府将恢复正当程序和国家失去的荣光。“如今在尼日利亚，我们没有宪法，没有法治，没有选举程序，一切都陷入混乱。APC政府是一个充满磨难的政府，我们的人民每天都在死去。“在阿提库执政时期，失去的荣光将会恢复。不要出卖选票。1月16日出来投票给非洲民主大会的阿提库和阿梅奇。投下选票，待选票统计后，捍卫并保护它们。”她号召道。尼日利亚河州前夫人、达梅·朱迪思·奥比亚朱卢·阿梅奇也发表讲话，敦促埃多州女性支持非洲民主大会的总统候选组合，并乐观表示，2027年1月举行的选举将为国家带来新的政治方向。“到2027年1月，历史将会改变。我很高兴来到埃多中部。埃多人绝不会掉队。尼日尔河三角洲的女儿们都来了。你们有些人不知道我的祖母是埃桑人，但河州已完全俘获了我的心。”她说。阿梅奇呼吁女性动员支持阿提库和阿梅奇，并表示，目前的饥饿和经济困境使更换政府成为必要。“这片土地上有饥饿。向她们表明，女性愿意而且能够带来改变。我相信你们女性，会帮助我们赢得政权，建立一个关心民众的政府。”她说。她敦促女性将竞选活动延伸至各自所在的选区和地方政府辖区，并向她们保证，非洲民主大会的总统候选组合将解决当地基础设施短缺的问题。“等阿提库、阿梅奇和蒂蒂执政后，你们的道路会得到修缮。要与你们选区和地方政府中的女性交谈，让她们支持阿提库和阿梅奇。他们会带来人们期盼的改变。尼日利亚属于我们所有人。”她补充道。此前，埃多州非洲民主大会总统竞选委员会主任兼首席东道主肯·伊曼苏阿格邦的妻子凯特·伊曼苏阿格邦夫人表示相信，埃多州女性，特别是来自中部选区的女性，会在2027年1月把选票投给非洲民主大会的总统候选人。她称，阿布巴卡尔夫人和阿梅奇的到访显著提振了该党的动员工作，并说来访者亲眼见证了当地道路的状况。“我们相信，2027年1月，埃多女性会为阿提库和阿梅奇赢得这次选举。我非常激动，蒂蒂·阿布巴卡尔妈妈亲自来到埃沃希米，并与阿梅奇夫人同行。“沿途的道路糟糕透顶，她们都亲眼看到了。女性们深信，困苦、贫困和饥饿足以成为把APC选下台的充分理由。”她说。她还补充道，许多父母无力送孩子上学，连每日提供一顿饭都日益困难，这些情况进一步坚定了当地女性要求政治变革的决心。THISDAY于1995年1月22日创刊，由THISDAY NEWSPAPERS LTD.出版，报社位于尼日利亚拉各斯阿帕帕溪路35号，在尼日利亚36个州、联邦首都辖区及世界各地设有办公室。该报是尼日利亚最具权威性的新闻媒体，通过所有平台为政治、商业、专业和外交精英以及更广泛的中产阶层服务，同时充当抱负者和千禧一代探索新思想、文化与技术的交汇点。该报是一项公共信托，致力于追求真理与理性，报道范围涵盖突发新闻、政治、商业、金融市场、艺术、体育、社区，以及个人与社会交叉领域的各类议题。您可以发送电子邮件至：hello@thisdaylive.com，或访问我们的联系我们页面",
-   "snippet_zh": ""
-  },
-  {
-   "title": "Ganga Water Treaty: Can India and Bangladesh agree on a new deal?",
-   "url": "https://www.thehindu.com/videos/ganga-water-treaty-can-india-and-bangladesh-agree-on-a-new-deal/article71798674.ece",
-   "domain": "thehindu.com",
-   "source": "thehindu.com",
-   "published": "Thu, 10 Dec 2026 14:17:21 +0530",
-   "_dt": 1796892441.0,
-   "ageDays": 0.02,
-   "summary": "Unlock these with Subscription On December 12, 2026, the 30-year Ganga Water Sharing Treaty between India and Bangladesh reaches the end of its term. Deve Gowda and Sheikh Hasina, the agreement sought to resolve decades of disagreement over sharing the waters of the Ganga at Farakka.",
-   "summary_zh": "订阅即可解锁。2026年12月12日，印度与孟加拉国之间的《恒河河水共享条约》将迎来30年期限。该协议由德韦·高达和谢赫·哈西纳签署，旨在解决两国数十年来围绕在法拉卡分泄恒河河水所产生的分歧。",
-   "summarySource": "fulltext",
-   "body": "Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription On December 12, 2026, the 30-year Ganga Water Sharing Treaty between India and Bangladesh reaches the end of its term. Signed in 1996 by Prime Ministers H.D. Deve Gowda and Sheikh Hasina, the agreement sought to resolve decades of disagreement over sharing the waters of the Ganga at Farakka. But what happens when the treaty expires? Comments have to be in English, and in full sentences. They cannot be abusive or personal. Please abide by our community guidelines for posting your comments. We have migrated to a new commenting platform. If you are already a registered user of The Hindu and logged in, you may continue to engage with our articles. If you do not have an account please register and login to post comments. Users can access their older comments by logging into their accounts on Vuukle",
-   "bodyLevel": "fulltext",
-   "country": [
-    "in"
-   ],
-   "topic": [
-    "pol"
-   ],
-   "tier": 4,
-   "actor": "第三方",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_thehindu",
-   "title_zh": "恒河用水条约：印度和孟加拉国能否达成新协议？",
-   "body_zh": "订阅账户还可享受《特优故事》《社论》《观点》等内容。开通订阅即可解锁这些内容。2026年12月12日，印度与孟加拉国之间有效期为30年的《恒河水资源共享条约》将届满。该协议由两国总理H.D.德韦·高达和谢赫·哈西娜于1996年签署，旨在解决双方数十年来围绕法拉卡恒河水资源分配产生的分歧。但条约到期后会发生什么？评论必须使用英文，并以完整句子表述。评论不得包含辱骂性内容或针对个人的攻击。请遵守我们的社区评论准则。我们已迁移至新的评论平台。如果你已是《The Hindu》的注册用户并已登录，可以继续参与我们的文章讨论。如果你没有账户，请注册并登录后发表评论。用户登录Vuukle账户后，可以查看自己以前的评论",
-   "snippet_zh": ""
-  },
-  {
    "title": "Hanwha Galleria sells Five Guys Korea operator for $25 mil., retains 9% stake",
    "url": "https://www.koreatimes.co.kr/business/companies/20261210/hanwha-galleria-sells-five-guys-korea-operator-for-25-mil-retains-9-stake",
    "domain": "koreatimes.co.kr",
    "source": "koreatimes.co.kr",
    "published": "Thu, 10 Dec 2026 08:47:02 GMT",
    "_dt": 1796892422.0,
-   "ageDays": 0.02,
+   "ageDays": 0.83,
    "summary": "Hanwha Galleria will transfer management control of FG Korea, the local operator of U.S. burger chain Five Guys, to domestic private equity firm H&Q Korea as part of a strategic business restructuring. Hanwha Galleria said it would retain a minority stake to ensure a smooth business transition and continue strategic investment and cooperation, citing Five Guys' future growth potential.",
    "summary_zh": "韩华Galleria将把美国汉堡连锁餐厅Five Guys在韩国的本地运营商FG Korea的经营管理控制权转让给韩国本土私募股权公司H&Q Korea，以推进战略性业务重组。韩华Galleria表示，将保留少数股权，以确保业务平稳过渡，并继续进行战略投资与合作；公司称，此举看重Five Guys未来的增长潜力。",
    "summarySource": "fulltext",
@@ -351,7 +2668,7 @@ window.SITE_DATA = {
    "source": "koreatimes.co.kr",
    "published": "Thu, 10 Dec 2026 08:47:02 GMT",
    "_dt": 1796892422.0,
-   "ageDays": 0.02,
+   "ageDays": 0.83,
    "summary": "A man on Thursday attempted to set himself on fire in front of the National Assembly in Seoul, apparently in protest of the ruling Democratic Party of Korea's (DPK) push to impeach Supreme Court Chief Justice Jo Hee-de. The man in his 50s, identified only by his surname Choi, drove his car past the parliament's main entrance in western Seoul and attempted to set himself ablaze at around 12:50 p.m., after he expressed his opposition to the impeachment move, sources said.",
    "summary_zh": "周四，一名男子企图在首尔国民大会门前自焚，显然是为了抗议执政的朝鲜民主党（DPK）推动弹劾最高人民法院首席大法官赵hev-de。消息人士称，这名50多岁的男子目前仅确认姓为Choi，他驾车驶过位于首尔西区的国会正门入口，并于中午12时50分左右企图点燃自己。此前，他表达了对这项弹劾行动的不满。",
    "summarySource": "fulltext",
@@ -384,7 +2701,7 @@ window.SITE_DATA = {
    "source": "koreatimes.co.kr",
    "published": "Thu, 10 Dec 2026 08:47:02 GMT",
    "_dt": 1796892422.0,
-   "ageDays": 0.02,
+   "ageDays": 0.83,
    "summary": "Woong-soon said Thursday he would press the United States to speed up talks on South Korea’s nuclear-powered submarine program, saying they should keep pace with Seoul’s investment in the U.S. Speaking at his National Assembly confirmation hearing before the Foreign Affairs and Unification Committee, Lim said he would tell Washington that the economic and security commitments the two countries made last year should move forward together.",
    "summary_zh": "伍镛秀周四表示，他将敦促美国加快韩国核动力潜艇项目谈判，称韩美双方应与首尔对美国的投入同步推进。他在国民议会外交统一委员会举行的确认听证会上说，他将告诉华盛顿，两国去年作出的经济与安全承诺应共同向前推进。",
    "summarySource": "fulltext",
@@ -412,985 +2729,13 @@ window.SITE_DATA = {
    "snippet_zh": ""
   },
   {
-   "title": "DPK leader calls for approach to peace in line with changing circumstances",
-   "url": "https://www.koreatimes.co.kr/southkorea/politics/20261210/dpk-leader-calls-for-approach-to-peace-in-line-with-changing-circumstances",
-   "domain": "koreatimes.co.kr",
-   "source": "koreatimes.co.kr",
-   "published": "Thu, 10 Dec 2026 08:47:02 GMT",
-   "_dt": 1796892422.0,
-   "ageDays": 0.02,
-   "summary": "The leader of the ruling Democratic Party of Korea (DPK) called Thursday for exploring an optimal approach to foster peace on the Korean Peninsula in line with shifts in the security and diplomatic landscapes as South Korea hopes to resume dialogue with North Korea and improve cross-border ties.",
-   "summary_zh": "朝鲜执政党民主党（DPK）领导人周四呼吁，应对安全和外交格局的变化，探索促进朝鲜半岛和平的最佳途径。韩国希望恢复与朝鲜的对话并改善跨境关系。",
-   "summarySource": "fulltext",
-   "body": "The leader of the ruling Democratic Party of Korea (DPK) called Thursday for exploring an optimal approach to foster peace on the Korean Peninsula in line with shifts in the security and diplomatic landscapes as South Korea hopes to resume dialogue with North Korea and improve cross-border ties. DPK leader Kim Min-seok made the call during an event marking the 26th anniversary of late former President Kim Dae-jung's receipt of the Nobel Peace Prize, citing changing circumstances, such as North Korea's evolving nuclear capabilities and shifts in relations between Washington and Pyongyang. \"I think it is our task, as politicians of a later generation, to firmly uphold the fundamental principles (President Kim) put forward while pondering what would be the most appropriate approach in light of the changing times and circumstances,\" he said. Kim praised the former president's push for an approach to resolve the North Korean nuclear issue through a comprehensive package deal rather than addressing related issues separately as the best method at that time to improve inter-Korean relations and foster peace on the peninsula. \"It remains a great source of pain and regret for all that we could not resolve the issue at the time,\" he said. The DPK leader's remarks came as Pyongyang ratcheted up tensions through a set of missile launches this week. In 2000, former President Kim received the Nobel Prize for his signature \"sunshine policy\" of engagement with Pyongyang aimed at fostering lasting peace on the peninsula through dialogue and economic cooperation",
-   "bodyLevel": "fulltext",
-   "country": [
-    "kr"
-   ],
-   "topic": [
-    "pol",
-    "ene"
-   ],
-   "tier": 4,
-   "actor": "第三方",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_koreatimes",
-   "title_zh": "印尼民主建设民主党领导人呼吁根据不断变化的局势寻求和平方案",
-   "body_zh": "朝鲜执政党民主党（DPK）领导人星期四呼吁，应对安全和外交形势的变化，探索促进朝鲜半岛和平的最佳途径；韩国希望恢复与朝鲜的对话并改善跨境关系。DPK领导人金旻锡在纪念已故前总统金大中获颁诺贝尔和平奖26周年的活动上提出这一呼吁。他列举了形势的变化，例如朝鲜核能力的发展，以及华盛顿与平壤关系的变化。他说：“我认为，作为后一辈政治人物，我们的任务是坚定维护（金总统）提出的基本原则，同时思考在时代和局势变化的情况下，什么才是最恰当的途径。”金赞扬前总统主张通过全面一揽子协议解决朝鲜核问题，而不是分别处理相关问题，认为这是当时改善韩朝关系、促进半岛和平的最佳办法。他说：“我们当时未能解决这一问题，至今仍令所有人深感痛苦和遗憾。”DPK领导人发表上述言论之际，平壤本周通过一系列导弹发射进一步加剧紧张局势。2000年，前总统金大中因其具有标志性的“阳光政策”获得诺贝尔奖；该政策主张与平壤接触，旨在通过对话和经济合作促进半岛持久和平",
-   "snippet_zh": ""
-  },
-  {
-   "title": "Lee vows to leverage regional strengths to drive balanced growth",
-   "url": "https://www.koreatimes.co.kr/southkorea/politics/20261210/lee-vows-to-leverage-regional-strengths-to-drive-balanced-growth",
-   "domain": "koreatimes.co.kr",
-   "source": "koreatimes.co.kr",
-   "published": "Thu, 10 Dec 2026 08:47:02 GMT",
-   "_dt": 1796892422.0,
-   "ageDays": 0.02,
-   "summary": "President Lee Jae Myung on Thursday pledged to leverage the strengths of each region to create new engines of economic growth, citing stark regional growth imbalances as a major challenge. \"The capital region is suffering with overpopulation, while regional areas are facing a crisis of extinction due to depopulation and the weakening of their industrial foundations,\" the president noted.",
-   "summary_zh": "李在明总统周四承诺，将发挥各地区的优势，打造新的经济增长引擎，并指出地区间显著的 growth 失衡是一项重大挑战。总统表示：“首都地区人口严重过剩，而各地区则因人口流失和产业基础弱化而面临消亡危机。”",
-   "summarySource": "fulltext",
-   "body": "President Lee Jae Myung on Thursday pledged to leverage the strengths of each region to create new engines of economic growth, citing stark regional growth imbalances as a major challenge. \"The capital region is suffering with overpopulation, while regional areas are facing a crisis of extinction due to depopulation and the weakening of their industrial foundations,\" the president noted. \"(The government) will spread growth opportunities, now concentrated in the capital region, to regional areas and create new growth engines by leveraging the strengths of each region,\" he noted. Under the vision, the central region will be transformed into a global hub for cutting-edge strategic industries, while the southeastern region, spanning Daegu and North Gyeongsang Province, will be developed into a center for materials and components, he said",
-   "bodyLevel": "fulltext",
-   "country": [
-    "kr"
-   ],
-   "topic": [
-    "eco",
-    "pol"
-   ],
-   "tier": 4,
-   "actor": "第三方",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_koreatimes",
-   "title_zh": "李在明承诺利用地区优势推动均衡增长",
-   "body_zh": "李在明总统于周四承诺，将发挥各地区的优势，打造新的经济增长引擎，并指出地区间显著的增长失衡是一项重大挑战。总统表示：“首都圈正承受人口过剩之苦，而各地区则因人口减少和工业基础削弱，面临消亡危机。”“（政府）将把目前集中在首都圈的增长机会扩散到其他地区，并发挥各地区的优势，打造新的增长引擎。”他说，根据这一设想，中部地区将转变为尖端战略产业的全球中心，而包括大邱和庆尚北道在内的东南地区将发展为材料和零部件中心。",
-   "snippet_zh": ""
-  },
-  {
-   "title": "Czech minister expresses confidence in Dukovany project during Korea visit",
-   "url": "https://www.koreatimes.co.kr/business/companies/20261210/czech-minister-expresses-confidence-in-dukovany-project-during-korea-visit",
-   "domain": "koreatimes.co.kr",
-   "source": "koreatimes.co.kr",
-   "published": "Thu, 10 Dec 2026 08:47:02 GMT",
-   "_dt": 1796892422.0,
-   "ageDays": 0.02,
-   "summary": "“I believe in Minister Kim and I have no doubts that (the project) will be achieved.” Held alongside the committee meeting during Havlicek’s three-day visit to Seoul, the two sides issued a joint declaration on their nuclear partnership and cooperation agreements were signed between their nuclear industry companies. Beyond the immediate project, the governments pledged to expand cooperation between Korean and Czech nuclear and construction companies into third-country markets.",
-   "summary_zh": "“我相信Kim部长的判断，我毫不怀疑（该项目）将会实现。”在Havlicek访问首尔期间与委员会会议同时举行的活动上，双方就核能伙伴关系发表联合声明，两国核工业公司签署了合作协议。除眼前的项目外，两国政府还承诺扩大韩国与捷克核工业和建筑企业在第三国市场上的合作。",
-   "summarySource": "fulltext",
-   "body": "“I believe in Minister Kim and I have no doubts that (the project) will be achieved.” Held alongside the committee meeting during Havlicek’s three-day visit to Seoul, the two sides issued a joint declaration on their nuclear partnership and cooperation agreements were signed between their nuclear industry companies. The two ministers agreed to hold more frequent bilateral steering committee meetings, moving beyond its previous quarterly schedule. Havlicek said the two sides would hold monthly meetings, either in person or online, for about 30 minutes to review the project's progress and address problems as they arise. “My role and the role of Minister Kim is to solve the problems. Both of us, we are the managers, and the challenges are for us,” he said, stressing the gravity of the project for both countries. “It's an extremely important project for both of the sides … It's a historical moment that it cannot be possible that we underestimate it.” The move to strengthen oversight follows the termination of KHNP's agreement with the former construction consortium after the parties failed to reach an agreement on key construction contract terms. Kim reaffirmed Seoul's commitment to keeping the project on track, pledging to ensure its continuity and stability despite the change in construction partners. \"We regret that the agreement was terminated, but our top priority in the process is to honor our promise to the Czech side: ‘On time, on budget,’” he said. KHNP plans to select a new construction contractor by April 2027, according to the company’s chief executive. The two sides also confirmed that the project’s April 2027 construction permit application milestone remains on track, with the first concrete pour targeted for 2029. Beyond the immediate project, the governments pledged to expand cooperation between Korean and Czech nuclear and construction companies into third-country markets. They also agreed to continue discussions on potential cooperation in future nuclear projects, including a project in the Czech municipality of Temelin. Companies and industry organizations from the two countries also signed 13 agreements, most of which are intended to strengthen the bilateral nuclear industry supply chain. Five letters of intent and other agreements detailing specific areas of cooperation represent an estimated 1.15 trillion won ($870 million) in potential collaboration, according to the ministry",
-   "bodyLevel": "fulltext",
-   "country": [
-    "kr",
-    "eu"
-   ],
-   "topic": [
-    "pol",
-    "ene"
-   ],
-   "tier": 4,
-   "actor": "第三方",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_koreatimes",
-   "title_zh": "捷克部长在访问韩国期间表达了对杜科瓦尼核项目的信心",
-   "body_zh": "“我相信金部长，也毫不怀疑（该项目）会顺利实现。”在Havlicek为期三天访问首尔期间举行的委员会会议上，双方发表了关于核能合作的联合声明，两国核工业公司签署了合作协议。两位部长同意更加频繁地举行双边指导委员会会议，不再沿用此前每季度一次的安排。Havlicek表示，双方将每月举行一次会议，可现场或线上进行，每次约30分钟，以审查项目进展并处理随时出现的问题。他说：“我的职责和金部长的职责就是解决问题。我们两个人都是负责人，挑战也是由我们面对的。”他强调，该项目对两国都至关重要。“这是一个对双方都极其重要的项目……这是一个历史性时刻，我们不能低估它的重要性。此前，原施工联合体与KHNP终止协议，此前双方未能就关键施工合同条款达成一致。Kim重申首尔致力于推动项目步入正轨，并承诺确保尽管施工合作伙伴发生变化，项目仍能延续并保持稳定。他说：“我们对协议终止感到遗憾，但在这个过程中，我们的首要任务是履行对捷克方面的承诺：‘按时、按预算完成。’”据该公司首席执行官介绍，KHNP计划在2027年4月前选定新的施工承包商。双方还确认，项目争取在2027年4月完成施工许可申请这一节点仍按计划推进，首次浇筑混凝土的目标时间是2029年。除当前项目外，两国政府还承诺扩大韩国与捷克核能及建筑企业之间的合作，将其拓展至第三国市场。双方还同意继续讨论未来核能项目的潜在合作，包括捷克泰梅林市的一个项目。两国企业和行业组织还签署了13项协议，其中大多数旨在加强双边核能产业链。据该部披露，5份意向书及其他详细说明具体合作领域的协议，涉及估计1.15万亿韩元（8.7亿美元）的潜在合作。",
-   "snippet_zh": ""
-  },
-  {
-   "title": "[PHOTO] Philippines hands ASEAN chairmanship to Singapore for 2027",
-   "url": "https://www.koreatimes.co.kr/foreignaffairs/20261210/photo-philippines-hands-asean-chairmanship-to-singapore-for-2027",
-   "domain": "koreatimes.co.kr",
-   "source": "koreatimes.co.kr",
-   "published": "Thu, 10 Dec 2026 08:47:02 GMT",
-   "_dt": 1796892422.0,
-   "ageDays": 0.02,
-   "summary": "Fernandez, left, hands over the Association of Southeast Asian Nations (ASEAN) chairmanship to Singapore Ambassador to Korea Wong Kai Jiun during a diplomatic reception at the War Memorial of Korea in central Seoul, Monday, marking the conclusion of the Philippines' 2026 ASEAN chairmanship.",
-   "summary_zh": "星期一，费尔南德斯在首尔市中心的韩国战争纪念馆举行的外交招待会上，将东南亚国家联盟（ASEAN）主席职权移交给新加坡驻韩国大使黄嘉俊，标志着菲律宾担任2026年东盟主席国任期结束。",
-   "summarySource": "index",
-   "body": "Philippine Ambassador to Korea Bernadette Therese C. Fernandez, left, hands over the Association of Southeast Asian Nations (ASEAN) chairmanship to Singapore Ambassador to Korea Wong Kai Jiun during a diplomatic reception at the War Memorial of Korea in central Seoul, Monday, marking the conclusion of the Philippines' 2026 ASEAN chairmanship. Courtesy of Philippine Embassy in Seoul",
-   "bodyLevel": "excerpt",
-   "country": [
-    "kr",
-    "ph"
-   ],
-   "topic": [
-    "pol"
-   ],
-   "tier": 4,
-   "actor": "第三方",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_koreatimes",
-   "title_zh": "［照片］菲律宾将2027年东盟轮值主席国职权移交给新加坡",
-   "body_zh": "菲律宾驻韩国大使伯纳迪特·特蕾莎·C·费尔南德斯（左）在首尔市中心韩国战争纪念馆举行的外交招待会上，将东南亚国家联盟（东盟）主席国职权移交给菲律宾驻韩国大使黄启俊，标志着菲律宾担任2026年东盟主席国任期圆满结束。菲律宾驻首尔大使馆提供",
-   "snippet_zh": ""
-  },
-  {
-   "title": "Olive Young, Musinsa clash over alleged supplier arm-twisting",
-   "url": "https://www.koreatimes.co.kr/business/companies/20261210/olive-young-musinsa-clash-over-alleged-supplier-arm-twisting",
-   "domain": "koreatimes.co.kr",
-   "source": "koreatimes.co.kr",
-   "published": "Thu, 10 Dec 2026 08:47:02 GMT",
-   "_dt": 1796892422.0,
-   "ageDays": 0.02,
-   "summary": "Musinsa, the country's largest fashion platform, has launched a public offensive against CJ Olive Young, accusing the operator of the country's dominant K-beauty retail chain of pressuring brands not to sell through its rival beauty platform. Musinsa, which works with more than 3,000 selected brand partners, attributed the brands' decision to withdraw to concerns that doing business with its platform could jeopardize their sales at Olive Young.",
-   "summary_zh": "韩国最大时尚平台 Musinsa 对 CJ Olive Young 发起公开攻势，指控这家韩国主导地位的韩妆零售连锁运营商施压品牌方，不得通过其竞争对手美容平台销售商品。Musinsa 与3000多家精选品牌合作伙伴开展业务；该平台称，品牌之所以决定撤出，是因为担心与其平台开展业务会危及品牌在 Olive Young 的销售业绩。",
-   "summarySource": "fulltext",
-   "body": "The brewing power struggle in Korea's beauty retail market has finally spilled into the open. Musinsa, the country's largest fashion platform, has launched a public offensive against CJ Olive Young, accusing the operator of the country's dominant K-beauty retail chain of pressuring brands not to sell through its rival beauty platform. The confrontation escalated Wednesday, when Musinsa issued two press releases in a single day detailing its allegations. Olive Young swiftly hit back with its own statement, denying the claims and setting the stage for a potentially wider battle over who controls the distribution channels connecting K-beauty brands with consumers. For now, however, the dispute remains a war of competing claims, with neither side presenting conclusive evidence to substantiate its position. Musinsa said that when it opened its first offline Musinsa Beauty shop-in-shop at its Megastore Seongsu in Seoul's Seongdong District in April, around 700 beauty brands had initially expressed interest in joining the platform. However, roughly 200 later withdrew. Musinsa, which works with more than 3,000 selected brand partners, attributed the brands' decision to withdraw to concerns that doing business with its platform could jeopardize their sales at Olive Young. “Some said Olive Young might exclude them from major discount events or remove their products from its shelves,” Musinsa said in its press release. Asked whether all 200 suppliers that withdrew from the deal had specifically cited Olive Young as the reason, Joo Seong-ho, head of public relations at Musinsa, said, “There are no other companies here with a market influence as powerful as that firm. So it's pretty obvious.” Musinsa, which currently runs four Musinsa Beauty stores in the country, including two dedicated flagship stores, said it currently possesses evidences proving Olive Young blackmailed the suppliers but cannot disclose them at this point due to legal reasons. It said it will submit the evidence to investigating bodies or the government, if necessary, promising full cooperation. Musinsa also cited past investigations by the Fair Trade Commission (FTC), Korea's antitrust watchdog, to bolster its allegations against Olive Young. In December 2023, the FTC concluded that Olive Young had required suppliers to refrain from holding promotional events for the same products at rival retailers, including Lalavla and LOHBs, during the month of its own promotional campaigns and the preceding month. The regulator imposed a 500 million won ($379,000) fine on the retailer. In September 2024, the FTC also investigated whether Olive Young had pressured suppliers not to participate in the Musinsa Beauty Festival, the first major offline event hosted by Musinsa Beauty. “Musinsa is ready to compete with a company that holds an overwhelming share of the market. Brands should also be guaranteed the freedom to choose between the two retailers,” Musinsa said. Olive Young, while agreeing with Musinsa that suppliers should be free to choose which platforms to work with, challenged the basis of the allegations. Yoo Han-vit, deputy head of public relations at CJ Olive Young, said Musinsa had provided insufficient details about the suppliers' decisions to withdraw from the platform, making it difficult to verify the claims at this stage. “Without more details, we cannot tell. Some suppliers may have declined to join Musinsa simply because they did not want to work with the platform in the first place. We have never pressured our suppliers to stay off rival platforms. Even brands in which we hold equity stakes are currently selling their products through Musinsa Beauty,” she said. “As for the FTC investigations, we were cleared in both cases in the end.” The FTC's 500 million won ($378,000) penalty was later overturned by an appeals court. The High Court ruled that the FTC's investigation alone was insufficient to establish that CJ Olive Young's requests had infringed on suppliers' freedom to choose their business partners. In the separate case involving the Musinsa Beauty Festival, the FTC ultimately concluded that Olive Young had not violated the law. “For the past 27 years, Olive Young has strenuously pioneered the market while preparing for K-beauty's global leap. We endured more than a decade of severe deficits and maintained our offline channels to protect distribution routes even during the COVID-19 pandemic, when rivals could not hold out and withdrew,” Olive Young said in a statement released less than three hours after Musinsa sent its first statement. While the truth behind the allegations remains to be established, some industry observers say it is difficult to rule out the possibility that suppliers could face pressure from Olive Young, given its dominant position in the market. One industry official described the retailer as a “super gap” player, referring to its overwhelming market power as a buyer, and said such influence could become even more pronounced as Olive Young expands its presence in California, where it entered the market in May. Another official stressed that suppliers must be free to choose which platforms to work with, adding that any infringement on that freedom would be unlawful. A third industry official from a major beauty company said such pressure was a real possibility for smaller brands dealing with their biggest distribution partners. “For startup or midsize brands, facing such pressure from their largest buyer platform can happen for sure. In the distribution industry, dominant platform operators might feel their hegemony scratched when their usual suppliers suddenly decide to start supplying to another platform as well,” the official said. “Still, there are no documents proving any of this. Until any evidence comes up, those with stakes had better remain neutral.” A beauty brand currently sold at Olive Young said the retailer imposes penalties on suppliers through fees calculated in what the brand considers an unfair manner. “Olive Young is frankly irreplaceable in the beauty market and generates enormous sales. If the company were fined over a substantiated unfair trade practice, it would simply pay the fine rather than bother to fix the problem,” the brand's representative said",
-   "bodyLevel": "fulltext",
-   "country": [
-    "kr"
-   ],
-   "topic": [
-    "sec"
-   ],
-   "tier": 4,
-   "actor": "第三方",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_koreatimes",
-   "title_zh": "Olive Young与Musinsa就涉嫌强迫供应商站队一事发生冲突",
-   "body_zh": "韩国美妆零售市场酝酿已久的权力斗争终于公开化。该国最大时尚平台Musinsa对CJ Olive Young发起公开攻势，指控这家主导韩国K-beauty零售连锁的运营商向品牌施压，要求它们不要通过竞争对手美妆平台销售。冲突于周三升级，Musinsa一天内连发两份新闻稿，详细说明相关指控。Olive Young迅速反击并发表声明，否认这些说法，为一场可能围绕谁掌控连接K-beauty品牌与消费者的分销渠道而展开的更大争夺埋下伏笔。不过，眼下双方各执一词，均未提出确凿证据来证明自己的立场。Musinsa表示，今年4月在首尔城东区的Megastore Seongsu开设首家线下Musinsa Beauty店内店时，约有700个美妆品牌最初表示有意加入该平台，但后来约有200个品牌退出。Musinsa目前与3,000多个合作品牌合作，并将这些品牌退出的决定归因于它们担心与该平台合作可能危及自身在Olive Young的销售额。Musinsa在新闻稿中说：“一些品牌称，Olive Young可能会将它们排除在大型促销活动之外，或把其产品撤下货架。”当被问及退出的200家供应商是否都明确以Olive Young为退出原因时，Musinsa公共关系负责人周成浩说：“这里没有其他公司的市场影响力像该公司一样强大。因此，这一点不言自明。”Musinsa目前在全国经营4家Musinsa Beauty门店，其中包括两家专门经营的全线品牌旗舰店。该公司表示，现已掌握能够证明Olive Young对供应商进行施压的证据，但出于法律原因，目前无法公开，并称如有需要，将把证据提交给调查机构或政府，并承诺全力配合。Musinsa还援引韩国公平交易委员会这一反垄断监管机构过去展开的调查，以加强针对Olive Young的指控。2023年12月，公平交易委员会认定，在Olive Young自己的促销月及前一个月，Olive Young要求供应商不要在Lalavla和LOHBs等竞争零售商处为相同产品举办促销活动。监管机构对该零售商处以5亿韩元（379,000美元）罚款。2024年9月，公平交易委员会还调查了Olive Young是否向供应商施压，阻止其参加Musinsa Beauty Festival；这是Musinsa Beauty举办的首个大型线下活动。Musinsa说：“Musinsa已准备好与一家占据压倒性市场份额的公司竞争。品牌也应获保障，能够自由选择这两家零售商中的一家。”Olive Young虽然认同Musinsa关于供应商应自由选择合作平台的观点，却质疑相关指控的根据。CJ Olive Young公共关系副负责人 Yoo Han-vit表示，Musinsa提供的供应商退出平台决定相关细节不足，因此现阶段难以核实这些说法。她说：“没有更多细节，我们无法判断。有些供应商可能从一开始就只是单纯不愿与该平台合作，所以拒绝加入Musinsa。我们从未向供应商施压，要求它们不要在竞争平台上销售。即使我们持有股权的品牌，目前也在通过Musinsa Beauty销售产品。”她说：“至于公平交易委员会的调查，最终我们在两起案件中均被认定无违法问题。”公平交易委员会开出的5亿韩元（378,000美元）罚单后来被上诉法院推翻。高等法院裁定，仅凭公平交易委员会的调查，不足以认定CJ Olive Young的要求侵犯了供应商选择商业合作伙伴的自由。在涉及Musinsa Beauty Festival的另一宗案件中，公平交易委员会最终认定Olive Young没有违法行为。Olive Young在Musinsa发出首份声明后不到3小时发布的声明中说：“过去27年来，Olive Yield在为K-beauty全球跃升做准备的同时，艰苦开拓市场。我们熬过了长达十余年的严重亏损，即便在竞争对手无法支撑并退出市场的COVID-19疫情期间，仍维持线下渠道，以保护分销网络。”虽然相关指控背后的真相仍有待查明，但一些行业观察人士表示，鉴于Olive Young在市场中占据主导地位，很难排除供应商可能面临其施压的可能性。一名行业人士将该零售商形容为具备“超级差距”的市场参与者，指其作为买家拥有压倒性的市场力量，并称随着Olive Young扩大在加州的布局，这种影响力可能变得更加明显；该公司于5月进入加州市场。另一名业内人士强调，供应商必须能够自由选择合作平台，任何侵犯这种自由的行为都将属于违法。第三名来自大型美妆公司的行业人士表示，对于正在与其最大分销伙伴合作的较小品牌而言，遭遇此类施压确实有可能。这名人士说：“对初创品牌或中型品牌而言，遭遇其最大买家平台施加这种压力完全可能。在分销行业，当长期合作的供应商突然决定也开始向另一个平台供货时，占主导地位的平台运营商可能会觉得自身霸权受到挑战。”不过，“目前没有任何文件能够证明这些事情。在任何证据出现之前，利益相关方最好保持中立。”一家目前在Olive Young销售产品的美妆品牌称，该零售商通过收取费用来处罚供应商，而品牌方认为这些费用的计算方式不公平。这家品牌的代表说：“坦白说，在美妆市场中，Olive Young无可替代，能够创造巨额销售额。如果该公司因经证实的不公平贸易行为而被罚款，它只会缴纳罚款，而懒得费心解决问题。”",
-   "snippet_zh": ""
-  },
-  {
-   "title": "N. Korea fires multiple short-range missiles toward East Sea: S. Korean military",
-   "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261210/n-korea-fires-multiple-short-range-missiles-toward-east-sea-s-korean-military",
-   "domain": "koreatimes.co.kr",
-   "source": "koreatimes.co.kr",
-   "published": "Thu, 10 Dec 2026 08:47:02 GMT",
-   "_dt": 1796892422.0,
-   "ageDays": 0.02,
-   "summary": "North Korea fired multiple short-range missiles toward the East Sea on Thursday, South Korea's military said, staging weapons tests for the second day in a row. The Joint Chiefs of Staff (JCS) said the missiles were launched at around 4 p.m. from the capital Pyongyang area, with further analysis of the weapons under way. The launch follows the North's test-firing of what the South's military assessed as multiple short-range ballistic missiles the previous day.",
-   "summary_zh": "韩国军方称，朝鲜周四向东海发射了多枚短程导弹，连续第二天进行武器试验。韩国联合参谋本部（JCS）表示，导弹于下午4时左右从首都平壤地区发射，目前正在对这些武器进行进一步分析。此前一天，朝鲜试射了多枚短程弹道导弹，韩国军方对此作出了评估。",
-   "summarySource": "fulltext",
-   "body": "North Korea fired multiple short-range missiles toward the East Sea on Thursday, South Korea's military said, staging weapons tests for the second day in a row. The Joint Chiefs of Staff (JCS) said the missiles were launched at around 4 p.m. from the capital Pyongyang area, with further analysis of the weapons under way. It marks the North's 20th round of missile launches this year. The JCS said it stepped up surveillance and remains vigilant against any potential additional launches while maintaining a robust defense posture through information sharing with the United States and Japan on the latest missile launch. The launch follows the North's test-firing of what the South's military assessed as multiple short-range ballistic missiles the previous day. Pyongyang, which typically announces its missile tests via state media, has yet to report on Wednesday's launch",
-   "bodyLevel": "fulltext",
-   "country": [
-    "kr"
-   ],
-   "topic": [
-    "sec"
-   ],
-   "tier": 4,
-   "actor": "第三方",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_koreatimes",
-   "title_zh": "韩国军方：朝鲜向东海发射多枚短程导弹",
-   "body_zh": "韩国军方表示，朝鲜于周四向东海发射了多枚短程导弹，连续第二天进行武器试验。韩国联合参谋本部（JCS）称，导弹于下午4点左右从首都平壤地区发射，相关武器仍在进一步分析之中。这是朝鲜今年第20轮导弹发射。联合参谋本部表示，已加强监视，并继续警惕任何潜在的追加发射，同时通过与美国和日本共享最新导弹发射信息，维持稳固的防御态势。此次发射前一天的试验中，韩国军方评估称朝鲜试射了多枚短程弹道导弹。平壤通常会通过国家媒体宣布导弹试验，但截至目前尚未报道周三的发射。",
-   "snippet_zh": ""
-  },
-  {
-   "title": "Fed's hawkish move puts BOK under pressure to accelerate rate hikes",
-   "url": "https://www.koreatimes.co.kr/economy/20261210/feds-hawkish-move-puts-bok-under-pressure-to-accelerate-rate-hikes",
-   "domain": "koreatimes.co.kr",
-   "source": "koreatimes.co.kr",
-   "published": "Thu, 10 Dec 2026 08:47:02 GMT",
-   "_dt": 1796892422.0,
-   "ageDays": 0.02,
-   "summary": "Reduced uncertainty over Fed policy could support stock market recovery: analysts The Bank of Korea (BOK) is facing growing pressure to raise interest rates further next year after the U.S. Federal Reserve's latest rate hike widened the interest rate gap between the two countries back to as much as 1 percentage point, analysts said Thursday.",
-   "summary_zh": "美联储政策不确定性降低或助推股市复苏：分析师\n\n分析师周四表示，在美联储最新一次加息使两国利差重新扩大至最高1个百分点之后，韩国银行（BOK）正面临越来越大压力，可能需要在明年进一步加息。",
-   "summarySource": "fulltext",
-   "body": "Reduced uncertainty over Fed policy could support stock market recovery: analysts The Bank of Korea (BOK) is facing growing pressure to raise interest rates further next year after the U.S. Federal Reserve's latest rate hike widened the interest rate gap between the two countries back to as much as 1 percentage point, analysts said Thursday. Despite improving exports and growth indicators, weak private consumption remains a constraint on monetary tightening, with the strength of a consumer spending recovery likely to shape the timing and scale of future rate hikes. The Fed raised its benchmark interest rate by 25 basis points, Wednesday (local time), bringing its target range to 4 percent to 4.25 percent, citing elevated inflation. The Federal Open Market Committee (FOMC) voted unanimously in favor of the hike. The decision came with a clear signal that the tightening cycle is not over. The median rate projection in the Fed's latest Summary of Economic Projections implied two more quarter-point rate increases in 2027. The Fed's latest move widened the interest rate gap with Korea back to as much as 1 percentage point, with the BOK's benchmark rate currently at 3.25 percent. Since BOK Gov. Shin Hyun-song took office in April, the central bank has raised its benchmark rate by a cumulative 75 basis points. It raised rates by 25 basis points in July and August, then delivered another quarter-point hike in November. The central bank has pointed to persistent inflationary pressures and stronger-than-expected economic growth, fueled by the semiconductor export boom, as reasons for raising rates. Shin has also signaled that the BOK will maintain its tightening monetary policy stance. \"We will maintain a tightening monetary policy stance until we are confident that inflation is converging toward our 2 percent target,\" the governor said during a video interview with the Financial Times on Tuesday. The BOK's own rate projections point to the possibility of further increases. Of the 21 rate projections submitted by the seven-member Monetary Policy Board in November, seven indicated a benchmark rate of 3.75 percent six months ahead, while eight pointed to 3.5 percent. The remaining six projected the rate would stay at 3.25 percent. Global investment banks are also betting on further tightening. JPMorgan and Morgan Stanley expect the BOK's benchmark rate to eventually reach 3.75 percent, while Barclays sees it at 3.5 percent. But the case for further rate hikes is complicated by weak domestic demand. Despite economic growth of 1.1 percent in the third quarter, private consumption fell 0.2 percent from the previous quarter, marking its first contraction since the fourth quarter of 2022. Rising borrowing costs are also raising concerns about the burden on financially vulnerable households, adding another constraint on the BOK's tightening policy. Finance Minister Lee Hyoung-il said Thursday the government would expand support for vulnerable borrowers, warning that rising interest rates in major economies could add to their financial burden. \"As major economies are expected to continue raising interest rates, there are concerns that the burden on vulnerable borrowers could increase as the effects of higher rates begin to fully materialize,\" Lee said. \"The government will ease repayment burdens by expanding low-interest financing and interest subsidy programs, while broadening debt restructuring measures,\" he added. He made the remarks at a meeting of senior economic and financial officials, which was attended by BOK Gov. Shin, Financial Services Commission Chairman Lee Eog-weon, Financial Supervisory Service Gov. Lee Chan-jin and Land Minister Hong Jee-sun. Meanwhile, market watchers expect the negative impact of the Fed's latest rate hike on the stock market to be limited, as the move was largely priced in. \"While the U.S. stock market's reaction to the FOMC decision has been mixed, its negative impact is likely to be limited. Concerns over further rate hikes will persist, but as the Fed's move was largely in line with expectations, markets may also take it as a sign that uncertainty has been lifted to some extent,\" said IBK Investment & Securities analyst Byun Jun-ho",
-   "bodyLevel": "fulltext",
-   "country": [
-    "af"
-   ],
-   "topic": [
-    "eco",
-    "pol"
-   ],
-   "tier": 4,
-   "actor": "第三方",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_koreatimes",
-   "title_zh": "美联储的鹰派举措使韩国央行面临加快加息的压力",
-   "body_zh": "美联储政策不确定性降低，或推动股市复苏：分析人士\n\n分析人士周四表示，在美联储最新一次加息将两国利差重新扩大至最多1个百分点后，韩国银行（BOK）明年进一步加息正面临越来越大的压力。尽管出口和增长指标有所改善，但私人消费疲弱仍制约货币政策收紧，消费支出复苏的力度很可能影响未来加息的时间和幅度。\n\n美联储周三（当地时间）将基准利率上调25个基点，使目标区间升至4%至4.25%，理由是通胀处于高位。联邦公开市场委员会（FOMC）一致投票赞成此次加息。该决定明确释放出紧缩周期尚未结束的信号。美联储最新《经济预测摘要》中的利率预测中值暗示，2027年还将有两次每次25个基点的加息。\n\n美联储最新举措使韩国与美国的利差重新扩大至最多1个百分点，韩国银行目前的基准利率为3.25%。自韩国银行行长申铉松4月上任以来，该央行已将基准利率累计上调75个基点。该行在7月和8月分别加息25个基点，随后于11月再次加息25个基点。\n\n该央行将持续的通胀压力和受半导体出口繁荣推动、超出预期的经济增长列为加息原因。申铉松还表示，韩国银行将维持紧缩性货币政策立场。行长周二接受《金融时报》视频采访时说：“在我们确信通胀正向我们2%的目标靠拢之前，我们将维持紧缩性货币政策立场。”\n\n韩国银行自身的利率预测也显示存在进一步加息的可能。在货币政策委员会7名成员11月提交的21份利率预测中，7份预计6个月后的基准利率将升至3.75%，8份预计将升至3.5%，其余6份预计利率将维持在3.25%。\n\n全球投资银行也在押注韩国银行进一步收紧政策。JPMorgan和Morgan Stanley预计韩国银行的基准利率最终将升至3.75%，Barclays则预计将升至3.5%。\n\n不过，国内需求疲弱使进一步加息的理由变得复杂。尽管第三季度经济增长1.1%，私人消费较上一季度下降0.2%，这是自2022年第四季度以来首次收缩。借贷成本上升也引发了人们对经济状况脆弱家庭负担加重以及韩国银行紧缩政策面临更多制约的担忧。\n\n财政部长李炯烈周四表示，政府将扩大对脆弱借款人的支持，并警告主要经济体利率上升可能加重他们的财务负担。李炯烈说：“由于预计主要经济体将继续加息，随着加息影响开始充分显现，脆弱借款人的负担可能增加，令人担忧。政府将通过扩大低息融资和利息补贴计划，同时拓宽债务重组措施，来减轻还款负担。”\n\n他是在一次高级经济官员和金融官员会议上作出上述表态的。与会者包括韩国银行行长申铉松、金融服务委员会主席李鄂元、金融监督服务院长李chan-jin以及国土交通部长洪济善。与此同时，市场观察人士预计，美联储最新加息对股市的负面影响将较为有限，因为市场此前已在很大程度上消化了这一决定。\n\nIBK Investment & Securities分析师卞俊浩表示：“尽管美国股市对FOMC决定的反应不一，但其负面影响可能有限。市场对进一步加息的担忧将持续存在，但鉴于美联储此举基本符合预期，市场也可能将其视为不确定性在某种程度上已经消除的信号。”",
-   "snippet_zh": ""
-  },
-  {
-   "title": "Catholic Church says gov't approval of abortion pill 'far from helping women'",
-   "url": "https://www.koreatimes.co.kr/southkorea/health/20261210/catholic-church-says-govt-approval-of-abortion-pill-far-from-helping-women",
-   "domain": "koreatimes.co.kr",
-   "source": "koreatimes.co.kr",
-   "published": "Thu, 10 Dec 2026 08:47:02 GMT",
-   "_dt": 1796892422.0,
-   "ageDays": 0.02,
-   "summary": "The statement by the Catholic Bishops' Conference of Korea (CBCK) came a day after the drug ministry approved the abortion pill for all ages, saying the move enables the safe use of abortion medications within the national healthcare system. In September, the government decided to allow the use of abortion pills by women up to nine weeks pregnant, as related regulations remain unrevised following the Constitutional Court's 2019 striking down of the abortion ban.",
-   "summary_zh": "韩国天主教 Bishops' Conference（CBCK）发表声明的前一天，该国药品管理部门批准所有年龄段使用堕胎药，称此举可使堕胎药物在国家医疗体系内得到安全使用。今年9月，政府决定允许怀孕不超过9周的女性使用堕胎药；此前，宪法法院于2019年推翻了堕胎禁令，但相关法规至今仍未修订。",
-   "summarySource": "fulltext",
-   "body": "The statement by the Catholic Bishops' Conference of Korea (CBCK) came a day after the drug ministry approved the abortion pill for all ages, saying the move enables the safe use of abortion medications within the national healthcare system. In September, the government decided to allow the use of abortion pills by women up to nine weeks pregnant, as related regulations remain unrevised following the Constitutional Court's 2019 striking down of the abortion ban. \"We express deep concern and sadness. This decision not only disregards life in the womb but is also far from truly helping women in crisis,\" the CBCK's family and life committee said. It went on to note that the approval preceded relevant legislative revisions following the Constitutional Court's ruling without sufficient social discussions surrounding the issue. The CBCK also raised doubts over the safety of the drug, saying the current plan does not include follow-up measures to help women who decide to stay pregnant or counseling support for those who take the pill. \"The easier (an abortion) becomes, the easier coercion can also become ... one's partner, family or workplace could pressure them by saying 'take the pill,'\" it said. The CBCK called on the government to draw up additional measures to mandate consultation before actual prescription and provide medical and financial support for women while clearly stating their male partner's responsibilities. It also urged for measures to protect women from coercion on taking the pills and said the Catholic Church will strive to step up practical support for single mothers",
-   "bodyLevel": "fulltext",
-   "country": [
-    "af"
-   ],
-   "topic": [
-    "pol"
-   ],
-   "tier": 4,
-   "actor": "第三方",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_koreatimes",
-   "title_zh": "天主教会称，政府批准堕胎药“远未给女性带来帮助”",
-   "body_zh": "韩国天主教主教团（CBCK）发表声明的前一天，韩国保健福祉部批准所有年龄的女性使用堕胎药，并称此举可使堕胎药纳入国家医疗体系并得到安全使用。今年9月，政府决定允许怀孕不超过9周的女性使用堕胎药；此前，宪法法院于2019年裁定堕胎禁令违宪，而相关法规仍未修订。CBCK家庭与生命委员会表示：“我们对此决定表达深切忧虑和哀痛。这一决定不仅无视腹中生命，也远未能真正帮助陷入困境的女性。”委员会还指出，在宪法法院作出裁决后，政府尚未修订相关法律，就该问题展开充分的社会讨论便批准了这种药物。CBCK还对该药物的安全性提出质疑，称现行方案没有包括帮助决定继续怀孕的女性的后续措施，也没有为服药女性提供咨询支持。委员会说：“（堕胎）越容易实施，胁迫也越容易发生……伴侣、家人或工作场所可能会以‘吃下这种药’来施压。”CBCK呼吁政府制定额外措施，规定在实际开药前必须进行咨询，并向女性提供医疗和经济支持，同时明确男性伴侣应承担的责任。委员会还敦促采取措施，保护女性免受被迫服药行为的胁迫，并表示天主教会将努力加强为单亲母亲提供的实际支持……",
-   "snippet_zh": ""
-  },
-  {
-   "title": "Quantum Systems eyes S. Korean drone market with battlefield-proven technology",
-   "url": "https://www.koreatimes.co.kr/southkorea/defense/20261210/quantum-systems-eyes-s-korean-drone-market-with-battlefield-proven-technology",
-   "domain": "koreatimes.co.kr",
-   "source": "koreatimes.co.kr",
-   "published": "Thu, 10 Dec 2026 08:47:02 GMT",
-   "_dt": 1796892422.0,
-   "ageDays": 0.02,
-   "summary": "German drone manufacturer Quantum Systems seeks to tap into South Korea's growing military drone market by leveraging its battlefield experience in Ukraine, a senior company official said. Quantum Systems sees its operational experience in Ukraine as a key competitive advantage over other drone manufacturers, having deployed more than 2,000 unmanned ground vehicles in the war-torn country, according to Moore.",
-   "summary_zh": "德国无人机制造商Quantum Systems一名高级公司官员表示，该公司希望利用自身在乌克兰的战场经验，开拓韩国不断增长的军用无人机市场。Moore称，Quantum Systems认为，在战火中的乌克兰积累的作战经验是其相较其他无人机制造商的关键竞争优势；目前该公司已在这个饱受战火蹂躏的国家部署了2,000多辆无人地面车辆。",
-   "summarySource": "fulltext",
-   "body": "German drone manufacturer Quantum Systems seeks to tap into South Korea's growing military drone market by leveraging its battlefield experience in Ukraine, a senior company official said. The company, which has yet to enter the Northeast Asian country, sees opportunities in Seoul's ongoing effort to expand its drone forces and strengthen its intelligence, surveillance and reconnaissance (ISR) capabilities. Quantum Systems showcased its electric vertical takeoff and landing (eVTOL) reconnaissance drones equipped with artificial intelligence (AI) software for autonomous flight and real-time intelligence gathering at the Korea International Army Defense Exhibition (K-DEX), currently under way at KINTEX in Goyang, northwest of Seoul. \"Korea is a very important area within the Indo-Pacific region. We understand that South Korea is very well versed in military capabilities,\" Peter Moore, director of engineering at Quantum Systems Australia, who oversees the company's Indo-Pacific operations, said in an interview with Yonhap News Agency on the sidelines of the exhibition Wednesday. Moore said the company's technological capabilities could complement South Korea's advanced defense industry and strengthen its military's ISR capabilities to support deterrence against potential adversaries. Quantum Systems sees its operational experience in Ukraine as a key competitive advantage over other drone manufacturers, having deployed more than 2,000 unmanned ground vehicles in the war-torn country, according to Moore. \"I see the competitive edge of our platforms as being tested in real time in a war scenario,\" he emphasized. The company has incorporated feedback from battlefield operations in Ukraine into its research and development efforts in Germany, rolling out hardware and software improvements across its global fleet. \"We utilize the lessons learned and roll them out to our global fleet, which can benefit from battlefield-tested software and hardware enhancements,\" Moore said. The war in Ukraine has also underscored the importance of autonomous drone operations amid widespread GPS jamming and communications disruptions. \"On a daily basis, our systems are taking off and executing missions in GPS-denied environments,\" the director said, adding that the company's drones can continue operating even when communications links are lost. The company's drones use onboard AI to process sensor data, detect and track objects, and carry out missions autonomously. Its proprietary MOSAIC UXS software also enables intelligence sharing and coordination among unmanned systems. Moore said such capabilities could be particularly relevant to South Korea as it seeks to expand its unmanned military assets amid evolving North Korean threats and shrinking military manpower. With South Korea seeking to train 500,000 drone operators, Moore highlighted the company's experience in integrating its platforms into large-scale military operations and rapidly training personnel. As part of its potential entry into the South Korean market, Quantum Systems is exploring partnerships with local companies to establish production facilities and supply chains tailored to the country's operational and security needs. \"Quantum Systems is definitely well aware of the importance of setting up localized supply chains within South Korea,\" Moore said, highlighting the company's experience in establishing local production operations in other countries. Quantum Systems has also been expanding its presence elsewhere in the Indo-Pacific region. It opened an office in Tokyo in October to support Japan's growing demand for integrated unmanned systems across air, land and maritime domains",
-   "bodyLevel": "fulltext",
-   "country": [
-    "kr"
-   ],
-   "topic": [
-    "sec"
-   ],
-   "tier": 4,
-   "actor": "第三方",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_koreatimes",
-   "title_zh": "Quantum Systems凭借经过战火验证的技术瞄准韩国无人机市场",
-   "body_zh": "德国无人机制造商Quantum Systems正寻求凭借其在乌克兰积累的战场经验开拓韩国日益增长的军用无人机市场。公司一名高级官员表示，该公司尚未进入这一东北亚国家，但看到了首尔扩充无人机部队以及加强情报、监视和侦察（ISR）能力所带来的机会。Quantum Systems正在举行的韩国国际陆军防务展（K-DEX）上展示了其电动垂直起降（eVTOL）侦察无人机，这些无人机配备人工智能（AI）软件，可执行自主飞行和实时情报收集任务。展览目前在首尔西北部高阳市KINTEX举行。负责公司印太业务 Quantum Systems Australia工程总监Peter Moore周三在展览期间接受韩联社采访时说：“韩国是印太地区非常重要的一部分。我们了解韩国的军事能力非常出色。”Moore表示，该公司的技术能力可以与韩国先进的国防产业形成互补，加强韩国军队的ISR能力，以支持针对潜在对手的威慑。据Moore介绍，Quantum Systems已在战火中的乌克兰部署了2,000多辆无人地面交通工具，并将当地作战经验视为相较其他无人机制造商的一项关键竞争优势。他强调：“我认为，我们平台的竞争优势正在真实的战争场景中接受实时检验。”该公司已将乌克兰战场行动的反馈纳入德国本土的研发工作，并针对其全球机队推出硬件和软件改进。Moore说：“我们利用所吸取的经验，并将其推广到全球机队，使机队能够受益于经过战场检验的软件和硬件升级。”乌克兰战争还凸显了自主无人机行动的重要性，尤其是在GPS干扰广泛、通信中断的情况下。这名总监说：“我们的系统每天都在GPS受限环境中起飞并执行任务。”他补充称，即使通信链路中断，公司的无人机也能继续运行。公司的无人机利用机载AI处理传感器数据、探测和跟踪目标，并自主执行任务。其专有的MOSAIC UXS软件还支持无人系统之间的情报共享与协同。Moore表示，随着朝鲜威胁不断演变且军队人力减少，韩国正寻求扩充军事无人资产，因此这些能力对韩国尤其相关。在韩国培训50万名无人机操作人员的背景下，Moore强调，公司在将平台整合进大规模军事行动以及快速培训人员方面拥有丰富经验。为进入韩国市场，Quantum Systems正在探索与当地企业建立合作伙伴关系，以设立符合韩国作战与安全需求的生产设施和供应链。Moore说：“Quantum Systems非常清楚在韩国境内建立本地化供应链的重要性。”他还强调，公司在其他国家建立本地生产运营方面拥有经验。Quantum Systems也在扩大其印太地区其他地区的业务布局。公司于10月在东京开设办事处，以支持日本对涵盖空中、陆地和海上领域的综合无人系统日益增长的需求",
-   "snippet_zh": ""
-  },
-  {
-   "title": "Porsche extends sporting DNA into electric era with Cayenne Electric",
-   "url": "https://www.koreatimes.co.kr/business/companies/20261210/porsche-extends-sporting-dna-into-electric-era-with-cayenne-electric",
-   "domain": "koreatimes.co.kr",
-   "source": "koreatimes.co.kr",
-   "published": "Thu, 10 Dec 2026 08:47:02 GMT",
-   "_dt": 1796892422.0,
-   "ageDays": 0.02,
-   "summary": "Porsche is extending its sporting DNA into the electric era through high-performance electrification technologies. With the Cayenne Turbo Electric demonstrating its competitiveness in the domestic electric vehicle (EV) market through strong initial sales in Korea, the German automaker said it will build on its new long-term strategy to further enhance the performance and driving pleasure that define the Porsche brand.",
-   "summary_zh": "保时捷正通过高性能电动化技术，将其运动基因延伸至电动时代。德国汽车制造商表示，Cayenne Turbo Electric 在韩国国内电动车市场凭借强劲的初步销量展现出竞争力，并将依托其新的长期战略，进一步提升定义保时捷品牌的性能与驾驶乐趣。",
-   "summarySource": "fulltext",
-   "body": "Porsche is extending its sporting DNA into the electric era through high-performance electrification technologies. With the Cayenne Turbo Electric demonstrating its competitiveness in the domestic electric vehicle (EV) market through strong initial sales in Korea, the German automaker said it will build on its new long-term strategy to further enhance the performance and driving pleasure that define the Porsche brand. According to Porsche Korea Thursday, its battery EVs accounted for 43 percent of its sales in the first half of this year, surpassing the 34 percent recorded for internal combustion engine vehicles for the first time. Building on this momentum, Porsche Korea introduced the Cayenne Electric and Cayenne Coupe Electric in September and October, respectively. Alongside existing internal combustion engine and plug-in hybrid models, the new electric SUVs broaden customers’ powertrain options. According to the Korea Automobile Importers & Distributors Association, the Cayenne Electric model line recorded 626 new registrations in the 48 days from Oct. 14, when the Coupe model was launched. This accounted for 37.4 percent of Porsche Korea’s total new registrations during the period. In November alone, the Cayenne Electric recorded 438 new registrations, the highest monthly tally for any Porsche model line this year. Buoyed by the popularity of the electric SUV, Porsche Korea also recorded its highest monthly registrations of the year, with 1,050 vehicles registered in November. The Cayenne Turbo Electric yields up to 1,156 metric horsepower with launch control activated, accelerating from zero to 100 kilometers per hour in just 2.5 seconds. It features direct oil cooling technology and regenerative braking power of up to 600 kilowatts, while advanced chassis technologies such as Porsche Active Ride and rear-axle steering provide precise body control. With a 113-kilowatt-hour high-voltage battery, an 800-volt fast-charging system that charges the battery from 10 to 80 percent in less than 16 minutes and an optional wireless charging system delivering up to 11 kilowatts, the vehicle is designed to offer not only high-performance driving but also convenience in everyday use, Porsche Korea said. During its Capital Markets Day 2026 in October, Porsche AG unveiled its new long-term strategy, Sportwagenschmiede ’35, focusing on strengthening its identity as a sports car manufacturer. Through a flexible powertrain strategy covering internal combustion engines, hybrids and fully electric vehicles, the company seeks to cater to diverse customer needs and offer the sportiest and most desirable vehicles in every segment. As part of this strategy, Porsche AG has entered the final stage of developing its first fully electric two-door sports car, the 718 Boxster. It is scheduled to make its world premiere in the first quarter of 2027. It is expected to adopt the E-Core layout, which positions battery at the center of the vehicle, as well as virtual gearshift function called E-Shift. It will also reproduce the signature sound of the Boxster models, preserving the distinctive driving dynamics and pleasure of a sports car in the electric era. Porsche is also presenting a new design direction. The Mission S concept car, unveiled in October, is not a fully electric vehicle but showcases the company’s new mid-engine platform. It reinterprets classic Porsche design elements with a modern touch and offers a glimpse into the brand’s future driver-centric design philosophy, combining analog and digital technologies",
-   "bodyLevel": "fulltext",
-   "country": [
-    "eu"
-   ],
-   "topic": [
-    "pol"
-   ],
-   "tier": 4,
-   "actor": "第三方",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_koreatimes",
-   "title_zh": "Porsche 凭借 Cayenne Electric 将运动基因延伸至电动时代",
-   "body_zh": "保时捷正通过高性能电动化技术，将其运动基因延伸至电动时代。 Cayenne Turbo Electric（ Cayenne Turbo纯电版）凭借在韩国国内电动车市场的强劲开局销量，展现出市场竞争力；这家德国汽车制造商表示，将在新的长期战略基础上，进一步提升体现保时捷品牌特色的性能与驾驶乐趣。保时捷韩国周四表示，今年上半年，其纯电动车占销量的43%，首次超过内燃机车型此前录得的34%。乘势而上，保时捷韩国于9月和10月分别推出Cayenne Electric（ Cayenne纯电版）和Cayenne Coupe Electric（Cayenne Coupe纯电版）。在现有内燃机和插电式混合动力车型之外，这些全新电动SUV进一步拓宽了消费者的动力总成选择。据韩国汽车进口商与经销商协会称，自Coupe车型于10月14日上市起的48天内，Cayenne Electric车系共录得626笔新车注册量，占同期保时捷韩国全部新车注册量的37.4%。仅11月份，Cayenne Electric便录得438笔新车注册量，创下今年保时捷所有车系的月度最高纪录。受益于这款电动SUV的欢迎程度，保时捷韩国也创下年内月度注册量新高，11月共注册1,050辆新车。保时捷韩国表示，Cayenne Turbo Electric启用发射控制功能后，最大可输出1,156匹公制马力，从零加速至每小时100公里仅需2.5秒。车辆配备直喷油冷却技术，可提供最高600千瓦的再生制动功率；Porsche Active Ride（保时捷主动悬架系统）和后轮转向等先进底盘技术则实现了精准的车身控制。车辆搭载容量为113千瓦时的高压电池、800伏快充系统，可将电池电量从10%充至80%，耗时不足16分钟；还可选装最高输出11千瓦的无线充电系统。保时捷韩国表示，这款车辆旨在提供高性能驾驶体验的同时，也兼顾日常使用的便利性。保时捷股份公司（AG）在10月举行的2026年资本市场日上公布了新的长期战略“Sportwagenschmiede ’35”，重点是强化其作为跑车制造商的品牌身份。通过涵盖内燃机、混合动力和纯电动车的灵活动力总成战略，公司力求满足不同消费者的需求，并在每个细分市场提供最具运动性能和吸引力的车型。作为该战略的一部分，保时捷股份公司（AG）已在其首款纯电动双门跑车718 Boxster的开发进入最后阶段。该车型定于2027年第一季度全球首秀，预计将采用将电池置于车辆中心的E-Core布局，以及名为E-Shift的虚拟换挡功能。它还将重现Boxster车型标志性的声浪，在电动时代延续跑车独有的驾驶动态与乐趣。保时捷还在展示新的设计方向。10月发布的Mission S概念车并非纯电动车，而是展示公司全新的中置发动机平台。它以现代方式重新诠释经典保时捷设计元素，并让人们得以窥见该品牌未来以驾驶员为核心的设计理念，融合模拟与数字技术。",
-   "snippet_zh": ""
-  },
-  {
-   "title": "Korea's tougher cyber rules put CEOs under greater scrutiny",
-   "url": "https://www.koreatimes.co.kr/business/tech-science/20261210/koreas-tougher-cyber-rules-put-ceos-under-greater-scrutiny",
-   "domain": "koreatimes.co.kr",
-   "source": "koreatimes.co.kr",
-   "published": "Thu, 10 Dec 2026 08:47:02 GMT",
-   "_dt": 1796892422.0,
-   "ageDays": 0.02,
-   "summary": "Korea’s tightening cybersecurity regulations are placing greater responsibility on corporate executives and boards, with experts urging companies to elevate cybersecurity to a board-level priority, tighten oversight of third-party vendors and keep records of security spending. Lee Jung-chull, a foreign attorney at Kim & Chang, said a series of high-profile cyber incidents have prompted regulators to shift from a reactive approach toward holding companies accountable for preventing and managing security failures.",
-   "summary_zh": "韩国不断收紧的网络安全法规正在把更多责任压到企业高管和董事会身上。专家敦促企业把网络安全提升至董事会层面的优先事项，加强对第三方供应商的监督，并保存安全支出记录。Kim & Chang外聘律师Lee Jung-chull表示，一系列备受关注的网络攻击事件促使监管机构从被动应对转向追究企业预防和管理安全失职的责任。",
-   "summarySource": "fulltext",
-   "body": "Korea’s tightening cybersecurity regulations are placing greater responsibility on corporate executives and boards, with experts urging companies to elevate cybersecurity to a board-level priority, tighten oversight of third-party vendors and keep records of security spending. Lee Jung-chull, a foreign attorney at Kim & Chang, said a series of high-profile cyber incidents have prompted regulators to shift from a reactive approach toward holding companies accountable for preventing and managing security failures. “While cyber incidents had occurred before, we saw a significant increase in both their frequency and severity, with April 2026 marking a watershed moment,” he said at a cybersecurity conference hosted by the French-Korean Chamber of Commerce and Industry in Seoul on Thursday. Lee pointed to amendments to the Personal Information Protection Act (PIPA) in September and the Network Act in October as key parts of a tougher regulatory framework. The PIPA now allows administrative fines of up to 10 percent of a company’s total revenue in certain serious cases and explicitly makes CEOs ultimately responsible for personal information protection. It also requires the chief security officer to be an executive and report to the board. Reporting deadlines have also tightened. Companies must notify the Personal Information Protection Commission of suspected data leaks within 72 hours, while hacking or unauthorized network access must be reported to the Ministry of Science and ICT within 24 hours, even if no personal data is involved. Lee urged companies to strengthen preventive measures, document spending on security personnel, tools and audits, and scrutinize third-party vendors. Such records can qualify them for fine reductions of up to 40 percent. Beyond regulatory compliance, Philippe Li, a partner at Kim & Chang, stressed the importance of effective internal checks in day-to-day business operations. \"The important thing nowadays is to check and contact your people, contact the financial department you will be dealing with and make a check,\" Li said. Cybersecurity experts also highlighted the operational side of cyber resilience during the conference. Peter Lee, regional sales manager at Thales Korea, said AI-driven attacks were increasing rapidly and that security measures should contain malicious traffic without disrupting legitimate customer transactions. Tanguy Dupiol, sales director at IT-Concept, stressed that cybersecurity requires technology, processes and clearly assigned responsibilities, rather than simply purchasing security products. He also urged companies to prepare incident-response and recovery plans",
-   "bodyLevel": "fulltext",
-   "country": [
-    "kr"
-   ],
-   "topic": [
-    "sec",
-    "pol"
-   ],
-   "tier": 4,
-   "actor": "第三方",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_koreatimes",
-   "title_zh": "韩国更严格的网络安全规定让首席执行官受到更严格的审查",
-   "body_zh": "韩国不断收紧的网络安全法规正让企业高管和董事会承担更大责任。专家敦促企业将网络安全提升至董事会层面的优先事项，加强对第三方供应商的监督，并留存安全支出记录。Kim & Chang外国律师Lee Jung-chull表示，一系列引人关注的网络事件促使监管机构从被动应对转向追究企业预防和管理安全失职的责任。他说：“虽然此前也发生过网络事件，但其频率和严重程度均显著上升，2026年4月成为一个分水岭。”他于周四在首尔举行的、由法国韩国工商会主办的网络安全会议上发表上述言论。Lee指出，9月对《个人信息保护法》（PIPA）的修订以及10月对《网络法》的修订，是更严格监管框架的关键组成部分。修订后的《个人信息保护法》在某些严重案件中允许处以最高相当于企业总营收10%的行政罚款，并明确规定首席执行官最终对个人信息保护负责。该法还要求首席安全官必须担任高管并向董事会报告。报告期限也已收紧。企业必须在72小时内向个人信息保护委员会通报涉嫌发生的数据泄露，而黑客入侵或未经授权访问网络的情况必须在24小时内向科学技术与信息通信部报告，即使未涉及个人数据也不例外。Lee敦促企业加强预防措施，记录安全人员、工具和审计方面的支出，并严格审查第三方供应商。留存这些记录可帮助企业获得最高40%的罚款减免。除遵守监管规定外，Kim & Chang合伙人Philippe Li强调了日常业务运营中有效内部核查的重要性。Li说：“如今最重要的是核查并联系相关人员，联系你们将要打交道的财务部门，并进行一次检查。”网络安全专家还在会议上强调了网络韧性的运营层面。Thales Korea区域销售经理Peter Lee表示，人工智能驱动的攻击正迅速增加，安全措施应阻止恶意流量，同时不妨碍合法客户交易。IT-Concept销售总监Tanguy Dupiol强调，网络安全需要技术、流程和明确分配的责任，而不能仅仅依靠购买安全产品。他还敦促企业制定事件响应和恢复计划",
-   "snippet_zh": ""
-  },
-  {
-   "title": "Meta's Muse enters Korea as AI agent race heats up",
-   "url": "https://www.koreatimes.co.kr/business/tech-science/20261210/metas-muse-enters-korea-as-ai-agent-race-heats-up",
-   "domain": "koreatimes.co.kr",
-   "source": "koreatimes.co.kr",
-   "published": "Thu, 10 Dec 2026 08:47:02 GMT",
-   "_dt": 1796892422.0,
-   "ageDays": 0.02,
-   "summary": "Social media integration stands out, local usability remains in question Meta launched its Muse artificial intelligence (AI) agent service in Korea on Thursday, underscoring intensifying competition in the country's AI agent market as global and local players vie for an edge through partnerships and integration with popular digital platforms. “Muse is the first step toward bringing Meta’s vision of personal superintelligence into everyday life,” Meta Korea Managing Director Kim Jin-ah said.",
-   "summary_zh": "社交媒体整合优势突出，本地可用性仍存疑问。Meta于周四在韩国推出其Muse人工智能（AI）代理服务，凸显韩国人工智能代理市场竞争日益激烈，全球和本地企业正通过与热门数字平台合作及整合来争夺优势。Meta韩国董事总经理金振亚表示：“Muse是将Meta的个人超级智能愿景带入日常生活的第一步。”",
-   "summarySource": "fulltext",
-   "body": "Social media integration stands out, local usability remains in question Meta launched its Muse artificial intelligence (AI) agent service in Korea on Thursday, underscoring intensifying competition in the country's AI agent market as global and local players vie for an edge through partnerships and integration with popular digital platforms. Muse features integration with Meta's popular social media services, including Instagram, Facebook and Threads, as well as partnerships with Korean e-commerce platforms such as Musinsa, CJ Olive Young and 29CM. Meta said the service debuted in the U.S. in September before expanding to Canada, Japan, Singapore, Mexico, Australia and the United Kingdom. It was subsequently launched in the European Union on Monday. Korean users previously had to access the service through a virtual private network (VPN), but can now use it directly following its official local launch. Like other AI agents on the market, users simply launch the Muse app and interact with its chatbot, which draws up plans to carry out their requests and executes them using its own browser. Muse features a Feed tab that provides personalized updates on users’ interests, an Ideas tab that proactively suggests tasks users can automate with the agent and a Goals feature that creates plans to help users achieve their personal goals. The key question is how well Muse can cater to the Korean market, particularly as a growing number of online platforms and service providers are restricting access by external AI agents, with some granting access only to agents with which they have partnerships. Muse was able to handle KTX train reservations and shopping on Coupang up to the payment stage. Both services hold dominant positions in their respective markets in Korea and recently made headlines for blocking access by the popular AI agent Pickle. When asked to book a KTX train departing from Seoul for Osong on Friday morning, Muse found a train and secured a reservation, but failed to open the payment page, requiring this reporter to separately launch the Korail app to complete the payment. When asked to find an aglio e olio (garlic oil spaghetti) recipe by a popular cooking content creator on Instagram and shop for the necessary ingredients on Coupang, Muse successfully added the items to the shopping cart, although this reporter had to take over to complete the payment. “Muse is the first step toward bringing Meta’s vision of personal superintelligence into everyday life,” Meta Korea Managing Director Kim Jin-ah said. “For AI agents to become a natural part of everyday life, it is important to offer not only convenient features but also an environment that users can trust.” With Muse debuting in Korea, the country’s AI agent market is becoming increasingly crowded. OpenAI is rapidly expanding its local partnerships through Dots, while Pickle, an AI agent developed by a U.S.-based Korean startup, has already gained a foothold in the market with its phone call capabilities. Other AI agents developed by Korean startups, including Vooy and Keyring, are also available in the market. Next week, Korean tech giants SK Telecom, KT and Kakao will join the race with their respective AI agents developed under a government program, while ESTsoft plans to launch Albiseo, an AI agent that users can install on their PCs to perform tasks across desktop and web environments",
-   "bodyLevel": "fulltext",
-   "country": [
-    "kr",
-    "eu"
-   ],
-   "topic": [
-    "pol"
-   ],
-   "tier": 4,
-   "actor": "第三方",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_koreatimes",
-   "title_zh": "随着人工智能代理竞赛升温，Meta旗下Muse进入韩国市场",
-   "body_zh": "社交媒体整合功能突出，本地实用性仍存疑问\n\nMeta周四在韩国推出Muse人工智能（AI）代理服务，凸显该国AI代理市场竞争日益激烈，全球和本土企业正通过合作及接入热门数字平台争夺优势。\n\nMuse可与Meta旗下热门社交媒体服务整合，包括Instagram、Facebook和Threads，并与韩国电商平台Musinsa、CJ Olive Young及29CM开展合作。Meta表示，该服务于9月在美国推出，随后扩展至加拿大、日本、新加坡、墨西哥、澳大利亚和英国，并于周一在欧盟上线。韩国用户此前必须通过虚拟专用网络（VPN）访问该服务，但在韩国正式上线后，如今可直接使用。\n\n与市场上的其他AI代理一样，用户只需启动Muse应用并与其聊天机器人互动。聊天机器人会制定执行用户请求的计划，并使用自身的浏览器完成这些任务。Muse设有“Feed”标签页，可根据用户兴趣提供个性化资讯；“Ideas”标签页会主动建议用户可交由该代理自动执行的任务；“Goals”功能则制定计划，帮助用户实现个人目标。\n\n关键问题在于Muse能在多大程度上适应韩国市场，尤其是在越来越多的在线平台和服务提供商限制外部AI代理访问的情况下，一些平台仅向与其建立合作伙伴关系的代理开放访问。\n\nMuse能够处理KTX火车订票和在Coupang购物，流程可推进至付款环节。这两项服务在韩国各自市场占据主导地位，最近还因屏蔽热门AI代理Pickle的访问而登上头条。\n\n当记者要求其预订周五上午从首尔前往乌生的KTX火车时，Muse找到了一班列车并成功预订，但未能打开付款页面，需要记者另行启动Korail应用完成付款。当记者要求其在Instagram上查找一位热门烹饪内容创作者分享的蒜香橄榄油意大利面食谱，并在Coupang上购买所需食材时，Muse成功将商品加入购物车，但仍需记者接手完成付款。\n\nMeta韩国董事总经理Kim Jin-ah表示：“Muse是将Meta的个人超级智能愿景带入日常生活迈出的第一步。要让AI代理成为日常生活自然的一部分，不仅要提供便捷功能，还要营造用户能够信赖的环境。”\n\n随着Muse在韩国推出，该国AI代理市场正变得愈发拥挤。OpenAI正通过Dots迅速拓展本地合作关系；由一家总部位于美国的韩国初创企业开发的AI代理Pickle也已凭借电话功能在市场上站稳脚跟。韩国初创企业开发的其他AI代理，包括Vooy和Keyring，也已在市场上推出。\n\n下周，韩国科技巨头SK Telecom、KT和Kakao将凭借各自依据政府项目开发的AI代理加入竞争，而ESTsoft则计划推出Albiseo。这是一款可安装在个人电脑上的AI代理，能够在桌面和网页环境中执行任务",
-   "snippet_zh": ""
-  },
-  {
-   "title": "Asan Institute, Atlantic Council propose 10-point plan for Indo-Pacific collective security",
-   "url": "https://www.koreatimes.co.kr/southkorea/defense/20261210/asan-institute-atlantic-council-propose-10-point-plan-for-indo-pacific-collective-security",
-   "domain": "koreatimes.co.kr",
-   "source": "koreatimes.co.kr",
-   "published": "Thu, 10 Dec 2026 08:47:02 GMT",
-   "_dt": 1796892422.0,
-   "ageDays": 0.02,
-   "summary": "The Asan Institute for Policy Studies, a Seoul-based think tank, and the Washington-based Atlantic Council have released 10 policy recommendations for building a collective security framework and strengthening nuclear deterrence in the Indo-Pacific. Choi Kang, president of the Asan Institute, said North Korea's and China's advancing nuclear and missile capabilities, along with deepening military ties between Pyongyang and Moscow, have created a fundamentally different security environment.",
-   "summary_zh": "总部位于首尔的政策研究机构亚洲政策研究所（Asan Institute for Policy Studies）与总部位于华盛顿的大西洋理事会联合发布了10项政策建议，旨在建立集体安全框架并加强印度—太平洋地区的核威慑。亚洲政策研究所所长Choi Kang表示，朝鲜和中国不断增强的核与导弹能力，加上平壤与莫斯科之间日益密切的军事联系，已经造就了一个根本不同的安全环境。",
-   "summarySource": "fulltext",
-   "body": "The Asan Institute for Policy Studies, a Seoul-based think tank, and the Washington-based Atlantic Council have released 10 policy recommendations for building a collective security framework and strengthening nuclear deterrence in the Indo-Pacific. The proposals came out of a closed-door dialogue held in Washington on Tuesday and Wednesday (local time). They were presented at a public panel at the Atlantic Council on Wednesday. At the center of the plan is a phased, multilayered security arrangement built on existing alliances. Korea, the United States, Japan, Australia and the Philippines would be the first members. Taiwan was described as a key regional consideration, but was not proposed as an initial participant. The recommendations also call for a joint intelligence system modeled on the Five Eyes, the intelligence-sharing pact among the U.S., Britain, Canada, Australia and New Zealand. They propose a crisis consultation mechanism similar to Article 4 of the NATO treaty, which commits members to hold talks when any one of them feels threatened. The two institutes named U.S. theater nuclear capabilities, meaning nuclear forces assigned to a specific region, as the core of collective deterrence. They suggested that forward deployment of such forces be put on the agenda for talks among allies. Choi Kang, president of the Asan Institute, said North Korea's and China's advancing nuclear and missile capabilities, along with deepening military ties between Pyongyang and Moscow, have created a fundamentally different security environment. He said crises on the Korean Peninsula and in the Taiwan Strait can no longer be treated separately. He called for a regional security system to work alongside existing bilateral alliances, not to replace them. Walter Sharp, a former commander of U.S. Forces Korea, proposed a permanent multinational military planning body for the five countries. Kim Young-ho, a professor at Korea National Defense University, said the Korea-U.S. Combined Forces Command, the joint headquarters that would lead both countries' troops in wartime, could serve as a model for regional cooperation. Markus Garlauskas, director of the Atlantic Council's Indo-Pacific Security Initiative, said the effort does not aim to transplant NATO to the region. This article was published with the assistance of generative AI and edited by The Korea Times",
-   "bodyLevel": "fulltext",
-   "country": [
-    "kr",
-    "ph",
-    "ru"
-   ],
-   "topic": [
-    "sec",
-    "ene"
-   ],
-   "tier": 4,
-   "actor": "第三方",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_koreatimes",
-   "title_zh": "Asan Institute 与 Atlantic Council 提出保障印太集体安全的十点计划",
-   "body_zh": "位于首尔的智库亚洲政策研究所与位于华盛顿的大西洋理事会提出了10项政策建议，旨在建立集体安全框架并加强印太地区的核威慑。这些建议源于当地时间周二和周三在华盛顿举行的一场闭门对话，并于周三在大西洋理事会的一场公开座谈会上发布。计划的核心是在现有联盟基础上建立分阶段、多层次的安全安排。韩国、美国、日本、澳大利亚和菲律宾将成为首批成员。台湾被列为需要重点考虑的地区，但未被提议作为初始参与方。建议还呼吁建立一套仿照“五眼联盟”的联合情报系统；“五眼联盟”是美国、英国、加拿大、澳大利亚和新西兰之间的情报-sharing协议。建议提出设立类似《北大西洋公约》第四条的危机磋商机制；该条款要求任何成员感到受到威胁时，成员国均须举行会谈。两家研究所将美国战区核能力，即部署于特定地区的核力量，列为集体威慑的核心，并建议将此类力量的前沿部署纳入盟国间会谈的议程。亚洲政策研究所所长崔刚表示，朝鲜和中国的核与导弹能力不断提升，加上平壤与莫斯科之间军事关系日益深化，已形成一种根本不同的安全环境。他说，朝鲜半岛和台湾海峡的危机再也不能分开处理。他呼吁建立地区安全体系，与现有双边联盟并行运作，而非取代这些联盟。前驻韩美军司令沃尔特·夏普提议为这五个国家设立常设多国军事规划机构。韩国国防大学教授金英浩表示，韩美联合司令部这一战时统率两国军队的联合指挥部，可以作为区域合作的范例。大西洋理事会印太安全倡议主任马库斯·加尔劳斯卡斯表示，这项工作无意将北约移植到该地区。本文在生成式人工智能协助下完成，并由《韩国时报》编辑。",
-   "snippet_zh": ""
-  },
-  {
-   "title": "Korea, Finland sign deal paving way for Seoul's use of NATO artillery software",
-   "url": "https://www.koreatimes.co.kr/southkorea/defense/20261210/korea-finland-sign-deal-paving-way-for-seouls-use-of-nato-artillery-software",
-   "domain": "koreatimes.co.kr",
-   "source": "koreatimes.co.kr",
-   "published": "Thu, 10 Dec 2026 08:47:02 GMT",
-   "_dt": 1796892422.0,
-   "ageDays": 0.02,
-   "summary": "Korea and Finland signed a deal Thursday paving the way for Seoul to install an artillery software program used by North Atlantic Treaty Organization (NATO) nations on its self-propelled howitzers. The memorandum of understanding (MOU) on the S4 program will allow Korea, a non-NATO member, to access the software to be equipped on its key artillery systems, such as the K9 self-propelled howitzer, the Defense Acquisition Program Administration (DAPA) said in a release.",
-   "summary_zh": "韩国和芬兰周四签署了一项协议，为韩国在自行榴弹炮上安装北大西洋公约组织（North Atlantic Treaty Organization，NATO）成员国使用的火炮软件铺平道路。韩国国防事业厅（Defense Acquisition Program Administration，DAPA）在一份声明中表示，有关S4项目的谅解备忘录（MOU）将允许非NATO成员国韩国获取该软件，并将其配备在韩国主要火炮系统上，例如K9自行榴弹炮。",
-   "summarySource": "fulltext",
-   "body": "Korea and Finland signed a deal Thursday paving the way for Seoul to install an artillery software program used by North Atlantic Treaty Organization (NATO) nations on its self-propelled howitzers. The memorandum of understanding (MOU) on the S4 program will allow Korea, a non-NATO member, to access the software to be equipped on its key artillery systems, such as the K9 self-propelled howitzer, the Defense Acquisition Program Administration (DAPA) said in a release. Non-NATO members are restricted from accessing the S4 program, a standardized fire-control software regarded as the \"brain\" for self-propelled howitzers. Countries like Korea require an arrangement with a NATO member to be able to adopt the program. Finland has agreed to sponsor Korea to gain access to the program, DAPA said. The S4 is designed to calculate key factors, such as wind direction, speed, air temperature and projectile trajectories, to accurately hit targets. More than 23 NATO member states, including the United States, Britain, Germany and Finland, have adopted the S4 program for their artillery systems. The signing of the MOU is Korea's latest effort to step up defense partnerships with NATO countries to align with their operational standards. Once NATO gives the final green light for Korea's formal participation in the S4 program, Seoul expects to improve the compatibility of its artillery systems with NATO standards and sharpen its export competitiveness in Europe and other NATO markets, DAPA said. The signing took place on the margins of the Korea International Army Defense Exhibition (K-DEX), taking place this week north of Seoul",
-   "bodyLevel": "fulltext",
-   "country": [
-    "kr",
-    "eu"
-   ],
-   "topic": [
-    "sec",
-    "eco"
-   ],
-   "tier": 4,
-   "actor": "第三方",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_koreatimes",
-   "title_zh": "韩国与芬兰签署协议，为首尔使用北约炮弹软件铺平道路",
-   "body_zh": "韩国与芬兰周四签署了一项协议，为韩国在自行榴弹炮上安装北约成员国使用的火炮软件程序铺平道路。国防事业厅（DAPA）在一份声明中表示，双方就S4项目签署的谅解备忘录（MOU）将允许非北约成员国韩国使用该软件，并将其配备到韩国主要火炮系统，如K9自行榴弹炮。非北约成员国不得接触S4项目；这是一套标准化火控软件，被视为自行榴弹炮的“大脑”。韩国等国家必须与北约成员国达成安排，才能采用该程序。DAPA表示，芬兰已同意支持韩国获得该项目的使用权限。S4用于计算风力方向、风速、气温和弹道轨迹等关键因素，以准确命中目标。包括美国、英国、德国和芬兰在内的23个以上北约成员国已在其火炮系统中采用S4项目。DAPA表示，签署谅解备忘录是韩国最新努力，旨在加强与北约国家的防务伙伴关系，使其作战标准与北约保持一致。一旦北约最终批准韩国正式参与S4项目，首尔预计将提高韩国火炮系统与北约标准的兼容性，并增强其在欧洲及其他北约市场的出口竞争力。签署仪式于本周在首尔以北举行的韩国国际陆军防御展览（K-DEX）期间举行。",
-   "snippet_zh": ""
-  },
-  {
-   "title": "AMRO raises Korea's 2026 growth forecast to 3.9% amid AI boom",
-   "url": "https://www.koreatimes.co.kr/economy/20261210/amro-raises-koreas-2026-growth-forecast-to-39-amid-ai-boom",
-   "domain": "koreatimes.co.kr",
-   "source": "koreatimes.co.kr",
-   "published": "Thu, 10 Dec 2026 08:47:02 GMT",
-   "_dt": 1796892422.0,
-   "ageDays": 0.02,
-   "summary": "An economic surveillance organization in Asia on Thursday raised its growth forecast for Korea to 3.9 percent this year from 3.3 percent, noting that the country is \"benefiting strongly\" from the global artificial intelligence (AI) boom. The ASEAN+3 Macroeconomic Research Office (AMRO) made the assessment during its annual consultation visit to Korea, which ran from Nov.",
-   "summary_zh": "亚洲一家经济监测机构周四将韩国今年的经济增长预期从3.3%上调至3.9%，指出该国正从全球人工智能（AI）热潮中“显著受益”。东盟与中日韩宏观经济研究办公室（AMRO）在对韩国进行年度磋商访问期间作出上述评估，访问从11月开始。",
-   "summarySource": "fulltext",
-   "body": "An economic surveillance organization in Asia on Thursday raised its growth forecast for Korea to 3.9 percent this year from 3.3 percent, noting that the country is \"benefiting strongly\" from the global artificial intelligence (AI) boom. The ASEAN+3 Macroeconomic Research Office (AMRO) made the assessment during its annual consultation visit to Korea, which ran from Nov. 30 through Thursday and included meetings with Korean finance officials. AMRO also projected economic growth of 4 percent for 2027, up from its October estimate of 2.7 percent. \"Korea is benefiting strongly from the global AI investment boom. The priority now is to translate these gains into broader investment, employment, and household income, while safeguarding stability amid heightened uncertainty,\" AMRO Lead Economist Kian Heng Peh said in a release. The organization said semiconductor-related businesses and regions have benefited from higher profits, investment and employee bonuses. \"Across the economy, however, household income and employment are growing at a relatively modest pace,\" the organization said in the release. \"Construction investment is beginning to recover from a prolonged downturn, though it still faces headwinds, including a rise in unsold housing outside the Seoul metropolitan area,\" it added. Touching on inflation, AMRO projected that consumer prices would rise 2.7 percent in 2026, with inflation easing to 2.3 percent in 2027. AMRO, meanwhile, warned that changes in the global AI industry cycle could affect Korea due to its heavy dependence on exports. \"A reversal in global AI investment or a correction in semiconductor prices could weigh heavily on exports, corporate earnings, investment, and equity markets,\" the organization said. \"Uncertainty over U.S. trade and technology policies and renewed energy or food price shocks could disrupt growth and add to inflation,\" it warned. For the medium term, AMRO said growing competition in the chip sector and the country's reliance on AI-related demand, along with demographic challenges, could weigh on Korea's potential growth. AMRO thus advised Korea to sustain its long-term competitiveness by supporting innovation in next-generation memory chips and the non-memory chip ecosystem. \"Addressing electricity, water, and skilled-worker constraints, diversifying critical sources of supply, and making it easier to recruit and retain international specialists will support investment and productivity,\" the organization said. Other policy recommendations for Korea included containing inflation and addressing risks to financial stability. \"The future response fund could use higher revenue to finance strategic investment to sustain competitiveness and build reserves against future revenue shortfalls,\" Peh said during a press briefing held in Seoul following the release of the report. During the press conference, AMRO Chief Economist Dong He additionally suggested that Korea should work to ensure financial stability and turn gains in the chip sector into a virtuous cycle of broader investment. \"To spread the benefits of the AI boom, Korea should strengthen links with domestic suppliers and expand targeted social protection,\" the chief economist said. \"Wider AI adoption among small and medium-sized enterprises and the reskilling of workers can raise productivity and reduce the risk of job losses,\" he added. Touching on the stock market, Peh said the equity market can continue to remain volatile in terms of \"healthy correction\" not just in the Korean market, but in terms of globally as well. \"The downside risk to the equity market is more limited today than, say, six months ago,\" Peh said, noting the government's recent set of measures to curb speculative trading also has helped",
-   "bodyLevel": "fulltext",
-   "country": [
-    "kr"
-   ],
-   "topic": [
-    "eco"
-   ],
-   "tier": 4,
-   "actor": "第三方",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_koreatimes",
-   "title_zh": "人工智能热潮推动经济增长，AMRO将韩国2026年增长预期上调至3.9%",
-   "body_zh": "亚洲经济观察组织东盟与中日韩宏观经济研究办公室（AMRO）周四将韩国今年经济增长预测从3.3%上调至3.9%，指出韩国正从全球人工智能（AI）热潮中“显著受益”。AMRO是在对韩国进行年度磋商访问期间作出这一评估的，访问从11月30日持续至周四，包括与韩国财政官员举行的会议。AMRO还预计韩国2027年经济增长将达到4%，高于其10月估计的2.7%。AMRO首席经济学家Kian Heng Peh在一份声明中说：“韩国正从全球人工智能投资热潮中显著受益。当务之急是把这些增长成果转化为更广泛的投资、就业和家庭收入，同时在不确定性加剧之际维护稳定。”该组织表示，与半导体相关的企业和地区受益于利润、投资和员工奖金增加。“然而，在整个经济范围内，家庭收入和就业仍以相对温和的速度增长，”该组织在声明中说。“建筑业投资开始从长期低迷中复苏，但仍面临一些阻力，包括首尔都市圈以外未售住房增加等压力。”它补充说。在通胀方面，AMRO预计韩国消费者价格2026年将上涨2.7%，2027年通胀率将回落至2.3%。与此同时，AMRO警告称，由于韩国高度依赖出口，全球人工智能行业周期的变化可能对韩国产生影响。“全球人工智能投资逆转或半导体价格回调，可能对出口、企业盈利、投资和股票市场造成沉重冲击，”该组织说。“美国贸易和科技政策的不确定性，以及能源或食品价格再次受到冲击，都可能扰乱增长并加剧通胀。”它警告说。AMRO表示，从中期来看，芯片行业竞争加剧、韩国对人工智能相关需求的依赖以及人口结构挑战，可能拖累韩国潜在增长。因此，AMRO建议韩国支持下一代存储芯片和非存储芯片生态系统创新，以维持长期竞争力。“解决电力、水资源和熟练劳动力短缺问题，使关键供应来源多元化，并让引进和留住国际专家变得更容易，将有助于投资和生产率提升，”该组织说。针对韩国的其他政策建议包括遏制通胀和应对金融稳定风险。Peh在报告发布后于首尔举行的新闻发布会上说：“未来反应基金可以利用更多收入，为维持竞争力和建立储备以应对未来收入短缺而提供战略投资资金。”在新闻发布会上，AMRO首席经济学家Dong He还建议韩国努力确保金融稳定，并将芯片行业的增长成果转化为更广泛投资的良性循环。“为了让人工智能热潮的惠益更加广泛，韩国应加强与国内供应商的联系，并扩大有针对性的社会保护，”这位首席经济学家说。“推动中小型企业更广泛采用人工智能，并帮助劳动者提升技能，可以提高生产率并降低失业风险，”他补充说。在谈及股市时，Peh表示，不仅韩国股市，全球股市都可能继续出现“健康回调”，因而保持波动。“如今股市面临的下行风险比六个月前等因素所显示的要有限，”Peh说，并指出政府近期出台的一系列遏制投机交易的措施也发挥了帮助作用",
-   "snippet_zh": ""
-  },
-  {
-   "title": "Seoul pitches hanbok, hanwoo, wellness to luxury travel buyers in Cannes",
-   "url": "https://www.koreatimes.co.kr/lifestyle/people-events/20261210/seoul-pitches-hanbok-hanwoo-wellness-to-luxury-travel-buyers-in-cannes",
-   "domain": "koreatimes.co.kr",
-   "source": "koreatimes.co.kr",
-   "published": "Thu, 10 Dec 2026 08:47:02 GMT",
-   "_dt": 1796892422.0,
-   "ageDays": 0.02,
-   "summary": "Seoul is courting high-spending international travelers with experiences ranging from custom fittings for hanbok (traditional Korean attire) in traditional homes to Korean beef tastings, the city government said Thursday. The Seoul Metropolitan Government ran a promotional booth with seven Seoul-based travel agencies and hotels at ILTM Cannes 2026, a luxury travel trade show held in Cannes, France, from Nov. The city's pitch to overseas buyers focused on traditional culture, food, beauty and wellness.",
-   "summary_zh": "首尔市政府周四表示，该市正以从传统住宅定制韩服（韩国传统服装）到品尝韩国牛肉等多元体验，吸引高消费能力的国际旅客。\n\n首尔市政府在法国戛纳举行的豪华旅游贸易展“2026年戛纳国际 luxury travel trade show（ILTM）”上，与7家位于首尔的旅行社和酒店联合设置了推广展台。此次展期为11月。首尔面向海外买家的推介重点涵盖传统文化、美食、美容和康养。",
-   "summarySource": "fulltext",
-   "body": "Seoul is courting high-spending international travelers with experiences ranging from custom fittings for hanbok (traditional Korean attire) in traditional homes to Korean beef tastings, the city government said Thursday. The Seoul Metropolitan Government ran a promotional booth with seven Seoul-based travel agencies and hotels at ILTM Cannes 2026, a luxury travel trade show held in Cannes, France, from Nov. 30 to Dec. 3. Now in its 25th year, the show drew more than 10,000 industry professionals, including some 2,600 buyers and 2,600 premium suppliers. The Seoul booth held 367 business meetings, up 6.1 percent from 346 last year. Walk-in consultations also rose, according to the city. The city's pitch to overseas buyers focused on traditional culture, food, beauty and wellness. Its suggested itineraries included overnight stays in a hanok, or traditional Korean house, in Bukchon, a historic residential neighborhood in central Seoul, and spring trips timed to the cherry blossom season. According to the city, buyers asked how the programs are put together and run. It pointed to two examples: fittings of hanbok, Korea's traditional attire, tailored to each visitor's taste inside a hanok, and barbecue sessions that compare different cuts of hanwoo, Korea's native premium beef. Buyers were also interested in fermented foods such as kimchi and jang, traditional soybean-based sauces and pastes, as well as Buddhist temple cuisine. The city also saw interest in new kinds of products, including combined Korea-Japan trips and travel packages for families and couples. A representative of Atlanta Tour, a Brazil-based travel agency, said more of its clients are asking to add Seoul to their Japan itineraries. Seoul plans to support follow-up talks between buyers and the participating companies, as well as new product development, so the meetings lead to sales and visitors in 2027. \"The competitiveness of high-end tourism lies not in a product's price but in the unique culture and services that can only be experienced in that city,\" said a Seoul official. This article was published with the assistance of generative AI and edited by The Korea Times",
-   "bodyLevel": "fulltext",
-   "country": [
-    "kr"
-   ],
-   "topic": [
-    "eco"
-   ],
-   "tier": 4,
-   "actor": "第三方",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_koreatimes",
-   "title_zh": "首尔在戛纳向高端旅游买家推介韩服、韩牛和康养旅游",
-   "body_zh": "首尔市政府周四表示，首尔正以从传统住宅内量身定制韩服，到品鉴韩国牛肉等多元体验，吸引消费能力较强的国际游客。首尔 Metropolitan Government 在法国戛纳举行的 ILTM Cannes 2026 豪华旅游展上设置了宣传展台。该展于11月30日至12月3日举行，如今已进入第25届，吸引了逾10,000名业界人士，其中包括约2,600名买家和2,600家高端供应商。首尔展台共举行367场商务洽谈，较去年的346场增长6.1%。据该市介绍，临时 consultations 数量也有所上升。该市面向海外买家宣传的重点是传统文化、美食、美妆和康养。推荐的行程包括在首尔市中心历史悠久的住宅区北村，夜间入住韩屋等传统韩国住宅，以及在樱花季前往春季旅行。据该市介绍，买家询问了这些项目如何设计和运营。该市列举了两个案例：一是在韩屋内按照每位访客的个人喜好量身定制韩服等韩国传统服装；二是通过烧烤活动品鉴不同部位的韩牛，即韩国本土的优质牛肉。买家还对泡菜和酱类等发酵食品感兴趣。酱类是以大豆为基础制作的传统酱料和酱膏，此外他们也对佛教寺庙菜感兴趣。该市还发现，游客对新产品产生了兴趣，包括韩日跨境旅行，以及面向家庭和情侣的旅游套餐。巴西旅游机构 Atlanta Tour 的一名代表表示，越来越多客户希望在前往日本的行程中加入首尔。首尔计划支持买家与参展公司之间的后续洽谈以及新产品开发，确保这些洽谈促成销售，并在2027年吸引游客到访。一名首尔官员表示：“高端旅游的竞争力不在于产品价格，而在于只有在那座城市才能体验到的独特文化和服务。”本文在生成式人工智能协助下完成，并由《韩国时报》编辑。",
-   "snippet_zh": ""
-  },
-  {
-   "title": "Jeju governor calls for state support to overcome island's disadvantage",
-   "url": "https://www.koreatimes.co.kr/lifestyle/travel-food/20261210/jeju-governor-calls-for-state-support-to-overcome-islands-disadvantage",
-   "domain": "koreatimes.co.kr",
-   "source": "koreatimes.co.kr",
-   "published": "Thu, 10 Dec 2026 08:47:02 GMT",
-   "_dt": 1796892422.0,
-   "ageDays": 0.02,
-   "summary": "JEJU ISLAND — Wi Seong-gon, governor of Jeju Special Self-Governing Province, called on the central government to help ease the financial burden caused by Jeju's geographic isolation, saying high prices affect not only tourists but also the daily lives of local residents. According to Wi, the number of domestic visitors to Jeju fell 2.1 percent year-on-year in the first 11 months of 2026, while the number of foreign visitors rose 14.9 percent.",
-   "summary_zh": "济州岛——济州特别自治道知事Wi Seong-gon呼吁中央政府协助减轻济州因地理位置隔绝而承受的经济负担，称高昂价格不仅影响游客，也影响当地居民的日常生活。据Wi介绍，2026年前11个月，济州国内游客人数同比下降2.1%，外国游客人数则上升14.9%。",
-   "summarySource": "fulltext",
-   "body": "JEJU ISLAND — Wi Seong-gon, governor of Jeju Special Self-Governing Province, called on the central government to help ease the financial burden caused by Jeju's geographic isolation, saying high prices affect not only tourists but also the daily lives of local residents. \"The government needs to guarantee their right to mobility. The question is how the state should manage its territory and ensure the livelihoods of its people.\" His remarks came as Jeju faces growing competition from overseas tour destinations, particularly Japan, where the weak yen has made travel more affordable for Korean tourists. According to Wi, the number of domestic visitors to Jeju fell 2.1 percent year-on-year in the first 11 months of 2026, while the number of foreign visitors rose 14.9 percent. Overall, tourist numbers increased 0.7 percent. Wi attributed the decline in domestic visitors primarily to reduced flight availability, as airlines increasingly allocate their resources to international routes. He acknowledged concerns over the island's price competitiveness and added that Jeju needs to improve the quality of its tourism offerings while making prices more reasonable. \"It is important to ensure that tourists get good value for their money, rather than focusing solely on prices,\" the governor said. Wi also outlined a shift in Jeju's tourism strategy from conventional sightseeing to experiences that encourage visitors to stay longer and immerse themselves in local culture. \"In the past, people came to Jeju to visit tourist attractions and see things. Now, they come here to relax and have experiences. Some visitors spend an entire day at a cafe with their families,\" he said. To diversify tourism offerings, the provincial government plans to make better use of existing facilities, including Halla Gymnasium, convention facilities and Jeju World Cup Stadium, to accommodate more cultural performances. Rather than building a new large concert venue, Wi said creating an environment where performances take place more frequently should be the priority, noting that visitors often complain about the lack of things to do at night. The provincial government is also exploring ways to utilize closed schools and expand workation facilities to encourage longer stays in rural areas. \"Our tourism policy should not benefit only businesses directly involved in tourism,\" Wi said. \"We want visitors to venture into local villages and alleyways and experience them so that the economic benefits of tourism can be shared more evenly among Jeju residents.\"",
-   "bodyLevel": "fulltext",
-   "country": [
-    "kr"
-   ],
-   "topic": [
-    "pol"
-   ],
-   "tier": 4,
-   "actor": "第三方",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_koreatimes",
-   "title_zh": "济州岛 governor 呼吁国家提供支持，以克服岛屿的不利条件",
-   "body_zh": "济州岛——济州特别自治道知事Wi Seong-gon呼吁中央政府帮助减轻济州因地理位置隔绝而承受的经济负担，并表示物价高企不仅影响游客，也影响当地居民的日常生活。“政府需要保障他们的出行权。问题在于，国家应如何管理其领土，并确保人民的生计。”济州正面临海外旅游目的地日益加剧的竞争，尤其是日本；日元走弱使韩国游客赴日旅行更加经济实惠。据Wi介绍，2026年前11个月，济州接待的韩国国内游客人数同比下降2.1%，外国游客人数则上升14.9%。总体而言，游客人数增长0.7%。Wi将韩国国内游客减少主要归因于航班供应减少，因为航空公司正将更多资源分配至国际航线。他承认外界对济州物价竞争力的担忧，并补充说，济州需要在让价格更合理的同时，提高旅游产品的质量。“重要的是确保游客的每一分钱都花得值得，而不能只关注价格，”该知事说。Wi还提出，济州旅游战略应从传统观光转向鼓励游客停留更久、沉浸于当地文化的体验。“过去，人们来济州是为了游览景点、观看各种事物。如今，他们来这里是为了放松并体验生活。有些游客会与家人在咖啡馆待上一整天，”他说。为丰富旅游产品，济州地方政府计划更充分地利用现有设施，包括Halla Gymnasium、会议设施和济州世界杯体育场，以承接更多文化演出。Wi表示，与其新建一座大型音乐场馆，不如优先营造让演出更频繁举行的环境；他指出，游客经常抱怨夜间可供参与的活动太少。济州地方政府还在探索利用停办学校、扩建工作度假设施，以鼓励游客在农村地区停留更久。“我们的旅游政策不应只让直接从事旅游业务的企业受益，”Wi说，“我们希望游客走进当地村庄和小巷，体验当地生活，使旅游经济收益能够在济州居民之间得到更均衡的分享。”",
-   "snippet_zh": ""
-  },
-  {
-   "title": "Naver to build 10 mega logistics centers by 2030, as it eyes strengthening of commerce biz",
-   "url": "https://www.koreatimes.co.kr/business/tech-science/20261210/naver-to-build-10-mega-logistics-centers-by-2030-as-it-eyes-strengthening-of-commerce-biz",
-   "domain": "koreatimes.co.kr",
-   "source": "koreatimes.co.kr",
-   "published": "Thu, 10 Dec 2026 08:47:02 GMT",
-   "_dt": 1796892422.0,
-   "ageDays": 0.02,
-   "summary": "Korean portal giant Naver said Thursday it plans to build 10 large logistics centers by 2030, as it steps up effort to strengthen its growing commerce business. Kim is also the head of Naver Logix, a new logistics affiliate created by the portal operator last month. Artificial intelligence (AI) and robotics technology will be deployed at Naver's fulfillment centers, which are set to be managed by software independently developed by the company, the executive explained.",
-   "summary_zh": "韩国门户网站巨头Naver周四表示，计划到2030年建设10座大型物流中心，以加强其不断增长的商业业务。这名高管还负责Naver Logix；这是该门户网站运营商上月成立的新物流子公司。他解释说，Naver的履约中心将部署人工智能（AI）和机器人技术，并由公司自主开发的软件进行管理。",
-   "summarySource": "fulltext",
-   "body": "Korean portal giant Naver said Thursday it plans to build 10 large logistics centers by 2030, as it steps up effort to strengthen its growing commerce business. Such plans were unveiled by Naver's chief operating officer (COO), Kim Bom-jun, at a media event held at the company's headquarters in Seongnam, south of Seoul. Kim is also the head of Naver Logix, a new logistics affiliate created by the portal operator last month. Under the strategy, the company will also expand its same-day and early-morning delivery services for the whole of the Seoul capital region by the end of next year. Artificial intelligence (AI) and robotics technology will be deployed at Naver's fulfillment centers, which are set to be managed by software independently developed by the company, the executive explained. \"We are reviewing the possibility of applying robot technology being tested in Saudi Arabia, and humanoid robots under development at Naver Labs, at the logistics sites,\" Kim added. The latest move by Naver is likely to challenge Coupang, which has built its dominant position in Korea through massive investments in its end-to-end logistics networks. Naver, meanwhile, created Naver Logix and appointed Kim, a former executive of Woowa Brothers, the local operator of the food-delivery app Baedal Minjok, as its inaugural head",
-   "bodyLevel": "fulltext",
-   "country": [
-    "kr"
-   ],
-   "topic": [
-    "pol"
-   ],
-   "tier": 4,
-   "actor": "第三方",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_koreatimes",
-   "title_zh": "Naver 计划到2030年建设10座大型物流中心，以加强商业业务",
-   "body_zh": "韩国门户网站巨头Naver于周四表示，计划到2030年建设10座大型物流中心，以加大力度发展其日益壮大的商业业务。Naver首席运营官（COO）金Bom-jun在公司位于首尔南部城南的总部举行的一场媒体活动上公布了这些计划。金还负责Naver Logix，这是该门户网站运营商上月成立的新物流子公司。根据该战略，公司还将在明年年底前将当日达和清晨配送服务扩大至整个首尔首都圈。该高管解释道，Naver的履约中心将部署人工智能（AI）和机器人技术，并由公司自主开发的软件进行管理。金补充说：“我们正在研究把正在沙特阿拉伯测试的机器人技术，以及Naver Labs正在开发的人形机器人，应用到物流站点的可能性。”Naver的 最新举措可能对Coupang构成挑战。Coupang通过在端到端物流网络上的巨额投资，在韩国建立了主导地位。与此同时，Naver成立了Naver Logix，并任命Woowa Brothers前高管金担任首任负责人。Woowa Brothers是本地食品配送应用Baedal Minjok的运营商。",
-   "snippet_zh": ""
-  },
-  {
-   "title": "Park Jin-young donates $35,000 to descendants of independence activists",
-   "url": "https://www.koreatimes.co.kr/entertainment/shows-dramas/20261210/park-jin-young-donates-35000-to-descendants-of-independence-activists",
-   "domain": "koreatimes.co.kr",
-   "source": "koreatimes.co.kr",
-   "published": "Thu, 10 Dec 2026 08:47:02 GMT",
-   "_dt": 1796892422.0,
-   "ageDays": 0.02,
-   "summary": "Singer and actor Park Jin-young has donated 51 million won ($35,000) to support descendants of Korean independence activists, inspired by his role in a historical drama set during Japan’s colonial rule of Korea. While preparing for and filming the series, Park explored his character’s identity and internal struggles, prompting him to reflect on the sacrifices of those who fought for Korea’s independence from Japanese colonial rule (1910-45).",
-   "summary_zh": "歌手兼演员朴智英捐赠了5100万韩元（35,000美元），用于支持韩国独立活动人士的后代；这一善举源于他在一部以日本殖民统治朝鲜时期为背景的历史剧中担任角色时产生的触动。在准备和拍摄该剧期间，朴智英深入探索其角色的身份认同与内心挣扎，促使他反思那些为争取朝鲜摆脱日本殖民统治（1910—1945年）而斗争的人士所作出的牺牲。",
-   "summarySource": "fulltext",
-   "body": "Singer and actor Park Jin-young has donated 51 million won ($35,000) to support descendants of Korean independence activists, inspired by his role in a historical drama set during Japan’s colonial rule of Korea. His agency, BH Entertainment, said Thursday that Park donated the money to Good Neighbors, an international nongovernmental organization dedicated to children’s rights. Park was inspired to make the donation after starring in the tvN drama “100 Days of Deception,” in which he plays Kim Tae-woong, a Korean interpreter working for the Japanese colonial administration under the Japanese name Sato Hideo. While preparing for and filming the series, Park explored his character’s identity and internal struggles, prompting him to reflect on the sacrifices of those who fought for Korea’s independence from Japanese colonial rule (1910-45). “Filming ‘100 Days of Deception’ gave me an opportunity to reflect once again on the noble sacrifices of those who devoted themselves to Korea’s independence,” Park said. “I hope my donation can offer some support to their descendants.” The funds will be used to provide scholarships and cover living and medical expenses for descendants of independence activists facing financial hardship in Korea. Good Neighbors works with local networks to provide tailored assistance in education, housing, health care and daily living expenses based on each family’s needs. Park’s gesture has drawn praise for extending the historical significance of his on-screen role into real-life action. This article from Xportsnews was adapted by a generative AI system and edited by The Korea Times",
-   "bodyLevel": "fulltext",
-   "country": [
-    "kr"
-   ],
-   "topic": [
-    "pol"
-   ],
-   "tier": 4,
-   "actor": "第三方",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_koreatimes",
-   "title_zh": "朴槿惠向独立活动人士的后代捐赠35,000美元",
-   "body_zh": "歌手兼演员朴振英向朝鲜独立运动人士的后代捐出5100万韩元（$35,000），以支持他们。他此前出演一部以日本殖民统治朝鲜时期为背景的历史剧，并从中受到触动。BH Entertainment事务所周四表示，朴振英将这笔钱捐给了Good Neighbors，这是一家致力于儿童权益的国际非政府组织。朴振英出演tvN剧集《欺骗100日》后萌生了捐款的念头。他在剧中饰演金泰勋，一名为日本殖民当局工作的朝鲜翻译，并使用日本名字佐藤英夫。在准备和拍摄该剧期间，朴振英深入探索了角色的身份与内心挣扎，促使他反思那些为朝鲜摆脱日本殖民统治（1910-45）而奋斗的人所作出的牺牲。朴振英说：“拍摄《欺骗100日》让我有机会再次反思那些为朝鲜独立奉献自己的人所做出的崇高牺牲。我希望这笔捐款能为他们的后代提供一些帮助。”这笔资金将用于为在韩国面临经济困难的独立运动人士后代提供奖学金，并承担其生活及医疗费用。Good Neighbors与当地网络合作，根据每个家庭的实际需求，在教育、住房、医疗保健和日常生活开支等方面提供有针对性的援助。朴振英的这一举动将银幕角色承载的历史意义延伸到了现实行动中，因而受到赞扬。这篇报道来自Xportsnews，由生成式人工智能系统改编，并由《韩国时报》编辑。",
-   "snippet_zh": ""
-  },
-  {
-   "title": "Seoul turns its city identity into fragrance with K-beauty brand UNOVE",
-   "url": "https://www.koreatimes.co.kr/lifestyle/trends/20261210/seoul-turns-its-city-identity-into-fragrance-with-k-beauty-brand-unove",
-   "domain": "koreatimes.co.kr",
-   "source": "koreatimes.co.kr",
-   "published": "Thu, 10 Dec 2026 08:47:02 GMT",
-   "_dt": 1796892422.0,
-   "ageDays": 0.02,
-   "summary": "Seoul is getting its own signature scent, as the city joins forces with Korean hair care brand UNOVE to turn its urban character into a limited-edition beauty collection aimed at consumers and international visitors. The Seoul Metropolitan Government said Thursday that the collaboration introduces two products featuring a newly developed fragrance called SEOUL, inspired by the city's energy and distinctive atmosphere.",
-   "summary_zh": "首尔正在打造属于自己的标志性香气。市政府与韩国洗护品牌 UNOVE 携手，将这座城市的特色转化为限量版美容产品系列，面向本地消费者和国际访客。首尔市政府周四表示，此次合作推出了两款采用全新开发香氛“SEOUL”的产品，其灵感来自这座城市的活力与独特氛围。",
-   "summarySource": "fulltext",
-   "body": "Seoul is getting its own signature scent, as the city joins forces with Korean hair care brand UNOVE to turn its urban character into a limited-edition beauty collection aimed at consumers and international visitors. The Seoul Metropolitan Government said Thursday that the collaboration introduces two products featuring a newly developed fragrance called SEOUL, inspired by the city's energy and distinctive atmosphere. The scent, named Fresh Peach & Magnolia, combines bergamot with sweet apple and peach notes, followed by delicate floral aromas and a soft musk finish. The collection includes a limited-edition Deep Damage Repair Hair Mask set and a travel kit containing three hair care products. The hair mask set, priced at 22,000 won ($15), comes with a specially designed square hair scrunchie inspired by \"bojagi,\" or traditional Korean wrapping cloth. The accessory features a glossy finish intended to evoke sunlight reflecting across Seoul and a shape that can also be worn like a scarf. The travel kit, priced at 17,500 won, contains a 40-milliliter hair mask, a 52-milliliter shampoo and a 10-milliliter hair oil, packaged in a pouch decorated with Seoul's official brand imagery. The products will be unveiled Friday at the Seoul My Soul Lounge in Gwanghwamun Square as part of the Seoul Winter Festival, where visitors can also try the collection. The lounge will operate daily from 5 p.m. to 11 p.m. through Jan. 10, showcasing Seoul-inspired beauty, fashion, food and lifestyle products. The collection will also be available at six Seoul My Soul shops and DDP Design Store locations beginning Friday, before reaching Olive Young's online and physical stores nationwide on Dec. 25. Additional online distribution through UNOVE's Naver brand store and KakaoTalk Gift will begin Jan. 4. “This collaboration was designed around the concept of helping people remember Seoul longer and more vividly through fragrance,\" said Kim Hyung-rae, head of Seoul's Public Relations Planning Bureau. This article was published with the assistance of generative AI and edited by The Korea Times",
-   "bodyLevel": "fulltext",
-   "country": [
-    "kr"
-   ],
-   "topic": [
-    "ene"
-   ],
-   "tier": 4,
-   "actor": "第三方",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_koreatimes",
-   "title_zh": "首尔借助美妆品牌UNOVE将城市特色化为香气",
-   "body_zh": "首尔将拥有自己的标志性香味。市政府与韩国洗护品牌UNOVE携手，将这座城市的都市特色打造为限量版美容产品系列，面向消费者和國際访客。首尔市政府星期四表示，此次合作推出两款采用全新开发香型SEOUL的产品，其灵感来自首尔的活力与独特氛围。这种名为“Fresh Peach & Magnolia”的香味将佛手柑与甜苹果、蜜桃香调融合，随后呈现细腻的花香，并以柔和的麝香气息收尾。产品系列包括一款限量版Deep Damage Repair Hair Mask套装，以及一个装有3款洗护产品的旅行套装。发膜套装售价22,000韩元（$15），附有一款特别设计的方形发圈，其灵感源自“bojagi”，即韩国传统包布。该配件采用亮面工艺，旨在呈现阳光映照首尔的效果，其造型也可作为围巾佩戴。旅行套装售价17,500韩元，内含40毫升发膜、52毫升洗发水和10毫升护发油，装在饰有首尔官方品牌形象的袋子里。这些产品将于星期五作为首尔冬季庆典的一部分，在光华门广场的Seoul My Soul Lounge揭幕，访客也可在那里体验该系列。休息厅每日下午5时至晚上11时运营，持续至1月10日，展示以首尔为灵感的美容、时尚、食品和生活方式产品。从星期五起，该系列还将在6家Seoul My Soul门店和DDP Design Store门店发售，随后于12月25日进入Olive Young在全韩的线上及实体店。1月4日起，UNOVE的Naver品牌店和KakaoTalk Gift还将通过线上渠道销售更多产品。首尔公共关系企划局局长Kim Hyung-rae表示：“此次合作以帮助人们通过香气更长久、更鲜明地记住首尔为理念。”本文在生成式人工智能协助下完成，并由《韩国时报》编辑。",
-   "snippet_zh": ""
-  },
-  {
-   "title": "[쇼츠] 방화복 불타는데도 사투 벌인 '현실판 슈퍼히어로'",
-   "url": "https://www.yna.co.kr/view/AKR20261210180500704",
-   "domain": "yna.co.kr",
-   "source": "yna.co.kr",
-   "published": "Thu, 10 Dec 2026 17:46:53 +0900",
-   "_dt": 1796892413.0,
-   "ageDays": 0.02,
-   "summary": "(서울=연합뉴스) 시뻘건 불길 속 방화복이 활활 타는데도 물러서지 않고 목숨 건 사투를 벌인 카자흐스탄의 20대 소방관이 대통령 훈장을 받았습니다. 현지 매체 텐그리뉴스 등에 따르면 지난 4일(현지시간) 오전 수도 아스타나의 코쉬카르바예프 거리에 있는 한 주거단지 아파트 3층에서 발생한 화재 현장에 아스타나 제10소방서 소속 다우렌 퉁가토프(28) 선임 소방구조대원이 다른 소방관들과 함께 투입됐습니다. 진압 도중 뜨거운 열기로 소방호스가 파열돼 물 공급이 끊기고 그의 방화복에까지 불이 옮겨붙어 활활 타올랐지만, 퉁가토프 소방관은 끝까지 물러서지 않고 화마와 맞섰습니다.",
-   "summary_zh": "（首尔＝韩联社）哈萨克斯坦一名20多岁消防员即使烈火灼烧、防护服熊熊燃烧仍毫不后退，与死神展开搏斗，最终获总统勋章。据当地媒体Tengri News等报道，当地时间4日上午，阿斯塔纳首都阿斯塔纳市Koshkarbayev街一处住宅区公寓3层发生火灾，阿斯塔纳第10消防局资深消防救援队员Dauren Tungutov（28）与多名消防员一同投入灭火。灭火过程中，猛烈热浪导致消防水带爆裂，供水中断，火焰甚至蔓延到他的防护服上并熊熊燃烧，但Tungutov消防员始终没有后退，与火海正面搏斗。",
-   "summarySource": "fulltext",
-   "body": "(서울=연합뉴스) 시뻘건 불길 속 방화복이 활활 타는데도 물러서지 않고 목숨 건 사투를 벌인 카자흐스탄의 20대 소방관이 대통령 훈장을 받았습니다. 현지 매체 텐그리뉴스 등에 따르면 지난 4일(현지시간) 오전 수도 아스타나의 코쉬카르바예프 거리에 있는 한 주거단지 아파트 3층에서 발생한 화재 현장에 아스타나 제10소방서 소속 다우렌 퉁가토프(28) 선임 소방구조대원이 다른 소방관들과 함께 투입됐습니다. 진압 도중 뜨거운 열기로 소방호스가 파열돼 물 공급이 끊기고 그의 방화복에까지 불이 옮겨붙어 활활 타올랐지만, 퉁가토프 소방관은 끝까지 물러서지 않고 화마와 맞섰습니다. 당시 한 목격자가 퉁가토프 소방관의 모습을 촬영한 영상이 소셜미디어에서 많은 사람들의 관심을 끌며 화제가 됐습니다. 네티즌들 사이에서는 '현실판 슈퍼히어로'라는 찬사가 쏟아졌습니다. 제보는 카카오톡 okjebo <저작권자(c) 연합뉴스, 무단 전재-재배포, AI 학습 및 활용 금지> 2026/12/10 17:46 송고 2026년12월10일 17시46분 송고",
-   "bodyLevel": "fulltext",
-   "country": [
-    "kr"
-   ],
-   "topic": [
-    "pol"
-   ],
-   "tier": 4,
-   "actor": "第三方",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_yonhap_kr",
-   "title_zh": "【短视频】消防服燃烧仍坚持说双关语的“现实版超级英雄”",
-   "body_zh": "（首尔＝韩联社）即使猛烈火焰已经烧到身上，穿着防火服的哈萨克斯坦消防员仍毫不退缩，奋不顾身地挽救生命，并获颁总统勋章。据当地媒体《坚格新闻》等报道，当地时间4日上午，阿斯塔纳市科什卡尔巴耶夫街一处住宅小区公寓3层发生火灾，阿斯塔纳第10消防局高级消防救援队员多伦·通加托夫（28）与其他消防员一同投入灭火行动。灭火过程中，猛烈热浪导致消防水带爆裂，供水中断，火焰甚至烧到他的防火服上，熊熊燃烧，但通加托夫消防员始终没有后退，与大火正面交锋。当时，一名目击者拍下通加托夫消防员事迹的视频在社交媒体上引起广泛关注，成为热门话题。网友纷纷称赞他为“现实版超级英雄”。报道由KakaoTalk okjebo发布 <版权所有(c) 韩联社，未经许可禁止转载、重新发布及用于人工智能训练和运用> 2026/12/10 17:46发稿 2026年12月10日17时46分发稿",
-   "snippet_zh": ""
-  },
-  {
-   "title": "Three million professionals employed by 2,500 GCCs in India: Report",
-   "url": "https://www.thehindu.com/news/cities/bangalore/three-million-professionals-employed-by-2500-gccs-in-india-report/article71798900.ece",
-   "domain": "thehindu.com",
-   "source": "thehindu.com",
-   "published": "Thu, 10 Dec 2026 14:16:47 +0530",
-   "_dt": 1796892407.0,
-   "ageDays": 0.02,
-   "summary": "Unlock these with Subscription As many as 2,500 Global Capability Centres (GCCs) in India, established by parent companies headquartered in 51 countries, employ 3,025,000 professions, across 13 business functions and 12 industries, finds a report unveiled by Bengaluru-based staffing and workforce solutions company, Quess Corp. According to the GCC Landscape 2026 Report, Bengaluru alone is home to 959,000 GCC professionals. However, with respect to formation of new GCCs, the report shows a different trend.",
-   "summary_zh": "订阅即可解锁全文。据总部位于班加罗尔的 staffing 和 workforce solutions 企业 Quess Corp 发布的一份报告，印度多达2,500家全球能力中心（GCC）由总部设在51个国家的母公司设立，雇用3,025,000名专业人员，涵盖13项业务职能和12个行业。《GCC Landscape 2026 Report》显示，仅班加罗尔就拥有959,000名GCC专业人员。然而，在新设GCC方面，该报告呈现出了不同的趋势。",
-   "summarySource": "fulltext",
-   "body": "Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription As many as 2,500 Global Capability Centres (GCCs) in India, established by parent companies headquartered in 51 countries, employ 3,025,000 professions, across 13 business functions and 12 industries, finds a report unveiled by Bengaluru-based staffing and workforce solutions company, Quess Corp. According to the GCC Landscape 2026 Report, Bengaluru alone is home to 959,000 GCC professionals. However, with respect to formation of new GCCs, the report shows a different trend. Of the 124 new centres that became operational in the past year, 48 were set up in Hyderabad as compared to 35 in Bengaluru. Ninety-one of the 124 were set up by companies establishing a GCC in India for the first time. Six hub cities, including Bengaluru, Delhi-NCR, Hyderabad, Pune, Chennai and Mumbai, hold 88.4% of India’s GCC workforce. Beyond the hubs, smaller cities such as Thiruvananthapuram, Coimbatore, Kochi, Kolkata, Ahmedabad, and Vadodara account for 117,000 professionals, with each city developing around a distinct industry. The report finds BFSI sector employing the largest number of GCC professionals at 755,000, followed by Technology & Software with 701,000. North American and European companies together account for 91.8% of the workforce. The GCC mandate now extends well beyond technology, with 46.7% of the workforce employed outside technology and engineering, points out the report. “Many centres now run business functions for their parent companies alongside technology work, rather than serving as technology delivery units alone,” it reads. Professionals across industries have picked up data and AI, albeit unevenly. In BFSI, the sector employing the largest number of GCC workers, the gap is prominent. Among the 461,000 professionals in the sector, only 15.2% list Data & AI skills. While Technology & Software leads at 19.6%, Consumer (17.9%), Professional Services (16.4%) and Semiconductors & Electronics (15.6%) also sits above the average. Meanwhile Industrial & Manufacturing (11.2%) and Construction & Real Estate trails in terms of data and AI skills. The report also shows how the GCCs built scale over time. The 49 mega GCCs account for 32.2% of the workforce, and 25 of them were set up before the year 2000. However, 480 mid-sized GCCs employ 35.0%, more than the mega tier. Centres established before year 2000 average 2,400 professionals, against 341 for those set up since 2020. “India’s GCCs reaching 2,500 centres and 3 million professionals is a defining milestone, but it is far from the peak. In the past year alone, 124 new centres became operational. The ecosystem is now not only large but also deeply experienced and broad in the work it does: 85.2% of GCC professionals have four or more years of experience, 46.7% work outside technology and engineering, and 461,000 hold Data & AI skills, a capability that has spread well beyond technology companies,” said Kapil Joshi, CEO - IT Solutions, Quess Corp. “With 1,341 Forbes Global 2000 companies yet to set up a GCC in India, the next wave will depend on continued inflows from the US and Europe, with Japanese companies playing a key role in this phase. It will mark a shift from capability to ownership, as GCCs move from delivering work for their parent companies to owning entire functions, products, and data and AI platforms end to end,” he added. Comments have to be in English, and in full sentences. They cannot be abusive or personal. Please abide by our community guidelines for posting your comments. We have migrated to a new commenting platform. If you are already a registered user of The Hindu and logged in, you may continue to engage with our articles. If you do not have an account please register and login to post comments. Users can access their older comments by logging into their accounts on Vuukle",
-   "bodyLevel": "fulltext",
-   "country": [
-    "in",
-    "eu"
-   ],
-   "topic": [
-    "pol"
-   ],
-   "tier": 4,
-   "actor": "第三方",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_thehindu",
-   "title_zh": "报告：印度海湾合作委员会国家的2,500家企业雇用了300万名专业人士",
-   "body_zh": "订阅可解锁《The Hindu》高级版故事、社论、观点等更多内容，订阅还可享受其他多项权益。总部设在班加罗尔的 staffing 与人才解决方案公司 Quess Corp 发布的一份报告发现，印度已有多达 2,500 家全球能力中心（GCC），这些中心由总部位于 51 个国家的母公司设立，雇用 3,025,000 名专业人员，业务涵盖 13 项职能和 12 个行业。据《GCC Landscape 2026 Report》，仅班加罗尔一地就有 959,000 名 GCC 专业人员。然而在新设 GCC 方面，报告显示出了不同的趋势。在过去一年投入运营的 124 家新中心中，海得拉巴有 48 家，班加罗尔则为 35 家。这 124 家中有 91 家是由首次在印度设立 GCC 的公司建立的。包括班加罗尔、德里-国家首都辖区、海得拉巴、浦那、金奈和孟买在内的六个枢纽城市，集中了印度 88.4% 的 GCC 从业人员。在这些枢纽之外，蒂鲁瓦纳南塔普拉姆、哥印白陀、科钦、加尔各答、艾哈迈达巴德和巴罗达等较小城市共有 117,000 名专业人员，每个城市都在围绕一种独特产业发展。报告发现，BFSI（银行、金融服务与保险）行业雇用的 GCC 专业人员最多，达 755,000 人，其次是科技与软件行业，为 701,000 人。北美和欧洲公司合计占从业人数的 91.8%。报告指出，GCC 的职能范围如今已远远超出技术领域，46.7% 的从业人员从事科技与工程以外的工作。报告称：“如今许多中心在承担科技业务的同时，也为母公司运营各项业务职能，而不只是充当技术交付单位。”各行业专业人员对数据和人工智能的掌握程度参差不齐。在雇用 GCC 员工最多的 BFSI 行业，这一差距尤为明显。该行业的 461,000 名专业人员中，只有 15.2% 具备数据与人工智能技能。科技与软件行业以 19.6% 居首，消费行业（17.9%）、专业服务（16.4%）以及半导体与电子行业（15.6%）也高于平均水平。与此同时，工业与制造（11.2%）以及建筑与房地产行业在数据与人工智能技能方面相对落后。报告还显示了 GCC 如何随时间发展壮大。49 家超大型 GCC 占从业人数的 32.2%，其中 25 家是在 2000 年之前设立的。而 480 家中型 GCC 雇用了 35.0% 的人员，超过超大型层级。2000 年之前设立的中心平均拥有 2,400 名专业人员，而 2020 年以来设立的中心平均为 341 人。Quess Corp IT Solutions 首席执行官 Kapil Joshi 表示：“印度 GCC 达到 2,500 家中心、300 万名专业人员，这是一个里程碑，但远未到顶。仅在过去一年，就有 124 家新中心投入运营。这一生态体系如今不仅规模庞大，而且经验丰富、业务广泛：85.2% 的 GCC 专业人员拥有四年及以上从业经验，46.7% 从事科技与工程以外的工作，461,000 人具备数据与人工智能技能，这一能力已远远扩展到科技公司之外。”“在《福布斯》全球 2000 强公司中，还有 1,341 家尚未在印度设立 GCC，下一波浪潮将取决于来自美国和欧洲的持续流入，日本公司将在这一阶段发挥关键作用。这将标志着从能力中心到拥有权的转变，GCC 将从为母公司交付工作，转向端到端地拥有完整的职能、产品以及数据和人工智能平台，”他补充道。评论须以英文撰写，并且必须是完整的句子。评论不得含有辱骂性内容或针对个人的言论。请遵守我们的社区评论准则。我们已迁移至新的评论平台。如果您已是《The Hindu》的注册用户并已登录，可继续参与我们文章的讨论。若您尚无账户，请注册并登录后再发表评论。用户登录后可在此查看以往发表的评论",
-   "snippet_zh": ""
-  },
-  {
-   "title": "Group launches platform to track death row inmates, wants death penalty removed from constitution",
-   "url": "https://www.premiumtimesng.com/news/more-news/931417-group-launches-platform-to-track-death-row-inmates-wants-death-penalty-removed-from-constitution.html",
-   "domain": "premiumtimesng.com",
-   "source": "Premium Times（尼日利亚）",
-   "published": "Thu, 10 Dec 2026 08:46:42 +0000",
-   "_dt": 1796892402.0,
-   "ageDays": 0.02,
-   "summary": "A human rights organisation, Hope Behind Bars Africa , has launched a data-driven platform to track Nigeria’s death row population, new death sentences, executions, commutations and appeals, to improve research and strengthen evidence-based advocacy against capital punishment. The platform, named the HBBA Death Penalty Transparency Monitor, was unveiled on Wednesday in Abuja as part of the organisation’s efforts to improve access to reliable information on the application of the death penalty in Nigeria.",
-   "summary_zh": "人权组织 Hope Behind Bars Africa 推出一个以数据为依据的平台，用于追踪尼日利亚死囚人数、新判死刑案件、死刑执行、减刑和上诉情况，以改进研究并加强反对死刑的循证倡导工作。该平台名为“HBBA死刑透明度监测平台”，于星期三在阿布贾揭幕，是该组织努力改善尼日利亚死刑执行情况相关信息获取渠道的一部分。",
-   "summarySource": "fulltext",
-   "body": "A human rights organisation, Hope Behind Bars Africa , has launched a data-driven platform to track Nigeria’s death row population, new death sentences, executions, commutations and appeals, to improve research and strengthen evidence-based advocacy against capital punishment. The platform, named the HBBA Death Penalty Transparency Monitor, was unveiled on Wednesday in Abuja as part of the organisation’s efforts to improve access to reliable information on the application of the death penalty in Nigeria. The platform indicated that Nigeria has an estimated 3,833 people under death sentence as of the end of 2025, with more death sentences imposed since the beginning of 2026. It also estimated that the annual cost of feeding inmates on death row stands at N1.574 billion, equivalent to $1.156 million. The organisation calculated the figure using federal government data on feeding inmates. The platform also provides data on inmates sentenced to death across different states in the country. The data showed that Nigeria has not recorded a known judicial execution since 23 December 2016, when three prisoners were executed in Edo State. On 23 December this year, Nigeria will mark 10 consecutive years without a recorded judicial execution. Despite the absence of executions over the past decade, the death penalty remains part of Nigeria’s legal system, and courts continue to impose death sentences, leaving thousands of inmates on death row under the threat of execution. In November, an FCT High Court in Zuba sentenced Jennifer Tsembe and Solomon Abuh to death by hanging for the murder of Stephanie Terungwa, a 26-year-old member of the National Youth Service Corps (NYSC). In October, three men were sentenced to death for their involvement in the kidnapping of two Catholic priests. Earlier, in June, a Federal High Court in Abuja sentenced four men to death by hanging for their involvement in the 2022 attack on St Francis Catholic Church in Owo, Ondo State. The continued use of the death penalty is provided for under Section 33(1) of the 1999 Constitution, which guarantees the right to life but makes an exception for the execution of a court sentence following conviction for a criminal offence. Several offences attract the death penalty under Nigeria’s federal and state laws. They include murder, armed robbery, treason and certain forms of culpable homicide. Some states have also introduced capital punishment for offences such as kidnapping. In the 12 northern states operating Sharia criminal law, additional offences may attract the death penalty. Although executions have not been carried out for nearly a decade, Nigerian courts have continued to impose death sentences. This has resulted in thousands of inmates awaiting execution in correctional facilities across the country. According to the European Union Agency for Asylum, Nigeria had more than 3,413 people on death row at the end of 2023, while the Nigeria Correctional Service put the figure at 3,504 as of April 2024. The absence of executions is generally described as a de facto moratorium, rather than a formal abolition of capital punishment. This means that although the government has refrained from carrying out executions, the courts retain the power to impose death sentences and the punishment remains in the country’s statute books. Nigeria is also yet to ratify the Second Optional Protocol to the International Covenant on Civil and Political Rights, an international treaty that commits participating countries to abolishing the death penalty. Speaking at the launch, Hope Behind Bars Africa Executive Director Funke Adeoye urged the National Assembly to amend the Penal Code and Criminal Code to abolish the death penalty. She said lawmakers should also consider removing the mandatory death sentence for homicide offences if they were unwilling to abolish capital punishment entirely. This, she said, would give judges the discretion to determine appropriate sentences based on the circumstances of individual cases. “There are bills before the National Assembly. There is a bill to amend the constitution. There is also a bill to amend the Penal Code and the Criminal Code to remove the death penalty or to abolish the death penalty. “And then in the least case, if we are not removing the death penalty, we could at most remove the mandatory death sentence so that judges across Nigeria have that discretion, looking at the various facts of the case presented, as against a mandatory death sentence that says if you have killed somebody, then you have to be killed,” she said. Ms Adeoye also called on state governments and legislatures to take steps towards abolishing the death penalty at the state level. She explained that, apart from treason, which falls under federal jurisdiction, most offences that attract the death penalty are covered by state laws. “More importantly, I think the state governments as well have a role to play because when you look at our laws, a lot of… apart from the offence of treason, which is federal, every other law that carries the death sentence is state in nature. So the state government and state legislators also have a role to play in the abolishment of the death penalty,” she said. Ms Adeoye said the organisation was not opposed to punishing people for crimes but argued that justice should not necessarily end with another death. She also raised concerns about wrongful convictions, warning that executions would constitute an irreversible punishment with no possibility of remedy if the justice system made a mistake. The launch also featured a panel discussion examining Nigeria’s continued retention of the death penalty, 10 years after its last recorded judicial execution. The panellists included Chino Obiagwu, executive director of the Legal Defence and Assistance Project (LEDAP); Uchechi Dibiaezue, a lecturer at Philomath University; and Amihere Edifice, a researcher at Lawyers Without Borders. Mr Obiagwu, a Senior Advocate of Nigeria (SAN), stressed the need for Nigeria to abolish capital punishment, referencing South Africa as an example of a country that has abolished the death penalty. He urged non-governmental organisations (NGOs) to challenge the constitutional provisions that permit capital punishment and to engage the government on the need for greater transparency in exercising the prerogative of mercy. Ms Dibiaezue advocated increased public awareness of the need to abolish the death penalty. She also urged NGOs to engage prosecutors and other state actors, arguing that prosecutors play a significant role in seeking death sentences against defendants. Ms Edifice, meanwhile, identified poverty as a significant factor contributing to convictions, arguing that many inmates in correctional centres across the country could not afford competent legal representation during their trials. She suggested that the inability of indigent defendants to secure adequate legal representation could expose them to unjust outcomes, including wrongful convictions and death sentences",
-   "bodyLevel": "fulltext",
-   "country": [
-    "ng"
-   ],
-   "topic": [
-    "pol"
-   ],
-   "tier": 4,
-   "actor": "第三方",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_premiumtimes",
-   "title_zh": "某团体推出追踪死刑犯的平台，并要求从宪法中废除死刑",
-   "body_zh": "人权组织 Hope Behind Bars Africa 推出一个以数据为依据的平台，用于追踪尼日利亚死囚人数、新判死刑案件、处决、减刑及上诉情况，以改进研究并强化反对死刑的循证倡导。该平台名为“HBBA死刑透明度监测平台”，于周三在阿布贾揭幕，是该组织为改善尼日利亚死刑适用情况相关可靠信息的获取而采取的一项举措。平台数据显示，截至2025年底，尼日利亚估计有3,833人处于死刑之下；自2026年初以来，被判处死刑的人数又有所增加。平台还估计，每年用于为死囚提供伙食的成本为N1.574 billion，相当于$1.156 million。该组织根据联邦政府发布的死囚伙食开支数据计算得出这一数字。该平台还提供尼日利亚各州死囚人数的数据。数据显示，自2016年12月23日埃多州处决三名囚犯以来，尼日利亚已有近10年没有记录在案的司法处决。今年12月23日，尼日利亚将迎来连续10年没有记录在案的司法处决。尽管过去十年没有执行死刑，死刑仍是尼日利亚法律体系的一部分，法院继续判处死刑，使数千名死囚在矫正机构中等待处决。今年11月，祖巴的一所联邦首都地区高等法院因杰妮弗·岑贝和所罗门·阿布谋杀26岁的国家青年服务团（NYSC）成员斯蒂芬妮·特伦瓜，判处两人绞刑。今年10月，三名男子因参与绑架两名天主教神父而被判处死刑。更早前的6月，阿布贾的一所联邦高等法院因四名男子参与2022年在翁多州奥沃的圣方济各天主教堂遇袭事件，判处四人绞刑。1999年《宪法》第33(1)条规定可以继续使用死刑；该条保障生命权，但将依据刑事罪行定罪后执行法院判处的死刑列为例外。尼日利亚联邦法律和州法律规定的多项罪行可判处死刑，包括谋杀、持枪抢劫、叛国罪及某些类型的失杀罪。一些州还将绑架等罪行纳入死刑范围。在实行伊斯兰教法刑法的北部12个州，其他罪行也可能被判处死刑。尽管近十年来没有执行死刑，尼日利亚法院仍持续判处死刑，导致全国各地数千名囚犯在矫正设施中等待处决。欧盟庇护署称，截至2023年底，尼日利亚有超过3,413名死囚；尼日利亚惩教署则将截至2024年4月的数字列为3,504人。停止执行死刑通常被称为事实上的暂停，而不是正式废除死刑。这意味着，尽管政府不再执行死刑，法院仍保有判处死刑的权力，死刑也仍保留在该国的成文法中。尼日利亚迄今尚未批准《公民权利和政治权利国际公约第二任择议定书》；该国际公约要求缔约国废除死刑。Hope Behind Bars Africa 执行主任 Funke Adeoye 在平台启动仪式上敦促国民议会修订《刑法》和《刑事诉讼法典》，废除死刑。她说，如果议员不愿彻底废除死刑，也应考虑取消针对杀人罪的强制死刑判决。她表示，这将赋予法官根据个案情况酌情确定适当刑罚的自由裁量权。国民议会目前审议着多项法案，其中包括一项修宪法案，也有一项修改《刑法》和《刑事诉讼法典》、取消或废除死刑的法案。她说：“即使在最坏的情况下，如果我们不取消死刑，也至少可以取消强制死刑判决，让尼日利亚各地的法官能够审视案件呈现的各种事实，再酌情量刑，而不是适用‘只要你杀了人，就必须把你处死’的强制死刑判决。”Adeoye女士还呼吁各州政府和州议会采取行动，在州一级推动废除死刑。她解释说，除了属于联邦管辖范围的叛国罪之外，大多数可判处死刑的罪行都规定在州法律中。她说：“更重要的是，我认为州政府也有责任发挥作用，因为审视我们的法律可以看出，除了属于联邦管辖的叛国罪之外，其他所有规定死刑的法律都属于州法性质。因此，州政府和州议员同样有责任推动废除死刑。”Adeoye女士表示，该组织并不反对惩罚犯罪人员，但主张司法裁决不应必然以另一人的死亡告终。她还提出对错误定罪的担忧，警告称，如果司法体系出现错误，执行死刑将造成无法挽回且无从补救的惩罚。启动活动还安排了专题小组讨论，审视尼日利亚在最后一次有记录在案的司法处决10年后继续保留死刑的问题。与会者包括法律辩护与援助项目（LEDAP）执行主任 Chino Obiagwu、Philomath University讲师 Uchechi Dibiaezue，以及 Lawyers Without Borders研究员 Amihere Edifice。尼日利亚资深大律师（SAN）Obiagwu先生强调，尼日利亚有必要废除死刑，并以已废除死刑的南非为例。他敦促非政府组织（NGO）挑战允许死刑的宪法条款，并就政府提高行使赦免权时的透明度开展对话。Dibiaezue女士主张加强公众对废除死刑必要性的认识。她还敦促NGO与检察机关及其他国家行为体接触，指出检察机关在寻求判被告死刑方面发挥着重要作用。与此同时，Edifice女士指出，贫困是导致定罪的重要因素，许多在全国各地矫正中心服刑的囚犯无力在审判期间负担称职的法律代理。她认为，无力贫困被告人获得充分法律代理，可能使其面临不公正结果，包括错误定罪和死刑判决",
-   "snippet_zh": ""
-  },
-  {
-   "title": "김상욱 울산시장, 지방노동감독 인건비 국비 지원 정부에 건의",
-   "url": "https://www.yna.co.kr/view/AKR20261210177300057",
-   "domain": "yna.co.kr",
-   "source": "yna.co.kr",
-   "published": "Thu, 10 Dec 2026 17:46:41 +0900",
-   "_dt": 1796892401.0,
-   "ageDays": 0.02,
-   "summary": "(울산=연합뉴스) 허광무 기자 = 울산시는 김상욱 시장이 10일 충북 청주 오스코에서 열린 제11회 중앙지방협력회의에서 지방정부로 이양된 노동감독 업무 인건비를 국비로 지원해 줄 것을 건의했다고 밝혔다. 이날 회의에서는 지방재정 확충 방안에 대한 안건이 보고됐는데, 김 시장은 자유토론 순서에서 지방노동감독 업무의 재정 부담 문제를 제기했다. 울산시에 따르면 이달 8일 '노동감독관 직무집행법'이 시행되면서 국가 사무인 노동감독 업무 일부가 지방정부에 위임됐고, 시는 내년 4월부터 상시근로자 30명 미만 사업장 6만3천94곳을 대상으로 지방노동감독 업무를 맡는다.",
-   "summary_zh": "（蔚山=韩联社）许光武记者报道：蔚山市长金相赫10日在忠北清州奥斯科举行的第11届中央地方协作会议上提出，建议由国家财政支援已移交给地方政府的劳动监察业务经费。当天会议汇报了充实地方财政的议题，金市长在自由讨论环节提出了地方劳动监察业务的财政负担问题。据蔚山市介绍，随着《劳动监察官职务执行法》于本月8日施行，作为国家事务的劳动监察业务有一部分被委托给地方政府，市政府将从明年4月起对63094家员工不足30人的常驻企业实施地方劳动监察。",
-   "summarySource": "fulltext",
-   "body": "(울산=연합뉴스) 허광무 기자 = 울산시는 김상욱 시장이 10일 충북 청주 오스코에서 열린 제11회 중앙지방협력회의에서 지방정부로 이양된 노동감독 업무 인건비를 국비로 지원해 줄 것을 건의했다고 밝혔다. 이날 회의에서는 지방재정 확충 방안에 대한 안건이 보고됐는데, 김 시장은 자유토론 순서에서 지방노동감독 업무의 재정 부담 문제를 제기했다. 울산시에 따르면 이달 8일 '노동감독관 직무집행법'이 시행되면서 국가 사무인 노동감독 업무 일부가 지방정부에 위임됐고, 시는 내년 4월부터 상시근로자 30명 미만 사업장 6만3천94곳을 대상으로 지방노동감독 업무를 맡는다. 이를 위해 시는 노동 기준과 산업안전 분야 사업장 감독, 특별사법경찰 업무 등을 수행할 '노동안전감독과'를 3개 팀, 19명 규모로 신설해 내년부터 운영한다. 2028년 이후에는 근로 기준 분야 9명과 산업안전 감독 분야 31명 등 총 40명까지 인력을 단계적으로 늘릴 계획이다. 그러나 국가 위임 사무임에도 정작 국비 지원은 운영비의 70%에 그치고, 핵심 비용인 인건비는 전액 지방비로 부담해야 하는 실정이라고 시는 강조했다. 실제로 내년도 울산시 본예산안에는 지방노동감독 인건비 약 19억원이 전액 시비로 편성됐으며, 운영비 약 1억2천만원 중 국비 지원액은 약 8천만원 수준이다. 이에 김 시장은 \"노동감독은 국가가 지방에 맡긴 사무인 만큼 재정 부담도 국가가 책임 있게 나눠야 한다\"며 \"지방정부마다 재정 여건이 달라 감독 인력 확보에 차이가 생기지 않도록 인건비를 국고보조금으로 지원해 달라\"고 건의했다. 이와 함께 김 시장은 소방관과 경찰관의 외상 후 스트레스 장애 문제와 자살 예방을 위한 국가 차원 체계적 대책 마련 등도 요청했다. 제보는 카카오톡 okjebo <저작권자(c) 연합뉴스, 무단 전재-재배포, AI 학습 및 활용 금지> 2026/12/10 17:46 송고 2026년12월10일 17시46분 송고 (청주=연합뉴스) 신준희 기자 = 이재명 대통령이 10일 청주에서 열린 제11회 중앙지방협력회의에 참석해 발언하고 있다. 2026.12.10 hama@yna.co.kr",
-   "bodyLevel": "fulltext",
-   "country": [
-    "af"
-   ],
-   "topic": [
-    "pol"
-   ],
-   "tier": 4,
-   "actor": "第三方",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_yonhap_kr",
-   "title_zh": "蔚山市长金相旭向政府提议，由国家财政承担地方劳动监督机构的人工费用",
-   "body_zh": "（蔚山=韩联社）记者许光무（译名：许光武）报道：蔚山市市长金相锡10日在忠清北道清州大韩国际会议中心（오스코，音译「奥斯科」）举行的第11届中央地方协作会议上表示，将向中央政府建议，由国费支援移交给地方政府的劳动监察业务的人事费用。当天会议报告了充实地方财政的议题，金市长在自由讨论环节提出了地方劳动监察业务的财政负担问题。据蔚山市介绍，随着《劳动监察官职务执行法》于本月8日施行，原来由国家事务官承担的部分劳动监察业务被委托给地方政府，市政府将从明年4月起，负责对常时劳动者不足30人的营业场所共6万3千94处实施地方劳动监察。为此，市政府将新设3个班、共19人规模的「劳动安全监察科」，负责劳动标准和产业安全领域的作业场所监察、特别司法警察业务等，并从明年起投入运行。2028年以后，计划将人员逐步增加至劳动标准领域9人、产业安全监察领域31人，合计40人。然而市政府强调，即便这属于国家委托的事务，国费支援也仅占运营费的70%，作为核心费用的人事费却必须全额由地方财政负担。事实上，明年蔚山市的初预算案中，地方劳动监察人事费用约19亿韩元全部由市财政承担，运营费约1亿2千万元中，国费支援额仅约8千万元水平。对此金市长表示：「劳动监察既然是国家委托给地方的事务，财政负担也应由国家负责任地分担」并建议「希望以国库补助金的形式支援人事费用，以免各地方政府财政状况不一，导致监察人员配备出现差异」。与此同时，金市长还请求国家层面出台系统性对策，以应对消防员和警察的创伤后应激障碍问题以及防止自杀等。报道请通过KakaoTalk okjebo发送（版权所有(c) 韩联社，未经许可禁止转载・再发布，禁止用于AI学习及利用）2026/12/10 17:46发布。2026年12月10日17时46分发布（清州=韩联社）记者申俊熙报道：李在明总统10日出席在清州举行的第11届中央地方协作会议并发表讲话。2026.12.10 hama@yna.co.kr",
-   "snippet_zh": ""
-  },
-  {
-   "title": "2027: Bauchi PRP gov candidate pledges to strengthen traditional institutions",
-   "url": "https://punchng.com/2027-bauchi-prp-gov-candidate-pledges-to-strengthen-traditional-institutions/",
-   "domain": "punchng.com",
-   "source": "Punch（尼日利亚）",
-   "published": "Thu, 10 Dec 2026 08:44:52 +0000",
-   "_dt": 1796892292.0,
-   "ageDays": 0.02,
-   "summary": "Bauchi PRP governorship candidate Shehu Buba pledges to strengthen traditional institutions and work with rulers on peace and development if elected in 202 Read More: https://punchng.com/2027-bauchi-prp-gov-candidate-pledges-to-strengthen-traditional-institutions/",
-   "summary_zh": "包奇州人民进步党州长候选人谢胡·布巴承诺，如果他在2027年当选，将加强传统制度，并与地方统治者合作推动和平与发展。阅读更多：https://punchng.com/2027-bauchi-prp-gov-candidate-pledges-to-strengthen-traditional-institutions/",
-   "summarySource": "fulltext",
-   "body": "Bauchi PRP governorship candidate Shehu Buba pledges to strengthen traditional institutions and work with rulers on peace and development if elected in 202 Read More: https://punchng.com/2027-bauchi-prp-gov-candidate-pledges-to-strengthen-traditional-institutions/",
-   "bodyLevel": "excerpt",
-   "country": [
-    "ng"
-   ],
-   "topic": [
-    "pol"
-   ],
-   "tier": 4,
-   "actor": "第三方",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_punchng",
-   "title_zh": "2027年：包奇州人民进步党州长候选人承诺加强传统机构",
-   "body_zh": "包奇州人民进步党州长候选人谢胡·布巴承诺，如果他在2027年当选，将加强传统制度，并与地方统治者合作推动和平与发展。阅读更多：https://punchng.com/2027-bauchi-prp-gov-candidate-pledges-to-strengthen-traditional-institutions/",
-   "snippet_zh": ""
-  },
-  {
-   "title": "\"지방재정 정상화 시급\"…국회서 학계·시민단체 세미나",
-   "url": "https://www.yna.co.kr/view/AKR20261210179100061",
-   "domain": "yna.co.kr",
-   "source": "yna.co.kr",
-   "published": "Thu, 10 Dec 2026 17:41:21 +0900",
-   "_dt": 1796892081.0,
-   "ageDays": 0.02,
-   "summary": "(수원=연합뉴스) 최종호 기자 = 경기연구원은 10일 국회의원회관에서 '지방재정 정상화를 위한 재정 분권 확대 요구 학계-시민사회 공동 세미나'",
-   "summary_zh": "（水原=韩联社）记者郑最终浩= 京畿研究院于10日在国会议员会馆举办“扩大财政分权以实现地方财政正常化”学术界与市民社会联合研讨会",
-   "summarySource": "index",
-   "body": "(수원=연합뉴스) 최종호 기자 = 경기연구원은 10일 국회의원회관에서 '지방재정 정상화를 위한 재정 분권 확대 요구 학계-시민사회 공동 세미나'",
-   "bodyLevel": "excerpt",
-   "country": [
-    "af"
-   ],
-   "topic": [
-    "pol"
-   ],
-   "tier": 4,
-   "actor": "第三方",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_yonhap_kr",
-   "title_zh": "“地方财政正常化迫在眉睫”……国会在学术界与市民团体举行研讨会",
-   "body_zh": "（水原=韩联社）记者郑最终浩= 京畿研究院于10日在国会议员会馆举办“扩大财政分权以实现地方财政正常化”学术界与市民社会联合研讨会",
-   "snippet_zh": ""
-  },
-  {
-   "title": "PM Modi four-nation tour LIVE updates: Modi to land in Prague today, first visit to Czech Republic by Indian PM",
-   "url": "https://www.thehindu.com/news/international/pm-modi-four-nation-tour-departure-czech-republic-prague-us-canada-belgium-live-updates-december-10-2026/article71798257.ece",
-   "domain": "thehindu.com",
-   "source": "thehindu.com",
-   "published": "Thu, 10 Dec 2026 14:10:16 +0530",
-   "_dt": 1796892016.0,
-   "ageDays": 0.02,
-   "summary": "During the eight-day tour, the Prime Minister will attend the G20 Summit in the U.S., hold bilateral meetings with his counterparts in the Czech Republic and Canada, and meet the European Union leadership in Belgium",
-   "summary_zh": "在为期八天的访问期间，总统将在美国出席二十国集团峰会，与捷克共和国和加拿大的 counterparts 举行双边会晤，并在比利时会见欧盟领导层。",
-   "summarySource": "index",
-   "body": "During the eight-day tour, the Prime Minister will attend the G20 Summit in the U.S., hold bilateral meetings with his counterparts in the Czech Republic and Canada, and meet the European Union leadership in Belgium",
-   "bodyLevel": "excerpt",
-   "country": [
-    "in"
-   ],
-   "topic": [
-    "pol"
-   ],
-   "tier": 4,
-   "actor": "第三方",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_thehindu",
-   "title_zh": "莫迪总理四国访问最新消息：莫迪今日抵达布拉格，成为首位访问捷克的印度总理",
-   "body_zh": "在为期八天的访问期间，总统将在美国出席二十国集团峰会，与捷克共和国和加拿大的 counterparts 举行双边会晤，并在比利时会见欧盟领导层。",
-   "snippet_zh": ""
-  },
-  {
-   "title": "Goldfields Tarkwa mining lease, Section 44 and the Bill Ghana pays later",
-   "url": "https://www.myjoyonline.com/goldfields-tarkwa-mining-lease-section-44-and-the-bill-ghana-pays-later/",
-   "domain": "myjoyonline.com",
-   "source": "MyJoyOnline（加纳）",
-   "published": "Thu, 10 Dec 2026 08:38:13 +0000",
-   "_dt": 1796891893.0,
-   "ageDays": 0.02,
-   "summary": "Over the past year, the renewal of Gold Fields' five Tarkwa mining leases, which expire in April 2027, has drawn comment from multiple stakeholders and citizens. In May 2026, the Institute of Economic Affairs (IEA) said Ghana should not renew the lease and should allocate it elsewhere. The Ghana First Alliance has made the same call in public protests.",
-   "summary_zh": "过去一年，Gold Fields公司即将于2027年4月到期的5项Tarkwa采矿租约续期一事，引起了多方利益相关者和公众的议论。2026年5月，经济事务研究所（IEA）表示，加纳不应续签这些租约，而应将其另行分配。Ghana First Alliance也在公开抗议中提出了同样要求。",
-   "summarySource": "index",
-   "body": "Over the past year, the renewal of Gold Fields' five Tarkwa mining leases, which expire in April 2027, has drawn comment from multiple stakeholders and citizens. Traditional authorities and councils, civil society groups, think tanks, social commentators, media bloggers, political actors and duty bearers have expressed their diverse understanding and interests. In May 2026, the Institute of Economic Affairs (IEA) said Ghana should not renew the lease and should allocate it elsewhere. The Ghana First Alliance has made the same call in public protests. On 4 November 2026, the Wassa Fiase Traditional Council asked Government to refuse renewal. Some of these voices have set out evidence for or against renewal. Others have taken a nationalist line: the land is ours, so the lease should end",
-   "bodyLevel": "excerpt",
-   "country": [
-    "gh"
-   ],
-   "topic": [
-    "min",
-    "pol"
-   ],
-   "tier": 4,
-   "actor": "第三方",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_myjoyonline",
-   "title_zh": "Goldfields 的 Tarkwa 采矿租约、第44条款以及加纳日后偿付的账单",
-   "body_zh": "过去一年，Gold Fields旗下五座塔尔夸瓦矿场的采矿租约即将于2027年4月到期，其续期事宜引发了多名利益相关者和市民的评论。传统首领和议会、公民社会团体、智库、社会评论人士、媒体博主、政治人士及公职人员均表达了各自不同的理解与诉求。2026年5月，经济事务研究所（IEA）表示，加纳不应续签租约，而应将该矿场另行分配。Ghana First Alliance也在公开集会上提出了同样要求。2026年11月4日，Wassa Fiase传统议会请求政府拒绝续签。部分声音列举了支持或反对续签的证据，另一些声音则采取民族主义立场：土地属于我们，因此租约应当终止……",
-   "snippet_zh": ""
-  },
-  {
-   "title": "Poursuite des travaux de la 2è Session ordinaire du CCR : Le ministre des Affaires Étrangères présente la refondation de la diplomatie nigérienne",
-   "url": "https://www.lesahel.org/poursuite-des-travaux-de-la-2e-session-ordinaire-du-ccr-le-ministre-des-affaires-etrangeres-presente-la-refondation-de-la-diplomatie-nigerienne/",
-   "domain": "lesahel.org",
-   "source": "Le Sahel（尼日尔官方报·法语）",
-   "published": "Thu, 10 Dec 2026 08:37:52 +0000",
-   "_dt": 1796891872.0,
-   "ageDays": 0.02,
-   "summary": "Le ministre des Affaires Étrangères, de la Coopération et des Nigériens à l’Extérieur, M. Bakary Yaou Sangaré, a présenté hier, mercredi 9 décembre 2026, devant le Conseil Consultatif de la Refondation (CCR), une communication sur la politique extérieure du Niger. La séance qui s’inscrit dans le cadre de la deuxième session ordinaire du CCR, a…",
-   "summary_zh": "外交、合作及海外尼日利亚人事务部长巴卡里·亚乌·桑加雷先生于昨日，即2026年12月9日星期三，在重建咨询委员会（CCR）会议上介绍尼日尔的对外政策。此次会议属于CCR第二次例会的议程安排，会议……",
-   "summarySource": "index",
-   "body": "Le ministre des Affaires Étrangères, de la Coopération et des Nigériens à l’Extérieur, M. Bakary Yaou Sangaré, a présenté hier, mercredi 9 décembre 2026, devant le Conseil Consultatif de la Refondation (CCR), une communication sur la politique extérieure du Niger. La séance qui s’inscrit dans le cadre de la deuxième session ordinaire du CCR, a…",
-   "bodyLevel": "excerpt",
-   "country": [
-    "ne"
-   ],
-   "topic": [
-    "pol"
-   ],
-   "tier": 4,
-   "actor": "第三方",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_lesahel",
-   "title_zh": "继续推进中央改革委员会第2次例会的相关工作：外交部长介绍尼日尔（国家，首都尼亚美）外交改革",
-   "body_zh": "外交、合作及海外尼日利亚人事务部长巴卡里·亚乌·桑加雷先生于昨日，即2026年12月9日星期三，在重建咨询委员会（CCR）会议上介绍尼日尔的对外政策。此次会议属于CCR第二次例会的议程安排，会议……",
-   "snippet_zh": ""
-  },
-  {
    "title": "Embattled Nvidia CEO Jensen Huang faces new US Congress grilling",
    "url": "https://punchng.com/embattled-nvidia-ceo-jensen-huang-faces-new-us-congress-grilling/",
    "domain": "punchng.com",
    "source": "Punch（尼日利亚）",
    "published": "Thu, 10 Dec 2026 08:26:27 +0000",
    "_dt": 1796891187.0,
-   "ageDays": 0.03,
+   "ageDays": 0.84,
    "summary": "Nvidia CEO Jensen Huang returns to Congress for a closed-door hearing over an alleged Chinese spy and restricted chips reaching China. Read More: https://punchng.com/embattled-nvidia-ceo-jensen-huang-faces-new-us-congress-grilling/",
    "summary_zh": "英伟达首席执行官黄仁勋重返国会，就涉嫌充当中国间谍以及受限制芯片流入中国一事参加闭门听证会。阅读更多：https://punchng.com/embattled-nvidia-ceo-jensen-huang-faces-new-us-congress-grilling/",
    "summarySource": "index",
@@ -1418,171 +2763,38 @@ window.SITE_DATA = {
    "snippet_zh": ""
   },
   {
-   "title": "'Twin weapons against democracy': SFI, other groups protest against delimitation, SIR in Delhi",
-   "url": "https://www.hindustantimes.com/india-news/twin-weapons-against-democracy-sfi-other-groups-protest-against-delimitation-sir-in-delhi-gyanesh-kumar-special-intensive-revision-101796890504807.html",
-   "domain": "hindustantimes.com",
-   "source": "hindustantimes.com",
-   "published": "Thu, 10 Dec 2026 13:52:35 +0530",
-   "_dt": 1796890955.0,
-   "ageDays": 0.03,
-   "summary": "The gathering, organised by the People Against SIR campaign and joined by the Students' Federation of India, is being held on Human Rights Day.",
-   "summary_zh": "这场活动由“人民反对SIR”运动组织，并由印度学生联合会参加，于人权日举行。",
+   "title": "Safari Brief on Instagram: \"Niger has enforced sweeping fiscal sanctions against China National Petroleum Corporation (CNPC) and…\"",
+   "url": "https://www.instagram.com/p/DgwrL09pPx9",
+   "domain": "instagram.com",
+   "source": "instagram.com",
+   "published": "Thu, 10 Dec 2026 08:00:14 GMT",
+   "_dt": 1796889614.0,
+   "ageDays": 0.86,
+   "summary": "据 instagram.com 报道：Safari Brief on Instagram: \"Niger has enforced sweeping fiscal sanctions against China National Petroleum Corporation (CNPC) and…\"。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summary_zh": "据 instagram.com 报道：《Safari Brief》在Instagram上表示：“尼日尔已对China National Petroleum Corporation（CNPC）以及……实施全面财政制裁。”。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
-   "body": "The gathering, organised by the People Against SIR campaign and joined by the Students' Federation of India, is being held on Human Rights Day.",
+   "body": "",
    "bodyLevel": "excerpt",
    "country": [
-    "in"
-   ],
-   "topic": [
-    "pol"
-   ],
-   "tier": 4,
-   "actor": "第三方",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_htrss",
-   "title_zh": "“用双重武器反对民主”：SFI等团体在德里抗议划界进程和SIR",
-   "body_zh": "这场活动由“人民反对SIR”运动组织，并由印度学生联合会参加，于人权日举行。",
-   "snippet_zh": ""
-  },
-  {
-   "title": "Portugal Reaffirms Support for Morocco’s Autonomy Plan for Sahara",
-   "url": "https://www.thisdaylive.com/2026/12/10/portugal-reaffirms-support-for-moroccos-autonomy-plan-for-sahara/",
-   "domain": "thisdaylive.com",
-   "source": "ThisDay（尼日利亚）",
-   "published": "Thu, 10 Dec 2026 08:19:02 +0000",
-   "_dt": 1796890742.0,
-   "ageDays": 0.04,
-   "summary": "Portugal has reaffirmed its full support for the Moroccan Autonomy Initiative in its entirety, presented in 2007, as the most serious, credible, and constructive basis for the resolution” of the",
-   "summary_zh": "葡萄牙重申全面支持2007年提出的《摩洛哥自治倡议》，认为该倡议是解决相关问题“最认真、最可信和最具建设性的基础”……",
-   "summarySource": "index",
-   "body": "Portugal has reaffirmed its full support for the Moroccan Autonomy Initiative in its entirety, presented in 2007, as the most serious, credible, and constructive basis for the resolution” of the",
-   "bodyLevel": "excerpt",
-   "country": [
-    "eu"
-   ],
-   "topic": [
-    "pol"
-   ],
-   "tier": 4,
-   "actor": "第三方",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_thisday",
-   "title_zh": "葡萄牙重申支持摩洛哥为撒哈拉地区提出的自治方案",
-   "body_zh": "葡萄牙重申全面支持2007年提出的《摩洛哥自治倡议》，认为该倡议是解决相关问题“最认真、最可信和最具建设性的基础”……",
-   "snippet_zh": ""
-  },
-  {
-   "title": "Security, trade top agenda as Mahama begins Burkina Faso state visit",
-   "url": "https://www.myjoyonline.com/security-trade-top-agenda-as-mahama-begins-burkina-faso-state-visit/",
-   "domain": "myjoyonline.com",
-   "source": "MyJoyOnline（加纳）",
-   "published": "Thu, 10 Dec 2026 08:15:29 +0000",
-   "_dt": 1796890529.0,
-   "ageDays": 0.04,
-   "summary": "President John Dramani Mahama has begun a three-day state visit to Burkina Faso, with security cooperation, trade and regional unity expected to feature prominently in discussions with his Burkinabé counterpart, Captain Ibrahim Traoré. President Mahama arrived at Ouagadougou International Airport on Thursday morning, where he was received by President Traoré with full military honours.",
-   "summary_zh": "约翰·德拉马尼·马哈马总统已开始对布基纳法索进行为期三天的国事访问，预计安全合作、贸易和区域团结将成为他与布基纳法索 counterpart、Ibrahim Traoré上尉会谈的重点。马哈马总统周四上午抵达瓦加杜古国际机场，并在那里受到Traoré总统以全套军事礼遇迎接。",
-   "summarySource": "index",
-   "body": "President John Dramani Mahama has begun a three-day state visit to Burkina Faso, with security cooperation, trade and regional unity expected to feature prominently in discussions with his Burkinabé counterpart, Captain Ibrahim Traoré. President Mahama arrived at Ouagadougou International Airport on Thursday morning, where he was received by President Traoré with full military honours. A statement from the Presidency, signed by Spokesperson Felix Kwakye Ofosu, said President Mahama believes peace, security and prosperity in West Africa are closely linked, and that sustained cooperation is essential to building a stronger and more united region. Following the welcome ceremony, President Mahama proceeded to the Presidential Complex at Koulouba for bilateral talks with President Traoré",
-   "bodyLevel": "excerpt",
-   "country": [
-    "gh"
+    "ne"
    ],
    "topic": [
     "pol",
-    "sec"
+    "eco"
    ],
-   "tier": 4,
-   "actor": "第三方",
+   "tier": 1,
+   "actor": "中国",
    "alsoUS": false,
-   "cnHit": false,
+   "cnHit": true,
    "usHit": false,
    "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_myjoyonline",
-   "title_zh": "马哈马开始对布基纳法索进行国事访问，安全与贸易成为首要议题",
-   "body_zh": "约翰·德拉马尼·马哈马总统已开始对布基纳法索进行为期三天的国事访问。安全合作、贸易和地区团结预计将成为他与布基纳法索总统易卜拉欣·特拉奥里上尉会谈的重点。马哈马总统于周四上午抵达瓦加杜古国际机场，并在那里受到特拉奥里总统以全套军事礼遇迎接。总统府发言人费利克斯·夸奎·奥福苏签署的一份声明称，马哈马总统认为，西非的和平、安全与繁荣密不可分，持续合作对于建设一个更强大、更团结的地区至关重要。欢迎仪式结束后，马哈马总统前往库卢巴总统官邸，与特拉奥里总统举行双边会谈",
-   "snippet_zh": ""
-  },
-  {
-   "title": "Ghana makes progress in drinking water access but lags on sanitation – Housing and Water Resources Minister",
-   "url": "https://www.myjoyonline.com/ghana-makes-progress-in-drinking-water-access-but-lags-on-sanitation-housing-and-water-resources-minister/",
-   "domain": "myjoyonline.com",
-   "source": "MyJoyOnline（加纳）",
-   "published": "Thu, 10 Dec 2026 08:13:39 +0000",
-   "_dt": 1796890419.0,
-   "ageDays": 0.04,
-   "summary": "Ghana has made progress in expanding access to basic drinking water, but significant gaps in sanitation and safely managed water services remain a major challenge to achieving the United Nations’ Sustainable Development Goal 6 (SDG 6) by 2030. The Minister for Works, Housing and Water Resources, Ahmed Ibrahim, disclosed this while delivering Ghana’s statement at the General Debate of the 2026 United Nations Water Conference in Abu Dhabi, United Arab Emirates.",
-   "summary_zh": "加纳在扩大基本饮用水可及性方面取得了进展，但卫生设施和安全管理的水服务仍存在显著缺口，成为实现联合国2030年可持续发展目标6（SDG 6）的重大挑战。工程、住房和水资源部长Ahmed Ibrahim在阿拉伯联合酋长国阿布扎比举行的2026年联合国水事会议一般性辩论中发表加纳声明时透露了上述情况。",
-   "summarySource": "index",
-   "body": "Ghana has made progress in expanding access to basic drinking water, but significant gaps in sanitation and safely managed water services remain a major challenge to achieving the United Nations’ Sustainable Development Goal 6 (SDG 6) by 2030. The Minister for Works, Housing and Water Resources, Ahmed Ibrahim, disclosed this while delivering Ghana’s statement at the General Debate of the 2026 United Nations Water Conference in Abu Dhabi, United Arab Emirates. He said approximately 90 per cent of Ghanaians had access to at least basic drinking water services as of December 2025. Figures from the UNICEF/World Health Organization (WHO) Joint Monitoring Programme put access at 99 per cent in urban areas and 76 per cent in rural communities. However, only about 43 per cent of the population had access to safely managed drinking water, highlighting the gap between basic access and services tha",
-   "bodyLevel": "excerpt",
-   "country": [
-    "gh"
-   ],
-   "topic": [
-    "pol"
-   ],
-   "tier": 4,
-   "actor": "第三方",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_myjoyonline",
-   "title_zh": "加纳饮用水普及工作取得进展，但卫生设施仍滞后——住房与水资源部长",
-   "body_zh": "加纳在扩大基本饮用水可及性方面取得了进展，但环境卫生和安全管理的水服务仍存在显著缺口，成为实现联合国可持续发展目标6（SDG 6）的一大挑战。工程、住房和水资源部长艾哈迈德·易卜拉欣在阿拉伯联合酋长国阿布扎比举行的2026年联合国水事会议一般性辩论中发表加纳statement时透露了这一情况。他说，截至2025年12月，约90%的加纳人能够获得至少达到基本标准的饮用水服务。联合国儿童基金会/世界卫生组织（WHO）联合监测方案的数据显示，城市地区和偏远社区的饮用水可及率分别为99%和76%。然而，人口中只有约43%能够获得安全管理饮用水，这凸显出基本饮用水可及性与安全管理服务之间存在差距",
-   "snippet_zh": ""
-  },
-  {
-   "title": "Ukraine 'a core security interest' for Europe: 'Growing asymmetry’ between US & European support",
-   "url": "https://www.france24.com/en/tv-shows/spotlight/20261210-ukraine-a-core-security-interest-for-europe-growing-asymmetry-between-us-european-support",
-   "domain": "france24.com",
-   "source": "france24.com",
-   "published": "Thu, 10 Dec 2026 08:08:11 GMT",
-   "_dt": 1796890091.0,
-   "ageDays": 0.04,
-   "summary": "François Picard is pleased to welcome Ondrej Ditrych, Senior Analyst at the European Union Institute for Security Studies (EUISS).",
-   "summary_zh": "弗朗索瓦·皮卡德高兴地欢迎欧盟安全研究所（EUISS）高级分析师翁德列·迪特里赫。",
-   "summarySource": "index",
-   "body": "François Picard is pleased to welcome Ondrej Ditrych, Senior Analyst at the European Union Institute for Security Studies (EUISS). “As Europeans, we don't always have full confidence in the United States and their position in the talks.” explains Ditrych. He joins France 24 to discuss Washington's position on Ukraine, Europe's growing role in supporting Kyiv and Russia's reluctance to negotiate with Europeans",
-   "bodyLevel": "excerpt",
-   "country": [
-    "ru",
-    "eu"
-   ],
-   "topic": [
-    "sec"
-   ],
-   "tier": 2,
-   "actor": "美国",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": true,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_france24",
-   "title_zh": "欧洲称乌克兰是“核心安全利益所在”：美国与欧洲的支持力度“日益失衡”",
-   "body_zh": "François Picard欣然迎来欧盟安全研究所（EUISS）高级分析师Ondrej Ditrych。Ditrych解释道：“作为欧洲人，我们并不总是完全信任美国及其在谈判中的立场。”他加入France 24节目，讨论华盛顿在乌克兰问题上的立场、欧洲在支持基辅方面日益重要的作用，以及俄罗斯不愿与欧洲人谈判的态度。",
-   "snippet_zh": ""
+   "riskHit": true,
+   "riskKind": "处罚",
+   "score": 0.0,
+   "tag": "cn_cnpc",
+   "title_zh": "《Safari Brief》在Instagram上表示：“尼日尔已对China National Petroleum Corporation（CNPC）以及……实施全面财政制裁。”",
+   "snippet_zh": "",
+   "body_zh": ""
   },
   {
    "title": "Vietnam's Geleximco, China's Chery expand ties into robots, auto finance",
@@ -1591,7 +2803,7 @@ window.SITE_DATA = {
    "source": "technode.global",
    "published": "Thu, 10 Dec 2026 08:00:00 GMT",
    "_dt": 1796889600.0,
-   "ageDays": 0.05,
+   "ageDays": 0.86,
    "summary": "据 technode.global 报道：Vietnam's Geleximco, China's Chery expand ties into robots, auto finance。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 technode.global 报道：越南Geleximco与中国奇瑞将合作拓展至机器人和汽车金融领域。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -1618,17 +2830,17 @@ window.SITE_DATA = {
    "body_zh": ""
   },
   {
-   "title": "Tinubu heads to US for G20 Summit",
-   "url": "https://dailytrust.com/tinubu-heads-to-us-for-g20-summit/",
-   "domain": "dailytrust.com",
-   "source": "Daily Trust（尼日利亚）",
-   "published": "Tue, 08 Dec 2026 11:49:45 +0000",
-   "_dt": 1796730585.0,
-   "ageDays": 1.89,
-   "summary": "President Bola Ahmed Tinubu will depart Abuja on Wednesday for the 21st G20 Leaders’ Summit in Miami, Florida, United States of America. Trump will host the Summit at Trump National Doral in Miami on 14 and 15 December 2026.",
-   "summary_zh": "博拉·艾哈迈德·蒂努布总统将于周三离开阿布贾，前往美国佛罗里达州迈阿密参加第21届二十国集团领导人峰会。特朗普将于2026年12月14日至15日在迈阿密的特朗普国家多拉尔度假酒店主办此次峰会。",
+   "title": "Nigeria, China Strengthen Cultural Ties Through Culinary Heritage",
+   "url": "https://von.gov.ng/nigeria-china-strengthen-cultural-ties-through-culinary-heritage",
+   "domain": "von.gov.ng",
+   "source": "von.gov.ng",
+   "published": "Thu, 10 Dec 2026 07:43:59 GMT",
+   "_dt": 1796888639.0,
+   "ageDays": 0.87,
+   "summary": "据 von.gov.ng 报道：Nigeria, China Strengthen Cultural Ties Through Culinary Heritage - Voice of Nigeria。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summary_zh": "据 von.gov.ng 报道：尼日利亚与中国通过烹饪文化遗产加强文化联系。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
-   "body": "President Bola Ahmed Tinubu will depart Abuja on Wednesday for the 21st G20 Leaders’ Summit in Miami, Florida, United States of America. President Donald J. Trump will host the Summit at Trump National Doral in Miami on 14 and 15 December 2026. Even though Nigeria is not a member of the G20, this is the […]",
+   "body": "",
    "bodyLevel": "excerpt",
    "country": [
     "ng"
@@ -1636,19 +2848,19 @@ window.SITE_DATA = {
    "topic": [
     "pol"
    ],
-   "tier": 2,
-   "actor": "美国",
+   "tier": 1,
+   "actor": "中国",
    "alsoUS": false,
-   "cnHit": false,
-   "usHit": true,
+   "cnHit": true,
+   "usHit": false,
    "terrHit": false,
    "riskHit": false,
    "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_dailytrust",
-   "title_zh": "Tinubu赴美国参加G20峰会",
-   "body_zh": "博拉·艾哈迈德·蒂努布总统将于星期三离开阿布贾，前往美国佛罗里达州迈阿密参加第21届二十国集团领导人峰会。美国总统唐纳德·J·特朗普将于2026年12月14日至15日在迈阿密的特朗普国家多拉尔度假酒店主持此次峰会。尽管尼日利亚不是二十国集团成员，但这并不……",
-   "snippet_zh": ""
+   "score": 0.0,
+   "tag": "cn_charged",
+   "title_zh": "尼日利亚与中国通过烹饪文化遗产加强文化联系",
+   "snippet_zh": "",
+   "body_zh": ""
   },
   {
    "title": "US acknowledges Nigeria’s resolve to tackle terrorism",
@@ -1657,7 +2869,7 @@ window.SITE_DATA = {
    "source": "vanguardngr.com",
    "published": "Thu, 10 Dec 2026 07:22:05 +0000",
    "_dt": 1796887325.0,
-   "ageDays": 0.08,
+   "ageDays": 0.89,
    "summary": "The United States has acknowledged the Nigerian government’s determination to confront terrorist groups targeting Christians and threatening national security, pledging its continued assistance in combating violent extremism.",
    "summary_zh": "美国承认尼日利亚政府决心打击针对基督徒并威胁国家安全的恐怖组织，并承诺继续协助尼日利亚打击暴力极端主义。",
    "summarySource": "index",
@@ -1684,13 +2896,46 @@ window.SITE_DATA = {
    "snippet_zh": ""
   },
   {
+   "title": "Nairametrics Financial Advocates on Instagram: \"The United States is willing to continue supporting Nigeria’s efforts to tackle armed groups targeti…\"",
+   "url": "https://www.instagram.com/p/Dgwml3UnGlP",
+   "domain": "instagram.com",
+   "source": "instagram.com",
+   "published": "Thu, 10 Dec 2026 07:20:05 GMT",
+   "_dt": 1796887205.0,
+   "ageDays": 0.89,
+   "summary": "据 instagram.com 报道：Nairametrics Financial Advocates on Instagram: \"The United States is willing to continue supporting Nigeria’s efforts to tackle armed groups targeti…\"。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summary_zh": "据 instagram.com 报道：Nairametrics Financial在Instagram上表示：“美国愿意继续支持尼日利亚打击武装组织、针对……”。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summarySource": "index",
+   "body": "",
+   "bodyLevel": "excerpt",
+   "country": [
+    "ng"
+   ],
+   "topic": [
+    "pol"
+   ],
+   "tier": 2,
+   "actor": "美国",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": true,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.0,
+   "tag": "us_ng",
+   "title_zh": "Nairametrics Financial在Instagram上表示：“美国愿意继续支持尼日利亚打击武装组织、针对……”",
+   "snippet_zh": "",
+   "body_zh": ""
+  },
+  {
    "title": "Trump did not want to anger india ex pakistan envoy on islamabad not being invited to g20 summit 101796880341100",
    "url": "https://www.hindustantimes.com/india-news/trump-did-not-want-to-anger-india-ex-pakistan-envoy-on-islamabad-not-being-invited-to-g20-summit-101796880341100.html",
    "domain": "hindustantimes.com",
    "source": "hindustantimes.com",
    "published": "Thu, 10 Dec 2026 12:25:34 +0530",
    "_dt": 1796885734.0,
-   "ageDays": 0.09,
+   "ageDays": 0.91,
    "summary": "The US is hosting the 2026 G20 summit in Florida this year, with President Donald Trump set to welcome world leaders, including Prime Minister Narendra Modi.",
    "summary_zh": "美国今年将在佛罗里达州主办2026年二十国集团峰会，唐纳德·特朗普总统预计将迎接包括总理纳伦德拉·莫迪在内的各国领导人。",
    "summarySource": "index",
@@ -1723,7 +2968,7 @@ window.SITE_DATA = {
    "source": "mb.com.ph",
    "published": "Thu, 10 Dec 2026 06:00:00 GMT",
    "_dt": 1796882400.0,
-   "ageDays": 0.13,
+   "ageDays": 0.95,
    "summary": "据 mb.com.ph 报道：Chinese buyers hit wall on Tampakan copper-gold mine。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 mb.com.ph 报道：中国买家在坦帕坎铜金矿项目上受阻。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -1750,47 +2995,13 @@ window.SITE_DATA = {
    "body_zh": ""
   },
   {
-   "title": "China-Laos Railway at five: from transit route to economic corridor",
-   "url": "https://eng.yidaiyilu.gov.cn/p/0R6C05KV.html",
-   "domain": "eng.yidaiyilu.gov.cn",
-   "source": "eng.yidaiyilu.gov.cn",
-   "published": "Thu, 10 Dec 2026 06:00:00 GMT",
-   "_dt": 1796882400.0,
-   "ageDays": 0.13,
-   "summary": "据 eng.yidaiyilu.gov.cn 报道：China-Laos Railway at five: from transit route to economic corridor。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summary_zh": "据 eng.yidaiyilu.gov.cn 报道：中老铁路开通五周年：从运输通道走向经济走廊。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summarySource": "index",
-   "body": "",
-   "bodyLevel": "excerpt",
-   "country": [
-    "la"
-   ],
-   "topic": [
-    "cor",
-    "eco"
-   ],
-   "tier": 1,
-   "actor": "中国",
-   "alsoUS": false,
-   "cnHit": true,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.0,
-   "tag": "la_wide",
-   "title_zh": "中老铁路开通五周年：从运输通道走向经济走廊",
-   "snippet_zh": "",
-   "body_zh": ""
-  },
-  {
    "title": "How Tinubu, Atiku factor shapes Shehu Sani senate battle",
    "url": "https://dailytrust.com/how-tinubu-atiku-factor-shapes-shehu-sani-senate-battle/",
    "domain": "dailytrust.com",
    "source": "Daily Trust（尼日利亚）",
    "published": "Thu, 10 Dec 2026 05:55:32 +0000",
    "_dt": 1796882132.0,
-   "ageDays": 0.14,
+   "ageDays": 0.95,
    "summary": "The contest for Kaduna Central Senatorial District in the 2027 general elections is shaping up to be a major political battle between former Senator Shehu Sani of the All Progressives Congress (APC) and the incumbent senator, Lawal Adamu Usman, popularly known as Mr LA, of the African Democratic Congress (ADC). The two politicians have represented […]",
    "summary_zh": "2027年大选中的卡杜纳中央选区参议员之争，正逐渐演变为进步大会党（APC）前参议员谢胡·萨尼与非洲民主大会党（ADC）现任参议员拉瓦勒·阿达穆·乌斯曼（广为人知的“LA先生”）之间的一场重大政治较量。两位政治人物均曾代表……",
    "summarySource": "index",
@@ -1817,13 +3028,46 @@ window.SITE_DATA = {
    "snippet_zh": ""
   },
   {
+   "title": "Rubio says Nigeria seeks US help as attacks continue",
+   "url": "https://www.bbc.com/news/articles/ck3rgyxz9e3do",
+   "domain": "bbc.com",
+   "source": "BBC News Africa",
+   "published": "Thu, 10 Dec 2026 05:43:53 GMT",
+   "_dt": 1796881433.0,
+   "ageDays": 0.96,
+   "summary": "据 BBC News Africa 报道：Rubio says Nigeria seeks US help as attacks continue。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summary_zh": "据 BBC News Africa 报道：鲁比奥称，袭击持续之际，尼日利亚寻求美国援助。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summarySource": "index",
+   "body": "",
+   "bodyLevel": "excerpt",
+   "country": [
+    "ng"
+   ],
+   "topic": [
+    "sec"
+   ],
+   "tier": 2,
+   "actor": "美国",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": true,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.0,
+   "tag": "ng_extra",
+   "title_zh": "鲁比奥称，袭击持续之际，尼日利亚寻求美国援助",
+   "snippet_zh": "",
+   "body_zh": ""
+  },
+  {
    "title": "Christian attacks: Nigeria seeks US help as jihadi violence grows",
    "url": "https://www.bbc.co.uk/news/articles/ck3rgyxz9e3do",
    "domain": "bbc.co.uk",
    "source": "bbc.co.uk",
    "published": "Thu, 10 Dec 2026 05:00:00 GMT",
    "_dt": 1796878800.0,
-   "ageDays": 0.17,
+   "ageDays": 0.99,
    "summary": "据 bbc.co.uk 报道：Christian attacks: Nigeria seeks US help as jihadi violence grows。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 bbc.co.uk 报道：针对基督徒的袭击：随着圣战分子暴力活动加剧，尼日利亚（国家，首都阿布贾）寻求美国援助。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -1850,47 +3094,13 @@ window.SITE_DATA = {
    "body_zh": ""
   },
   {
-   "title": "Fresh killings: Plateau gov briefs Tinubu at Aso Rock",
-   "url": "https://dailytrust.com/fresh-killings-plateau-gov-briefs-tinubu-at-aso-rock/",
-   "domain": "dailytrust.com",
-   "source": "Daily Trust（尼日利亚）",
-   "published": "Mon, 07 Dec 2026 16:43:39 +0000",
-   "_dt": 1796661819.0,
-   "ageDays": 2.69,
-   "summary": "Governor Caleb Mutfwang of Plateau State, on Monday, met with President Bola Ahmed Tinubu at the State House, Abuja, to brief him about the recent attacks in the state.",
-   "summary_zh": "周一时，Plateau州州长Caleb Mutfwang在阿布贾州官邸会见了总统Bola Ahmed Tinubu，向他介绍该州近期发生的袭击事件。",
-   "summarySource": "index",
-   "body": "Governor Caleb Mutfwang of Plateau State, on Monday, met with President Bola Ahmed Tinubu at the State House, Abuja, to brief him about the recent attacks in the state. Also in the meeting was the Minister of Defence, General Christopher Musa (rtd). The meeting followed the coordinated attacks on communities in Barkin Ladi Local Government […]",
-   "bodyLevel": "excerpt",
-   "country": [
-    "ng"
-   ],
-   "topic": [
-    "sec",
-    "pol"
-   ],
-   "tier": 3,
-   "actor": "当事国政府",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_dailytrust",
-   "title_zh": "新增遇害事件：普拉托州州长在阿索岩向蒂努布通报情况",
-   "body_zh": "周一的DPOV日期确认有误，应为“Plateau州州长卡莱布·穆特方格（Caleb Mutfwang）周一在阿布贾州宫会见了总统博拉·艾哈迈德·蒂努布（Bola Ahmed Tinubu），向他通报了该州近期发生的袭击事件。出席会面的还有国防部长克里斯托弗·穆萨将军（Christopher Musa，退役）。此次会面是在 Barkin Ladi 地方政府辖区多个社区遭到协同袭击之后举行的……",
-   "snippet_zh": ""
-  },
-  {
    "title": "Akume: Weak Quality Standards Undermine Nigeria’s Export Competitiveness",
    "url": "https://www.thisdaylive.com/2026/12/10/akume-weak-quality-standards-undermine-nigerias-export-competitiveness/",
    "domain": "thisdaylive.com",
    "source": "ThisDay（尼日利亚）",
    "published": "Thu, 10 Dec 2026 04:23:00 +0000",
    "_dt": 1796876580.0,
-   "ageDays": 0.2,
+   "ageDays": 1.01,
    "summary": "• Osita Aboloma: persistent products rejection underscore urgency for closer collaboration between regulatory institutions, private sector James Emejo in Abuja The federal government yesterday said it is moving to address",
    "summary_zh": "• Osita Aboloma：产品屡遭拒绝凸显监管机构与私营部门加强合作的紧迫性\n\nJames Emejo 在阿布贾报道：联邦政府昨日表示，正采取措施处理",
    "summarySource": "index",
@@ -1917,13 +3127,47 @@ window.SITE_DATA = {
    "snippet_zh": ""
   },
   {
+   "title": "News -- Dangote Refinery hits record daily fuel exports to African countries",
+   "url": "https://nigeriaworld.com/news/source/2026/dec/9/16.html",
+   "domain": "nigeriaworld.com",
+   "source": "nigeriaworld.com",
+   "published": "Thu, 10 Dec 2026 04:00:00 GMT",
+   "_dt": 1796875200.0,
+   "ageDays": 1.03,
+   "summary": "据 nigeriaworld.com 报道：News -- Dangote Refinery hits record daily fuel exports to African countries。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summary_zh": "据 nigeriaworld.com 报道：新闻——丹格特炼油厂对非洲国家的每日燃料出口量创下纪录。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summarySource": "index",
+   "body": "",
+   "bodyLevel": "excerpt",
+   "country": [
+    "ng"
+   ],
+   "topic": [
+    "ene",
+    "eco"
+   ],
+   "tier": 4,
+   "actor": "第三方",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.0,
+   "tag": "ne_export",
+   "title_zh": "新闻——丹格特炼油厂对非洲国家的每日燃料出口量创下纪录",
+   "snippet_zh": "",
+   "body_zh": ""
+  },
+  {
    "title": "US Says Nigeria Asked for Help Over Attacks",
    "url": "https://www.riotimesonline.com/nigeria-asked-us-help-attacks-christians-rubio-plateau",
    "domain": "riotimesonline.com",
    "source": "riotimesonline.com",
    "published": "Thu, 10 Dec 2026 03:00:00 GMT",
    "_dt": 1796871600.0,
-   "ageDays": 0.26,
+   "ageDays": 1.07,
    "summary": "据 riotimesonline.com 报道：US Says Nigeria Asked for Help Over Attacks。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 riotimesonline.com 报道：美国表示，尼日利亚（国家，首都阿布贾）就袭击事件请求美国提供援助。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -1956,7 +3200,7 @@ window.SITE_DATA = {
    "source": "hindustantimes.com",
    "published": "Thu, 10 Dec 2026 06:34:58 +0530",
    "_dt": 1796864698.0,
-   "ageDays": 0.34,
+   "ageDays": 1.15,
    "summary": "Modi and Trump are likely to meet again next week in Florida after months of back-and-forth over tariffs.",
    "summary_zh": "在双方围绕关税问题反复交涉数月后，莫迪和特朗普很可能于下周再次在佛罗里达会面。",
    "summarySource": "index",
@@ -1983,13 +3227,46 @@ window.SITE_DATA = {
    "snippet_zh": ""
   },
   {
+   "title": "'RELIABLE COMRADE, GOOD FRIEND': Putin's Massive Xi Praise As Russia-China Trade Hits $290 Billion",
+   "url": "https://www.youtube.com/watch?v=ZDXmhXtXvkA",
+   "domain": "youtube.com",
+   "source": "youtube.com",
+   "published": "Thu, 10 Dec 2026 00:00:00 GMT",
+   "_dt": 1796860800.0,
+   "ageDays": 1.2,
+   "summary": "据 youtube.com 报道：'RELIABLE COMRADE, GOOD FRIEND': Putin's Massive Xi Praise As Russia-China Trade Hits $290 Billion。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summary_zh": "据 youtube.com 报道：“可靠贸易伙伴、良好朋友”：俄中贸易额达到2900亿美元后，普京盛赞习近平。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summarySource": "index",
+   "body": "",
+   "bodyLevel": "excerpt",
+   "country": [
+    "ru"
+   ],
+   "topic": [
+    "eco"
+   ],
+   "tier": 1,
+   "actor": "中国",
+   "alsoUS": false,
+   "cnHit": true,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.0,
+   "tag": "cn_ru",
+   "title_zh": "“可靠贸易伙伴、良好朋友”：俄中贸易额达到2900亿美元后，普京盛赞习近平",
+   "snippet_zh": "",
+   "body_zh": ""
+  },
+  {
    "title": "News Central TV on Instagram: \"Suspected Boko Haram terrorists have attacked Mbwalwaha of Hong Local Government Area of Adamawa Sta…\"",
    "url": "https://www.instagram.com/reel/DgvvRO7A5Vf",
    "domain": "instagram.com",
    "source": "instagram.com",
    "published": "Wed, 09 Dec 2026 23:18:15 GMT",
    "_dt": 1796858295.0,
-   "ageDays": 0.41,
+   "ageDays": 1.23,
    "summary": "据 instagram.com 报道：News Central TV on Instagram: \"Suspected Boko Haram terrorists have attacked Mbwalwaha of Hong Local Government Area of Adamawa Sta…\"。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 instagram.com 报道：News Central TV在Instagram上发布：“疑似博科哈拉姆恐怖分子袭击了亚当瓦州Hong地方政府辖区Mbwalwaha……”。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -2016,20 +3293,52 @@ window.SITE_DATA = {
    "body_zh": ""
   },
   {
-   "title": "USS Delbert D. Black strengthens maritime partnership during Lagos refueling stop > U.S. Naval Forces Europe and Africa / U.S. Sixth Fleet > News",
-   "url": "https://www.c6f.navy.mil/Press-Room/News/Article/4669761/uss-delbert-d-black-strengthens-maritime-partnership-during-lagos-refueling-stop",
-   "domain": "c6f.navy.mil",
-   "source": "c6f.navy.mil",
-   "published": "Wed, 09 Dec 2026 07:00:00 GMT",
-   "_dt": 1796799600.0,
-   "ageDays": 1.09,
-   "summary": "据 c6f.navy.mil 报道：USS Delbert D. Black strengthens maritime partnership during Lagos refueling stop > U.S. Naval Forces Europe and Africa / U.S. Sixth Fleet > News。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summary_zh": "据 c6f.navy.mil 报道：美国海军“德尔伯特·D·布莱克”号在拉各斯加油期间加强海上伙伴关系 > 美国欧洲和非洲海军 > 美国第六舰队 > 新闻。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+   "url": "https://www.myjoyonline.com/pentagon-prepares-to-pull-troops-from-europe-and-halt-ukraine-aid-if-us-government-shuts-down/",
+   "domain": "myjoyonline.com",
+   "source": "MyJoyOnline（加纳）",
+   "published": "Tue, 08 Dec 2026 21:06:00 +0000",
+   "_dt": 1796763960.0,
+   "ageDays": 2.32,
+   "summary": "US Defence Secretary Pete Hegseth has drafted a directive that would halt American support to Ukraine and withdraw troops from European countries if the US government shuts down.",
+   "summary_zh": "美国国防部长皮特·赫格塞思起草了一项指令，拟在美国政府停摆时暂停美国对乌克兰的支持，并从欧洲国家撤出美军。",
+   "summarySource": "index",
+   "body": "US Defence Secretary Pete Hegseth has drafted a directive that would halt American support to Ukraine and withdraw troops from European countries if the US government shuts down.",
+   "bodyLevel": "excerpt",
+   "country": [
+    "eu"
+   ],
+   "topic": [
+    "sec"
+   ],
+   "tier": 2,
+   "actor": "美国",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": true,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_myjoyonline",
+   "title_zh": "美国政府若停摆，五角大楼准备从欧洲撤军并暂停对乌克兰援助",
+   "body_zh": "美国国防部长皮特·赫格塞思起草了一项指令，拟在美国政府停摆时暂停美国对乌克兰的支持，并从欧洲国家撤出美军。",
+   "snippet_zh": ""
+  },
+  {
+   "title": "Iran Sanctions: UK, EU & US Measures",
+   "url": "https://globalsanctions.com/region/iran",
+   "domain": "globalsanctions.com",
+   "source": "globalsanctions.com",
+   "published": "Wed, 09 Dec 2026 20:00:00 GMT",
+   "_dt": 1796846400.0,
+   "ageDays": 1.36,
+   "summary": "据 globalsanctions.com 报道：Iran Sanctions: UK, EU & US Measures。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summary_zh": "据 globalsanctions.com 报道：伊朗制裁：英国、欧盟和美国的措施。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
    "body": "",
    "bodyLevel": "excerpt",
    "country": [
-    "ng",
     "eu"
    ],
    "topic": [
@@ -2044,42 +3353,8 @@ window.SITE_DATA = {
    "riskHit": false,
    "riskKind": "",
    "score": 0.0,
-   "tag": "us_ng",
-   "title_zh": "美国海军“德尔伯特·D·布莱克”号在拉各斯加油期间加强海上伙伴关系 > 美国欧洲和非洲海军 > 美国第六舰队 > 新闻",
-   "snippet_zh": "",
-   "body_zh": ""
-  },
-  {
-   "title": "News -- Dangote Refinery hits record daily fuel exports to African countries",
-   "url": "https://nigeriaworld.com/news/source/2026/dec/9/16.html",
-   "domain": "nigeriaworld.com",
-   "source": "nigeriaworld.com",
-   "published": "Wed, 09 Dec 2026 19:00:00 GMT",
-   "_dt": 1796842800.0,
-   "ageDays": 0.59,
-   "summary": "据 nigeriaworld.com 报道：News -- Dangote Refinery hits record daily fuel exports to African countries。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summary_zh": "据 nigeriaworld.com 报道：新闻——丹格特炼油厂对非洲国家的每日燃料出口量创下纪录。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summarySource": "index",
-   "body": "",
-   "bodyLevel": "excerpt",
-   "country": [
-    "ng"
-   ],
-   "topic": [
-    "ene",
-    "eco"
-   ],
-   "tier": 4,
-   "actor": "第三方",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.0,
-   "tag": "ne_export",
-   "title_zh": "新闻——丹格特炼油厂对非洲国家的每日燃料出口量创下纪录",
+   "tag": "eu_mm",
+   "title_zh": "伊朗制裁：英国、欧盟和美国的措施",
    "snippet_zh": "",
    "body_zh": ""
   },
@@ -2090,7 +3365,7 @@ window.SITE_DATA = {
    "source": "facebook.com",
    "published": "Wed, 09 Dec 2026 18:42:14 GMT",
    "_dt": 1796841734.0,
-   "ageDays": 0.6,
+   "ageDays": 1.42,
    "summary": "据 facebook.com 报道：Ministry of Foreign Affairs, Ghana on Facebook: \"MINISTRY OF FOREIGN AFFAIRS REPATRIATES THE MORTAL REMAINS OF MS. MERCY YABA BREDU FROM CHINA. The M……。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 facebook.com 报道：加纳外交部在Facebook上表示：“外交部将梅西·雅巴·布雷杜女士的遗骸从中国运回国内。遗骸于。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -2123,7 +3398,7 @@ window.SITE_DATA = {
    "source": "Leadership（尼日利亚）",
    "published": "Wed, 09 Dec 2026 18:30:46 +0000",
    "_dt": 1796841046.0,
-   "ageDays": 0.61,
+   "ageDays": 1.42,
    "summary": "“We urge you to give INEC full freedom and autonomy to perform its constitutional responsibility, and to resist any temptation to induce security agents to act with bias in favour of any party, rather than in the interest of the security of all Nigerians,” the letter stated. Catholic Bishops Go Spiritual Over 2027 Elections The Catholic leaders also urged Nigerians to obtain their Permanent Voter Cards (PVCs) and participate actively in the 2027 elections, warning against political apathy.",
    "summary_zh": "“我们敦促你们给予独立国家选举委员会（INEC）充分的自由和自主权，使其能够履行宪法职责；同时要抵制任何诱惑，不得诱导安全人员偏袒任何政党，而应把全体尼日利亚人的安全利益置于首位。”信中写道。天主教主教就2027年选举呼吁加强精神关注。天主教领导人还敦促尼日利亚人领取永久选民证（PVC），积极参与2027年选举，并警告不要对政治持冷漠态度。",
    "summarySource": "fulltext",
@@ -2157,7 +3432,7 @@ window.SITE_DATA = {
    "source": "Punch（尼日利亚）",
    "published": "Wed, 09 Dec 2026 18:27:16 +0000",
    "_dt": 1796840836.0,
-   "ageDays": 0.61,
+   "ageDays": 1.43,
    "summary": "Atiku’s camp faults Tinubu’s G20 trip to Miami amid Plateau killings, saying he should visit Barkin Ladi, where at least 106 people were reportedly killed. Read More: https://punchng.com/plateau-killings-atikus-camp-faults-tinubus-us-trip-demands-visit-to-victims/",
    "summary_zh": "在博科州发生杀戮事件之际，阿蒂库阵营批评蒂努布赴迈阿密参加G20会议，称他应该前往巴金拉迪，据报道那里至少有106人死亡。阅读更多：https://punchng.com/plateau-killings-atikus-camp-faults-tinubus-us-trip-demands-visit-to-victims/",
    "summarySource": "fulltext",
@@ -2190,7 +3465,7 @@ window.SITE_DATA = {
    "source": "thedailystar.net",
    "published": "Wed, 09 Dec 2026 18:25:00 GMT",
    "_dt": 1796840700.0,
-   "ageDays": 0.61,
+   "ageDays": 1.43,
    "summary": "据 thedailystar.net 报道：India lets refiners use China ships for Gulf imports。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 thedailystar.net 报道：印度允许炼油商使用中国船只进口海湾地区燃料。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -2217,13 +3492,46 @@ window.SITE_DATA = {
    "body_zh": ""
   },
   {
+   "title": "Mas'ud Ishaq Hans Jr. on Facebook: \"Despite coming under heavy bombardment by the Nigerian military in October, Lakurawa managed to hold…\"",
+   "url": "https://www.facebook.com/groups/2143436992383421/posts/29690089770624772",
+   "domain": "facebook.com",
+   "source": "facebook.com",
+   "published": "Wed, 09 Dec 2026 18:21:29 GMT",
+   "_dt": 1796840489.0,
+   "ageDays": 1.43,
+   "summary": "据 facebook.com 报道：Mas'ud Ishaq Hans Jr. on Facebook: \"Despite coming under heavy bombardment by the Nigerian military in October, Lakurawa managed to hold…\"。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summary_zh": "据 facebook.com 报道：马苏德·伊沙克·汉斯二世在Facebook上表示：“尽管10月遭到尼日利亚军方猛烈轰炸，Lakurawa仍设法守住……”。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summarySource": "index",
+   "body": "",
+   "bodyLevel": "excerpt",
+   "country": [
+    "ng"
+   ],
+   "topic": [
+    "sec"
+   ],
+   "tier": 4,
+   "actor": "第三方",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": true,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.0,
+   "tag": "ter_lakurawa",
+   "title_zh": "马苏德·伊沙克·汉斯二世在Facebook上表示：“尽管10月遭到尼日利亚军方猛烈轰炸，Lakurawa仍设法守住……”",
+   "snippet_zh": "",
+   "body_zh": ""
+  },
+  {
    "title": "US Releases Full Lists of 4 West African Countries Facing Visa Restrictions",
    "url": "https://yen.com.gh/world/317149-us-releases-full-list-4-west-african-countries-facing-visa-restrictions",
    "domain": "yen.com.gh",
    "source": "yen.com.gh",
    "published": "Wed, 09 Dec 2026 18:08:49 GMT",
    "_dt": 1796839729.0,
-   "ageDays": 0.63,
+   "ageDays": 1.44,
    "summary": "A sweeping US visa suspension has left four West African nations cut off from American travel pathways, after Washington formally halted all visa processing for nationals of 19 countries worldwide. The US Department of State announced that, effective 12:01 a.m. EST on 1 January 2026, all nonimmigrant and immigrant visa issuance to nationals of the listed countries was suspended.",
    "summary_zh": "华盛顿正式暂停为全球19个国家的国民办理所有签证后，美国大规模暂停签证签发，使4个西非国家被切断与美国之间的旅行通道。美国国务院宣布，自2026年1月1日东部时间凌晨12时01分起，暂停向名单所列国家的国民签发所有非移民签证和移民签证。",
    "summarySource": "fulltext",
@@ -2252,13 +3560,79 @@ window.SITE_DATA = {
    "snippet_zh": ""
   },
   {
+   "title": "The China Africa Project on Facebook: \"China is deepening its stake in Nigeria’s energy sector through LNG financing, gas offtake, and refi…\"",
+   "url": "https://www.facebook.com/ChinaAfricaProject/posts/china-is-deepening-its-stake-in-nigerias-energy-sector-through-lng-financing-gas/1596555405833721",
+   "domain": "facebook.com",
+   "source": "facebook.com",
+   "published": "Wed, 09 Dec 2026 18:02:27 GMT",
+   "_dt": 1796839347.0,
+   "ageDays": 1.44,
+   "summary": "据 facebook.com 报道：The China Africa Project on Facebook: \"China is deepening its stake in Nigeria’s energy sector through LNG financing, gas offtake, and refi…\"。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summary_zh": "据 facebook.com 报道：The China Africa Project在Facebook上表示：“中国正通过液化天然气融资、天然气包销和再融资……”。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summarySource": "index",
+   "body": "",
+   "bodyLevel": "excerpt",
+   "country": [
+    "ng"
+   ],
+   "topic": [
+    "ene"
+   ],
+   "tier": 1,
+   "actor": "中国",
+   "alsoUS": false,
+   "cnHit": true,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.0,
+   "tag": "cn_ng",
+   "title_zh": "The China Africa Project在Facebook上表示：“中国正通过液化天然气融资、天然气包销和再融资……”",
+   "snippet_zh": "",
+   "body_zh": ""
+  },
+  {
+   "title": "TVC News Nigeria on Instagram: \"The Federal Government has reaffirmed its commitment to sustaining reforms aimed at tackling money l…\"",
+   "url": "https://www.instagram.com/p/DgvJDPyCPZf",
+   "domain": "instagram.com",
+   "source": "instagram.com",
+   "published": "Wed, 09 Dec 2026 17:42:42 GMT",
+   "_dt": 1796838162.0,
+   "ageDays": 1.46,
+   "summary": "据 instagram.com 报道：TVC News Nigeria on Instagram: \"The Federal Government has reaffirmed its commitment to sustaining reforms aimed at tackling money l…\"。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summary_zh": "据 instagram.com 报道：TVC News Nigeria 在 Instagram 上发布：“联邦政府再次重申，将持续推进旨在应对非法……的改革……”。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summarySource": "index",
+   "body": "",
+   "bodyLevel": "excerpt",
+   "country": [
+    "ng"
+   ],
+   "topic": [
+    "pol"
+   ],
+   "tier": 3,
+   "actor": "当事国政府",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.0,
+   "tag": "gov_ng",
+   "title_zh": "TVC News Nigeria 在 Instagram 上发布：“联邦政府再次重申，将持续推进旨在应对非法……的改革……”",
+   "snippet_zh": "",
+   "body_zh": ""
+  },
+  {
    "title": "Explorco engages Chinese Embassy as it prepares to finalise Voltaian Basin drilling rig contract",
    "url": "https://www.myjoyonline.com/explorco-engages-chinese-embassy-as-it-prepares-to-finalise-voltaian-basin-drilling-rig-contract/",
    "domain": "myjoyonline.com",
    "source": "MyJoyOnline（加纳）",
    "published": "Wed, 09 Dec 2026 17:12:32 +0000",
    "_dt": 1796836352.0,
-   "ageDays": 0.67,
+   "ageDays": 1.48,
    "summary": "GNPC Exploration and Production Limited (Explorco) has engaged the Chinese Embassy in Ghana as it prepares to finalise a contract with a Chinese firm for a drilling rig to support its onshore petroleum exploration programme. Discussions focused on the diplomatic, commercial and administrative procedures governing business transactions between Ghana and China, particularly those relevant to the planned drilling rig contract.",
    "summary_zh": "加纳国家石油公司勘探与生产有限公司（Explorco）正在为最终敲定与一家中国企业签订的钻机合同做准备，并已与中国驻加纳大使馆接洽，以支持其陆上石油勘探计划。讨论重点是加纳与中国之间商业交易所需遵循的外交、商业和行政程序，尤其是与计划中的钻机合同有关的程序。",
    "summarySource": "index",
@@ -2292,7 +3666,7 @@ window.SITE_DATA = {
    "source": "vanguardngr.com",
    "published": "Wed, 09 Dec 2026 17:12:07 +0000",
    "_dt": 1796836327.0,
-   "ageDays": 0.67,
+   "ageDays": 1.48,
    "summary": "Minister of Solid Minerals Development, Dr. Dele Alake, has accused opposition presidential candidates of copying from the manifesto of President Bola Tinubu and the All Progressives Congress into their own programmes.",
    "summary_zh": "固体矿产开发部长德莱·阿拉基博士指控，反对党总统候选人将博拉·蒂努布总统及进步大会党的竞选宣言内容照搬进了各自的计划。",
    "summarySource": "index",
@@ -2326,9 +3700,9 @@ window.SITE_DATA = {
    "source": "x.com",
    "published": "Wed, 09 Dec 2026 17:03:59 GMT",
    "_dt": 1796835839.0,
-   "ageDays": 0.67,
+   "ageDays": 1.49,
    "summary": "据 x.com 报道：U.S. Embassy Athens on X: \"#CDAHuck met with Minister of Environment and Energy Stavros Papastavrou as the United States and Gr…\"。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summary_zh": "据 x.com 报道：美国驻雅典大使馆在X上表示：“#CDAHuck会见了环境与能源部长斯塔夫罗斯·帕帕斯塔夫罗，美国与希…。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summary_zh": "据 x.com 报道：美国驻雅典大使馆在X上表示：“#CDAHuck会见了环境与能源部长斯塔夫罗斯·帕帕斯塔夫罗，美国与希。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
    "body": "",
    "bodyLevel": "excerpt",
@@ -2349,7 +3723,7 @@ window.SITE_DATA = {
    "riskKind": "",
    "score": 0.0,
    "tag": "eu_us_energy",
-   "title_zh": "美国驻雅典大使馆在X上表示：“#CDAHuck会见了环境与能源部长斯塔夫罗斯·帕帕斯塔夫罗，美国与希…",
+   "title_zh": "美国驻雅典大使馆在X上表示：“#CDAHuck会见了环境与能源部长斯塔夫罗斯·帕帕斯塔夫罗，美国与希",
    "snippet_zh": "",
    "body_zh": ""
   },
@@ -2360,7 +3734,7 @@ window.SITE_DATA = {
    "source": "MyJoyOnline（加纳）",
    "published": "Wed, 09 Dec 2026 17:02:40 +0000",
    "_dt": 1796835760.0,
-   "ageDays": 0.67,
+   "ageDays": 1.49,
    "summary": "Former Defence Minister Dominic Nitiwul has called for increased investment in Ghana's military, arguing that the country's defence spending is inadequate compared with that of some West African neighbours. He made the call during parliamentary debate on the Ministry of Defence's 2027 budget estimates, which were subsequently approved at more than GH¢10 billion.",
    "summary_zh": "前国防部长Dominic Nitiwul呼吁增加对加纳军队的投入，认为与一些西非邻国相比，加纳的国防支出并不充足。他在议会就国防部2027年预算估算展开辩论时提出这一呼吁，该预算随后以超过GH¢100亿获批。",
    "summarySource": "index",
@@ -2395,7 +3769,7 @@ window.SITE_DATA = {
    "source": "MyJoyOnline（加纳）",
    "published": "Wed, 09 Dec 2026 16:52:15 +0000",
    "_dt": 1796835135.0,
-   "ageDays": 0.68,
+   "ageDays": 1.49,
    "summary": "Parliament has approved GH¢10,079,181,672 for the Ministry of Defence for the 2027 fiscal year, following the conclusion of debate on the ministry's budget estimates. The Speaker put the motion to a voice vote, after which the House approved the allocation for the ministry's services for the year ending December 31, 2027. During the debate, Defence Minister Kenneth Gilbert Adjei raised concerns about the Dassault Falcon aircraft, alleging that it had a \"cosy bedroom\".",
    "summary_zh": "议会批准2027财年向国防部拨款GH¢10,079,181,672，此前该部预算估算的辩论已经结束。议长将动议付诸表决，随后议院批准了截至2027年12月31日止年度该部各项服务的拨款。辩论期间，国防部长肯尼思·吉尔伯特·阿杰伊对达索幻影飞机提出质疑，指称飞机内设有一间“舒适卧室”。",
    "summarySource": "index",
@@ -2429,7 +3803,7 @@ window.SITE_DATA = {
    "source": "euronews.com",
    "published": "Wed, 09 Dec 2026 16:23:29 GMT",
    "_dt": 1796833409.0,
-   "ageDays": 0.7,
+   "ageDays": 1.51,
    "summary": "据 euronews.com 报道：Europe is arming itself for a trade fight with China. Will it pull the trigger?。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 euronews.com 报道：欧洲正为与中国爆发贸易战而武装自己。它会扣动扳机吗？。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -2462,7 +3836,7 @@ window.SITE_DATA = {
    "source": "MyJoyOnline（加纳）",
    "published": "Wed, 09 Dec 2026 16:02:05 +0000",
    "_dt": 1796832125.0,
-   "ageDays": 0.71,
+   "ageDays": 1.53,
    "summary": "With the World Cup trophy back home and the government expressing support for a national disability sports stadium, attention now turns to Borteyman and the Ministry of Sports and Recreation.",
    "summary_zh": "随着世界杯奖杯回到国内，政府也表示支持建设一座国家级残疾人体育体育场，公众关注的目光如今转向博尔特曼体育中心和体育与休闲部。",
    "summarySource": "index",
@@ -2489,13 +3863,46 @@ window.SITE_DATA = {
    "snippet_zh": ""
   },
   {
+   "title": "US Releases List of 4 West African Countries Facing Full Visa Restrictions",
+   "url": "https://www.legit.ng/world/1745788-us-names-4-west-african-countries-facing-full-visa-restrictions",
+   "domain": "legit.ng",
+   "source": "legit.ng",
+   "published": "Wed, 09 Dec 2026 16:00:00 GMT",
+   "_dt": 1796832000.0,
+   "ageDays": 1.53,
+   "summary": "据 legit.ng 报道：US Releases List of 4 West African Countries Facing Full Visa Restrictions。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summary_zh": "据 legit.ng 报道：美国公布面临全面签证限制的4个西非国家名单。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summarySource": "index",
+   "body": "",
+   "bodyLevel": "excerpt",
+   "country": [
+    "wa"
+   ],
+   "topic": [
+    "pol"
+   ],
+   "tier": 2,
+   "actor": "美国",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": true,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.0,
+   "tag": "us_ne_ml",
+   "title_zh": "美国公布面临全面签证限制的4个西非国家名单",
+   "snippet_zh": "",
+   "body_zh": ""
+  },
+  {
    "title": "Riven App on Facebook: \"Dangote Eyes Half of Africa Fuel Market With Egypt Refinery Nigerian billionaire Aliko Dangote annou…\"",
    "url": "https://www.facebook.com/groups/231682401686058/posts/1479595053561447",
    "domain": "facebook.com",
    "source": "facebook.com",
    "published": "Wed, 09 Dec 2026 15:32:07 GMT",
    "_dt": 1796830327.0,
-   "ageDays": 0.73,
+   "ageDays": 1.55,
    "summary": "据 facebook.com 报道：Riven App on Facebook: \"Dangote Eyes Half of Africa Fuel Market With Egypt Refinery Nigerian billionaire Aliko Dangote annou…\"。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 facebook.com 报道：Riven App在Facebook上发布：“丹戈特凭借埃及炼油厂盯上非洲一半的燃油市场，尼日利亚亿万富翁阿里科·丹戈特宣布……”。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -2528,7 +3935,7 @@ window.SITE_DATA = {
    "source": "moroccomail.fr",
    "published": "Wed, 09 Dec 2026 15:20:32 GMT",
    "_dt": 1796829632.0,
-   "ageDays": 0.74,
+   "ageDays": 1.56,
    "summary": "据 moroccomail.fr 报道：In the Sahel, the Russian-Chinese alliance is reaching its limits - Maghreb Online。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 moroccomail.fr 报道：在萨赫勒地区，俄中联盟正接近其极限。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -2556,46 +3963,13 @@ window.SITE_DATA = {
    "body_zh": ""
   },
   {
-   "title": "Nigeria partners with Chinese company on infrastructure works at Ajaokuta Steel Complex",
-   "url": "https://www.steelradar.com/en/haber/nigeria-partners-with-chinese-company-on-infrastructure-works-at-ajaokuta-steel-complex",
-   "domain": "steelradar.com",
-   "source": "steelradar.com",
-   "published": "Wed, 09 Dec 2026 15:00:00 GMT",
-   "_dt": 1796828400.0,
-   "ageDays": 0.76,
-   "summary": "据 steelradar.com 报道：Nigeria partners with Chinese company on infrastructure works at Ajaokuta Steel Complex。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summary_zh": "据 steelradar.com 报道：尼日利亚与一家中国企业合作开展Ajaokuta钢铁综合体基础设施工程。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summarySource": "index",
-   "body": "",
-   "bodyLevel": "excerpt",
-   "country": [
-    "ng"
-   ],
-   "topic": [
-    "pol"
-   ],
-   "tier": 1,
-   "actor": "中国",
-   "alsoUS": false,
-   "cnHit": true,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.0,
-   "tag": "cn_ng",
-   "title_zh": "尼日利亚与一家中国企业合作开展Ajaokuta钢铁综合体基础设施工程",
-   "snippet_zh": "",
-   "body_zh": ""
-  },
-  {
    "title": "Coronation Group Celebrates Landmark Listing of Dangote Petroleum Refinery on NGX",
    "url": "https://www.thisdaylive.com/2026/12/09/coronation-group-celebrates-landmark-listing-of-dangote-petroleum-refinery-on-ngx/",
    "domain": "thisdaylive.com",
    "source": "ThisDay（尼日利亚）",
    "published": "Wed, 09 Dec 2026 14:09:59 +0000",
    "_dt": 1796825399.0,
-   "ageDays": 0.79,
+   "ageDays": 1.61,
    "summary": "Kayode Tokede Coronation Group joined stakeholders at the listing of Dangote Petroleum Refinery and Petrochemicals FZE on the Main Board of Nigerian Exchange Limited (NGX), marking a defining moment for",
    "summary_zh": "凯约德·托凯德加冕集团与相关利益方共同见证了Dangote Petroleum Refinery and Petrochemicals FZE在尼日利亚证券交易所有限公司（NGX）主板上市，标志着……",
    "summarySource": "index",
@@ -2628,7 +4002,7 @@ window.SITE_DATA = {
    "source": "politico.eu",
    "published": "Wed, 09 Dec 2026 13:49:45 +0000",
    "_dt": 1796824185.0,
-   "ageDays": 0.81,
+   "ageDays": 1.62,
    "summary": "Brussels wants to reduce Europe’s reliance on single suppliers and make it easier to retaliate against hostile trade actions.",
    "summary_zh": "布鲁塞尔希望降低欧洲对单一供应商的依赖，并让欧洲更容易针对敌对贸易措施采取反制。",
    "summarySource": "index",
@@ -2661,7 +4035,7 @@ window.SITE_DATA = {
    "source": "futures.tradingcharts.com",
    "published": "Wed, 09 Dec 2026 13:00:00 GMT",
    "_dt": 1796821200.0,
-   "ageDays": 0.84,
+   "ageDays": 1.65,
    "summary": "据 futures.tradingcharts.com 报道：EU Russian Gas Ban in 2027 Could Boost U.S. LNG Suppliers and Hungary’s CanCambria Energy。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 futures.tradingcharts.com 报道：欧盟2027年禁止俄罗斯天然气，或将惠及美国液化天然气供应商和匈牙利的CanCambria Energy。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -2690,12 +4064,12 @@ window.SITE_DATA = {
   },
   {
    "title": "India’s Myanmar trade route solves strategic headache but faces commercial test",
-   "url": "https://www.scmp.com/week-asia/economics/article/3377466/indias-myanmar-trade-route-solves-strategic-headache-faces-commercial-test?module=latest&pgtype=homepage",
+   "url": "https://www.scmp.com/week-asia/economics/article/3377466/indias-myanmar-trade-route-solves-strategic-headache-faces-commercial-test",
    "domain": "scmp.com",
    "source": "scmp.com",
    "published": "Wed, 09 Dec 2026 12:43:09 GMT",
    "_dt": 1796820189.0,
-   "ageDays": 0.85,
+   "ageDays": 1.67,
    "summary": "据 scmp.com 报道：India’s Myanmar trade route solves strategic headache but faces commercial test | South China Morning Post。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 scmp.com 报道：印度通往缅甸的贸易路线解决战略难题，但面临商业考验。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -2718,7 +4092,7 @@ window.SITE_DATA = {
    "riskHit": false,
    "riskKind": "",
    "score": 0.0,
-   "tag": "cn_in",
+   "tag": "cn_mm",
    "title_zh": "印度通往缅甸的贸易路线解决战略难题，但面临商业考验",
    "snippet_zh": "",
    "body_zh": ""
@@ -2730,7 +4104,7 @@ window.SITE_DATA = {
    "source": "themoscowtimes.com",
    "published": "Wed, 09 Dec 2026 12:08:50 GMT",
    "_dt": 1796818130.0,
-   "ageDays": 0.88,
+   "ageDays": 1.69,
    "summary": "Russia’s spy chief said he held a “big” meeting in Moscow with foreign intelligence officials on Tuesday, including representatives from countries that the Kremlin deems “unfriendly.”",
    "summary_zh": "俄罗斯情报负责人表示，他于星期二在莫斯科与外国情报官员举行了一次“重要”会议，与会者包括来自克里姆林宫认定为“不友好”国家的代表。",
    "summarySource": "index",
@@ -2763,7 +4137,7 @@ window.SITE_DATA = {
    "source": "BusinessDay（尼日利亚）",
    "published": "Wed, 09 Dec 2026 12:00:00 GMT",
    "_dt": 1796817600.0,
-   "ageDays": 0.88,
+   "ageDays": 1.7,
    "summary": "据 BusinessDay（尼日利亚） 报道：Dangote refinery supplied 10 of global jet fuel during gulf crisis says iata。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 BusinessDay（尼日利亚） 报道：国际航空运输协会表示，海湾危机期间丹格特炼油厂供应了全球10%的航空燃油。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -2790,46 +4164,13 @@ window.SITE_DATA = {
    "body_zh": ""
   },
   {
-   "title": "Margaret Olele, CEO and Executive Secretary, American Business Council Nigeria | Nigeria: From finance to tech, Nigeria is on the rise report",
-   "url": "https://www.the-report.com/reports/nigeria/usa-today-2026/margaret-olele-ceo-and-executive-secretary-american-business-council-nigeria",
-   "domain": "the-report.com",
-   "source": "the-report.com",
-   "published": "Wed, 09 Dec 2026 11:00:00 GMT",
-   "_dt": 1796814000.0,
-   "ageDays": 0.92,
-   "summary": "据 the-report.com 报道：Margaret Olele, CEO and Executive Secretary, American Business Council Nigeria | Nigeria: From finance to tech, Nigeria is on the rise report。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summary_zh": "据 the-report.com 报道：美国商业理事会尼日利亚首席执行官兼执行秘书 Margaret Olele | 《尼日利亚：从金融到科技，尼日利亚正在崛起》报告。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summarySource": "index",
-   "body": "",
-   "bodyLevel": "excerpt",
-   "country": [
-    "ng"
-   ],
-   "topic": [
-    "pol"
-   ],
-   "tier": 2,
-   "actor": "美国",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": true,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.0,
-   "tag": "us_biz",
-   "title_zh": "美国商业理事会尼日利亚首席执行官兼执行秘书 Margaret Olele | 《尼日利亚：从金融到科技，尼日利亚正在崛起》报告",
-   "snippet_zh": "",
-   "body_zh": ""
-  },
-  {
    "title": "Airshow China : les moments forts de l'équipe de voltige aérienne Bayi à Zhuhai",
    "url": "https://malijet.com/actualite_internationale/313193-airshow-china-les-moments-forts-de-lequipe-de-voltige-aer.html",
    "domain": "malijet.com",
    "source": "Malijet（马里·法语）",
    "published": "Wed, 09 Dec 2026 10:54:25 +0000",
    "_dt": 1796813665.0,
-   "ageDays": 0.93,
+   "ageDays": 1.74,
    "summary": "Le 16e Salon international de l'aviation et de l'aérospatiale de Chine (Airshow China) a débuté le 7 décembre à Zhuhai (Guangdong, sud de la Chine).",
    "summary_zh": "第16届中国国际航空航天博览会（Airshow China）于12月7日在中国南部广东省珠海开幕。",
    "summarySource": "index",
@@ -2863,7 +4204,7 @@ window.SITE_DATA = {
    "source": "facebook.com",
    "published": "Wed, 09 Dec 2026 10:00:48 GMT",
    "_dt": 1796810448.0,
-   "ageDays": 0.97,
+   "ageDays": 1.78,
    "summary": "据 facebook.com 报道：TRT Afrika on Facebook: \"Malian armed forces are now stronger than before, Mali’s Minister Delegate to the Minister of Defenc…\"。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 facebook.com 报道：TRT Afrika在Facebook上发布：“马里武装部队如今比以往更强大。马里国防部长代表向国防部长……”。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -2884,7 +4225,7 @@ window.SITE_DATA = {
    "riskHit": false,
    "riskKind": "",
    "score": 0.0,
-   "tag": "ml_extra",
+   "tag": "ter_mali_atk",
    "title_zh": "TRT Afrika在Facebook上发布：“马里武装部队如今比以往更强大。马里国防部长代表向国防部长……”",
    "snippet_zh": "",
    "body_zh": ""
@@ -2896,7 +4237,7 @@ window.SITE_DATA = {
    "source": "intellinews.com",
    "published": "Wed, 09 Dec 2026 10:00:00 GMT",
    "_dt": 1796810400.0,
-   "ageDays": 0.97,
+   "ageDays": 1.78,
    "summary": "据 intellinews.com 报道：Nigeria's Atiku targets lower fuel prices with domestic refinery subsidies。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 intellinews.com 报道：尼日利亚阿蒂库主张以国内炼油厂补贴降低燃油价格。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -2930,7 +4271,7 @@ window.SITE_DATA = {
    "source": "marketwatch.com",
    "published": "Wed, 09 Dec 2026 09:28:00 GMT",
    "_dt": 1796808480.0,
-   "ageDays": 0.99,
+   "ageDays": 1.8,
    "summary": "据 marketwatch.com 报道：Vietnam Says U.S. Trade Talks Completed as Tariff Uncertainty Lingers - MarketWatch。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 marketwatch.com 报道：越南称对美贸易谈判已经结束。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -2963,7 +4304,7 @@ window.SITE_DATA = {
    "source": "facebook.com",
    "published": "Wed, 09 Dec 2026 08:32:07 GMT",
    "_dt": 1796805127.0,
-   "ageDays": 1.03,
+   "ageDays": 1.84,
    "summary": "据 facebook.com 报道：IndoPacific Report on Facebook: \"Vietnam Deepens US Trade Ties as Trump Tower Plans Add a New Geopolitical Dimension Vietnam’s announ…\"。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 facebook.com 报道：印太报告在Facebook上发布：“越南深化与美国贸易关系之际，特朗普大厦计划增添新的地缘政治维度。越南宣布……”。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -2996,7 +4337,7 @@ window.SITE_DATA = {
    "source": "e.vnexpress.net",
    "published": "Wed, 09 Dec 2026 08:04:02 GMT",
    "_dt": 1796803442.0,
-   "ageDays": 1.05,
+   "ageDays": 1.86,
    "summary": "据 e.vnexpress.net 报道：Vietnam, US wrap up reciprocal trade negotiations - VnExpress International。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 e.vnexpress.net 报道：越南与美国结束互惠贸易谈判。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -3023,47 +4364,13 @@ window.SITE_DATA = {
    "body_zh": ""
   },
   {
-   "title": "Jihadism in the Sahel - Danish Institute for International Studies",
-   "url": "https://research.diis.dk/files/32000096/Jihadism-in-the-Sahel_DIIS_Book_34_.pdf",
-   "domain": "research.diis.dk",
-   "source": "research.diis.dk",
-   "published": "Wed, 09 Dec 2026 08:00:00 GMT",
-   "_dt": 1796803200.0,
-   "ageDays": 1.05,
-   "summary": "据 research.diis.dk 报道：Jihadism in the Sahel - Danish Institute for International Studies - DIIS。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summary_zh": "据 research.diis.dk 报道：萨赫勒地区的圣战主义 | 丹麦国际研究所。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summarySource": "index",
-   "body": "",
-   "bodyLevel": "excerpt",
-   "country": [
-    "wa",
-    "eu"
-   ],
-   "topic": [
-    "pol"
-   ],
-   "tier": 4,
-   "actor": "第三方",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": true,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.0,
-   "tag": "ter_jnim_ml2",
-   "title_zh": "萨赫勒地区的圣战主义 | 丹麦国际研究所",
-   "snippet_zh": "",
-   "body_zh": ""
-  },
-  {
    "title": "Chinese President Xi Jinping Sends Diplomatic Message to Niger's Tiani Amid $5 Billion Oil Dispute",
    "url": "https://westafricaweekly.com/chinese-president-xi-jinping-sends-diplomatic-message-to-nigers-tiani-amid-5-billion-oil-dispute",
    "domain": "westafricaweekly.com",
    "source": "westafricaweekly.com",
    "published": "Wed, 09 Dec 2026 07:32:37 GMT",
    "_dt": 1796801557.0,
-   "ageDays": 1.07,
+   "ageDays": 1.88,
    "summary": "据 westafricaweekly.com 报道：Chinese President Xi Jinping Sends Diplomatic Message to Niger's Tiani Amid $5 Billion Oil Dispute - West Africa Weekly。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 westafricaweekly.com 报道：中国国家主席习近平就50亿美元石油争端向尼日尔（国家，首都尼亚美）总理蒂亚尼致外交照会。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -3097,7 +4404,7 @@ window.SITE_DATA = {
    "source": "euronews.com",
    "published": "Wed, 09 Dec 2026 07:30:25 GMT",
    "_dt": 1796801425.0,
-   "ageDays": 1.07,
+   "ageDays": 1.88,
    "summary": "据 euronews.com 报道：Brussels makes its move to rebalance trade with China。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 euronews.com 报道：布鲁塞尔采取行动，重新平衡与中国的贸易关系。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -3124,13 +4431,47 @@ window.SITE_DATA = {
    "body_zh": ""
   },
   {
+   "title": "USS Delbert D. Black strengthens maritime partnership during Lagos refueling stop > U.S. Naval Forces Europe and Africa / U.S. Sixth Fleet > News",
+   "url": "https://www.c6f.navy.mil/Press-Room/News/Article/4669761/uss-delbert-d-black-strengthens-maritime-partnership-during-lagos-refueling-stop",
+   "domain": "c6f.navy.mil",
+   "source": "c6f.navy.mil",
+   "published": "Wed, 09 Dec 2026 07:00:00 GMT",
+   "_dt": 1796799600.0,
+   "ageDays": 1.9,
+   "summary": "据 c6f.navy.mil 报道：USS Delbert D. Black strengthens maritime partnership during Lagos refueling stop > U.S. Naval Forces Europe and Africa / U.S. Sixth Fleet > News。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summary_zh": "据 c6f.navy.mil 报道：美国海军“德尔伯特·D·布莱克”号在拉各斯加油期间加强海上伙伴关系 > 美国欧洲和非洲海军 > 美国第六舰队 > 新闻。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summarySource": "index",
+   "body": "",
+   "bodyLevel": "excerpt",
+   "country": [
+    "ng",
+    "eu"
+   ],
+   "topic": [
+    "pol"
+   ],
+   "tier": 2,
+   "actor": "美国",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": true,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.0,
+   "tag": "us_ng",
+   "title_zh": "美国海军“德尔伯特·D·布莱克”号在拉各斯加油期间加强海上伙伴关系 > 美国欧洲和非洲海军 > 美国第六舰队 > 新闻",
+   "snippet_zh": "",
+   "body_zh": ""
+  },
+  {
    "title": "The Miami G20: Nigeria in Washington’s Africa strategy (Op-ed)",
    "url": "https://www.ecofinagency.com/insights/0912-61643-the-miami-g20-nigeria-in-washington-s-africa-strategy-op-ed",
    "domain": "ecofinagency.com",
    "source": "Ecofin Agency（非洲法语区财经）",
    "published": "Wed, 09 Dec 2026 07:00:00 GMT",
    "_dt": 1796799600.0,
-   "ageDays": 1.09,
+   "ageDays": 1.9,
    "summary": "据 Ecofin Agency（非洲法语区财经） 报道：The Miami G20: Nigeria in Washington’s Africa strategy (Op-ed)。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 Ecofin Agency（非洲法语区财经） 报道：迈阿密G20：尼日利亚（国家，首都阿布贾）在美国非洲战略中的地位（评论文章）。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -3163,7 +4504,7 @@ window.SITE_DATA = {
    "source": "rfi.fr",
    "published": "Wed, 09 Dec 2026 06:05:11 GMT",
    "_dt": 1796796311.0,
-   "ageDays": 1.13,
+   "ageDays": 1.94,
    "summary": "Au Niger, les autorités militaires somment les Mahamid de quitter le territoire national d'ici la fin de l'année. Niamey leur a donné un délai de deux mois, jusqu’au 31 décembre, les accusant de liens avec les groupes armés, notamment avec Boko Haram. La CADHP appelait il y a deux semaines à respecter les droits fondamentaux de la communauté Mahamid.",
    "summary_zh": "在尼日尔，军方当局要求马哈米德人最迟于年底前离开该国。尼亚美给予他们两个月期限，至12月31日为止，并指控他们与武装组织存在联系，尤其是与博科哈拉姆有关。非洲人权与民族权委员会两周前呼吁尊重马哈米德群体的基本权利。",
    "summarySource": "index",
@@ -3191,47 +4532,13 @@ window.SITE_DATA = {
    "snippet_zh": ""
   },
   {
-   "title": "The China Africa Project on Facebook: \"Niger’s sanctions against CNPC expose a deepening struggle over oil revenues, local jobs, production…\"",
-   "url": "https://www.facebook.com/ChinaAfricaProject/posts/nigers-sanctions-against-cnpc-expose-a-deepening-struggle-over-oil-revenues-loca/1593823389440256",
-   "domain": "facebook.com",
-   "source": "facebook.com",
-   "published": "Mon, 07 Dec 2026 12:03:32 GMT",
-   "_dt": 1796645012.0,
-   "ageDays": 2.88,
-   "summary": "据 facebook.com 报道：The China Africa Project on Facebook: \"Niger’s sanctions against CNPC expose a deepening struggle over oil revenues, local jobs, production…\"。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summary_zh": "据 facebook.com 报道：中国非洲项目在Facebook上发文：“尼日尔（国家，首都尼亚美）对CNPC的制裁暴露了围绕石油收入、本地就业和产量日益加剧的争夺……”。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summarySource": "index",
-   "body": "",
-   "bodyLevel": "excerpt",
-   "country": [
-    "ne"
-   ],
-   "topic": [
-    "pol",
-    "ene"
-   ],
-   "tier": 1,
-   "actor": "中国",
-   "alsoUS": false,
-   "cnHit": true,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": true,
-   "riskKind": "处罚",
-   "score": 0.0,
-   "tag": "cn_cnpc",
-   "title_zh": "中国非洲项目在Facebook上发文：“尼日尔（国家，首都尼亚美）对CNPC的制裁暴露了围绕石油收入、本地就业和产量日益加剧的争夺……”",
-   "snippet_zh": "",
-   "body_zh": ""
-  },
-  {
    "title": "Nigerians’ data, privacy protected under US health deal",
    "url": "https://dailytrust.com/nigerians-data-privacy-protected-under-us-health-deal-pate/",
    "domain": "dailytrust.com",
    "source": "Daily Trust（尼日利亚）",
    "published": "Wed, 09 Dec 2026 05:55:10 +0000",
    "_dt": 1796795710.0,
-   "ageDays": 1.14,
+   "ageDays": 1.95,
    "summary": "Prof. Muhammad Ali Pate, the Coordinating Minister of Health and Social Welfare, in this interview on Trust TV’s 30 Minutes programme with Mannir Dan-Ali, speaks on the Federal Government’s health sector reforms and defended Nigeria’s health agreement with the United States, insisting that the deal protects Nigerians’ personal data and national interests.",
    "summary_zh": "卫生与社会福利协调部长穆罕默德·阿里·帕特教授在Trust TV《30分钟》节目中接受曼尼尔·丹-阿里采访时，谈及联邦政府的卫生部门改革，并为尼日利亚与美国的卫生协议辩护，强调该协议保护尼日利亚公民的个人数据和国家利益。",
    "summarySource": "index",
@@ -3264,7 +4571,7 @@ window.SITE_DATA = {
    "source": "the-independent.com",
    "published": "Wed, 09 Dec 2026 04:10:03 GMT",
    "_dt": 1796789403.0,
-   "ageDays": 1.21,
+   "ageDays": 2.02,
    "summary": "据 the-independent.com 报道：NATO chief responds to Trump’s threat to pull troops from Europe。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 the-independent.com 报道：北约秘书长回应特朗普从欧洲撤军的威胁。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -3291,13 +4598,180 @@ window.SITE_DATA = {
    "body_zh": ""
   },
   {
+   "title": "South Korean trade minister says US chip investment decisions should be",
+   "url": "https://www.reuters.com/world/asia-pacific/south-korean-trade-minister-says-us-chip-investment-decisions-should-be-left-2026-12-09",
+   "domain": "reuters.com",
+   "source": "路透社",
+   "published": "Wed, 09 Dec 2026 04:00:00 GMT",
+   "_dt": 1796788800.0,
+   "ageDays": 2.03,
+   "summary": "据 路透社 报道：South Korean trade minister says US chip investment decisions should be。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summary_zh": "据 路透社 报道：韩国贸易部长称，美国对芯片投资作出的决定应当…。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summarySource": "index",
+   "body": "",
+   "bodyLevel": "excerpt",
+   "country": [
+    "kr"
+   ],
+   "topic": [
+    "eco",
+    "pol"
+   ],
+   "tier": 2,
+   "actor": "美国",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": true,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.0,
+   "tag": "cn_kr",
+   "title_zh": "韩国贸易部长称，美国对芯片投资作出的决定应当…",
+   "snippet_zh": "",
+   "body_zh": ""
+  },
+  {
+   "title": "Nigeria partners with Chinese company on infrastructure works at",
+   "url": "https://www.steelradar.com/en/haber/nigeria-partners-with-chinese-company-on-infrastructure-works-at-ajaokuta-steel-complex",
+   "domain": "steelradar.com",
+   "source": "steelradar.com",
+   "published": "Wed, 09 Dec 2026 04:00:00 GMT",
+   "_dt": 1796788800.0,
+   "ageDays": 2.03,
+   "summary": "据 steelradar.com 报道：Nigeria partners with Chinese company on infrastructure works at。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summary_zh": "据 steelradar.com 报道：尼日利亚与中国企业合作开展基础设施工程。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summarySource": "index",
+   "body": "",
+   "bodyLevel": "excerpt",
+   "country": [
+    "ng"
+   ],
+   "topic": [
+    "pol"
+   ],
+   "tier": 1,
+   "actor": "中国",
+   "alsoUS": false,
+   "cnHit": true,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.0,
+   "tag": "cn_ng2",
+   "title_zh": "尼日利亚与中国企业合作开展基础设施工程",
+   "snippet_zh": "",
+   "body_zh": ""
+  },
+  {
+   "title": "While Asia and Europe Scramble for Natural Gas, the US Glut Has",
+   "url": "https://energynow.com/2026/05/while-asia-and-europe-scramble-for-natural-gas-the-us-glut-has-nowhere-to-go",
+   "domain": "energynow.com",
+   "source": "energynow.com",
+   "published": "Wed, 09 Dec 2026 04:00:00 GMT",
+   "_dt": 1796788800.0,
+   "ageDays": 2.03,
+   "summary": "据 energynow.com 报道：While Asia and Europe Scramble for Natural Gas, the US Glut Has。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summary_zh": "据 energynow.com 报道：在亚洲和欧洲争抢天然气之际，美国出现了供应过剩…。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summarySource": "index",
+   "body": "",
+   "bodyLevel": "excerpt",
+   "country": [
+    "eu"
+   ],
+   "topic": [
+    "ene"
+   ],
+   "tier": 2,
+   "actor": "美国",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": true,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.0,
+   "tag": "eu_us_energy",
+   "title_zh": "在亚洲和欧洲争抢天然气之际，美国出现了供应过剩…",
+   "snippet_zh": "",
+   "body_zh": ""
+  },
+  {
+   "title": "Niger two thirds of SONIDEP's gas orders remain to be delivered",
+   "url": "https://beninwebtv.com/en/niger-two-thirds-of-sonideps-gas-orders-remain-to-be-delivered",
+   "domain": "beninwebtv.com",
+   "source": "beninwebtv.com",
+   "published": "Wed, 09 Dec 2026 04:00:00 GMT",
+   "_dt": 1796788800.0,
+   "ageDays": 2.03,
+   "summary": "据 beninwebtv.com 报道：Niger two thirds of SONIDEP's gas orders remain to be delivered。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summary_zh": "据 beninwebtv.com 报道：尼日尔SONIDEP三分之二的天然气订单仍待交付。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summarySource": "index",
+   "body": "",
+   "bodyLevel": "excerpt",
+   "country": [
+    "ne"
+   ],
+   "topic": [
+    "ene"
+   ],
+   "tier": 4,
+   "actor": "第三方",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.0,
+   "tag": "ne_fuel",
+   "title_zh": "尼日尔SONIDEP三分之二的天然气订单仍待交付",
+   "snippet_zh": "",
+   "body_zh": ""
+  },
+  {
+   "title": "Jihadism in the Sahel - Danish Institute for International Studies",
+   "url": "https://research.diis.dk/files/32000096/Jihadism-in-the-Sahel_DIIS_Book_34_.pdf",
+   "domain": "research.diis.dk",
+   "source": "research.diis.dk",
+   "published": "Wed, 09 Dec 2026 04:00:00 GMT",
+   "_dt": 1796788800.0,
+   "ageDays": 2.03,
+   "summary": "据 research.diis.dk 报道：Jihadism in the Sahel - Danish Institute for International Studies - DIIS。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summary_zh": "据 research.diis.dk 报道：萨赫勒地区的圣战主义 | 丹麦国际研究所。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summarySource": "index",
+   "body": "",
+   "bodyLevel": "excerpt",
+   "country": [
+    "wa",
+    "eu"
+   ],
+   "topic": [
+    "pol"
+   ],
+   "tier": 4,
+   "actor": "第三方",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": true,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.0,
+   "tag": "ter_jnim_ml",
+   "title_zh": "萨赫勒地区的圣战主义 | 丹麦国际研究所",
+   "snippet_zh": "",
+   "body_zh": ""
+  },
+  {
    "title": "In the Sahel, the Russia–China partnership reaches its limits",
    "url": "https://www.aspistrategist.org.au/in-the-sahel-the-russia-china-partnership-reaches-its-limits",
    "domain": "aspistrategist.org.au",
    "source": "aspistrategist.org.au",
    "published": "Wed, 09 Dec 2026 02:30:11 GMT",
    "_dt": 1796783411.0,
-   "ageDays": 1.28,
+   "ageDays": 2.09,
    "summary": "据 aspistrategist.org.au 报道：In the Sahel, the Russia–China partnership reaches its limits。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 aspistrategist.org.au 报道：在萨赫勒地区，俄中伙伴关系正触及极限。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -3319,7 +4793,7 @@ window.SITE_DATA = {
    "riskHit": false,
    "riskKind": "",
    "score": 0.0,
-   "tag": "cn_ml",
+   "tag": "cn_mineatk",
    "title_zh": "在萨赫勒地区，俄中伙伴关系正触及极限",
    "snippet_zh": "",
    "body_zh": ""
@@ -3331,7 +4805,7 @@ window.SITE_DATA = {
    "source": "koreatimes.co.kr",
    "published": "Wed, 09 Dec 2026 02:27:03 GMT",
    "_dt": 1796783223.0,
-   "ageDays": 1.28,
+   "ageDays": 2.09,
    "summary": "Artificial Intelligence (AI) has become part of everyday work for nearly nine in 10 employees in Korea's game industry, even as concerns over accuracy, reliability and working conditions persist, according to a new industry survey. The Korea Creative Content Agency (KOCCA), under the Ministry of Culture, Sports and Tourism, released its 2026 survey on working conditions in the game industry on Nov.",
    "summary_zh": "韩国创意内容署（KOCCA）的一项新行业调查显示，尽管准确性和可靠性等问题以及工作条件方面的担忧依然存在，人工智能已成为韩国游戏行业近九成员工日常工作的一部分。隶属于韩国文化、体育和旅游部的韩国创意内容署于11月发布了2026年游戏行业工作条件调查。",
    "summarySource": "fulltext",
@@ -3364,7 +4838,7 @@ window.SITE_DATA = {
    "source": "koreatimes.co.kr",
    "published": "Wed, 09 Dec 2026 02:27:03 GMT",
    "_dt": 1796783223.0,
-   "ageDays": 1.28,
+   "ageDays": 2.09,
    "summary": "Korea seeks to maintain balance in its trade relations with the United States amid uncertainties over Washington's announcement of new tariffs targeting alleged excess manufacturing capacity, the finance minister said Wednesday. \"Trade relations between South Korea and the U.S. remain broadly stable as the two countries implement follow-up measures under last year's agreement on tariffs and investment,\" Finance Minister Lee Hyoung-il said during a meeting on international economic affairs.",
    "summary_zh": "韩国财政部长周三表示，在华盛顿宣布针对所谓“过度制造业产能”的新关税而前景未明之际，韩国寻求维持与美国的贸易关系平衡。财政部长李炯一（Lee Hyoung-il）在一次国际经济事务会议上说：“随着两国落实去年关于关税和投资的协议后续措施，韩国与美国之间的贸易关系总体保持稳定。”",
    "summarySource": "fulltext",
@@ -3398,7 +4872,7 @@ window.SITE_DATA = {
    "source": "koreatimes.co.kr",
    "published": "Wed, 09 Dec 2026 02:27:03 GMT",
    "_dt": 1796783223.0,
-   "ageDays": 1.28,
+   "ageDays": 2.09,
    "summary": "The ruling Democratic Party of Korea (DPK) was set Wednesday to propose a motion to impeach Supreme Court Chief Justice Cho Hee-dae despite objections from the main opposition party and chief judges nationwide. If the motion is approved by the National Assembly, it would mark the first time in South Korea's constitutional history that a chief justice faces an impeachment trial. The ruling party adopted Cho's impeachment as its official party line on Nov.",
    "summary_zh": "执政的朝鲜民主党（DPK）定于星期三提出弹劾大法院院长赵熙大，动议不顾主要反对党和全国各地首席法官的反对。如果该动议获国民大会通过，将成为韩国宪政史上首次由大法官接受弹劾审理。执政党于11月将弹劾赵熙大确立为该党的正式立场。",
    "summarySource": "fulltext",
@@ -3431,7 +4905,7 @@ window.SITE_DATA = {
    "source": "koreatimes.co.kr",
    "published": "Wed, 09 Dec 2026 02:27:03 GMT",
    "_dt": 1796783223.0,
-   "ageDays": 1.28,
+   "ageDays": 2.09,
    "summary": "WASHINGTON — U.S. Sen. Andy Kim (D-NJ) on Tuesday criticized the Donald Trump administration for its unilateral trade policy toward Korea, calling for a stronger and more mutually beneficial economic partnership between the allies.",
    "summary_zh": "华盛顿——美国参议员Andy Kim（新泽西州民主党议员）周二批评唐纳德·特朗普政府针对韩国的单边贸易政策，呼吁两国盟友建立更紧密、互惠程度更高的经济伙伴关系。",
    "summarySource": "fulltext",
@@ -3465,7 +4939,7 @@ window.SITE_DATA = {
    "source": "koreatimes.co.kr",
    "published": "Wed, 09 Dec 2026 02:27:03 GMT",
    "_dt": 1796783223.0,
-   "ageDays": 1.28,
+   "ageDays": 2.09,
    "summary": "Experts said Monday that now is the time for companies to start paying more attention to the “American rulebook” in terms of legal risk, administrative caveat and immigration issue.",
    "summary_zh": "专家周一表示，就法律风险、行政限制事项和移民问题而言，现在正是企业开始更加关注“美国规则手册”的时候。",
    "summarySource": "fulltext",
@@ -3499,7 +4973,7 @@ window.SITE_DATA = {
    "source": "koreatimes.co.kr",
    "published": "Wed, 09 Dec 2026 02:27:03 GMT",
    "_dt": 1796783223.0,
-   "ageDays": 1.28,
+   "ageDays": 2.09,
    "summary": "WASHINGTON — The U.S. trade deficit widened sharply in October as imports surged to a record high, driven by robust demand for capital goods to support the AI infrastructure buildout, suggesting that trade could remain a drag on economic growth in the fourth quarter. The trade deficit has remained under pressure despite President Donald Trump's punitive tariffs. Record goods trade deficits were logged with four countries in October, including Vietnam and South Korea, related to technology imports.",
    "summary_zh": "华盛顿——由于资本品需求强劲，推动进口飙升至历史新高，美国10月贸易逆差大幅扩大；这种需求旨在支持人工智能基础设施建设。这表明，第四季度贸易可能继续拖累经济增长。尽管唐纳德·特朗普总统对进口商品加征惩罚性关税，贸易逆差仍承受压力。10月，美国与包括越南和韩国在内的4个国家录得创纪录的商品贸易逆差，这些逆差与技术商品进口有关。",
    "summarySource": "fulltext",
@@ -3534,7 +5008,7 @@ window.SITE_DATA = {
    "source": "koreatimes.co.kr",
    "published": "Wed, 09 Dec 2026 02:27:03 GMT",
    "_dt": 1796783223.0,
-   "ageDays": 1.28,
+   "ageDays": 2.09,
    "summary": "WASHINGTON — South Korean National Security Adviser Wi Sung-lac arrived in the United States on Tuesday to coordinate with Washington on pending bilateral issues, including Seoul's push to introduce nuclear submarines, ahead of the Group of 20 (G20) summit next week. Wi, who arrived via Dulles International Airport near Washington, will hold consultations with senior U.S. officials on a range of issues, including an envisioned transfer of wartime operational control (OPCON) from Washington to Seoul.",
    "summary_zh": "华盛顿 — 韩国国家安全顾问魏圣洛星期二抵达美国，与华盛顿协调处理尚未解决的双边问题，其中包括首尔推动引进核潜艇，以及下周二十国集团（G20）峰会相关事宜。魏圣洛经华盛顿附近的杜勒斯国际机场抵达，将与美国高级官员就一系列议题举行磋商，包括设想将战时作战指挥权（OPCON）从华盛顿移交首尔。",
    "summarySource": "fulltext",
@@ -3569,7 +5043,7 @@ window.SITE_DATA = {
    "source": "Punch（尼日利亚）",
    "published": "Wed, 09 Dec 2026 01:45:47 +0000",
    "_dt": 1796780747.0,
-   "ageDays": 1.31,
+   "ageDays": 2.12,
    "summary": "Liang Giang and Lili Zhang won the singles titles at the maiden FirstBank Chinese Community Badminton Tournament in Lagos, where N14m rewards were announce Read More: https://punchng.com/giang-zhang-win-firstbank-chinese-community-badminton-tourney/",
    "summary_zh": "梁江和张丽丽在拉各斯举行的首届FirstBank华人社区羽毛球锦标赛上夺得女子单打冠军，并宣布提供1400万奈拉奖金。阅读更多：https://punchng.com/giang-zhang-win-firstbank-chinese-community-badminton-tourney/",
    "summarySource": "fulltext",
@@ -3602,7 +5076,7 @@ window.SITE_DATA = {
    "source": "ThisDay（尼日利亚）",
    "published": "Wed, 09 Dec 2026 01:13:00 +0000",
    "_dt": 1796778780.0,
-   "ageDays": 1.33,
+   "ageDays": 2.15,
    "summary": "Sylvester Idowu in Warri Chevron Nigeria Limited (CNL) has said it will continue to identify with initiatives that promote excellence in STEM disciplines among Nigerian students.",
    "summary_zh": "Warri Chevron Nigeria Limited（CNL）的Sylvester Idowu表示，将继续认同并支持推动尼日利亚（国家，首都阿布贾）学生在科学、技术、工程和数学领域追求卓越的倡议。",
    "summarySource": "index",
@@ -3635,7 +5109,7 @@ window.SITE_DATA = {
    "source": "ThisDay（尼日利亚）",
    "published": "Wed, 09 Dec 2026 01:04:39 +0000",
    "_dt": 1796778279.0,
-   "ageDays": 1.34,
+   "ageDays": 2.15,
    "summary": "Chiemelie Ezeobi Nigeria and the United States recently reinforced their longstanding naval relationship through joint maritime exercises, intelligence cooperation and renewed commitments to strengthen operational capacity in the Gulf of",
    "summary_zh": "Chiemelie Ezeobi表示，尼日利亚与美国最近通过联合海上演习、情报合作以及重申加强在海湾地区作战能力的承诺，进一步巩固了两国长期建立的海军关系。",
    "summarySource": "index",
@@ -3662,13 +5136,46 @@ window.SITE_DATA = {
    "snippet_zh": ""
   },
   {
+   "title": "Vientiane Times on Facebook: \"Five years on, what could be done to improve Laos-China Railway services? Five years after the Laos-…\"",
+   "url": "https://www.facebook.com/vientianetimesonline/posts/five-years-on-what-could-be-done-to-improve-laos-china-railway-servicesfive-year/1790997889697103",
+   "domain": "facebook.com",
+   "source": "facebook.com",
+   "published": "Wed, 09 Dec 2026 00:56:44 GMT",
+   "_dt": 1796777804.0,
+   "ageDays": 2.16,
+   "summary": "据 facebook.com 报道：Vientiane Times on Facebook: \"Five years on, what could be done to improve Laos-China Railway services? Five years after the Laos-…\"。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summary_zh": "据 facebook.com 报道：《万象时报》在Facebook上表示：“5年来，可以采取哪些措施改善老中铁路服务？老中铁路通车5年后……”。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summarySource": "index",
+   "body": "",
+   "bodyLevel": "excerpt",
+   "country": [
+    "la"
+   ],
+   "topic": [
+    "cor"
+   ],
+   "tier": 1,
+   "actor": "中国",
+   "alsoUS": false,
+   "cnHit": true,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.0,
+   "tag": "la_wide",
+   "title_zh": "《万象时报》在Facebook上表示：“5年来，可以采取哪些措施改善老中铁路服务？老中铁路通车5年后……”",
+   "snippet_zh": "",
+   "body_zh": ""
+  },
+  {
    "title": "Zamfara gov’t earmarks N67 billion for education, N63 billion for health in 2027 budget",
    "url": "https://www.vanguardngr.com/2026/12/zamfara-govt-earmarks-n67-billion-for-education-n63-billion-for-health-in-2027-budget/",
    "domain": "vanguardngr.com",
    "source": "vanguardngr.com",
    "published": "Wed, 09 Dec 2026 00:42:00 +0000",
    "_dt": 1796776920.0,
-   "ageDays": 1.35,
+   "ageDays": 2.17,
    "summary": "The Zamfara State Government has planned to spend N66.89 billion on the education sector and N62.9 billion on the health sector next year. This was contained in the 2027 budget presented to the Zamfara State House of Assembly by Governor Dauda Lawal last Friday.",
    "summary_zh": "扎姆法拉州政府计划明年为教育部门投入N66.89 billion，为卫生部门投入N62.9 billion。上述数字见于州长Dauda Lawal上周五向扎姆法拉州议会提交的2027年预算。",
    "summarySource": "index",
@@ -3697,12 +5204,12 @@ window.SITE_DATA = {
   },
   {
    "title": "Five years on: The China-Laos Railway boosts regional connectivity and shared prosperity",
-   "url": "https://en.people.cn/n3/2026/1209/c90000-20527645.html",
+   "url": "http://en.people.cn/n3/2026/1209/c90000-20527645.html",
    "domain": "en.people.cn",
    "source": "en.people.cn",
    "published": "Wed, 09 Dec 2026 00:00:00 GMT",
    "_dt": 1796774400.0,
-   "ageDays": 1.38,
+   "ageDays": 2.2,
    "summary": "据 en.people.cn 报道：Five years on: The China-Laos Railway boosts regional connectivity and shared prosperity - People's Daily Online。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 en.people.cn 报道：通车五周年：中老铁路促进区域互联互通与共同繁荣。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -3723,7 +5230,7 @@ window.SITE_DATA = {
    "riskHit": false,
    "riskKind": "",
    "score": 0.0,
-   "tag": "la_wide",
+   "tag": "cn_la",
    "title_zh": "通车五周年：中老铁路促进区域互联互通与共同繁荣",
    "snippet_zh": "",
    "body_zh": ""
@@ -3735,7 +5242,7 @@ window.SITE_DATA = {
    "source": "firstpost.com",
    "published": "Wed, 09 Dec 2026 00:00:00 GMT",
    "_dt": 1796774400.0,
-   "ageDays": 1.38,
+   "ageDays": 2.2,
    "summary": "据 firstpost.com 报道：Russia turns to China for advanced underwater robots with military applications: Report。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 firstpost.com 报道：报道称，俄罗斯转向中国采购具有军事用途的先进水下机器人。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -3768,7 +5275,7 @@ window.SITE_DATA = {
    "source": "Daily Trust（尼日利亚）",
    "published": "Tue, 08 Dec 2026 23:54:45 GMT",
    "_dt": 1796774085.0,
-   "ageDays": 1.39,
+   "ageDays": 2.2,
    "summary": "据 Daily Trust（尼日利亚） 报道：Unemployment: FG, Partners Seek Sustainable Jobs For Youths In Agriculture。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 Daily Trust（尼日利亚） 报道：失业问题：尼日利亚联邦政府与合作伙伴寻求为青年人创造可持续的农业就业机会。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -3801,7 +5308,7 @@ window.SITE_DATA = {
    "source": "Punch（尼日利亚）",
    "published": "Tue, 08 Dec 2026 23:37:15 GMT",
    "_dt": 1796773035.0,
-   "ageDays": 1.4,
+   "ageDays": 2.21,
    "summary": "据 Punch（尼日利亚） 报道：Petrol imports outstrip exports by 26.8% – NBS。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 Punch（尼日利亚） 报道：汽油进口额比出口额高出26.8%。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -3835,7 +5342,7 @@ window.SITE_DATA = {
    "source": "ewtnnews.com",
    "published": "Tue, 08 Dec 2026 22:19:08 GMT",
    "_dt": 1796768348.0,
-   "ageDays": 1.45,
+   "ageDays": 2.27,
    "summary": "据 ewtnnews.com 报道：U.S. State Department condemns slaughter of over 130 Nigerian Christians。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 ewtnnews.com 报道：美国国务院谴责尼日利亚基督徒遭大规模杀害事件，遇害人数超过130人。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -3868,7 +5375,7 @@ window.SITE_DATA = {
    "source": "Premium Times（尼日利亚）",
    "published": "Tue, 08 Dec 2026 21:14:04 +0000",
    "_dt": 1796764444.0,
-   "ageDays": 1.5,
+   "ageDays": 2.31,
    "summary": "Countries like Nigeria, Rwanda, and Uganda have signed agreements with the US under the initiative. In contrast, others have resisted or rejected proposed arrangements over concerns about access to sensitive health data and biological resources. The post appeared first on Premium Times Nigeria",
    "summary_zh": "尼日利亚、卢旺达和乌干达等国家已根据该倡议与美国签署协议。相比之下，其他国家因担心敏感健康数据和生物资源的获取问题，拒绝或否决了拟议安排。该文章最初发布于《Premium Times Nigeria》",
    "summarySource": "index",
@@ -3901,7 +5408,7 @@ window.SITE_DATA = {
    "source": "instagram.com",
    "published": "Tue, 08 Dec 2026 21:11:21 GMT",
    "_dt": 1796764281.0,
-   "ageDays": 1.5,
+   "ageDays": 2.31,
    "summary": "据 instagram.com 报道：Business Insider Africa on Instagram: \"Dangote refinery has ramped up fuel shipments, hitting record-high exports across Africa since start…\"。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 instagram.com 报道：Business Insider Africa在Instagram上发布：“丹格特炼油厂已提高燃油出货量，自投产以来实现了非洲各地创纪录的出口量……”。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -3929,46 +5436,13 @@ window.SITE_DATA = {
    "body_zh": ""
   },
   {
-   "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-   "url": "https://www.myjoyonline.com/pentagon-prepares-to-pull-troops-from-europe-and-halt-ukraine-aid-if-us-government-shuts-down/",
-   "domain": "myjoyonline.com",
-   "source": "MyJoyOnline（加纳）",
-   "published": "Tue, 08 Dec 2026 21:06:00 +0000",
-   "_dt": 1796763960.0,
-   "ageDays": 1.5,
-   "summary": "US Defence Secretary Pete Hegseth has drafted a directive that would halt American support to Ukraine and withdraw troops from European countries if the US government shuts down.",
-   "summary_zh": "美国国防部长皮特·赫格塞思起草了一项指令，拟在美国政府停摆时暂停美国对乌克兰的支持，并从欧洲国家撤出美军。",
-   "summarySource": "index",
-   "body": "US Defence Secretary Pete Hegseth has drafted a directive that would halt American support to Ukraine and withdraw troops from European countries if the US government shuts down.",
-   "bodyLevel": "excerpt",
-   "country": [
-    "eu"
-   ],
-   "topic": [
-    "sec"
-   ],
-   "tier": 2,
-   "actor": "美国",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": true,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_myjoyonline",
-   "title_zh": "美国政府若停摆，五角大楼准备从欧洲撤军并暂停对乌克兰援助",
-   "body_zh": "美国国防部长皮特·赫格塞思起草了一项指令，拟在美国政府停摆时暂停美国对乌克兰的支持，并从欧洲国家撤出美军。",
-   "snippet_zh": ""
-  },
-  {
    "title": "Ukraine's Zelensky urges US pressure on Russia as Trump threatens more funding cuts",
    "url": "https://www.france24.com/en/ukraine-s-zelensky-urges-us-pressure-on-russia-as-trump-threatens-more-funding-cuts",
    "domain": "france24.com",
    "source": "france24.com",
    "published": "Tue, 08 Dec 2026 20:40:47 GMT",
    "_dt": 1796762447.0,
-   "ageDays": 1.52,
+   "ageDays": 2.33,
    "summary": "Ukrainian President Volodymyr Zelensky urged the United States on Monday to put pressure on Moscow to end the war in his country, as Donald Trump threatened to slash aid for Kyiv in the latest sign of strained relations between the leaders.",
    "summary_zh": "乌克兰总统弗拉基米尔·泽连斯基周一敦促美国向莫斯科施压，以结束其国家正在进行的战争。唐纳德·特朗普威胁削减对基辅的援助，这是两位领导人关系紧张的最新迹象。",
    "summarySource": "index",
@@ -4001,7 +5475,7 @@ window.SITE_DATA = {
    "source": "Premium Times（尼日利亚）",
    "published": "Tue, 08 Dec 2026 20:23:20 +0000",
    "_dt": 1796761400.0,
-   "ageDays": 1.53,
+   "ageDays": 2.35,
    "summary": "The Senate leader said the 10th National Assembly deliberately chose consensus-building and cooperation with the executive over confrontation in the interest of the country.",
    "summary_zh": "参议院领导人表示，第10届全国大会本着国家利益，特意选择以凝聚共识和与行政部门合作，而非采取对抗。",
    "summarySource": "index",
@@ -4034,7 +5508,7 @@ window.SITE_DATA = {
    "source": "facebook.com",
    "published": "Tue, 08 Dec 2026 19:11:32 GMT",
    "_dt": 1796757092.0,
-   "ageDays": 1.58,
+   "ageDays": 2.4,
    "summary": "据 facebook.com 报道：EU debates - on Facebook: \"Sahel terrorism threatens West Africa! EU High Representative Kaja Kallas highlighted Europe's econo…\"。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 facebook.com 报道：欧盟在Facebook上展开辩论：“萨赫勒恐怖主义威胁西非！欧盟高级代表卡娅·卡拉斯强调欧洲的经济……”。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -4062,46 +5536,13 @@ window.SITE_DATA = {
    "body_zh": ""
   },
   {
-   "title": "FG approves 30% pay rise for health workers from January",
-   "url": "https://punchng.com/breaking-fg-approves-30-pay-rise-for-health-workers-from-january",
-   "domain": "punchng.com",
-   "source": "Punch（尼日利亚）",
-   "published": "Tue, 08 Dec 2026 19:04:59 GMT",
-   "_dt": 1796756699.0,
-   "ageDays": 1.59,
-   "summary": "据 Punch（尼日利亚） 报道：FG approves 30% pay rise for health workers from January。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summary_zh": "据 Punch（尼日利亚） 报道：联邦政府批准卫生工作者自1月起加薪30%。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summarySource": "index",
-   "body": "",
-   "bodyLevel": "excerpt",
-   "country": [
-    "af"
-   ],
-   "topic": [
-    "pol"
-   ],
-   "tier": 3,
-   "actor": "当事国政府",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.0,
-   "tag": "gov_ng",
-   "title_zh": "联邦政府批准卫生工作者自1月起加薪30%",
-   "snippet_zh": "",
-   "body_zh": ""
-  },
-  {
    "title": "News Frontline BD on Facebook: \"🤝 China and Russia have pledged to strengthen security cooperation during talks in Beijing, signalin…\"",
    "url": "https://www.facebook.com/newsfrontlinebd/posts/-china-and-russia-have-pledged-to-strengthen-security-cooperation-during-talks-i/122227766942378711",
    "domain": "facebook.com",
    "source": "facebook.com",
    "published": "Tue, 08 Dec 2026 18:38:19 GMT",
    "_dt": 1796755099.0,
-   "ageDays": 1.61,
+   "ageDays": 2.42,
    "summary": "据 facebook.com 报道：News Frontline BD on Facebook: \"🤝 China and Russia have pledged to strengthen security cooperation during talks in Beijing, signalin…\"。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 facebook.com 报道：News Frontline BD在Facebook上表示：“🤝 中国和俄罗斯已承诺在北京会谈期间加强安全合作，释放出…。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -4134,7 +5575,7 @@ window.SITE_DATA = {
    "source": "inquirer.net",
    "published": "Tue, 08 Dec 2026 18:20:08 +0000",
    "_dt": 1796754008.0,
-   "ageDays": 1.62,
+   "ageDays": 2.43,
    "summary": "Australian Ambassador to the Philippines Marc Innes-Brown on Monday night expressed concern over the reported use of water cannons and dangerous maneuvers by the China Coast Guard (CCG) against the PCG. South Korea, meanwhile, expressed concern over recent actions that raised tensions in the South China Sea, although it did not specifically mention China or the water cannon attacks.",
    "summary_zh": "澳大利亚驻菲律宾大使马克·因尼斯-布朗于周一晚间表示关切，称有报道称中国海警局（CCG）对菲律宾海岸警卫队（PCG）使用了水炮并采取了危险 maneuvers。与此同时，韩国对近期加剧南海紧张局势的行动表示关切，但没有具体提及中国或水炮袭击。",
    "summarySource": "fulltext",
@@ -4169,7 +5610,7 @@ window.SITE_DATA = {
    "source": "scmp.com",
    "published": "Tue, 08 Dec 2026 18:16:22 GMT",
    "_dt": 1796753782.0,
-   "ageDays": 1.62,
+   "ageDays": 2.43,
    "summary": "据 scmp.com 报道：EU reaches for economic heavy artillery as China trade fears mount | South China Morning Post。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 scmp.com 报道：随着对中国贸易的担忧加剧，欧盟动用经济重炮。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -4196,46 +5637,13 @@ window.SITE_DATA = {
    "body_zh": ""
   },
   {
-   "title": "DOSSIER: US Military base in Ghana",
-   "url": "https://www.ghanaweb.com/GhanaHomePage/politics/dossier.php?ID=1064&page=13",
-   "domain": "ghanaweb.com",
-   "source": "GhanaWeb（加纳）",
-   "published": "Tue, 08 Dec 2026 18:00:00 GMT",
-   "_dt": 1796752800.0,
-   "ageDays": 1.63,
-   "summary": "据 GhanaWeb（加纳） 报道：DOSSIER: US Military base in Ghana。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summary_zh": "据 GhanaWeb（加纳） 报道：专题：美军在加纳的军事基地。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summarySource": "index",
-   "body": "",
-   "bodyLevel": "excerpt",
-   "country": [
-    "gh"
-   ],
-   "topic": [
-    "sec"
-   ],
-   "tier": 2,
-   "actor": "美国",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": true,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.0,
-   "tag": "us_gh",
-   "title_zh": "专题：美军在加纳的军事基地",
-   "snippet_zh": "",
-   "body_zh": ""
-  },
-  {
    "title": "Lands Minister Proposes Ghana-China Joint Committee to Fast-track Mineral Processing Partnership",
    "url": "https://opemsuo.com/2026/12/08/lands-minister-proposes-ghana-china-joint-committee-to-fast-track-mineral-processing-partnership",
    "domain": "opemsuo.com",
    "source": "opemsuo.com",
    "published": "Tue, 08 Dec 2026 18:00:00 GMT",
    "_dt": 1796752800.0,
-   "ageDays": 1.63,
+   "ageDays": 2.45,
    "summary": "据 opemsuo.com 报道：Lands Minister Proposes Ghana-China Joint Committee to Fast-track Mineral Processing Partnership。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 opemsuo.com 报道：加纳土地部长提议成立加中联合委员会，加快矿产加工合作。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -4269,7 +5677,7 @@ window.SITE_DATA = {
    "source": "hindustantimes.com",
    "published": "Tue, 08 Dec 2026 23:04:26 +0530",
    "_dt": 1796751266.0,
-   "ageDays": 1.65,
+   "ageDays": 2.46,
    "summary": "Misri indicated at a media briefing that the two sides are looking to conclude negotiations on key issues.",
    "summary_zh": "Misri在媒体简报会上表示，双方正寻求就关键问题结束谈判。",
    "summarySource": "index",
@@ -4302,7 +5710,7 @@ window.SITE_DATA = {
    "source": "forum.rareearthexchanges.com",
    "published": "Tue, 08 Dec 2026 17:00:00 GMT",
    "_dt": 1796749200.0,
-   "ageDays": 1.67,
+   "ageDays": 2.49,
    "summary": "据 forum.rareearthexchanges.com 报道：Europe Races to Break China's Critical Minerals Grip: 19 New Projects Target Global Supply Chain Independence | Rare Earth Exchanges Forum。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 forum.rareearthexchanges.com 报道：欧洲竞速摆脱中国对关键矿产的掌控：19个新项目瞄准全球供应链独立。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -4335,7 +5743,7 @@ window.SITE_DATA = {
    "source": "euronews.com",
    "published": "Tue, 08 Dec 2026 17:39:15 +0100",
    "_dt": 1796747955.0,
-   "ageDays": 1.69,
+   "ageDays": 2.5,
    "summary": "Deputy Prime Minister Togmidyn Dorjkhand tells Euronews at the Doha Forum that Mongolia, a democracy between Russia and China, offers partners from Europe to the Gulf cheap clean power and 40% cheaper cooling for the data centres behind AI.",
    "summary_zh": "副总理Togmidyn Dorjkhand在多哈论坛上接受Euronews采访时表示，位于俄罗斯与中国之间的民主国家蒙古，可为从欧洲到海湾地区的合作伙伴提供廉价清洁电力，以及低40%的人工智能数据中心冷却成本。",
    "summarySource": "index",
@@ -4369,7 +5777,7 @@ window.SITE_DATA = {
    "source": "Malijet（马里·法语）",
    "published": "Tue, 08 Dec 2026 16:33:37 +0000",
    "_dt": 1796747617.0,
-   "ageDays": 1.69,
+   "ageDays": 2.51,
    "summary": "Le président ukrainien Volodymyr Zelensky estime que Donald Trump éprouve une certaine attirance pour les dirigeants de grandes puissances nucléaires, notamment Vladimir Poutine, Xi Jinping et Kim Jong-un.",
    "summary_zh": "乌克兰总统弗拉基米尔·泽连斯基认为，唐纳德·特朗普对大国核领导人颇具吸引力，尤其是弗拉基米尔·普京、习近平和金正恩。",
    "summarySource": "index",
@@ -4402,7 +5810,7 @@ window.SITE_DATA = {
    "source": "路透社",
    "published": "Tue, 08 Dec 2026 16:27:32 GMT",
    "_dt": 1796747252.0,
-   "ageDays": 1.7,
+   "ageDays": 2.51,
    "summary": "据 路透社 报道：Poland's Tusk raises Ukraine, trade with China's Xi in Beijing talks。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 路透社 报道：波兰总理图斯克在北京会谈中谈及乌克兰问题以及与习近平的贸易关系。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -4435,7 +5843,7 @@ window.SITE_DATA = {
    "source": "Leadership（尼日利亚）",
    "published": "Tue, 08 Dec 2026 15:56:33 +0000",
    "_dt": 1796745393.0,
-   "ageDays": 1.72,
+   "ageDays": 2.53,
    "summary": "The senators, under the Northern Senators Forum (NSF), condemned the killings, which reportedly claimed 98 lives and led to the destruction of several communities, describing the incident as a coordinated act of terror. The Northern senators also called for a new security architecture in Plateau State and the entire North-Central region to address recurring attacks and prevent further loss of lives.",
    "summary_zh": "北方参议员论坛（NSF）旗下的参议员谴责了据称造成98人死亡并导致数个社区被毁的杀戮事件，将这起事件描述为一场协同实施的恐怖主义行动。北方参议员还呼吁在普拉托州和整个中北部地区建立新的安全架构，以应对反复发生的袭击并防止造成更多人员伤亡。",
    "summarySource": "fulltext",
@@ -4469,7 +5877,7 @@ window.SITE_DATA = {
    "source": "Punch（尼日利亚）",
    "published": "Tue, 08 Dec 2026 15:48:32 +0000",
    "_dt": 1796744912.0,
-   "ageDays": 1.72,
+   "ageDays": 2.54,
    "summary": "Oyo APM adjusts its campaign timetable, moving Ona-Ara and Oluyole rallies so Bimbo Adekanmbi can attend state government functions on Wednesday and Thursd Read More: https://punchng.com/oyo-apm-adjusts-campaign-timetable-shifts-rallies/",
    "summary_zh": "奥约州人民进步联盟调整竞选日程，将Ona-Ara和Oluyole的集会改期，以便Bimbo Adekanmbi能够于周三和周四出席州政府活动。阅读更多：https://punchng.com/oyo-apm-adjusts-campaign-timetable-shifts-rallies/",
    "summarySource": "index",
@@ -4502,7 +5910,7 @@ window.SITE_DATA = {
    "source": "dw.com",
    "published": "Tue, 08 Dec 2026 15:25:08 GMT",
    "_dt": 1796743508.0,
-   "ageDays": 1.74,
+   "ageDays": 2.55,
    "summary": "据 dw.com 报道：Germany-China economic ties grapple with 'de-risking'。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 dw.com 报道：德中经济关系应对“去风险”挑战。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -4535,7 +5943,7 @@ window.SITE_DATA = {
    "source": "washingtontimes.com",
    "published": "Tue, 08 Dec 2026 15:24:23 GMT",
    "_dt": 1796743463.0,
-   "ageDays": 1.74,
+   "ageDays": 2.55,
    "summary": "据 washingtontimes.com 报道：U.S.-Nigeria minerals deal will be measured by what companies build。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 washingtontimes.com 报道：美国—尼日利亚矿产协议的成绩将由企业建设了什么来衡量。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -4568,7 +5976,7 @@ window.SITE_DATA = {
    "source": "Punch（尼日利亚）",
    "published": "Tue, 08 Dec 2026 15:12:15 +0000",
    "_dt": 1796742735.0,
-   "ageDays": 1.75,
+   "ageDays": 2.56,
    "summary": "Governor Peter Mbah presents the N1.804tn Enugu 2027 budget, ‘Budget of Lasting Change’, with N1.391tn for capital projects, to the State House of Assembly Read More: https://punchng.com/enugu-gov-presents-n1-804tn-2027-budget-to-assembly/",
    "summary_zh": "州长 Peter Mbah 向州议会提交了 N1.804tn 的埃努古州2027年预算，题为“带来持久改变的预算”，其中 N1.391tn 用于资本项目。阅读更多：https://punchng.com/enugu-gov-presents-n1-804tn-2027-budget-to-assembly/",
    "summarySource": "index",
@@ -4601,7 +6009,7 @@ window.SITE_DATA = {
    "source": "BBC News Africa",
    "published": "Tue, 08 Dec 2026 14:48:57 GMT",
    "_dt": 1796741337.0,
-   "ageDays": 1.76,
+   "ageDays": 2.58,
    "summary": "Shugaban Najeriya, Bola Ahmed Tinubu, zai tafi jihar Florida da ke Amurka domin halartar taron ƙungiyar ƙasashe 20 mafiya ƙarfin tattalin arziki a duniya, wato G20.",
    "summary_zh": "舒加班·纳杰里亚、博拉·艾哈迈德·蒂努布在佛罗里达州举行的美国共和党全国代表大会上，跻身世界最强大的20国集团，即G20。",
    "summarySource": "index",
@@ -4634,7 +6042,7 @@ window.SITE_DATA = {
    "source": "Punch（尼日利亚）",
    "published": "Tue, 08 Dec 2026 14:37:13 +0000",
    "_dt": 1796740633.0,
-   "ageDays": 1.77,
+   "ageDays": 2.59,
    "summary": "A 13-year-old is charged with murder over the death of Chinese chef Liang Jiecai on a New York subway, as Beijing demands the attackers be severely punishe Read More: https://punchng.com/china-demands-punishment-as-teen-faces-murder-charge-for-chefs-death/",
    "summary_zh": "一名13岁少年因中国厨师梁杰彩在纽约地铁上遇害一案被指控谋杀。北京要求严厉惩处袭击者。继续阅读：https://punchng.com/china-demands-punishment-as-teen-faces-murder-charge-for-chefs-death/",
    "summarySource": "index",
@@ -4668,7 +6076,7 @@ window.SITE_DATA = {
    "source": "rapporteur.com",
    "published": "Tue, 08 Dec 2026 14:30:44 +0000",
    "_dt": 1796740244.0,
-   "ageDays": 1.78,
+   "ageDays": 2.59,
    "summary": "The EU’s first fusion strategy sets out an industrial roadmap, but its success will depend on whether member states back the proposed facilities and close the gap with US and Chinese competitors",
    "summary_zh": "欧盟首份聚变战略勾勒出一张产业路线图，但其能否成功，取决于成员国是否支持拟议设施，以及能否缩小与美国和中国竞争对手之间的差距。",
    "summarySource": "index",
@@ -4701,7 +6109,7 @@ window.SITE_DATA = {
    "source": "instagram.com",
    "published": "Tue, 08 Dec 2026 14:13:26 GMT",
    "_dt": 1796739206.0,
-   "ageDays": 1.79,
+   "ageDays": 2.6,
    "summary": "据 instagram.com 报道：Maghrebi on Instagram: \"Cheap drones are eroding Sahel armies’ air superiority Low-cost commercial drones are giving jihadis…\"。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 instagram.com 报道：马格里布在Instagram上发文：“廉价无人机正在削弱萨赫勒军队的空中优势。低成本商用无人机正让圣战分子……”。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -4734,7 +6142,7 @@ window.SITE_DATA = {
    "source": "tass.com",
    "published": "Tue, 08 Dec 2026 14:04:26 GMT",
    "_dt": 1796738666.0,
-   "ageDays": 1.8,
+   "ageDays": 2.61,
    "summary": "据 tass.com 报道：Russia hopes to reach $260 bln trade turnover with China — special envoy - Business & Economy - TASS。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 tass.com 报道：俄罗斯希望与中国的贸易额达到2600亿美元。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -4767,7 +6175,7 @@ window.SITE_DATA = {
    "source": "euronews.com",
    "published": "Tue, 08 Dec 2026 13:30:54 GMT",
    "_dt": 1796736654.0,
-   "ageDays": 1.82,
+   "ageDays": 2.63,
    "summary": "据 euronews.com 报道：'Kill switch', diversification, connected cars: What's in the EU's new China trade package。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 euronews.com 报道：“终止开关”、多元化、联网汽车：欧盟对华贸易新方案包含哪些内容。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -4788,7 +6196,7 @@ window.SITE_DATA = {
    "riskHit": false,
    "riskKind": "",
    "score": 0.0,
-   "tag": "eu_cn_policy",
+   "tag": "eu_cn_ev",
    "title_zh": "“终止开关”、多元化、联网汽车：欧盟对华贸易新方案包含哪些内容",
    "snippet_zh": "",
    "body_zh": ""
@@ -4800,7 +6208,7 @@ window.SITE_DATA = {
    "source": "marketwatch.com",
    "published": "Tue, 08 Dec 2026 13:00:00 GMT",
    "_dt": 1796734800.0,
-   "ageDays": 1.84,
+   "ageDays": 2.65,
    "summary": "据 marketwatch.com 报道：Opinion: The U.S. just took a historic step toward greater energy security — but it’s not enough to beat Russia and China - MarketWatch。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 marketwatch.com 报道：评论：美国刚在提升能源安全方面迈出历史性一步，但还不足以战胜俄罗斯和中国。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -4828,46 +6236,13 @@ window.SITE_DATA = {
    "body_zh": ""
   },
   {
-   "title": "Troops repel ISWAP attack, kill 4 fighters in Borno",
-   "url": "https://dailytrust.com/troops-repel-iswap-attack-kill-4-fighters-in-borno/",
-   "domain": "dailytrust.com",
-   "source": "Daily Trust（尼日利亚）",
-   "published": "Tue, 08 Dec 2026 11:59:37 +0000",
-   "_dt": 1796731177.0,
-   "ageDays": 1.88,
-   "summary": "Troops of the Joint Task Force (North East), Operation HADIN KAI (OPHK), have repelled an attempted attack on a forward operating base in Wulgo village, Gamboru Ngala Local Government Area of Borno State. The troops also killed four suspected Boko Haram/ISWAP fighters, including two identified Improvised Explosive Device (IED) experts.",
-   "summary_zh": "东北部联合特遣部队HADIN KAI行动（OPHK）的部队击退了对博尔诺州甘博鲁·恩加拉地方政府辖区武尔戈村一处前方作战基地的袭击。部队还击毙了4名疑似博科哈拉姆组织或伊斯兰国西非省武装人员，其中包括两名被确认的简易爆炸装置（IED）专家。",
-   "summarySource": "index",
-   "body": "Troops of the Joint Task Force (North East), Operation HADIN KAI (OPHK), have repelled an attempted attack on a forward operating base in Wulgo village, Gamboru Ngala Local Government Area of Borno State. The troops also killed four suspected Boko Haram/ISWAP fighters, including two identified Improvised Explosive Device (IED) experts. According to a statement signed […]",
-   "bodyLevel": "excerpt",
-   "country": [
-    "ng"
-   ],
-   "topic": [
-    "sec"
-   ],
-   "tier": 4,
-   "actor": "第三方",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": true,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_dailytrust",
-   "title_zh": "部队击退ISWAP袭击，在博尔诺州击毙4名武装分子",
-   "body_zh": "东北部特遣队“HADIN KAI行动”（OPHK）部队击退了对博尔诺州甘博鲁恩加拉地方政府辖区武尔戈村一处前沿作战基地的袭击。部队还击毙了4名涉嫌属于博科哈拉姆或伊斯兰国西非省（ISWAP）的武装分子，其中包括两名已确认的简易爆炸装置（IED）专家。根据一份签署的声明，[……]",
-   "snippet_zh": ""
-  },
-  {
    "title": "Russian security chief says cooperation with China strengthens global stability",
    "url": "https://www.aa.com.tr/en/world/russian-security-chief-says-cooperation-with-china-strengthens-global-stability/4151859",
    "domain": "aa.com.tr",
    "source": "aa.com.tr",
    "published": "Tue, 08 Dec 2026 12:00:00 GMT",
    "_dt": 1796731200.0,
-   "ageDays": 1.88,
+   "ageDays": 2.7,
    "summary": "据 aa.com.tr 报道：Russian security chief says cooperation with China strengthens global stability。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 aa.com.tr 报道：俄罗斯安全负责人称，与中国合作有助于加强全球稳定。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -4894,13 +6269,46 @@ window.SITE_DATA = {
    "body_zh": ""
   },
   {
+   "title": "Troops repel ISWAP attack, kill 4 fighters in Borno",
+   "url": "https://dailytrust.com/troops-repel-iswap-attack-kill-4-fighters-in-borno/",
+   "domain": "dailytrust.com",
+   "source": "Daily Trust（尼日利亚）",
+   "published": "Tue, 08 Dec 2026 11:59:37 +0000",
+   "_dt": 1796731177.0,
+   "ageDays": 2.7,
+   "summary": "Troops of the Joint Task Force (North East), Operation HADIN KAI (OPHK), have repelled an attempted attack on a forward operating base in Wulgo village, Gamboru Ngala Local Government Area of Borno State. The troops also killed four suspected Boko Haram/ISWAP fighters, including two identified Improvised Explosive Device (IED) experts.",
+   "summary_zh": "东北部联合特遣部队HADIN KAI行动（OPHK）的部队击退了对博尔诺州甘博鲁·恩加拉地方政府辖区武尔戈村一处前方作战基地的袭击。部队还击毙了4名疑似博科哈拉姆组织或伊斯兰国西非省武装人员，其中包括两名被确认的简易爆炸装置（IED）专家。",
+   "summarySource": "index",
+   "body": "Troops of the Joint Task Force (North East), Operation HADIN KAI (OPHK), have repelled an attempted attack on a forward operating base in Wulgo village, Gamboru Ngala Local Government Area of Borno State. The troops also killed four suspected Boko Haram/ISWAP fighters, including two identified Improvised Explosive Device (IED) experts. According to a statement signed […]",
+   "bodyLevel": "excerpt",
+   "country": [
+    "ng"
+   ],
+   "topic": [
+    "sec"
+   ],
+   "tier": 4,
+   "actor": "第三方",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": true,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.6,
+   "tag": "rss_dailytrust",
+   "title_zh": "部队击退ISWAP袭击，在博尔诺州击毙4名武装分子",
+   "body_zh": "东北部特遣队“HADIN KAI行动”（OPHK）部队击退了对博尔诺州甘博鲁恩加拉地方政府辖区武尔戈村一处前沿作战基地的袭击。部队还击毙了4名涉嫌属于博科哈拉姆或伊斯兰国西非省（ISWAP）的武装分子，其中包括两名已确认的简易爆炸装置（IED）专家。根据一份签署的声明，[……]",
+   "snippet_zh": ""
+  },
+  {
    "title": "Business Insider Africa on Instagram: \"Chinese President Xi Jinping sent a diplomatic message to Niger's military leader amid escalating te…\"",
    "url": "https://www.instagram.com/p/Dgr5xzBFsRM",
    "domain": "instagram.com",
    "source": "instagram.com",
    "published": "Tue, 08 Dec 2026 11:31:31 GMT",
    "_dt": 1796729491.0,
-   "ageDays": 1.9,
+   "ageDays": 2.72,
    "summary": "据 instagram.com 报道：Business Insider Africa on Instagram: \"Chinese President Xi Jinping sent a diplomatic message to Niger's military leader amid escalating te…\"。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 instagram.com 报道：《Business Insider Africa》照片墙：“在紧张局势升级之际，中国国家主席习近平向尼日尔军方领导人发出了外交信息……”。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -4922,7 +6330,7 @@ window.SITE_DATA = {
    "riskHit": false,
    "riskKind": "",
    "score": 0.0,
-   "tag": "cn_ne",
+   "tag": "cn_cnpc2",
    "title_zh": "《Business Insider Africa》照片墙：“在紧张局势升级之际，中国国家主席习近平向尼日尔军方领导人发出了外交信息……”",
    "snippet_zh": "",
    "body_zh": ""
@@ -4934,7 +6342,7 @@ window.SITE_DATA = {
    "source": "inquirer.net",
    "published": "Tue, 08 Dec 2026 11:27:16 +0000",
    "_dt": 1796729236.0,
-   "ageDays": 1.91,
+   "ageDays": 2.72,
    "summary": "Palace Press Officer Undersecretary Claire Castro made the statement after the Philippine Coast Guard (PCG) identified the vessels as Dian Ke 1 Hao, Tan Suo Er Hao and Bei Diao 996, which were monitored off Ilocos Norte and Batanes. The Chinese Coast Guard also reportedly used water cannons against the BRP Teresa Magbanua. The PCG said the Bei Diao 996 is associated with a Chinese state-owned shipbuilding group and reportedly tests deep-sea equipment, such as underwater acoustic sensors and submarine cables.",
    "summary_zh": "菲律宾总统府新闻官副部长克莱尔·卡斯特罗在菲律宾海岸警卫队（PCG）确认涉事船只为Dian Ke 1 Hao、Tan Suo Er Hao和Bei Diao 996后作出上述表态。菲律宾海岸警卫队曾在伊罗戈北省和巴丹群岛附近监视这些船只。中国海岸警卫队据报还向BRP Teresa Magbanua发射了水炮。菲律宾海岸警卫队表示，Bei Diao 996与一家中国国有造船集团有关，据报用于测试深海设备，如水下声学传感器和海底电缆。",
    "summarySource": "fulltext",
@@ -4968,7 +6376,7 @@ window.SITE_DATA = {
    "source": "finance.yahoo.com",
    "published": "Tue, 08 Dec 2026 11:13:00 GMT",
    "_dt": 1796728380.0,
-   "ageDays": 1.91,
+   "ageDays": 2.73,
    "summary": "据 finance.yahoo.com 报道：2026 China-South Korea (Yancheng) Industrial Park Economic and Trade Cooperation Exchange Conference Held。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 finance.yahoo.com 报道：2026中国—韩国（盐城）工业园经贸合作交流大会举行。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -5001,7 +6409,7 @@ window.SITE_DATA = {
    "source": "instagram.com",
    "published": "Tue, 08 Dec 2026 11:10:01 GMT",
    "_dt": 1796728201.0,
-   "ageDays": 1.92,
+   "ageDays": 2.73,
    "summary": "据 instagram.com 报道：Jeff Zhang on Instagram: \"Imagine spending millions moving your factory from China to Vietnam just to avoid U.S. tariffs—and t…\"。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 instagram.com 报道：张伟杰在Instagram上发文：“想象一下，为了避开美国关税，花费数百万把工厂从中国迁到越南，结果却……”。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -5022,7 +6430,7 @@ window.SITE_DATA = {
    "riskHit": false,
    "riskKind": "",
    "score": 0.0,
-   "tag": "vn_wide",
+   "tag": "cn_vn",
    "title_zh": "张伟杰在Instagram上发文：“想象一下，为了避开美国关税，花费数百万把工厂从中国迁到越南，结果却……”",
    "snippet_zh": "",
    "body_zh": ""
@@ -5034,7 +6442,7 @@ window.SITE_DATA = {
    "source": "hellenicshippingnews.com",
    "published": "Tue, 08 Dec 2026 11:00:00 GMT",
    "_dt": 1796727600.0,
-   "ageDays": 1.92,
+   "ageDays": 2.74,
    "summary": "据 hellenicshippingnews.com 报道：US-Europe Relations: The LNG Edition | Hellenic Shipping News Worldwide。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 hellenicshippingnews.com 报道：美欧关系：液化天然气专题 | Hellenic Shipping News Worldwide。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -5067,7 +6475,7 @@ window.SITE_DATA = {
    "source": "路透社",
    "published": "Tue, 08 Dec 2026 11:00:00 GMT",
    "_dt": 1796727600.0,
-   "ageDays": 1.92,
+   "ageDays": 2.74,
    "summary": "据 路透社 报道：China's imports from Russia gain pace in November, exports slow。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 路透社 报道：11月中国从俄罗斯的进口加快，出口放缓。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -5100,7 +6508,7 @@ window.SITE_DATA = {
    "source": "riotimesonline.com",
    "published": "Tue, 08 Dec 2026 10:58:27 GMT",
    "_dt": 1796727507.0,
-   "ageDays": 1.93,
+   "ageDays": 2.74,
    "summary": "据 riotimesonline.com 报道：US Warning Hangs Over Living in Niger。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 riotimesonline.com 报道：美国警告笼罩尼日尔生活。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -5127,13 +6535,46 @@ window.SITE_DATA = {
    "body_zh": ""
   },
   {
+   "title": "Business Tech Africa on Instagram: \"Nigeria is turning to Chinese partners in a fresh attempt to bring two major refineries back online …\"",
+   "url": "https://www.instagram.com/p/DgrvxFyoaFC",
+   "domain": "instagram.com",
+   "source": "instagram.com",
+   "published": "Tue, 08 Dec 2026 10:04:12 GMT",
+   "_dt": 1796724252.0,
+   "ageDays": 2.78,
+   "summary": "据 instagram.com 报道：Business Tech Africa on Instagram: \"Nigeria is turning to Chinese partners in a fresh attempt to bring two major refineries back online …\"。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summary_zh": "据 instagram.com 报道：Business Tech Africa 在 Instagram 上发布：“尼日利亚正转向中国合作伙伴，试图让两座大型炼油厂恢复运营……”。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
+   "summarySource": "index",
+   "body": "",
+   "bodyLevel": "excerpt",
+   "country": [
+    "ng"
+   ],
+   "topic": [
+    "ene"
+   ],
+   "tier": 1,
+   "actor": "中国",
+   "alsoUS": false,
+   "cnHit": true,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "score": 0.0,
+   "tag": "cn_ng2",
+   "title_zh": "Business Tech Africa 在 Instagram 上发布：“尼日利亚正转向中国合作伙伴，试图让两座大型炼油厂恢复运营……”",
+   "snippet_zh": "",
+   "body_zh": ""
+  },
+  {
    "title": "Nigeria's jet fuel export earnings more than double as Dangote refinery hits full output",
    "url": "https://www.intellinews.com/nigerias-jet-fuel-export-earnings-more-than-double-as-dangote-refinery-hits-full-output",
    "domain": "intellinews.com",
    "source": "intellinews.com",
    "published": "Tue, 08 Dec 2026 10:00:00 GMT",
    "_dt": 1796724000.0,
-   "ageDays": 1.97,
+   "ageDays": 2.78,
    "summary": "据 intellinews.com 报道：Nigeria's jet fuel export earnings more than double as Dangote refinery hits full output。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 intellinews.com 报道：丹格特炼油厂全面投产，尼日利亚航空燃油出口收入翻了一番以上。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -5167,7 +6608,7 @@ window.SITE_DATA = {
    "source": "ThisDay（尼日利亚）",
    "published": "Tue, 08 Dec 2026 09:56:09 +0000",
    "_dt": 1796723769.0,
-   "ageDays": 1.97,
+   "ageDays": 2.78,
    "summary": "*Set to unveil art exhibition celebrating Hunan’s landscapes, people and cultural heritage Award-winning Nigerian fashion and advertising photographer, Deji Oluokun, has recounted how his passion for visual storytelling earned him",
    "summary_zh": "*即将举办一场艺术展，庆祝湖南的风景、人物和文化遗产。屡获殊荣的尼日利亚时尚与广告摄影师德吉·奥卢昆讲述了，他凭借对视觉叙事的热爱获得了",
    "summarySource": "index",
@@ -5200,7 +6641,7 @@ window.SITE_DATA = {
    "source": "thenextweb.com",
    "published": "Tue, 08 Dec 2026 09:27:02 GMT",
    "_dt": 1796722022.0,
-   "ageDays": 1.99,
+   "ageDays": 2.8,
    "summary": "据 thenextweb.com 报道：US asks South Korea for $7.6bn more for Texas AI power plant - The Next Web。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 thenextweb.com 报道：美国要求韩国再出资76亿美元，用于得州人工智能电力项目。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -5233,7 +6674,7 @@ window.SITE_DATA = {
    "source": "rapporteur.com",
    "published": "Tue, 08 Dec 2026 09:00:52 +0000",
    "_dt": 1796720452.0,
-   "ageDays": 2.01,
+   "ageDays": 2.82,
    "summary": "Trials of new medicines are good for patients, hospitals and the economy.",
    "summary_zh": "新药试验有利于患者、医院和经济。",
    "summarySource": "index",
@@ -5266,7 +6707,7 @@ window.SITE_DATA = {
    "source": "sahel.watch",
    "published": "Tue, 08 Dec 2026 09:00:00 GMT",
    "_dt": 1796720400.0,
-   "ageDays": 2.01,
+   "ageDays": 2.82,
    "summary": "据 sahel.watch 报道：Rebellion in Niger: who are the MPLJ, the FPL and the CFLN? – Sahel Watch。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 sahel.watch 报道：尼日尔发生叛乱：MPLJ、FPL和CFLN是谁？。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -5299,7 +6740,7 @@ window.SITE_DATA = {
    "source": "aa.com.tr",
    "published": "Tue, 08 Dec 2026 09:00:00 GMT",
    "_dt": 1796720400.0,
-   "ageDays": 2.01,
+   "ageDays": 2.82,
    "summary": "据 aa.com.tr 报道：Boko Haram attack kills 7, abducts 6 in northeastern Nigeria。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 aa.com.tr 报道：博科圣组织实施袭击，在尼日利亚东北部造成7人死亡、6人被绑架。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -5332,7 +6773,7 @@ window.SITE_DATA = {
    "source": "Africanews",
    "published": "Tue, 08 Dec 2026 08:58:41 +0000",
    "_dt": 1796720321.0,
-   "ageDays": 2.01,
+   "ageDays": 2.82,
    "summary": "\"Hands off the ICC!\" That was the chant echoing through the streets of The Hague, as hundreds marched in support of the International Criminal Court. The demonstration comes as the institution faces sanctions from the Trump administration",
    "summary_zh": "“别插手国际刑事法院！”数百人走上海牙街头，支持国际刑事法院，这一口号响彻街头各处。此次示威发生时，该机构正面临特朗普政府的制裁。",
    "summarySource": "index",
@@ -5365,7 +6806,7 @@ window.SITE_DATA = {
    "source": "news.bloomberglaw.com",
    "published": "Tue, 08 Dec 2026 08:57:52 GMT",
    "_dt": 1796720272.0,
-   "ageDays": 2.01,
+   "ageDays": 2.82,
    "summary": "据 news.bloomberglaw.com 报道：China’s Lopsided Trade With EU Results in Another Record Surplus。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 news.bloomberglaw.com 报道：中国对欧盟的失衡贸易再创顺差纪录。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -5398,7 +6839,7 @@ window.SITE_DATA = {
    "source": "thenews.com.pk",
    "published": "Tue, 08 Dec 2026 08:56:00 GMT",
    "_dt": 1796720160.0,
-   "ageDays": 2.01,
+   "ageDays": 2.82,
    "summary": "据 thenews.com.pk 报道：EU plans tariffs and corporate aid to curb reliance on China。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 thenews.com.pk 报道：欧盟计划征收关税并向企业提供援助，以遏制对中国的依赖。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -5431,7 +6872,7 @@ window.SITE_DATA = {
    "source": "BBC News Africa",
    "published": "Tue, 08 Dec 2026 08:42:56 GMT",
    "_dt": 1796719376.0,
-   "ageDays": 2.02,
+   "ageDays": 2.83,
    "summary": "Di move dey intended to pressure Democrats and Republicans to come to agreement on a budget by di 11 December deadline.",
    "summary_zh": "此举旨在迫使民主党和共和党在12月11日最后期限前就预算达成协议。",
    "summarySource": "index",
@@ -5465,7 +6906,7 @@ window.SITE_DATA = {
    "source": "intellinews.com",
    "published": "Tue, 08 Dec 2026 08:16:53 GMT",
    "_dt": 1796717813.0,
-   "ageDays": 2.04,
+   "ageDays": 2.85,
    "summary": "据 intellinews.com 报道：Algeria’s Sonatrach explores expansion into Niger’s Bilma oil block - IntelliNews。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 intellinews.com 报道：阿尔及利亚Sonatrach研究扩大对尼日尔Bilma石油区块的业务。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -5498,7 +6939,7 @@ window.SITE_DATA = {
    "source": "Le Sahel（尼日尔官方报·法语）",
    "published": "Tue, 08 Dec 2026 08:35:00 +0000",
    "_dt": 1796718900.0,
-   "ageDays": 2.02,
+   "ageDays": 2.84,
    "summary": "Le GPL, communément appelé gaz domestique, constitue un élément indispensable pour de nombreuses familles et pour les activités économiques. Pour garantir sa disponibilité sur le marché, la SONIDEP a convié à une réunion ses partenaires, en l’occurrence les fournisseurs ayant signé des contrats avec la société.",
    "summary_zh": "液化石油气通常被称为民用天然气，是众多家庭和经济活动不可或缺的必需品。为确保其能够稳定供应市场，SONIDEP召集了合作伙伴，也就是已与该公司签订合同的供应商举行会议。",
    "summarySource": "index",
@@ -5531,7 +6972,7 @@ window.SITE_DATA = {
    "source": "instagram.com",
    "published": "Tue, 08 Dec 2026 08:30:35 GMT",
    "_dt": 1796718635.0,
-   "ageDays": 2.03,
+   "ageDays": 2.84,
    "summary": "据 instagram.com 报道：Ministry of Lands & Natural Resources on Instagram: \"Minister Calls for Ghana-China Joint Mechanism to Fast-Track Natural Resources Cooperation The Mi…。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 instagram.com 报道：土地与自然资源部发布于Instagram：“部长呼吁建立加纳—中国联合机制，加快自然资源合作。该部。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -5564,7 +7005,7 @@ window.SITE_DATA = {
    "source": "eagleintelreports.com",
    "published": "Tue, 08 Dec 2026 08:00:00 GMT",
    "_dt": 1796716800.0,
-   "ageDays": 2.05,
+   "ageDays": 2.86,
    "summary": "据 eagleintelreports.com 报道：Niger Kidnappers Offer Saudi Hostage to ISIS - EIR。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 eagleintelreports.com 报道：尼日尔绑架者提出用沙特人质交换 ISIS 成员。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -5597,7 +7038,7 @@ window.SITE_DATA = {
    "source": "facebook.com",
    "published": "Tue, 08 Dec 2026 07:45:15 GMT",
    "_dt": 1796715915.0,
-   "ageDays": 2.06,
+   "ageDays": 2.87,
    "summary": "据 facebook.com 报道：Guardian Nigeria on Facebook: \"The Nigerian National Petroleum Company Limited (NNPC) and a Chinese-led consortium have signed a co…\"。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 facebook.com 报道：《尼日利亚卫报》Facebook页面：“尼日利亚国家石油公司（NNPC）与一家中方牵头的财团签署了一份合……”。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -5630,7 +7071,7 @@ window.SITE_DATA = {
    "source": "facebook.com",
    "published": "Tue, 08 Dec 2026 07:38:19 GMT",
    "_dt": 1796715499.0,
-   "ageDays": 2.06,
+   "ageDays": 2.88,
    "summary": "据 facebook.com 报道：Chinasa Nworu on Facebook: \"Lakurawa terrorists gradually taking over many Northern towns in Nigeria and with the way things are…\"。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 facebook.com 报道：Chinasa Nworu在Facebook上发布：“拉库拉瓦恐怖分子正在逐步控制尼日利亚北部的许多城镇，而且照目前的情况……”。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -5663,7 +7104,7 @@ window.SITE_DATA = {
    "source": "bloomberg.com",
    "published": "Tue, 08 Dec 2026 07:25:28 GMT",
    "_dt": 1796714728.0,
-   "ageDays": 2.07,
+   "ageDays": 2.89,
    "summary": "据 bloomberg.com 报道：New EU ‘Kill Switch’ Aims to Even Trade Odds With US and China - Bloomberg。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 bloomberg.com 报道：欧盟新设“关闭开关”，旨在使贸易条件公平。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -5696,7 +7137,7 @@ window.SITE_DATA = {
    "source": "moneycontrol.com",
    "published": "Tue, 08 Dec 2026 07:00:00 GMT",
    "_dt": 1796713200.0,
-   "ageDays": 2.09,
+   "ageDays": 2.9,
    "summary": "据 moneycontrol.com 报道：India’s trade deals with US, EU and Canada: What each pact is expected to deliver。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 moneycontrol.com 报道：印度与美国、欧盟和加拿大的贸易协议：各项协议预计将带来什么。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -5730,7 +7171,7 @@ window.SITE_DATA = {
    "source": "diplomatnepal.com",
    "published": "Tue, 08 Dec 2026 06:51:52 GMT",
    "_dt": 1796712712.0,
-   "ageDays": 2.1,
+   "ageDays": 2.91,
    "summary": "据 diplomatnepal.com 报道：China Urges Free Trade, Dialogue to 'Resolve Differences' with Europe - The Diplomat Nepal。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 diplomatnepal.com 报道：中国敦促欧洲推动自由贸易并通过对话“解决分歧”。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -5763,7 +7204,7 @@ window.SITE_DATA = {
    "source": "scmp.com",
    "published": "Tue, 08 Dec 2026 06:00:17 GMT",
    "_dt": 1796709617.0,
-   "ageDays": 2.13,
+   "ageDays": 2.95,
    "summary": "据 scmp.com 报道：The great reversal: how Europe’s free traders turned into China hawks - South China Morning Post。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 scmp.com 报道：大逆转：欧洲自由贸易派如何转变为鹰派。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -5796,7 +7237,7 @@ window.SITE_DATA = {
    "source": "Daily Trust（尼日利亚）",
    "published": "Tue, 08 Dec 2026 05:33:37 +0000",
    "_dt": 1796708017.0,
-   "ageDays": 2.15,
+   "ageDays": 2.96,
    "summary": "The Federal Government says it is making efforts to secure up to two billion dollars in investment from a core investor for the revival of Ajaokuta Steel Company Limited. The Minister of Steel Development, Shuaibu Audu, disclosed this during an inspection of the plant alongside Gov. Ahmed Ododo of Kogi.",
    "summary_zh": "尼日利亚联邦政府表示，正努力争取核心投资者为复兴 Ajaokuta Steel Company Limited 提供最高20亿美元的投资。钢铁发展部长 Shuaibu Audu 在与科吉州州长 Ahmed Ododo 一起视察工厂时透露了這一消息。",
    "summarySource": "index",
@@ -5824,46 +7265,13 @@ window.SITE_DATA = {
    "snippet_zh": ""
   },
   {
-   "title": "The China Africa Project on Facebook: \"China’s Chery is turning Vietnam into a manufacturing base, pairing a $319 million car plant with pl…\"",
-   "url": "https://www.facebook.com/ChinaAfricaProject/posts/chinas-chery-is-turning-vietnam-into-a-manufacturing-base-pairing-a-319-million-/1594228262733102",
-   "domain": "facebook.com",
-   "source": "facebook.com",
-   "published": "Mon, 07 Dec 2026 19:01:41 GMT",
-   "_dt": 1796670101.0,
-   "ageDays": 2.59,
-   "summary": "据 facebook.com 报道：The China Africa Project on Facebook: \"China’s Chery is turning Vietnam into a manufacturing base, pairing a $319 million car plant with pl…\"。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summary_zh": "据 facebook.com 报道：中国非洲项目在Facebook上发布：“中国的奇瑞正把越南变成制造业基地，将一座价值3.19亿美元的汽车厂与……”。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summarySource": "index",
-   "body": "",
-   "bodyLevel": "excerpt",
-   "country": [
-    "vn"
-   ],
-   "topic": [
-    "eco"
-   ],
-   "tier": 1,
-   "actor": "中国",
-   "alsoUS": false,
-   "cnHit": true,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.0,
-   "tag": "cn_vn",
-   "title_zh": "中国非洲项目在Facebook上发布：“中国的奇瑞正把越南变成制造业基地，将一座价值3.19亿美元的汽车厂与……”",
-   "snippet_zh": "",
-   "body_zh": ""
-  },
-  {
    "title": "China calls on int'l community to strengthen engagement, cooperation with Myanmar",
    "url": "https://www.globaltimes.cn/page/202612/1375843.shtml",
    "domain": "globaltimes.cn",
    "source": "globaltimes.cn",
    "published": "Tue, 08 Dec 2026 05:00:00 GMT",
    "_dt": 1796706000.0,
-   "ageDays": 2.17,
+   "ageDays": 2.99,
    "summary": "据 globaltimes.cn 报道：China calls on int'l community to strengthen engagement, cooperation with Myanmar - Global Times。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 globaltimes.cn 报道：中国呼吁国际社会加强与缅甸的接触与合作。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -5896,7 +7304,7 @@ window.SITE_DATA = {
    "source": "myanmarembassy.com",
    "published": "Tue, 08 Dec 2026 05:00:00 GMT",
    "_dt": 1796706000.0,
-   "ageDays": 2.17,
+   "ageDays": 2.99,
    "summary": "据 myanmarembassy.com 报道：Myanmar Ambassador to China Conducts Introductory Courtesy Calls with of China International Development Cooperation Agency (CIDCA)。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summary_zh": "据 myanmarembassy.com 报道：缅甸驻华大使对中国国际发展合作署（CIDCA）进行礼节性拜会。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
    "summarySource": "index",
@@ -5921,1856 +7329,119 @@ window.SITE_DATA = {
    "title_zh": "缅甸驻华大使对中国国际发展合作署（CIDCA）进行礼节性拜会",
    "snippet_zh": "",
    "body_zh": ""
-  },
-  {
-   "title": "Crude-backed Loans, Shared Revenue Fuel FG’s Continuous Borrowing",
-   "url": "https://leadership.ng/crude-backed-loans-shared-revenue-fuel-fgs-continuous-borrowing-oyedele/",
-   "domain": "leadership.ng",
-   "source": "Leadership（尼日利亚）",
-   "published": "Tue, 08 Dec 2026 03:23:28 +0000",
-   "_dt": 1796700208.0,
-   "ageDays": 2.24,
-   "summary": "Speaking during a media chat on Monday in Abuja, Oyedele explained that higher crude oil production does not automatically translate into increased revenue available to the Federal Government. He said oil proceeds are first shared with international oil companies (IOCs), while taxes, royalties, derivation payments and crude-backed loan obligations further reduce the amount available for government spending. The crude-backed financing arrangement has also featured in disputes over Federation revenue.",
-   "summary_zh": "奥耶德莱周一在阿布贾举行的媒体座谈会上表示，原油产量提高并不一定会自动转化为联邦政府可支配收入的增加。他说，石油收入首先要与国际石油公司（IOCs）分享，而税收、特许权使用费、 derivation 款项以及以原油收入为担保的贷款义务，还会进一步减少可用于政府支出的金额。这种以原油收入为担保的融资安排也曾引发有关联邦政府收入的争议。",
-   "summarySource": "fulltext",
-   "body": "Speaking during a media chat on Monday in Abuja, Oyedele explained that higher crude oil production does not automatically translate into increased revenue available to the Federal Government. He said oil proceeds are first shared with international oil companies (IOCs), while taxes, royalties, derivation payments and crude-backed loan obligations further reduce the amount available for government spending. The minister disclosed that the government had pledged future crude oil supplies as collateral for loans, including facilities used to finance petrol subsidy payments. These commitments, he said, limit the immediate fiscal benefits of higher oil production and crude prices. “A lot of our crude is committed. So when you say Nigeria produces 1.7 million barrels per day, it doesn’t even belong to Nigeria alone,” Oyedele said during the televised discussion on the economy and the Federal Government’s reforms. “First, you have to share with IOCs, that’s international oil companies, producers. When you are done with that, they take out the ones to do with taxes and royalty, and then there is committed crude. We use crude, future crude, as collateral to borrow, so we can subsidise petrol, and we still have to. Those restrictions are there, so that is why you won’t see the full impact.” His explanation comes amid concerns over the government’s continued borrowing despite improved revenue generation. The Federal Government has maintained that its fiscal obligations and development financing needs exceed the resources available to it. Oyedele said Nigerians needed to understand that government had no independent source of money, as its resources came from taxes collected from citizens, proceeds from natural resources and borrowing on their behalf. “One thing that Nigerians need to understand, because this comes up a lot, they say government needs to do more, which is okay, but people have not realised that government has no money of its own. Government is just there, intermediating. Either we collect taxes from the people, or we take natural resources that belong to them, or we borrow on their behalf, and that is what we give,” he said. He further explained that the Federal Government does not retain all the revenue generated nationally, as proceeds from the Federation Account are shared among the three tiers of government in line with constitutional provisions. According to him, the federal government receives less than 40 per cent of revenue distributed from the Federation Account, despite rising national collections. He said the federal government receives only 10 per cent of Value Added Tax revenue, while states and local governments share the remaining 90 per cent. States also receive all stamp duty revenue, while personal income tax accrues to state governments. Oil and gas revenue, he added, is subject to a 13 per cent derivation payment to oil-producing states before the balance is shared among the tiers of government. Oyedele argued that the federal government’s share of national revenue was not proportionate to its expenditure responsibilities, which include defence, foreign missions, elections, electricity subsidies, primary healthcare and education. He also said the government had stopped printing money to finance expenditure, explaining that the previous practice fuelled inflation and higher interest rates, increasing the cost of borrowing and servicing existing debts. “This is the reason why the Federal Government, under President Bola Ahmed Tinubu, says we should no longer print money to spend because it creates more problems than the solution that we’re looking for,” he said. Oyedele identified rising personnel costs following an increase of more than 100 per cent in the national minimum wage as another source of pressure on government finances. He said salary obligations following the removal of petrol subsidy amounted to more than N9 trillion, further adding to expenditure commitments. The minister maintained that borrowing remained necessary to meet these obligations and finance development projects, particularly as the benefits of ongoing tax reforms would take time to translate into increased revenue. He put the administration’s borrowing plan at between $21 billion and $22 billion, saying the funds would be channelled into infrastructure and human capital development rather than recurrent expenditure. “What this government has done is to make sure that the borrowing turns into investments. So, the borrowing goes into infrastructure, human capital development that we all can see all across,” he said. He urged Nigerians to assess government borrowing alongside the assets and economic benefits created with the funds, rather than focusing solely on the country’s debt liabilities. According to him, infrastructure investments could improve transportation, reduce travel time and fuel consumption, strengthen security and stimulate economic activity and revenue generation. He also argued that domestic borrowing supported the financial system, particularly pension funds and banks, noting that pension funds held more than N20 trillion in government bonds and securities. The minister, however, stressed that the government was not advocating borrowing for its own sake but responsible debt financing where necessary to support economic growth. “We are not in any way saying Nigeria should borrow more just for the sake of borrowing. But we are saying that if you want the economy to work, you must make responsible decisions, including when you need debt financing,” he said. On alternative sources of financing, Oyedele said the government was seeking to use public resources to attract private investment rather than depend exclusively on the national budget to fund infrastructure and development. He said the administration was identifying government-owned businesses for privatisation and possible listing on the capital market, while the Ministry of Finance Incorporated (MoFI) was conducting an inventory of government assets. He added that the government intended to retain assets better managed for social investment purposes while transferring others to the private sector to improve efficiency and unlock their economic value. “Every one naira that government puts in has to attract more private capital so that we can solve these problems faster,” he said. Oyedele further disclosed that President Bola Tinubu had indicated that the Nigerian National Petroleum Company Limited (NNPC) would be listed on the stock market. He, however, said the government was taking steps to improve the company’s viability before any listing to avoid undervaluing the asset. The crude-backed financing arrangement has also featured in disputes over Federation revenue. State governments have demanded a refund of N3.12 trillion, alleging that the federal government received more than its statutory share of proceeds from the original $3.3 billion Project Gazelle crude-backed facility. The National Economic Council had since approved a $4.5 billion refinancing arrangement intended to reduce the volume of crude pledged under the facility. We’ve got the edge. Get real-time reports, breaking scoops, and exclusive angles delivered straight to your phone. Don’t settle for stale news. Join LEADERSHIP NEWS on WhatsApp for 24/7 updates →",
-   "bodyLevel": "fulltext",
-   "country": [
-    "ng"
-   ],
-   "topic": [
-    "ene",
-    "eco"
-   ],
-   "tier": 3,
-   "actor": "当事国政府",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_leadership",
-   "title_zh": "以原油为抵押的贷款和共享收入助长联邦政府持续借款",
-   "body_zh": "周一在阿布贾举行的一场媒体交流会上，Oyedele解释称，较高的原油产量并不会自动转化为联邦政府可支配收入的增加。他说，石油收入首先要与国际石油公司（IOCs）分享，而税收、特许权使用费、地区分配款项以及以原油为担保的贷款义务，还会进一步减少政府可用于支出的金额。这位部长透露，政府曾承诺提供未来原油供应，作为多笔贷款的抵押品，其中包括用于为汽油补贴付款提供资金的融资安排。他说，这些承诺限制了原油产量和油价上涨给政府带来的即时财政收益。Oyedele在 televised 讨论经济与联邦政府改革时表示：“我们的很大一部分原油已经有所承诺。因此，当你说尼日利亚每天生产170万桶时，这些原油甚至并非完全属于尼日利亚。首先，你必须与国际石油公司，也就是生产商分享。完成这一步后，他们还要扣除与税收和特许权使用费相关的部分，之后还有已承诺的原油。我们以原油和未来原油作为抵押品进行借款，从而补贴汽油，而我们也仍然必须这样做。这些限制依然存在，因此你不会看到全部影响。”\n\n他的解释出台之际，外界担忧政府尽管收入有所增加，却仍在持续借款。联邦政府一直表示，其财政义务和发展融资需求超过了可用资源。Oyedele说，尼日利亚人需要明白，政府没有独立的资金来源，因为政府的资源来自向公民征收的税收、自然资源收入以及代表公民进行的借款。他说：“尼日利亚人需要理解的一件事是，这个问题经常被提及。他们说政府需要做得更多，这没有问题，但人们没有意识到政府没有自己的钱。政府只是充当中介。我们要么向民众征税，要么取得属于他们的自然资源，要么代表他们借款，而这就是我们向公众提供的资金。”\n\n他进一步解释，联邦政府并不会保留全国产生的全部收入，因为根据宪法规定，联邦账户收入要在三级政府之间分配。据他介绍，尽管全国收入总额不断上升，联邦政府从联邦账户分配的收入中获得的份额仍低于40%。他说，联邦政府只能获得增值税收入的10%，其余90%由各州和地方政府分享。各州还将获得全部印花税收入，而个人所得税收入则归各州政府所有。他还表示，在余额于三级政府之间分配之前，油气收入须向产油州支付13%的地区分配款。\n\nOyedele认为，联邦政府分得的全国收入份额与其支出责任不相称，这些责任包括国防、驻外机构、选举、电力补贴、初级医疗保健和教育。他还表示，政府已经停止印钞为支出提供资金，并解释称，先前的做法助长了通胀和高利率，推高了借款和偿还现有债务的成本。他说：“这就是为什么在Bola Ahmed Tinubu总统领导下，联邦政府表示我们不应再靠印钞来支出，因为这带来的问题比我们要解决的问题更多。”\n\nOyedele还指出，全国最低工资提高逾100%后，人员成本上升，是政府财政面临压力的另一来源。他说，取消汽油补贴后，仅工资义务就超过N9万亿，进一步加重了支出负担。这位部长坚持认为，借款仍是履行这些义务和支持发展项目的必要手段，尤其是因为正在推进的税改需要一段时间才能转化为收入增长。他估计本届政府的借款规模在$21 billion至$22 billion之间，并表示这些资金将投入基础设施和人力资本开发，而非经常性支出。他说：“本届政府所做的是确保借来的资金转化为投资。因此，借款将用于基础设施和人力资本开发，这些成果我们所有人都能在各地看到。”\n\n他敦促尼日利亚人在评估政府借款时，同时考虑这些资金所形成的资产和经济收益，而不要只关注国家债务负担。据他介绍，基础设施投资能够改善交通运输、缩短出行时间和燃料消耗、加强安全，并刺激经济活动和收入增长。他还认为，国内借款对金融体系起到了支持作用，尤其是养老金和银行；他指出，养老金持有超过N20 trillion的政府债券和证券。不过，这位部长强调，政府并非主张为了借款而借款，而是在必要时采用负责任的债务融资，以支持经济增长。他说：“我们绝不是在说尼日利亚应该仅仅为了借款而增加借款。我们是在说，如果你想让经济运转起来，就必须作出负责任的决定，包括在需要债务融资时作出这种决定。”\n\n谈及替代融资来源，Oyedele表示，政府正寻求利用公共资源吸引私人投资，而不是仅依赖国家预算为基础设施和发展提供资金。他说，当局正在甄选适合私有化以及可能挂牌资本市场的政府持股企业，同时由Ministry of Finance Incorporated（MoFI）对政府资产进行清查。他补充称，政府打算保留管理状况较好、适合用于社会投资目的的资产，同时将其他资产移交私营部门，以提高效率并释放其经济价值。他说：“政府投入的每一奈拉，都必须吸引更多私人资本，这样我们才能更快解决这些问题。”\n\nOyedele进一步透露，Bola Tinubu总统已经表示，尼日利亚国家石油公司有限公司（NNPC）将在股票市场上市。不过，他表示，在任何上市安排之前，政府正采取措施改善该公司的经营能力，以避免低估这项资产。\n\n以原油为担保的融资安排也一直出现在有关联邦收入的争议中。各州政府要求退还N3.12 trillion，称联邦政府从最初规模为$3.3 billion的Project Gazelle原油担保融资安排中获得的收入超过其法定份额。此后，国家经济委员会批准了一项规模为$4.5 billion的再融资安排，旨在减少该融资安排下被抵押的原油数量。我们掌握独家优势。获取实时报道、突发独家消息和独家分析，直达您的手机。不要满足于过时新闻。加入LEADERSHIP NEWS的WhatsApp频道，随时随地获取最新动态 →",
-   "snippet_zh": ""
-  },
-  {
-   "title": "WORLD IN BRIEF: Nvidia shares fall over filing delay, Trump approval holds at 32%, UN seeks $37bn for 2027 aid and other stories",
-   "url": "https://businessday.ng/africa/article/world-in-brief-nvidia-shares-fall-over-filing-delay-trump-approval-holds-at-32-un-seeks-37bn-for-2027-aid-and-other-stories/",
-   "domain": "businessday.ng",
-   "source": "BusinessDay（尼日利亚）",
-   "published": "Tue, 08 Dec 2026 03:00:20 +0000",
-   "_dt": 1796698820.0,
-   "ageDays": 2.26,
-   "summary": "Nvidia shares fall as filing delay exposes internal control failures Nvidia shares fell nearly 6 percent on Monday after the read more WORLD IN BRIEF: Nvidia shares fall over filing delay, Trump approval holds at 32%, UN seeks $37bn for 2027 aid and other stories",
-   "summary_zh": "文件提交延迟暴露内部控制失效，英伟达股价下跌。周一，英伟达股价跌幅接近6%，随后……阅读更多《世界简报》：文件提交延迟导致英伟达股价下跌，特朗普支持率维持在32%，联合国寻求370亿美元用于2027年援助及其他新闻",
-   "summarySource": "fulltext",
-   "body": "Nvidia shares fall as filing delay exposes internal control failures Nvidia shares fell nearly 6 percent on Monday after the read more WORLD IN BRIEF: Nvidia shares fall over filing delay, Trump approval holds at 32%, UN seeks $37bn for 2027 aid and other stories",
-   "bodyLevel": "excerpt",
-   "country": [
-    "af",
-    "wa"
-   ],
-   "topic": [
-    "pol"
-   ],
-   "tier": 2,
-   "actor": "美国",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": true,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_businessday",
-   "title_zh": "全球简讯：Nvidia股价因文件提交延迟下跌，特朗普支持率维持在32%，联合国寻求370亿美元用于2027年援助及其他消息",
-   "body_zh": "文件提交延迟暴露内部控制失效，英伟达股价下跌。周一，英伟达股价跌幅接近6%，随后……阅读更多《世界简报》：文件提交延迟导致英伟达股价下跌，特朗普支持率维持在32%，联合国寻求370亿美元用于2027年援助及其他新闻",
-   "snippet_zh": ""
-  },
-  {
-   "title": "Chinese firm eyes Tema industrial park for packaging and food manufacturing investment",
-   "url": "https://theheraldghana.com/chinese-firm-eyes-tema-industrial-park-for-packaging-and-food-manufacturing-investment",
-   "domain": "theheraldghana.com",
-   "source": "theheraldghana.com",
-   "published": "Tue, 08 Dec 2026 02:00:00 GMT",
-   "_dt": 1796695200.0,
-   "ageDays": 2.3,
-   "summary": "据 theheraldghana.com 报道：Chinese firm eyes Tema industrial park for packaging and food manufacturing investment。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summary_zh": "据 theheraldghana.com 报道：中国企业拟投资特马工业园，开展包装和食品制造业务。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summarySource": "index",
-   "body": "",
-   "bodyLevel": "excerpt",
-   "country": [
-    "gh"
-   ],
-   "topic": [
-    "eco"
-   ],
-   "tier": 1,
-   "actor": "中国",
-   "alsoUS": false,
-   "cnHit": true,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.0,
-   "tag": "cn_gh",
-   "title_zh": "中国企业拟投资特马工业园，开展包装和食品制造业务",
-   "snippet_zh": "",
-   "body_zh": ""
-  },
-  {
-   "title": "China touts new era of military capability as US officers look on",
-   "url": "https://www.magzter.com/stories/newspaper/Business-World-Philippines/CHINA-TOUTS-NEW-ERA-OF-MILITARY-CAPABILITY-AS-US-OFFICERS-LOOK-ON",
-   "domain": "magzter.com",
-   "source": "magzter.com",
-   "published": "Tue, 08 Dec 2026 02:00:00 GMT",
-   "_dt": 1796695200.0,
-   "ageDays": 2.3,
-   "summary": "据 magzter.com 报道：China touts new era of military capability as US officers look on | Business World Philippines。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summary_zh": "据 magzter.com 报道：在美国军官旁观下，中国展示军事能力的新时代。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summarySource": "index",
-   "body": "",
-   "bodyLevel": "excerpt",
-   "country": [
-    "ph"
-   ],
-   "topic": [
-    "sec"
-   ],
-   "tier": 1,
-   "actor": "中国",
-   "alsoUS": true,
-   "cnHit": true,
-   "usHit": true,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.0,
-   "tag": "cn_ph",
-   "title_zh": "在美国军官旁观下，中国展示军事能力的新时代",
-   "snippet_zh": "",
-   "body_zh": ""
-  },
-  {
-   "title": "USA vs. Nigeria (Apr 18, 2027) Live Score",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401938974/nigeria-united-states",
-   "domain": "espn.com",
-   "source": "espn.com",
-   "published": "Tue, 08 Dec 2026 02:00:00 GMT",
-   "_dt": 1796695200.0,
-   "ageDays": 2.3,
-   "summary": "据 espn.com 报道：USA vs. Nigeria (Apr 18, 2027) Live Score。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summary_zh": "据 espn.com 报道：美国对尼日利亚（2027年4月18日）实时比分。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summarySource": "index",
-   "body": "",
-   "bodyLevel": "excerpt",
-   "country": [
-    "ng"
-   ],
-   "topic": [
-    "pol"
-   ],
-   "tier": 2,
-   "actor": "美国",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": true,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.0,
-   "tag": "us_ng",
-   "title_zh": "美国对尼日利亚（2027年4月18日）实时比分",
-   "snippet_zh": "",
-   "body_zh": ""
-  },
-  {
-   "title": "Sokoto-Badagry highway to cut Sokoto-Lagos travel time six hours",
-   "url": "https://punchng.com/sokoto-badagry-highway-to-cut-sokoto-lagos-travel-time-six-hours-minister/",
-   "domain": "punchng.com",
-   "source": "Punch（尼日利亚）",
-   "published": "Tue, 08 Dec 2026 01:55:41 +0000",
-   "_dt": 1796694941.0,
-   "ageDays": 2.3,
-   "summary": "The 1,068km Sokoto-Badagry highway will cut Sokoto-Lagos travel to six hours and boost trade, says Minister of State for Works Bello Goronyo. Read More: https://punchng.com/sokoto-badagry-highway-to-cut-sokoto-lagos-travel-time-six-hours-minister/",
-   "summary_zh": "工程部国务部长贝洛·戈罗尼奥表示，全长1,068公里的索科托—巴达吉里高速公路将把索科托至拉各斯的通行时间缩短至6小时，并促进贸易。阅读更多：https://punchng.com/sokoto-badagry-highway-to-cut-sokoto-lagos-travel-time-six-hours-minister/",
-   "summarySource": "index",
-   "body": "The 1,068km Sokoto-Badagry highway will cut Sokoto-Lagos travel to six hours and boost trade, says Minister of State for Works Bello Goronyo. Read More: https://punchng.com/sokoto-badagry-highway-to-cut-sokoto-lagos-travel-time-six-hours-minister/",
-   "bodyLevel": "excerpt",
-   "country": [
-    "ng"
-   ],
-   "topic": [
-    "pol",
-    "cor"
-   ],
-   "tier": 3,
-   "actor": "当事国政府",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_punchng",
-   "title_zh": "索科托—巴达格里公路将把索科托至拉各斯的行程缩短6小时",
-   "body_zh": "工程部国务部长贝洛·戈罗尼奥表示，全长1,068公里的索科托—巴达吉里高速公路将把索科托至拉各斯的通行时间缩短至6小时，并促进贸易。阅读更多：https://punchng.com/sokoto-badagry-highway-to-cut-sokoto-lagos-travel-time-six-hours-minister/",
-   "snippet_zh": ""
-  },
-  {
-   "title": "MSM Group to partner as China eyes Africa’s EV market",
-   "url": "https://thenationonlineng.net/msm-group-to-partner-as-china-eyes-africas-ev-market/",
-   "domain": "thenationonlineng.net",
-   "source": "The Nation（尼日利亚）",
-   "published": "Tue, 08 Dec 2026 01:21:17 GMT",
-   "_dt": 1796692877.0,
-   "ageDays": 2.33,
-   "summary": "据 The Nation（尼日利亚） 报道：MSM Group to partner as China eyes Africa’s EV market。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summary_zh": "据 The Nation（尼日利亚） 报道：中国瞄准非洲电动汽车市场，MSM Group拟参与合作。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summarySource": "index",
-   "body": "",
-   "bodyLevel": "excerpt",
-   "country": [
-    "af",
-    "wa"
-   ],
-   "topic": [
-    "pol"
-   ],
-   "tier": 1,
-   "actor": "中国",
-   "alsoUS": false,
-   "cnHit": true,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.0,
-   "tag": "cn_protest",
-   "title_zh": "中国瞄准非洲电动汽车市场，MSM Group拟参与合作",
-   "snippet_zh": "",
-   "body_zh": ""
-  },
-  {
-   "title": "Ending govt borrowing will hurt every Nigerian",
-   "url": "https://punchng.com/ending-govt-borrowing-will-hurt-every-nigerian-fg/",
-   "domain": "punchng.com",
-   "source": "Punch（尼日利亚）",
-   "published": "Tue, 08 Dec 2026 01:13:16 +0000",
-   "_dt": 1796692396.0,
-   "ageDays": 2.33,
-   "summary": "Finance Minister Taiwo Oyedele says halting government borrowing would hurt Nigerians, as pension funds hold over N20tn in government bonds and securities. Read More: https://punchng.com/ending-govt-borrowing-will-hurt-every-nigerian-fg/",
-   "summary_zh": "财政部长泰沃·奥耶德莱表示，停止政府借款将损害尼日利亚民众，因为养老基金持有超过20万亿奈拉政府债券和证券。阅读更多：https://punchng.com/ending-govt-borrowing-will-hurt-every-nigerian-fg/",
-   "summarySource": "index",
-   "body": "Finance Minister Taiwo Oyedele says halting government borrowing would hurt Nigerians, as pension funds hold over N20tn in government bonds and securities. Read More: https://punchng.com/ending-govt-borrowing-will-hurt-every-nigerian-fg/",
-   "bodyLevel": "excerpt",
-   "country": [
-    "ng"
-   ],
-   "topic": [
-    "pol"
-   ],
-   "tier": 3,
-   "actor": "当事国政府",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_punchng",
-   "title_zh": "结束政府借款将损害每一位尼日利亚人",
-   "body_zh": "财政部长泰沃·奥耶德莱表示，停止政府借款将损害尼日利亚民众，因为养老基金持有超过20万亿奈拉政府债券和证券。阅读更多：https://punchng.com/ending-govt-borrowing-will-hurt-every-nigerian-fg/",
-   "snippet_zh": ""
-  },
-  {
-   "title": "Pentagon readies Ukraine aid halt, European troop drawdown if no budget deal in Congress, memo says",
-   "url": "https://www.straitstimes.com/world/united-states/pentagon-readies-ukraine-aid-halt-european-troop-drawdown-if-no-budget-deal-in-congress-memo-says",
-   "domain": "straitstimes.com",
-   "source": "straitstimes.com",
-   "published": "Tue, 08 Dec 2026 01:00:00 GMT",
-   "_dt": 1796691600.0,
-   "ageDays": 2.34,
-   "summary": "据 straitstimes.com 报道：Pentagon readies Ukraine aid halt, European troop drawdown if no budget deal in Congress, memo says。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summary_zh": "据 straitstimes.com 报道：备忘录称，若国会未就预算达成协议，五角大楼准备暂停对乌克兰援助并从欧洲撤军。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summarySource": "index",
-   "body": "",
-   "bodyLevel": "excerpt",
-   "country": [
-    "eu"
-   ],
-   "topic": [
-    "eco"
-   ],
-   "tier": 2,
-   "actor": "美国",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": true,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.0,
-   "tag": "eu_us_def",
-   "title_zh": "备忘录称，若国会未就预算达成协议，五角大楼准备暂停对乌克兰援助并从欧洲撤军",
-   "snippet_zh": "",
-   "body_zh": ""
-  },
-  {
-   "title": "ADVANCING NEW FRONTIERS IN U.S.–AFRICA PROSPERITY",
-   "url": "https://www.thisdaylive.com/2026/12/08/advancing-new-frontiers-in-u-s-africa-prosperity/",
-   "domain": "thisdaylive.com",
-   "source": "ThisDay（尼日利亚）",
-   "published": "Tue, 08 Dec 2026 00:42:07 +0000",
-   "_dt": 1796690527.0,
-   "ageDays": 2.35,
-   "summary": "US-Africa trade offers big opportunity for committed partners, writes NIYI JOHN OLAJIDE While studying telecommunications engineering at the University of Texas at Dallas, United States, what began as an educational",
-   "summary_zh": "NIYI JOHN OLAJIDE撰文称，美非贸易为坚定投入的伙伴带来巨大机遇。他在位于美国德克萨斯大学达拉斯分校学习电信工程时，最初只是一段求学经历",
-   "summarySource": "index",
-   "body": "US-Africa trade offers big opportunity for committed partners, writes NIYI JOHN OLAJIDE While studying telecommunications engineering at the University of Texas at Dallas, United States, what began as an educational",
-   "bodyLevel": "excerpt",
-   "country": [
-    "af",
-    "wa"
-   ],
-   "topic": [
-    "pol"
-   ],
-   "tier": 2,
-   "actor": "美国",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": true,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_thisday",
-   "title_zh": "推动美非繁荣合作开辟新前沿",
-   "body_zh": "NIYI JOHN OLAJIDE撰文称，美非贸易为坚定投入的伙伴带来巨大机遇。他在位于美国德克萨斯大学达拉斯分校学习电信工程时，最初只是一段求学经历",
-   "snippet_zh": ""
-  },
-  {
-   "title": "Kolon Industries Boosts Vietnam Tire Cord Capacity by 20000 Tons Using Idle China Equipment",
-   "url": "https://www.asiae.co.kr/en/article/2026120809453141493",
-   "domain": "asiae.co.kr",
-   "source": "asiae.co.kr",
-   "published": "Tue, 08 Dec 2026 00:00:00 GMT",
-   "_dt": 1796688000.0,
-   "ageDays": 2.38,
-   "summary": "据 asiae.co.kr 报道：Kolon Industries Boosts Vietnam Tire Cord Capacity by 20000 Tons Using Idle China Equipment - The Asia Business Daily。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summary_zh": "据 asiae.co.kr 报道：Kolon Industries利用中国闲置设备将越南轮胎帘线产能提高20000吨。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summarySource": "index",
-   "body": "",
-   "bodyLevel": "excerpt",
-   "country": [
-    "vn"
-   ],
-   "topic": [
-    "pol"
-   ],
-   "tier": 1,
-   "actor": "中国",
-   "alsoUS": false,
-   "cnHit": true,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.0,
-   "tag": "cn_vn",
-   "title_zh": "Kolon Industries利用中国闲置设备将越南轮胎帘线产能提高20000吨",
-   "snippet_zh": "",
-   "body_zh": ""
-  },
-  {
-   "title": "Tinubu warned of unpredictable Trump meeting after 90 killed in Nigeria",
-   "url": "https://www.foxnews.com/world/nigerian-president-warned-unpredictable-trump-g20-attacks-christians-mount",
-   "domain": "foxnews.com",
-   "source": "foxnews.com",
-   "published": "Mon, 07 Dec 2026 23:59:35 GMT",
-   "_dt": 1796687975.0,
-   "ageDays": 2.38,
-   "summary": "据 foxnews.com 报道：Tinubu warned of unpredictable Trump meeting after 90 killed in Nigeria。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summary_zh": "据 foxnews.com 报道：尼日利亚90人死亡后，蒂努布获提醒称与特朗普会面结果难以预测。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summarySource": "index",
-   "body": "",
-   "bodyLevel": "excerpt",
-   "country": [
-    "ng"
-   ],
-   "topic": [
-    "sec"
-   ],
-   "tier": 2,
-   "actor": "美国",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": true,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.0,
-   "tag": "ne_extra",
-   "title_zh": "尼日利亚90人死亡后，蒂努布获提醒称与特朗普会面结果难以预测",
-   "snippet_zh": "",
-   "body_zh": ""
-  },
-  {
-   "title": "KPMG seeks to link US investors with African opportunities at Mauritius summit",
-   "url": "https://businessday.ng/news/article/kpmg-seeks-to-link-us-investors-with-african-opportunities-at-mauritius-summit/",
-   "domain": "businessday.ng",
-   "source": "BusinessDay（尼日利亚）",
-   "published": "Mon, 07 Dec 2026 23:44:31 +0000",
-   "_dt": 1796687071.0,
-   "ageDays": 2.39,
-   "summary": "KPMG is seeking to connect American investors with business opportunities across Africa, focusing on infrastructure, critical minerals, energy, healthcare and read more KPMG seeks to link US investors with African opportunities at Mauritius summit",
-   "summary_zh": "毕马威正寻求将美国投资者与非洲各地的商业机会连接起来，重点关注基础设施、关键矿产、能源、医疗保健等领域，并继续阅读《毕马威在毛里求斯峰会上寻求为美国投资者对接非洲机遇》。",
-   "summarySource": "index",
-   "body": "KPMG is seeking to connect American investors with business opportunities across Africa, focusing on infrastructure, critical minerals, energy, healthcare and read more KPMG seeks to link US investors with African opportunities at Mauritius summit",
-   "bodyLevel": "excerpt",
-   "country": [
-    "af",
-    "wa"
-   ],
-   "topic": [
-    "eco"
-   ],
-   "tier": 2,
-   "actor": "美国",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": true,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_businessday",
-   "title_zh": "毕马威 seeks 在毛里求斯峰会上对接美国投资者与非洲机遇",
-   "body_zh": "毕马威正寻求将美国投资者与非洲各地的商业机会连接起来，重点关注基础设施、关键矿产、能源、医疗保健等领域，并继续阅读《毕马威在毛里求斯峰会上寻求为美国投资者对接非洲机遇》。",
-   "snippet_zh": ""
-  },
-  {
-   "title": "White House uses $300m in settlement funds for Trump’s DC projects",
-   "url": "https://www.myjoyonline.com/white-house-uses-300m-in-settlement-funds-for-trumps-dc-projects/",
-   "domain": "myjoyonline.com",
-   "source": "MyJoyOnline（加纳）",
-   "published": "Mon, 07 Dec 2026 22:19:29 +0000",
-   "_dt": 1796681969.0,
-   "ageDays": 2.45,
-   "summary": "The Trump administration has used over $300m (£230m) in legal settlement payments to help fund Donald Trump's large-scale \"beautification\" projects in Washington DC, officials have confirmed.",
-   "summary_zh": "官员已确认，特朗普政府动用超过3亿美元（2.3亿英镑）的法律和解金，为唐纳德·特朗普在华盛顿哥伦比亚特区推行的“大规模美化”项目提供资金。",
-   "summarySource": "index",
-   "body": "The Trump administration has used over $300m (£230m) in legal settlement payments to help fund Donald Trump's large-scale \"beautification\" projects in Washington DC, officials have confirmed.",
-   "bodyLevel": "excerpt",
-   "country": [
-    "af",
-    "wa"
-   ],
-   "topic": [
-    "pol"
-   ],
-   "tier": 2,
-   "actor": "美国",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": true,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_myjoyonline",
-   "title_zh": "白宫动用3亿美元和解金，用于特朗普在华盛顿特区的项目",
-   "body_zh": "官员已确认，特朗普政府动用超过3亿美元（2.3亿英镑）的法律和解金，为唐纳德·特朗普在华盛顿哥伦比亚特区推行的“大规模美化”项目提供资金。",
-   "snippet_zh": ""
-  },
-  {
-   "title": "AVSEC Pro on X: \"JNIM attack on Mali military base in Aguelhok\"",
-   "url": "https://x.com/avsec_pro/status/2130058788443169061",
-   "domain": "x.com",
-   "source": "x.com",
-   "published": "Mon, 07 Dec 2026 21:56:04 GMT",
-   "_dt": 1796680564.0,
-   "ageDays": 2.47,
-   "summary": "据 x.com 报道：AVSEC Pro on X: \"JNIM attack on Mali military base in Aguelhok\"。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summary_zh": "据 x.com 报道：AVSEC Pro在X上发布：“支持伊斯兰与穆斯林组织袭击马里Aguelhok军事基地”。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summarySource": "index",
-   "body": "",
-   "bodyLevel": "excerpt",
-   "country": [
-    "ml"
-   ],
-   "topic": [
-    "sec"
-   ],
-   "tier": 4,
-   "actor": "第三方",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": true,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.0,
-   "tag": "ter_mali_atk",
-   "title_zh": "AVSEC Pro在X上发布：“支持伊斯兰与穆斯林组织袭击马里Aguelhok军事基地”",
-   "snippet_zh": "",
-   "body_zh": ""
-  },
-  {
-   "title": "India finds itself on the horns of a trade dilemma with China",
-   "url": "https://www.atlanticcouncil.org/blogs/econographics/india-finds-itself-on-the-horns-of-a-trade-dilemma-with-china",
-   "domain": "atlanticcouncil.org",
-   "source": "atlanticcouncil.org",
-   "published": "Mon, 07 Dec 2026 21:24:49 GMT",
-   "_dt": 1796678689.0,
-   "ageDays": 2.49,
-   "summary": "据 atlanticcouncil.org 报道：India finds itself on the horns of a trade dilemma with China - Atlantic Council。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summary_zh": "据 atlanticcouncil.org 报道：印度在与中国 trade 的两难困境中进退维谷。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summarySource": "index",
-   "body": "",
-   "bodyLevel": "excerpt",
-   "country": [
-    "in"
-   ],
-   "topic": [
-    "eco"
-   ],
-   "tier": 1,
-   "actor": "中国",
-   "alsoUS": false,
-   "cnHit": true,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.0,
-   "tag": "cn_in",
-   "title_zh": "印度在与中国 trade 的两难困境中进退维谷",
-   "snippet_zh": "",
-   "body_zh": ""
-  },
-  {
-   "title": "Navigating Local Relations with China in Europe | German Marshall Fund of the United States",
-   "url": "https://www.gmfus.org/news/navigating-local-relations-china-europe",
-   "domain": "gmfus.org",
-   "source": "gmfus.org",
-   "published": "Mon, 07 Dec 2026 21:00:00 GMT",
-   "_dt": 1796677200.0,
-   "ageDays": 2.51,
-   "summary": "据 gmfus.org 报道：Navigating Local Relations with China in Europe | German Marshall Fund of the United States。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summary_zh": "据 gmfus.org 报道：在欧洲妥善处理与中国的本地关系 | 美国德国马歇尔基金会。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summarySource": "index",
-   "body": "",
-   "bodyLevel": "excerpt",
-   "country": [
-    "eu"
-   ],
-   "topic": [
-    "pol"
-   ],
-   "tier": 1,
-   "actor": "中国",
-   "alsoUS": true,
-   "cnHit": true,
-   "usHit": true,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.0,
-   "tag": "eu_cn_port",
-   "title_zh": "在欧洲妥善处理与中国的本地关系 | 美国德国马歇尔基金会",
-   "snippet_zh": "",
-   "body_zh": ""
-  },
-  {
-   "title": "BusinessDay on Instagram: \"Nigeria’s non-crude oil exports lost their majority share of export earnings in the third quarter of…\"",
-   "url": "https://www.instagram.com/p/DgqKbgKufdS",
-   "domain": "instagram.com",
-   "source": "instagram.com",
-   "published": "Mon, 07 Dec 2026 19:18:37 GMT",
-   "_dt": 1796671117.0,
-   "ageDays": 2.58,
-   "summary": "据 instagram.com 报道：BusinessDay on Instagram: \"Nigeria’s non-crude oil exports lost their majority share of export earnings in the third quarter of…\"。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summary_zh": "据 instagram.com 报道：BusinessDay发布于Instagram：“第三季度，尼日利亚非原油出口失去出口收入多数份额……”。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summarySource": "index",
-   "body": "",
-   "bodyLevel": "excerpt",
-   "country": [
-    "ng"
-   ],
-   "topic": [
-    "eco",
-    "ene"
-   ],
-   "tier": 4,
-   "actor": "第三方",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.0,
-   "tag": "ne_export",
-   "title_zh": "BusinessDay发布于Instagram：“第三季度，尼日利亚非原油出口失去出口收入多数份额……”",
-   "snippet_zh": "",
-   "body_zh": ""
-  },
-  {
-   "title": "Why FG keeps borrowing despite increased revenues",
-   "url": "https://www.premiumtimesng.com/business/business-news/930816-why-fg-keeps-borrowing-despite-increased-revenues-finance-minister.html",
-   "domain": "premiumtimesng.com",
-   "source": "Premium Times（尼日利亚）",
-   "published": "Mon, 07 Dec 2026 19:15:29 +0000",
-   "_dt": 1796670929.0,
-   "ageDays": 2.58,
-   "summary": "The finance expert said the government consequently had to borrow to meet its expenditure commitments, but insisted that the loans were being directed towards productive investments rather than consumption.",
-   "summary_zh": "这位金融专家表示，政府因此不得不借款来履行支出承诺，但他坚持称，这些贷款被用于生产性投资，而非消费。",
-   "summarySource": "index",
-   "body": "The finance expert said the government consequently had to borrow to meet its expenditure commitments, but insisted that the loans were being directed towards productive investments rather than consumption. The post appeared first on Premium Times Nigeria",
-   "bodyLevel": "excerpt",
-   "country": [
-    "ng"
-   ],
-   "topic": [
-    "pol"
-   ],
-   "tier": 3,
-   "actor": "当事国政府",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_premiumtimes",
-   "title_zh": "财政收入增加后，尼日利亚联邦政府为何仍不断借款",
-   "body_zh": "这位财经专家表示，政府因此不得不借款，以履行其支出承诺，但他强调，这些贷款正被用于生产性投资，而非消费。该文章最初刊载于 Premium Times Nigeria",
-   "snippet_zh": ""
-  },
-  {
-   "title": "US encryption push unnerves Europe’s cybersecurity apparatus",
-   "url": "https://www.politico.eu/article/us-encryption-push-unnerves-europe-cybersecurity-apparatus/",
-   "domain": "politico.eu",
-   "source": "politico.eu",
-   "published": "Mon, 07 Dec 2026 19:15:06 +0000",
-   "_dt": 1796670906.0,
-   "ageDays": 2.58,
-   "summary": "Digital security may ultimately wind up fully in Washington's hands",
-   "summary_zh": "数字安全最终可能完全落入华盛顿掌控",
-   "summarySource": "index",
-   "body": "Digital security may ultimately wind up fully in Washington's hands",
-   "bodyLevel": "excerpt",
-   "country": [
-    "eu"
-   ],
-   "topic": [
-    "sec"
-   ],
-   "tier": 2,
-   "actor": "美国",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": true,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_politico_eu",
-   "title_zh": "美国推动加密技术令欧洲网络安全体系不安",
-   "body_zh": "数字安全最终可能完全落入华盛顿掌控",
-   "snippet_zh": ""
-  },
-  {
-   "title": "China-Nigeria Energy Investment Opportunities Explained - The China-Global South Project",
-   "url": "https://chinaglobalsouth.com/2026/12/07/china-nigeria-energy-investment-lng-refineries",
-   "domain": "chinaglobalsouth.com",
-   "source": "chinaglobalsouth.com",
-   "published": "Mon, 07 Dec 2026 19:00:00 GMT",
-   "_dt": 1796670000.0,
-   "ageDays": 2.59,
-   "summary": "据 chinaglobalsouth.com 报道：China-Nigeria Energy Investment Opportunities Explained - The China-Global South Project。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summary_zh": "据 chinaglobalsouth.com 报道：中国—尼日利亚能源投资机会解析——中国—全球南方项目。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summarySource": "index",
-   "body": "",
-   "bodyLevel": "excerpt",
-   "country": [
-    "ng"
-   ],
-   "topic": [
-    "eco",
-    "ene"
-   ],
-   "tier": 1,
-   "actor": "中国",
-   "alsoUS": false,
-   "cnHit": true,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.0,
-   "tag": "cn_ng",
-   "title_zh": "中国—尼日利亚能源投资机会解析——中国—全球南方项目",
-   "snippet_zh": "",
-   "body_zh": ""
-  },
-  {
-   "title": "Niger Diesel prices, liter, 07-Dec-2026",
-   "url": "https://www.globalpetrolprices.com/Niger/diesel_prices",
-   "domain": "globalpetrolprices.com",
-   "source": "globalpetrolprices.com",
-   "published": "Mon, 07 Dec 2026 18:00:00 GMT",
-   "_dt": 1796666400.0,
-   "ageDays": 2.63,
-   "summary": "据 globalpetrolprices.com 报道：Niger Diesel prices, liter, 07-Dec-2026。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summary_zh": "据 globalpetrolprices.com 报道：尼日尔（国家，首都尼亚美）柴油价格，每升，2026年12月7日。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summarySource": "index",
-   "body": "",
-   "bodyLevel": "excerpt",
-   "country": [
-    "ne"
-   ],
-   "topic": [
-    "ene"
-   ],
-   "tier": 4,
-   "actor": "第三方",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.0,
-   "tag": "ne_fuel",
-   "title_zh": "尼日尔（国家，首都尼亚美）柴油价格，每升，2026年12月7日",
-   "snippet_zh": "",
-   "body_zh": ""
-  },
-  {
-   "title": "Dangote: How Africa’s largest refinery is reshaping AB flows",
-   "url": "https://www.vortexa.com/insights/dangote-refinery-flows",
-   "domain": "vortexa.com",
-   "source": "vortexa.com",
-   "published": "Mon, 07 Dec 2026 18:00:00 GMT",
-   "_dt": 1796666400.0,
-   "ageDays": 2.63,
-   "summary": "据 vortexa.com 报道：Dangote: How Africa’s largest refinery is reshaping AB flows。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summary_zh": "据 vortexa.com 报道：丹格特：非洲最大炼油厂如何重塑原油贸易流向。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summarySource": "index",
-   "body": "",
-   "bodyLevel": "excerpt",
-   "country": [
-    "ng"
-   ],
-   "topic": [
-    "ene"
-   ],
-   "tier": 4,
-   "actor": "第三方",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.0,
-   "tag": "ne_oil",
-   "title_zh": "丹格特：非洲最大炼油厂如何重塑原油贸易流向",
-   "snippet_zh": "",
-   "body_zh": ""
-  },
-  {
-   "title": "Non-crude exports lose momentum as crude oil reclaims majority share of earnings",
-   "url": "https://businessday.ng/business-economy/article/non-crude-exports-lose-momentum-as-crude-oil-reclaims-majority-share-of-earnings?amp=",
-   "domain": "businessday.ng",
-   "source": "BusinessDay（尼日利亚）",
-   "published": "Mon, 07 Dec 2026 18:00:00 GMT",
-   "_dt": 1796666400.0,
-   "ageDays": 2.63,
-   "summary": "据 BusinessDay（尼日利亚） 报道：Non-crude exports lose momentum as crude oil reclaims majority share of earnings。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summary_zh": "据 BusinessDay（尼日利亚） 报道：原油出口增速放缓，原油重新占据收益的大部分份额。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summarySource": "index",
-   "body": "",
-   "bodyLevel": "excerpt",
-   "country": [
-    "af"
-   ],
-   "topic": [
-    "ene",
-    "eco"
-   ],
-   "tier": 4,
-   "actor": "第三方",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.0,
-   "tag": "ne_oil",
-   "title_zh": "原油出口增速放缓，原油重新占据收益的大部分份额",
-   "snippet_zh": "",
-   "body_zh": ""
-  },
-  {
-   "title": "Tonka Under Siege: JNIM Tightens Its Grip on a Key Trading Hub in Mali",
-   "url": "https://www.modernghana.com/news/1551346/tonka-under-siege-jnim-tightens-its-grip-on-a.html",
-   "domain": "modernghana.com",
-   "source": "modernghana.com",
-   "published": "Mon, 07 Dec 2026 16:53:00 GMT",
-   "_dt": 1796662380.0,
-   "ageDays": 2.68,
-   "summary": "据 modernghana.com 报道：Tonka Under Siege: JNIM Tightens Its Grip on a Key Trading Hub in Mali。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summary_zh": "据 modernghana.com 报道：通卡遭围困：JNIM加强对马里一个重要贸易中心的控制。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summarySource": "index",
-   "body": "",
-   "bodyLevel": "excerpt",
-   "country": [
-    "ml"
-   ],
-   "topic": [
-    "sec"
-   ],
-   "tier": 4,
-   "actor": "第三方",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": true,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.0,
-   "tag": "ter_jnim_ml2",
-   "title_zh": "通卡遭围困：JNIM加强对马里一个重要贸易中心的控制",
-   "snippet_zh": "",
-   "body_zh": ""
-  },
-  {
-   "title": "Fuel and materials for US SMR designs to be tested in Dutch reactor",
-   "url": "https://www.world-nuclear-news.org/articles/fuel-and-materials-for-us-smr-designs-to-be-tested-in-dutch-reactor",
-   "domain": "world-nuclear-news.org",
-   "source": "world-nuclear-news.org",
-   "published": "Mon, 07 Dec 2026 16:18:20 GMT",
-   "_dt": 1796660300.0,
-   "ageDays": 2.7,
-   "summary": "Dutch nuclear service provider NRG-Pallas is to conduct irradiation testing of graphite and reactor pressure vessel steel for use in Kairos Power's KP-FHR reactor. It will also test nuclear fuel for NANO Nuclear Energy's KRONOS MMR microreactor",
-   "summary_zh": "荷兰核能服务提供商NRG-Pallas将对石墨和反应堆压力容器钢进行辐照测试，供Kairos Power的KP-FHR反应堆使用。该公司还将测试NANO Nuclear Energy的KRONOS MMR微型反应堆所使用的核燃料。",
-   "summarySource": "index",
-   "body": "Dutch nuclear service provider NRG-Pallas is to conduct irradiation testing of graphite and reactor pressure vessel steel for use in Kairos Power's KP-FHR reactor. It will also test nuclear fuel for NANO Nuclear Energy's KRONOS MMR microreactor",
-   "bodyLevel": "excerpt",
-   "country": [
-    "eu"
-   ],
-   "topic": [
-    "ene"
-   ],
-   "tier": 2,
-   "actor": "美国",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": true,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_wnn",
-   "title_zh": "美国小型模块化核反应堆设计所需燃料与材料将在荷兰反应堆中接受测试",
-   "body_zh": "荷兰核能服务提供商NRG-Pallas将对石墨和反应堆压力容器钢进行辐照测试，供Kairos Power的KP-FHR反应堆使用。该公司还将测试NANO Nuclear Energy的KRONOS MMR微型反应堆所使用的核燃料。",
-   "snippet_zh": ""
-  },
-  {
-   "title": "PayPal Park to Host U.S. Women’s National Team vs. Nigeria on April 21",
-   "url": "https://www.sjearthquakes.com/news/paypal-park-to-host-u-s-women-s-national-team-vs-nigeria-on-april-21",
-   "domain": "sjearthquakes.com",
-   "source": "sjearthquakes.com",
-   "published": "Mon, 07 Dec 2026 16:00:08 GMT",
-   "_dt": 1796659208.0,
-   "ageDays": 2.72,
-   "summary": "据 sjearthquakes.com 报道：PayPal Park to Host U.S. Women’s National Team vs. Nigeria on April 21 | San Jose Earthquakes。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summary_zh": "据 sjearthquakes.com 报道：PayPal Park将于4月21日承办美国女足国家队对尼日利亚队比赛。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summarySource": "index",
-   "body": "",
-   "bodyLevel": "excerpt",
-   "country": [
-    "ng"
-   ],
-   "topic": [
-    "pol"
-   ],
-   "tier": 2,
-   "actor": "美国",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": true,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.0,
-   "tag": "us_ng",
-   "title_zh": "PayPal Park将于4月21日承办美国女足国家队对尼日利亚队比赛",
-   "snippet_zh": "",
-   "body_zh": ""
-  },
-  {
-   "title": "Western arms curbs drove Mali to Türkiye, Russia and China, says FM Diop",
-   "url": "https://www.turkiyetoday.com/world/western-arms-curbs-drove-mali-to-turkiye-russia-and-china-says-fm-diop-3234026",
-   "domain": "turkiyetoday.com",
-   "source": "turkiyetoday.com",
-   "published": "Mon, 07 Dec 2026 16:00:00 GMT",
-   "_dt": 1796659200.0,
-   "ageDays": 2.72,
-   "summary": "据 turkiyetoday.com 报道：Western arms curbs drove Mali to Türkiye, Russia and China, says FM Diop - Türkiye Today。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summary_zh": "据 turkiyetoday.com 报道：外交部长迪奥普称，西方武器限制促使马里转向土耳其、俄罗斯和中国。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summarySource": "index",
-   "body": "",
-   "bodyLevel": "excerpt",
-   "country": [
-    "ml",
-    "ru"
-   ],
-   "topic": [
-    "pol"
-   ],
-   "tier": 1,
-   "actor": "中国",
-   "alsoUS": false,
-   "cnHit": true,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.0,
-   "tag": "us_ne_ml",
-   "title_zh": "外交部长迪奥普称，西方武器限制促使马里转向土耳其、俄罗斯和中国",
-   "snippet_zh": "",
-   "body_zh": ""
-  },
-  {
-   "title": "Dangote Refinery Boosts Fuel Shipments Across Africa as Plant Runs at Capacity",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-07/dangote-ships-more-fuel-across-africa-as-refinery-runs-flat-out",
-   "domain": "bloomberg.com",
-   "source": "bloomberg.com",
-   "published": "Mon, 07 Dec 2026 15:55:26 GMT",
-   "_dt": 1796658926.0,
-   "ageDays": 2.72,
-   "summary": "据 bloomberg.com 报道：Dangote Refinery Boosts Fuel Shipments Across Africa as Plant Runs at Capacity。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summary_zh": "据 bloomberg.com 报道：丹格特炼油厂满负荷运行，带动非洲各地燃料运输量增加。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summarySource": "index",
-   "body": "",
-   "bodyLevel": "excerpt",
-   "country": [
-    "ng"
-   ],
-   "topic": [
-    "ene"
-   ],
-   "tier": 4,
-   "actor": "第三方",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.0,
-   "tag": "ne_oil",
-   "title_zh": "丹格特炼油厂满负荷运行，带动非洲各地燃料运输量增加",
-   "snippet_zh": "",
-   "body_zh": ""
-  },
-  {
-   "title": "Gombe Gov Presents N640bn 2027 Budget",
-   "url": "https://dailytrust.com/gombe-gov-presents-n640bn-2027-budget/",
-   "domain": "dailytrust.com",
-   "source": "Daily Trust（尼日利亚）",
-   "published": "Mon, 07 Dec 2026 15:51:27 +0000",
-   "_dt": 1796658687.0,
-   "ageDays": 2.72,
-   "summary": "Governor Muhammadu Inuwa Yahaya of Gombe State on Monday presented a proposed budget of N640.2 billion for the 2027 fiscal year to the State House of Assembly. The budget, tagged “Budget of Fulfilment and Enduring Legacy,” has 74.26 per cent allocated to capital projects and 25.74 per cent to recurrent expenditure.",
-   "summary_zh": "贡贝州州长穆罕马杜·因瓦·亚哈亚于周一向州议会大厦提交了2027财年的拟议预算，金额为6402亿尼日利亚奈拉。该预算题为“兑现承诺与持久传承预算”，其中74.26%用于资本项目，25.74%用于经常性支出。",
-   "summarySource": "index",
-   "body": "Governor Muhammadu Inuwa Yahaya of Gombe State on Monday presented a proposed budget of N640.2 billion for the 2027 fiscal year to the State House of Assembly. The budget, tagged “Budget of Fulfilment and Enduring Legacy,” has 74.26 per cent allocated to capital projects and 25.74 per cent to recurrent expenditure. Under the proposal, N475.47 […]",
-   "bodyLevel": "excerpt",
-   "country": [
-    "ng"
-   ],
-   "topic": [
-    "eco",
-    "pol"
-   ],
-   "tier": 3,
-   "actor": "当事国政府",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_dailytrust",
-   "title_zh": "贡贝州长提交2027年6400亿奈拉预算",
-   "body_zh": "贡贝州州长穆罕马杜·伊努瓦·亚哈亚于周一将2027财年拟议预算6400.2亿奈拉提交州议会。该预算题为“履约与持久遗产预算”，其中74.26%用于资本项目，25.74%用于经常性支出。根据该提案，4754.7亿奈拉……",
-   "snippet_zh": ""
-  },
-  {
-   "title": "Nigeria’s NNPCL signs equity partnership deal with Chinese consortium to restart Warri and Port Harcourt refineries",
-   "url": "https://finance.yahoo.com/energy/articles/nigeria-nnpcl-signs-equity-partnership-152129081.html",
-   "domain": "finance.yahoo.com",
-   "source": "finance.yahoo.com",
-   "published": "Mon, 07 Dec 2026 15:21:29 GMT",
-   "_dt": 1796656889.0,
-   "ageDays": 2.74,
-   "summary": "据 finance.yahoo.com 报道：Nigeria’s NNPCL signs equity partnership deal with Chinese consortium to restart Warri and Port Harcourt refineries。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summary_zh": "据 finance.yahoo.com 报道：尼日利亚NNPCL与中国财团签署股权合作协议，将重启沃里和哈科特港炼油厂。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summarySource": "index",
-   "body": "",
-   "bodyLevel": "excerpt",
-   "country": [
-    "ng"
-   ],
-   "topic": [
-    "ene",
-    "cor"
-   ],
-   "tier": 1,
-   "actor": "中国",
-   "alsoUS": false,
-   "cnHit": true,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.0,
-   "tag": "cn_ng",
-   "title_zh": "尼日利亚NNPCL与中国财团签署股权合作协议，将重启沃里和哈科特港炼油厂",
-   "snippet_zh": "",
-   "body_zh": ""
-  },
-  {
-   "title": "Nigerien Minister of Petroleum Begins Working Visit to Algeria",
-   "url": "https://news.radioalgerie.dz/en/node/100876",
-   "domain": "news.radioalgerie.dz",
-   "source": "news.radioalgerie.dz",
-   "published": "Mon, 07 Dec 2026 15:00:00 GMT",
-   "_dt": 1796655600.0,
-   "ageDays": 2.76,
-   "summary": "据 news.radioalgerie.dz 报道：Nigerien Minister of Petroleum Begins Working Visit to Algeria。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summary_zh": "据 news.radioalgerie.dz 报道：尼日利亚石油部长开始对阿尔及利亚进行工作访问。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summarySource": "index",
-   "body": "",
-   "bodyLevel": "excerpt",
-   "country": [
-    "ne",
-    "ng"
-   ],
-   "topic": [
-    "pol",
-    "ene"
-   ],
-   "tier": 3,
-   "actor": "当事国政府",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.0,
-   "tag": "ne_ministry",
-   "title_zh": "尼日利亚石油部长开始对阿尔及利亚进行工作访问",
-   "snippet_zh": "",
-   "body_zh": ""
-  },
-  {
-   "title": "Interdependence brings strength, not risks, China's foreign minister tells German counterpart",
-   "url": "https://live.euronext.com/en/financial-news/interdependence-brings-strength-not-risks-chinas-foreign-minister-tells-german",
-   "domain": "live.euronext.com",
-   "source": "live.euronext.com",
-   "published": "Mon, 07 Dec 2026 14:40:02 GMT",
-   "_dt": 1796654402.0,
-   "ageDays": 2.77,
-   "summary": "据 live.euronext.com 报道：Interdependence brings strength, not risks, China's foreign minister tells German counterpart。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summary_zh": "据 live.euronext.com 报道：中国外长告知德国外长，相互依存带来的是力量而非风险。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summarySource": "index",
-   "body": "",
-   "bodyLevel": "excerpt",
-   "country": [
-    "eu"
-   ],
-   "topic": [
-    "pol"
-   ],
-   "tier": 1,
-   "actor": "中国",
-   "alsoUS": false,
-   "cnHit": true,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.0,
-   "tag": "eu_cn_invest",
-   "title_zh": "中国外长告知德国外长，相互依存带来的是力量而非风险",
-   "snippet_zh": "",
-   "body_zh": ""
-  },
-  {
-   "title": "EU DiversifyEU Plan: Tariffs and Export Curbs Target China Reliance",
-   "url": "https://clashreport.com/world/articles/eu-diversifyeu-tariffs-export-curbs-china-6gv07ekcgoq",
-   "domain": "clashreport.com",
-   "source": "clashreport.com",
-   "published": "Mon, 07 Dec 2026 14:39:41 GMT",
-   "_dt": 1796654381.0,
-   "ageDays": 2.77,
-   "summary": "据 clashreport.com 报道：EU DiversifyEU Plan: Tariffs and Export Curbs Target China Reliance · Clash Report。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summary_zh": "据 clashreport.com 报道：欧盟“DiversifyEU”计划：关税和出口限制旨在减少对中国的依赖。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summarySource": "index",
-   "body": "",
-   "bodyLevel": "excerpt",
-   "country": [
-    "eu"
-   ],
-   "topic": [
-    "sec",
-    "eco"
-   ],
-   "tier": 1,
-   "actor": "中国",
-   "alsoUS": false,
-   "cnHit": true,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.0,
-   "tag": "eu_cn_policy",
-   "title_zh": "欧盟“DiversifyEU”计划：关税和出口限制旨在减少对中国的依赖",
-   "snippet_zh": "",
-   "body_zh": ""
-  },
-  {
-   "title": "China to send more factory gear to Germany than vice versa: association",
-   "url": "https://www.rapporteur.com/news/china-to-send-more-factory-gear-to-germany-than-vice-versa-association/",
-   "domain": "rapporteur.com",
-   "source": "rapporteur.com",
-   "published": "Mon, 07 Dec 2026 14:12:32 +0000",
-   "_dt": 1796652752.0,
-   "ageDays": 2.79,
-   "summary": "Chinese rivals have started producing machinery once the preserve of German companies",
-   "summary_zh": "中国竞争对手已开始生产过去由德国企业垄断的机械。",
-   "summarySource": "index",
-   "body": "Chinese rivals have started producing machinery once the preserve of German companies",
-   "bodyLevel": "excerpt",
-   "country": [
-    "eu"
-   ],
-   "topic": [
-    "pol"
-   ],
-   "tier": 1,
-   "actor": "中国",
-   "alsoUS": false,
-   "cnHit": true,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_euractiv",
-   "title_zh": "行业协会：中国向德国输送的工厂设备将多于德国向中国输送的数量",
-   "body_zh": "中国竞争对手已开始生产过去由德国企业垄断的机械。",
-   "snippet_zh": ""
-  },
-  {
-   "title": "Namibia Daily News on Facebook: \"'Ukraine is only the tip of the iceberg!' - Malian FM accuses Kiev of backing 'TERRORIST groups', sl…\"",
-   "url": "https://www.facebook.com/namibiadaily/videos/ukraine-is-only-the-tip-of-the-iceberg-malian-fm-accuses-kiev-of-backing-terrori/1306030371719442",
-   "domain": "facebook.com",
-   "source": "facebook.com",
-   "published": "Mon, 07 Dec 2026 13:42:38 GMT",
-   "_dt": 1796650958.0,
-   "ageDays": 2.81,
-   "summary": "据 facebook.com 报道：Namibia Daily News on Facebook: \"'Ukraine is only the tip of the iceberg!' - Malian FM accuses Kiev of backing 'TERRORIST groups', sl…\"。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summary_zh": "据 facebook.com 报道：《每日新闻报》脸书页面：“乌克兰只是冰山一角！”马里外长指责基辅支持“恐怖组织”。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summarySource": "index",
-   "body": "",
-   "bodyLevel": "excerpt",
-   "country": [
-    "ml"
-   ],
-   "topic": [
-    "sec"
-   ],
-   "tier": 4,
-   "actor": "第三方",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": true,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.0,
-   "tag": "ter_mali_atk",
-   "title_zh": "《每日新闻报》脸书页面：“乌克兰只是冰山一角！”马里外长指责基辅支持“恐怖组织”",
-   "snippet_zh": "",
-   "body_zh": ""
-  },
-  {
-   "title": "European arms firms grow faster than US rivals as rearmament speeds up",
-   "url": "https://www.rapporteur.com/news/european-arms-firms-grow-faster-than-us-rivals-as-rearmament-speeds-up/",
-   "domain": "rapporteur.com",
-   "source": "rapporteur.com",
-   "published": "Mon, 07 Dec 2026 12:42:55 +0000",
-   "_dt": 1796647375.0,
-   "ageDays": 2.85,
-   "summary": "The revenue of European companies in SIPRI's annual ranking grew by 13%",
-   "summary_zh": "欧洲企业在SIPRI年度排名中的收入增长了13%",
-   "summarySource": "index",
-   "body": "The revenue of European companies in SIPRI's annual ranking grew by 13%",
-   "bodyLevel": "excerpt",
-   "country": [
-    "eu"
-   ],
-   "topic": [
-    "eco"
-   ],
-   "tier": 2,
-   "actor": "美国",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": true,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_euractiv",
-   "title_zh": "随着各国加快重整军备，欧洲军火企业的增速超过美国同行",
-   "body_zh": "欧洲企业在SIPRI年度排名中的收入增长了13%",
-   "snippet_zh": ""
-  },
-  {
-   "title": "China and Niger’s oil dispute raises questions about resource partnerships",
-   "url": "https://capitalfm.africa/china-and-nigers-oil-dispute-raises-questions-about-resource-partnerships",
-   "domain": "capitalfm.africa",
-   "source": "capitalfm.africa",
-   "published": "Mon, 07 Dec 2026 12:38:00 GMT",
-   "_dt": 1796647080.0,
-   "ageDays": 2.86,
-   "summary": "据 capitalfm.africa 报道：China and Niger’s oil dispute raises questions about resource partnerships – Capital FM。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summary_zh": "据 capitalfm.africa 报道：中国与尼日尔的石油争端引发对资源合作伙伴关系的质疑。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summarySource": "index",
-   "body": "",
-   "bodyLevel": "excerpt",
-   "country": [
-    "ne"
-   ],
-   "topic": [
-    "ene"
-   ],
-   "tier": 1,
-   "actor": "中国",
-   "alsoUS": false,
-   "cnHit": true,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": true,
-   "riskKind": "经营纠纷",
-   "score": 0.0,
-   "tag": "cn_cnpc",
-   "title_zh": "中国与尼日尔的石油争端引发对资源合作伙伴关系的质疑",
-   "snippet_zh": "",
-   "body_zh": ""
-  },
-  {
-   "title": "EU joins US in denouncing China’s actions vs PH Coast Guard",
-   "url": "https://www.inquirer.net/498205/eu-joins-us-in-denouncing-chinas-actions-vs-ph-coast-guard/",
-   "domain": "inquirer.net",
-   "source": "inquirer.net",
-   "published": "Mon, 07 Dec 2026 12:20:37 +0000",
-   "_dt": 1796646037.0,
-   "ageDays": 2.87,
-   "summary": "In a statement on Sunday, the Delegation of the EU to the Philippines said the Chinese Coast Guard’s (CCG) actions against the BRP Teresa Magbanua undermined regional peace and stability, and reiterated its call for compliance with international maritime law. “The latest incident against Philippine Coast Guard vessel BRP Teresa Magbanua by Chinese Coast Guard vessel CCG 4304 undermines stability, peace and security in the South China Sea,” the EU said.",
-   "summary_zh": "欧盟驻菲律宾代表团周日在声明中表示，中国海警局（CCG）对菲律宾海警船BRP Teresa Magbanua采取的行动破坏了地区和平与稳定，并再次呼吁有关方面遵守国际海洋法。欧盟表示：“中国海警船CCG 4304最近针对菲律宾海警船BRP Teresa Magbanua采取的行动，破坏了南海的稳定、和平与安全。”",
-   "summarySource": "fulltext",
-   "body": "In a statement on Sunday, the Delegation of the EU to the Philippines said the Chinese Coast Guard’s (CCG) actions against the BRP Teresa Magbanua undermined regional peace and stability, and reiterated its call for compliance with international maritime law. “The latest incident against Philippine Coast Guard vessel BRP Teresa Magbanua by Chinese Coast Guard vessel CCG 4304 undermines stability, peace and security in the South China Sea,” the EU said. “The EU firmly upholds the peaceful settlement of disputes and calls for full compliance with international law, in particular Unclos, including its provisions on marine scientific research,” it added, referring to the United Nations Convention on the Law of the Sea. PCG spokesperson for the West Philippine Sea Rear Adm. Jay Tarriela welcomed the EU’s statement, particularly its specific naming of the CCG vessel involved in the incident. “Thank you to the European Union in the Philippines for standing up for international law, and thank you for naming the aggressor!” Tarriela said in a Facebook post on Sunday. “BRP Teresa Magbanua was lawfully challenging unauthorized marine scientific research inside the Philippine EEZ,” he added, referring to the country’s exclusive economic zone. The EU’s statement came as US Ambassador to the Philippines Lee Lipton also strongly condemned China’s “irresponsible and dangerous actions” against the BRP Teresa Magbanua and called on Beijing to halt its unauthorized marine scientific research within the Philippine EEZ. “The United States stands with our Philippine Allies and commends the sustained professionalism and restraint of the Philippine Coast Guard in the face of repeated aggressive actions by the China Coast Guard that undermine regional stability and security,” Lipton said in a separate statement on Sunday. READ: PH files protest over China’s water cannon attacks, marine research The US envoy also expressed concern over the Chinese research vessel Tan Suo Er Hao conducting marine scientific research within the Philippine EEZ for several days without the consent of the Philippine government, as required under Unclos. “The United States supports the Philippines in exercising its sovereign rights and jurisdiction over its resources. We call on China to cease unauthorized scientific research in the Philippines’ Exclusive Economic Zone,” Lipton said. The expressions of international support came a day after the Chinese coast guard fired its water cannon at the BRP Teresa Magbanua in two separate encounters as the Philippine vessel challenged the unauthorized activities of the Tan Suo Er Hao off northern Luzon. The National Task Force for the West Philippine Sea said the Chinese coast guard vessel also repeatedly crossed the bow of the Philippine ship, creating a serious risk of collision and directly endangering the lives of Filipino personnel. Your subscription could not be saved. Please try again. Your subscription has been successful. The Department of Foreign Affairs (DFA) on Sunday confirmed that it had lodged a formal diplomatic protest with the Chinese Embassy in Manila over the incident. As of Dec. 7, Monday, the PCG monitored three Chinese research and test vessels operating within the Philippine EEZ off Ilocos Norte and Batanes: Tan Suo Er Hao, Dian Ke 1 Hao, and Bei Diao 996. /ts /atm For comprehensive coverage, in-depth analysis, visit our special page for West Philippine Sea updates . Stay informed with articles, videos, and expert opinions",
-   "bodyLevel": "fulltext",
-   "country": [
-    "ph",
-    "vn",
-    "eu"
-   ],
-   "topic": [
-    "pol",
-    "sec"
-   ],
-   "tier": 1,
-   "actor": "中国",
-   "alsoUS": true,
-   "cnHit": true,
-   "usHit": true,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_inquirer",
-   "title_zh": "欧盟加入美国行列，谴责中国针对菲律宾海岸警卫队的行动",
-   "body_zh": "欧盟驻菲律宾代表团在周日发表的声明中表示，中国海警对BRP Teresa Magbanua号采取的行动破坏了该地区的和平与稳定，并再次呼吁遵守国际海洋法。欧盟说：“中国海警船CCG 4304针对菲律宾海岸警卫队舰船BRP Teresa Magbanua号发生的最新事件，破坏了南海的稳定、和平与安全。”“欧盟坚决支持以和平方式解决争端，呼吁全面遵守国际法，尤其是《联合国海洋法公约》，包括其中关于海洋科学研究的规定。”声明提及《联合国海洋法公约》时说，菲律宾海岸警卫队负责西菲律宾海事务的发言人、海军少将Jay Tarriela对欧盟的声明表示欢迎，尤其欢迎欧盟明确点名涉事的中国海警船。Tarriela周日在一篇Facebook帖文中说：“感谢欧盟在菲律宾维护国际法，也感谢你们点名了侵略者！”他还说：“BRP Teresa Magbanua号是在菲律宾专属经济区内，对未经授权的海洋科学研究依法提出交涉。”他所说的菲律宾专属经济区，指该国的专属经济区。欧盟发表声明之际，美国驻菲律宾大使Lee Lipton也强烈谴责中国针对BRP Teresa Magbanua号的“不负责任且危险的行动”，并呼吁北京停止在菲律宾专属经济区内未经授权的海洋科学研究。Lipton周日在一份单独发表的声明中说：“美国支持我们的菲律宾盟友，并肯定菲律宾海岸警卫队在中国海警反复采取侵略性行动、破坏地区稳定与安全的情况下，始终保持专业和克制。”另请阅读：菲律宾就中国使用水炮袭击及海洋科研提出抗议。这位美国特使还对中国科研船Tan Suo Er Hao号连续数日未经菲律宾政府同意，便在菲律宾专属经济区内开展海洋科学研究表示关切；《联合国海洋法公约》要求开展此类研究须获得同意。Lipton说：“美国支持菲律宾行使对其资源的主权权利和管辖权。我们呼吁中国停止在菲律宾专属经济区内未经授权的科学研究。”国际社会表达支持的前一天，中国海警在两次数次相遇中向BRP Teresa Magbanua号发射水炮；当时，这艘菲律宾船只正在吕宋岛北部附近对Tan Suo Er Hao号的未经授权活动提出交涉。负责西菲律宾海事务的国家特遣队表示，中国海警船还多次横穿菲律宾船只的船艏，造成严重的碰撞风险，直接危及菲律宾人员生命。您的订阅无法保存，请重试。您的订阅已成功保存。外交部周日证实，已就此事向中国驻马尼拉大使馆提出正式外交抗议。截至12月7日星期一，菲律宾海岸警卫队监测到3艘中国科研和测试船正在伊罗戈省北部及巴丹群岛附近的菲律宾专属经济区内活动，分别为Tan Suo Er Hao号、Dian Ke 1 Hao号和Bei Diao 996号。/ts /atm 如需全面报道和深入分析，请访问我们专门设立的西菲律宾海动态专题页面。敬请通过文章、视频和专家观点了解最新信息",
-   "snippet_zh": ""
-  },
-  {
-   "title": "DFA rejects calls to replace Lazaro, defends China policy",
-   "url": "https://www.inquirer.net/498203/dfa-rejects-calls-replace-lazaro-defends-china-policy/",
-   "domain": "inquirer.net",
-   "source": "inquirer.net",
-   "published": "Mon, 07 Dec 2026 11:18:43 +0000",
-   "_dt": 1796642323.0,
-   "ageDays": 2.91,
-   "summary": "In a strongly worded statement, the DFA rejected what it described as the “mischaracterization of the country’s foreign policy.” The agency also asserted that its actions were undertaken under the guidance and direction of President Ferdinand Marcos Jr. as chief architect of foreign policy.",
-   "summary_zh": "菲律宾外交部在一份措辞严厉的声明中驳斥了对该国外交政策“错误描述”的说法。该机构还坚称，其行动是在总统费迪南德·马科斯 Jr. 的指导和指挥下进行的，而他是外交政策的总设计师。",
-   "summarySource": "fulltext",
-   "body": "In a strongly worded statement, the DFA rejected what it described as the “mischaracterization of the country’s foreign policy.” The agency also asserted that its actions were undertaken under the guidance and direction of President Ferdinand Marcos Jr. as chief architect of foreign policy. “While we fully respect the plurality of views in a democracy, public discourse on national security and foreign policy should be grounded in facts, institutional context, and a clear understanding of the costs and consequences of different policy choices,” it said. The department did not identify the individuals or groups whose remarks prompted the statement or those calling for Lazaro’s replacement. The DFA also denied claims that it had instructed government officials to refrain from issuing public statements, including those concerning the West Philippine Sea. “The department has never instructed public officials to refrain from making statements, including officials within the executive branch who speak within their respective mandates,” it said. “Practitioners of diplomacy understand that negotiation is a tool for managing risk, testing proposals, rejecting unacceptable terms, and protecting Filipino personnel and fishermen when disagreement persists,” the agency said. “The measure of policy is whether it advances the Philippines’ long-term strategic interests, not whether it produces the most confrontational or provocative headline,” it added. While acknowledging the plurality of views in a democracy, the DFA said discussions on national security and foreign policy should be grounded in facts and an understanding of the consequences of policy decisions. “It is easy for those outside government, including those whose views are apparently driven by spite or motivated by private interests, to demand a tougher posture when the operational, diplomatic, and escalation costs are borne by others,” it said, without identifying the individuals it was referring to. “Diplomacy requires defending legal positions firmly while managing consequences when talks fail or when the other party acts in bad faith. The Department will continue to do both,” it added. The DFA stressed that Philippine foreign policy was not defined by any single official or strategic vocabulary but by the president’s direction, the national interest and the collective work of government agencies. Defending its approach, the DFA cited the successful conduct of 18 rotation and resupply missions to the BRP Sierra Madre in Ayungin (Second Thomas) Shoal without incident under the provisional understanding between Manila and Beijing. It also pointed to sustained efforts within the Association of Southeast Asian Nations to advance the substantial completion of the Code of Conduct in the South China Sea. The DFA likewise defended the country’s position on the Biodiversity Beyond National Jurisdiction Agreement, saying it was formulated through an interagency process involving senior government officials and experts. Your subscription could not be saved. Please try again. Your subscription has been successful. “No single voice can overturn that Philippine position,” it said, noting that the department continued to advance the country’s interests in accordance with the United Nations Convention on the Law of the Sea (Unclos) and the 2016 arbitral award. /cdv For comprehensive coverage, in-depth analysis, visit our special page for West Philippine Sea updates . Stay informed with articles, videos, and expert opinions",
-   "bodyLevel": "fulltext",
-   "country": [
-    "ph"
-   ],
-   "topic": [
-    "pol",
-    "sec"
-   ],
-   "tier": 1,
-   "actor": "中国",
-   "alsoUS": false,
-   "cnHit": true,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_inquirer",
-   "title_zh": "外交部门拒绝更换拉扎罗，并为对华政策辩护",
-   "body_zh": "在一份措辞严厉的声明中，外交部否定了其所称的“对国家外交政策的错误描述”。该机构还声称，其行动是在总统费迪南德·马科斯 Jr. 作为外交政策首席架构师的指导与指示下进行的。该部门表示：“虽然我们完全尊重民主制度下观点的多样性，但有关国家安全和外交政策的公共讨论应以事实、制度背景以及清楚理解不同政策选择的代价与后果为基础。”该部门没有指出促使其发表声明的个人或团体，也没有点明要求撤换Lazaro的人士。外交部还否定了有关其曾指示政府官员不要发表公开声明的说法，包括涉及西菲律宾海的声明。该部门称：“本部门从未指示公职人员不要发表声明，包括行政分支内在其各自授权范围内发言的官员。”该机构说：“外交从业者明白，谈判是管理风险、检验方案、拒绝不可接受条款，以及在分歧持续时保护菲律宾人员和渔民的工具。”它补充道：“衡量政策的标准，是其能否推进菲律宾的长期战略利益，而不是能否制造最具对抗性或煽动性的头条。”外交部长门表示，尽管承认民主制度下观点的多样性，但有关国家安全和外交政策的讨论应以事实以及理解政策决定的后果为基础。他说：“对于政府之外的人，尤其是那些观点显然出于怨恨或受私利驱动的人而言，要求采取更强硬的姿态很容易，因为行动、外交和升级的代价由他人承担。”他没有指出所指的具体人员。该部门还表示：“外交要求在坚定维护法律立场的同时，管理谈判破裂或对方采取恶意行动时产生的后果。本部门将继续兼顾两者。”外交部强调，菲律宾外交政策并非由任何单一官员或战略术语界定，而是取决于总统的指示、国家利益以及政府各机构的共同努力。外交部长门为其做法辩护时提到，在马尼拉与北京达成的临时共识下，菲律宾已顺利完成18次前往Ayungin（Second Thomas）浅滩BRP Sierra Madre舰的轮换和补给任务，期间未发生任何事件。他还指出，菲律宾持续在东南亚国家联盟内部努力推动《南海行为准则》得到实质性落实。外交部长门同样为菲律宾在《国家管辖范围以外区域生物多样性协定》问题上的立场辩护，称该协定是通过有政府高级官员和专家参与的跨部门程序制定的。您的订阅无法保存。请重试。您的订阅已成功。该部门称：“任何单一声音都无法推翻菲律宾的立场。”它指出，该部门继续依据《联合国海洋法公约》（Unclos）和2016年仲裁裁决推进国家利益。/cdv 如需全面报道和深入分析，请访问西菲律宾海最新消息专题页面。通过文章、视频和专家观点随时了解最新动态",
-   "snippet_zh": ""
-  },
-  {
-   "title": "S. Korea targets 30 mil. foreign tourists per year by 2028",
-   "url": "https://www.koreatimes.co.kr/economy/20261207/s-korea-targets-30-mil-foreign-tourists-per-year-by-2028",
-   "domain": "koreatimes.co.kr",
-   "source": "koreatimes.co.kr",
-   "published": "Mon, 07 Dec 2026 11:17:02 GMT",
-   "_dt": 1796642222.0,
-   "ageDays": 2.91,
-   "summary": "South Korea aims to attract 30 million foreign tourists per year by 2028, with 10 million expected to enter the country directly through regional airports, the government said Monday. South Korea welcomed more than 20 million foreign visitors for the first time on Nov. The plan aims to encourage foreign tourists to enter the country through regional airports and spend more time and money in local areas instead of wooing visitors in major cities like Seoul.",
-   "summary_zh": "韩国政府周一表示，计划到2028年每年吸引3000万名外国游客，其中预计有1000万人直接通过各地区机场入境。11月，韩国首次接待超过2000万名外国访客。该计划旨在鼓励外国游客通过地区机场入境，并在当地多停留、多消费，而不是像首尔等主要城市那样争揽游客。",
-   "summarySource": "fulltext",
-   "body": "South Korea aims to attract 30 million foreign tourists per year by 2028, with 10 million expected to enter the country directly through regional airports, the government said Monday. The target is two years ahead of the government's original goal of 2030. To achieve this, the government plans to add international flights at regional airports, improve local transport networks and expand visa-free entry. It will also ease rules on hotel construction and introduce an integrated system to manage accommodation businesses to improve tourism facilities in regional areas. The measures were announced at the 12th National Tourism Strategy Meeting, chaired by President Lee Jae Myung at Incheon International Airport. South Korea welcomed more than 20 million foreign visitors for the first time on Nov. 12. Next year, the government will focus on developing five tourism hubs around regional airports in Cheongju, Muan, Yangyang, Daegu and Gimhae. The plan aims to encourage foreign tourists to enter the country through regional airports and spend more time and money in local areas instead of wooing visitors in major cities like Seoul. The government will expand traffic rights for regional airports and offer up to three years of full exemptions from airport facility charges for new international routes. It will also extend visa-free entry for Chinese and Indonesian group tourists through the end of 2027 and seek to allow Filipino group tourists to enter without visas beginning in September 2027. The government also plans to support the construction of three five-star hotels outside the Seoul metropolitan area over the next two years to ensure that every region has at least one five-star hotel. More than 80 percent of the country's 91 five-star hotels are located in the Seoul metropolitan area, Busan and Jeju Island",
-   "bodyLevel": "fulltext",
-   "country": [
-    "kr",
-    "ph"
-   ],
-   "topic": [
-    "pol"
-   ],
-   "tier": 3,
-   "actor": "当事国政府",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_koreatimes",
-   "title_zh": "韩国计划到2028年每年吸引3000万名外国游客",
-   "body_zh": "韩国政府周一表示，计划到2028年每年吸引3000万名外国游客，其中预计有1000万人通过地方机场直接入境。该目标比政府原定的2030年提前两年。为实现这一目标，政府计划增加地方机场的国际航班、改善当地交通网络并扩大免签入境范围。政府还将放宽酒店建设规定，并推出住宿业统一管理系统，以改善地方地区的旅游设施。上述措施是在仁川国际机场举行的第12届全国旅游战略会议上宣布的，会议由总统李在明主持。11月12日，韩国首次迎来超过2000万名外国游客。明年，政府将重点开发清州、务安、江陵、大邱和金海等地机场周边的五个旅游枢纽。该计划旨在鼓励外国游客经由地方机场入境，并在当地花费更多时间和金钱，而不是主要吸引游客前往首尔等大城市。政府将扩大地方机场的航权，并为新开通的国际航线提供最长三年的机场设施费全额减免。政府还将把中国和印度尼西亚团队游客的免签入境政策延长至2027年底，并争取从2027年9月起允许菲律宾团队游客免签入境。政府还计划在未来两年支持在首尔 metropolitan area 之外建设三家五星级酒店，确保每个地区至少有一家五星级酒店。全国91家五星级酒店中，超过80%位于首尔 metropolitan area、釜山和济州岛",
-   "snippet_zh": ""
-  },
-  {
-   "title": "Korea issues guidelines to curb AI-aided cheating on public recruitment exams",
-   "url": "https://www.koreatimes.co.kr/southkorea/20261207/korea-issues-guidelines-to-curb-ai-aided-cheating-on-public-recruitment-exams",
-   "domain": "koreatimes.co.kr",
-   "source": "koreatimes.co.kr",
-   "published": "Mon, 07 Dec 2026 11:17:02 GMT",
-   "_dt": 1796642222.0,
-   "ageDays": 2.91,
-   "summary": "Korea on Monday unveiled new guidelines on preventing artificial intelligence (AI)-assisted cheating on public sector recruitment exams, including metal detector screening for all test-takers. The new guidelines from the Ministry of Finance and Economy came amid growing concerns over AI-assisted cheating on national exams after the top scorer on this year's law school entrance exam was found dead last month following allegations of cheating.",
-   "summary_zh": "韩国周一公布了防止公共部门招聘考试中借助人工智能作弊的新规定，包括对所有考生进行金属探测器检测。韩国企划财政经济部出台的这些新规定之际，针对借助人工智能在国家考试中作弊的担忧日益加剧；今年法学院入学考试最高分考生在上月被证实死亡，此前有人指控其作弊。",
-   "summarySource": "fulltext",
-   "body": "Korea on Monday unveiled new guidelines on preventing artificial intelligence (AI)-assisted cheating on public sector recruitment exams, including metal detector screening for all test-takers. The new guidelines from the Ministry of Finance and Economy came amid growing concerns over AI-assisted cheating on national exams after the top scorer on this year's law school entrance exam was found dead last month following allegations of cheating. \"Public concerns over cheating on exams have grown recently as cases of misconduct involving advanced smart devices and AI technology have come to light on state-administered exams,\" the finance ministry said. The new guidelines, effective immediately, outline measures for each stage of the recruitment process, including before and after the exam, and take into account each organization's specific circumstances. The guidelines call for test supervisors to inspect and collect all electronic and communication devices, including smartphones, smartwatches and smart glasses, and to screen all test-takers with metal detectors while also checking their glasses, clothing buttons and watches. Proctors stationed in the hallways will use radio frequency detectors to check periodically for Wi-Fi and Bluetooth signals. The organizations are additionally required to analyze any irregularities and recheck answer sheets in suspected cases of cheating before finalizing the list of successful applicants. The guidelines call for public organizations to establish a regulatory basis for barring those who cheat from taking future exams, as some organizations lack provisions for such penalties. Organizations that outsource the recruitment process to a third party are required to maintain an emergency hotline linking the organization, the contractor and staff at the test venue. The guidelines call for organizations to retain exam-related documents for at least three years and to keep key materials, such as answer sheets, permanently. \"The guidelines are expected to further strengthen safeguards against cheating in the recruitment process at public organizations,\" the ministry said. The government will also consider extending the period during which those caught cheating are barred from taking recruitment exams, typically five years under public organizations' internal rules",
-   "bodyLevel": "fulltext",
-   "country": [
-    "af"
-   ],
-   "topic": [
-    "pol",
-    "eco"
-   ],
-   "tier": 3,
-   "actor": "当事国政府",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_koreatimes",
-   "title_zh": "韩国发布指导方针遏制公共招聘考试中的AI作弊行为",
-   "body_zh": "韩国周一公布了防止人工智能（AI）辅助舞弊的公共部门招聘考试新规，包括对所有考生进行金属探测器检查。财政部和经济部发布的新规出台之际，针对国家考试中使用AI作弊的担忧日益升温。今年法学院入学考试的最高分考生上月被发现死亡，此前有人指控其作弊。财政部表示：“近来，涉及先进智能设备和人工智能技术的违规行为在国家 administered 考试中相继曝光，公众对考试作弊的关注度不断上升。”立即生效的新规规定了招聘流程各阶段的措施，包括考试前后，并考虑了各机构的具体情况。新规要求监考人员检查并收缴所有电子和通信设备，包括智能手机、智能手表和智能眼镜；还要用金属探测器检查所有考生，同时检查其眼镜、衣服纽扣和手表。走廊内设置的监考人员将使用无线电频率探测器，定期排查Wi-Fi和蓝牙信号。各机构还必须分析任何异常情况，并在最终确定合格考生名单前，对涉嫌作弊的考试重新核对答题卡。新规要求公共机构建立监管依据，禁止作弊者参加今后的考试，因为部分机构尚未规定此类处罚措施。将招聘流程外包给第三方的机构必须设置应急热线，连接机构、承包商和考点工作人员。新规要求各机构至少保存考试相关文件三年，并永久保存答题卡等关键材料。该部表示：“预计新规将进一步加强公共机构招聘流程中的防弊保障。”政府还将考虑延长对被抓作弊者的招聘考试禁考期限，公共机构内部规定通常为五年",
-   "snippet_zh": ""
-  },
-  {
-   "title": "Trade minister expects US to honor 15% tariff deal",
-   "url": "https://www.koreatimes.co.kr/economy/policy/20261207/trade-minister-expects-us-to-honor-15-tariff-deal",
-   "domain": "koreatimes.co.kr",
-   "source": "koreatimes.co.kr",
-   "published": "Mon, 07 Dec 2026 11:17:02 GMT",
-   "_dt": 1796642222.0,
-   "ageDays": 2.91,
-   "summary": "Trade Minister Park Jung-sung has downplayed the risk of the United States raising tariffs on Korean goods to 25 percent in its recent Section 301 investigation into excess industrial capacity, saying Washington has repeatedly reaffirmed its commitment to the bilateral tariff agreement. It warned that the rate could rise to 25 percent if consultations fail to produce satisfactory results or Seoul does not fulfill its commitments under the bilateral trade deal.",
-   "summary_zh": "韩国贸易部长朴正圣淡化了美国在近期依据《贸易法》第301条开展的工业产能过剩调查中，将韩国商品关税提高至25%的风险，称华盛顿已反复重申遵守韩美双边关税协议。相关方面警告称，如果磋商未能取得满意结果，或者首尔不履行双边贸易协议中的承诺，关税税率可能升至25%。",
-   "summarySource": "fulltext",
-   "body": "Trade Minister Park Jung-sung has downplayed the risk of the United States raising tariffs on Korean goods to 25 percent in its recent Section 301 investigation into excess industrial capacity, saying Washington has repeatedly reaffirmed its commitment to the bilateral tariff agreement. The U.S. Trade Representative (USTR) last month identified Korea and 13 other economies as contributing to excess manufacturing capacity and proposed tariffs of up to 15 percent on Korean goods. It warned that the rate could rise to 25 percent if consultations fail to produce satisfactory results or Seoul does not fulfill its commitments under the bilateral trade deal. Speaking to reporters at Government Complex Sejong on Monday, the minister said the key issue is maintaining the 15 percent tariff rate agreed upon in the deal, adding that Seoul has remained in close communication with the USTR over the investigation. \"The message we have consistently received from the U.S. is that it will honor the tariff agreement reached with Korea … At this point, it is clear that both sides are committed to maintaining the tariff agreement,” he said. Park also said the government plans to visit the U.S. around the end of this year or early next year to discuss the overcapacity investigation and digital trade issues. Korea is scheduled to submit its written response to the U.S. investigation by Jan. 5. The minister criticized the U.S. report for casting a wide net over Korean government policies, covering everything from support for heavy industries and advanced industrial infrastructure to labor and pension policies. He argued that unilateral rulemaking and enforcement were not appropriate ways to address excess capacity. “It is difficult to see how this would resolve the issue. I understand that other countries have similar reactions,” he said. Asked whether Washington was pressing Korean chipmakers to invest or produce more in the U.S., Park said Seoul responds on principle. He said the government should leave such decisions to individual companies, taking into account their business strategies, market demand and technological capabilities. \"Semiconductor investment is a matter that determines a company's very survival, so it is right to give companies the space to make informed strategic decisions,\" he said. On digital trade, the minister said Seoul would continue discussions with Washington on the related commitments under the Korea-U.S. Joint Fact Sheet, while maintaining its position that legitimate domestic regulations and law enforcement should not be compromised. He cited recent developments, including the gradual easing of network separation rules in the financial sector and progress in resolving the dispute over Google's access to Korea’s digital map data, as signs of improving bilateral digital trade relations",
-   "bodyLevel": "fulltext",
-   "country": [
-    "kr"
-   ],
-   "topic": [
-    "eco",
-    "pol"
-   ],
-   "tier": 2,
-   "actor": "美国",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": true,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_koreatimes",
-   "title_zh": "贸易部长预计美国将履行15%关税协议",
-   "body_zh": "贸易部长朴正星淡化了美国在最近的“301条款”调查中将韩国商品关税提高至25%的风险。朴正星表示，美国正在调查工业产能过剩问题，并称华盛顿多次重申遵守韩美双边关税协议。美国贸易代表办公室（USTR）上月将韩国及其他13个经济体列为造成制造业产能过剩的经济体，并提议对韩国商品征收最高15%的关税。该办公室警告称，如果磋商未能取得令人满意的结果，或者首尔不履行双方贸易协议中的承诺，关税税率可能升至25%。这位部长周一在世宗政府综合办公楼对记者表示，关键是维持协议约定的15%关税税率，并补充说，首尔一直就此次调查与USTR保持密切沟通。他说：“美国始终向我们传达的信息是，它将遵守与韩国达成的关税协议……目前显然双方都致力于维持关税协议。”朴正星还说，政府计划在今年年底或明年初访问美国，讨论产能过剩调查和数字贸易问题。韩国定于1月5日前向美国提交书面答复。部长批评美国的报告将韩国政府政策纳入的范围过于宽泛，从对重工业和先进工业基础设施的支持，到劳工和养老金政策都涵盖在内。他认为，单方面制定规则并执行规则并非解决产能过剩问题的适当方式。他说：“很难看出这样如何能够解决该问题。我理解，其他国家也有类似反应。”当被问及华盛顿是否在促使韩国芯片制造商赴美投资或扩大生产时，朴正星表示，首尔原则上会对此作出回应。他说，政府应将此类决定留给个别企业，同时考虑企业的商业战略、市场需求和技术能力。他说：“半导体投资关系到一家企业的生死存亡，因此应当给企业留下空间，让其作出知情的战略决定。”在数字贸易方面，部长表示，首尔将继续与华盛顿就《韩美联合事实清单》下的相关承诺进行讨论，同时坚持其立场，即合理的国内监管和执法不应受到影响。他列举了近期取得的进展，包括金融行业网络隔离规则逐步放宽，以及围绕Google获取韩国数字地图数据的争议取得解决进展，并将其视为韩美数字贸易关系改善的迹象",
-   "snippet_zh": ""
-  },
-  {
-   "title": "Korean won strengthens against US dollar ahead of Fed meeting",
-   "url": "https://www.koreatimes.co.kr/economy/20261207/korean-won-strengthens-against-us-dollar-ahead-of-fed-meeting",
-   "domain": "koreatimes.co.kr",
-   "source": "koreatimes.co.kr",
-   "published": "Mon, 07 Dec 2026 11:17:02 GMT",
-   "_dt": 1796642222.0,
-   "ageDays": 2.91,
-   "summary": "The Korean won held firm and hit a fresh 26-month high against the U.S. dollar Monday, with traders awaiting the result of the Federal Reserve's policy meeting. The won was quoted at 1,314.4 won per dollar at 3:30 p.m., up 8.3 won from the close of the previous stock trading session. At one point in morning trading, the won rose to a high of 1,312.8 per dollar, marking the strongest level since Sept.",
-   "summary_zh": "周一，韩元走势坚挺，对美元升至26个月新高，交易员正等待美联储政策会议结果。下午3时30分，美元兑韩元报1,314.4韩元，较上一股市交易日收盘时上涨8.3韩元。上午交易一度升至1,312.8韩元兑1美元，创下自9月以来的最强水平。",
-   "summarySource": "fulltext",
-   "body": "The Korean won held firm and hit a fresh 26-month high against the U.S. dollar Monday, with traders awaiting the result of the Federal Reserve's policy meeting. The won was quoted at 1,314.4 won per dollar at 3:30 p.m., up 8.3 won from the close of the previous stock trading session. At one point in morning trading, the won rose to a high of 1,312.8 per dollar, marking the strongest level since Sept. 30, 2024. With the Fed's policy meeting in focus, a weaker-than-expected U.S. jobs report reduced market concerns about a half-percentage-point rate hike this week. Foreign investors sold a net 586.3 billion won ($446 million) worth of local shares during the latest regular stock trading session, with the KOSPI falling 0.34 percent to close at 5,223.94",
-   "bodyLevel": "fulltext",
-   "country": [
-    "kr"
-   ],
-   "topic": [
-    "pol",
-    "eco"
-   ],
-   "tier": 2,
-   "actor": "美国",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": true,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_koreatimes",
-   "title_zh": "美联储会议前夕，韩元兑美元走强",
-   "body_zh": "周一，韩元对美元保持坚挺，触及26个月新高，交易员正等待美联储政策会议的結果。下午3时30分，韩元兑美元报1,314.4韩元，较上一股市交易日收盘时上涨8.3韩元。上午交易中，韩元一度升至1美元兑1,312.8韩元，为2024年9月30日以来的最强水平。随着美联储政策会议备受关注，美国就业报告弱于预期，降低了市场对本周加息0.5个百分点的担忧。在最近一个常规股票交易时段，外国投资者净卖出价值5863亿韩元（4.46亿美元）的本地股票，韩国综合股价指数下跌0.34%，收于5,223.94点",
-   "snippet_zh": ""
-  },
-  {
-   "title": "Allies yet to settle command structure after wartime OPCON transfer",
-   "url": "https://www.koreatimes.co.kr/southkorea/defense/20261207/allies-yet-to-settle-command-structure-after-wartime-opcon-transfer",
-   "domain": "koreatimes.co.kr",
-   "source": "koreatimes.co.kr",
-   "published": "Mon, 07 Dec 2026 11:17:02 GMT",
-   "_dt": 1796642222.0,
-   "ageDays": 2.91,
-   "summary": "Korea and the United States have yet to settle on a command structure for their combined forces after the transfer of wartime operational control (OPCON), the Ministry of National Defense said Monday, following a report that the allies were considering putting their forces under separate commands. “The allies have been discussing the combined command structure after the OPCON transfer for the past 20 years,” ministry spokesperson Chung Binna said at a briefing.",
-   "summary_zh": "韩国国防部周一表示，在战时作战指挥权（OPCON）移交后，韩国和美国仍未确定联合部队的指挥架构。此前有报道称，两国盟友正考虑将军队分别置于各自指挥官指挥之下。国防部发言人郑彬娜在新闻发布会上说：“过去20年来，盟友一直在讨论OPCON移交后的联合指挥架构问题。”",
-   "summarySource": "fulltext",
-   "body": "Korea and the United States have yet to settle on a command structure for their combined forces after the transfer of wartime operational control (OPCON), the Ministry of National Defense said Monday, following a report that the allies were considering putting their forces under separate commands. The ministry said the allies had neither finalized a specific command structure nor taken the dissolution of the Combined Forces Command as a given. Its response left unclear whether the allies would retain the Korean-led command they agreed on in 2018. “The allies have been discussing the combined command structure after the OPCON transfer for the past 20 years,” ministry spokesperson Chung Binna said at a briefing. “It is not true that they have finalized a specific command structure or taken the dissolution of the Combined Forces Command as a given.” A local media report on Monday said that the U.S. had proposed a parallel command structure, under which each country would retain its own chain of command, and that the Korean government had indicated it was willing to accept the proposal. The report said the allies had narrowed their differences at September’s Korea-U.S. Integrated Defense Dialogue in Busan and were in talks to complete the transfer by the end of 2028. In their public statement after the Busan talks, the allies said they would step up cooperation to accelerate the conditions-based transfer. The statement gave no target year and made no mention of separate commands. Under the 2018 agreement, a Korean four-star general would lead the future combined command, with a U.S. four-star general serving as deputy. A shift to separate commands would raise questions about how the two militaries would coordinate in a crisis. Chung said the allies were still working under their agreement to transfer wartime OPCON once mutually agreed conditions are met. She said the ministry was in close talks with Washington to complete the full operational capability (FOC) assessment and decide on the timing of the transfer through a defense ministers’ meeting in Washington this month and the Security Consultative Meeting (SCM) early next year. A defense ministry official said Friday that the two sides were still coordinating a date for this month’s meeting. Gen. Xavier Brunson, who leads U.S. Forces Korea and the Combined Forces Command, was asked last week whether the 2018 agreement still stood. He pointed to the allies’ consultation process, including the Military Committee Meeting, which makes recommendations to the SCM. “I would tell you that those processes ought to be allowed to run their course, and then we’ll determine together in a bilateral fashion what course we ought to take in terms of the structure of the future warfighting commands,” Brunson said at a roundtable with reporters on Thursday. Brunson declined to say whether Washington was actively considering separate commands. Asked whether the U.S. military considered FOC certification complete, he did not answer directly, saying the two defense chiefs would make that determination based on assessments and advice from military officials. In written responses to reporters, he said both countries remained committed to the conditions-based transfer process. Yu Ji-hoon, a researcher at the Korea Institute for Defense Analyses, said separate commands would require the allies to rethink how they conduct and coordinate operations. He said the allies would have to consider who makes decisions in a crisis, how to deploy U.S. reinforcements and how the two militaries would use intelligence assets. “Ultimately, what matters is whether the allies can maintain an effective combined defense posture without interruption after the OPCON transfer,” Yu said",
-   "bodyLevel": "fulltext",
-   "country": [
-    "kr"
-   ],
-   "topic": [
-    "pol",
-    "sec"
-   ],
-   "tier": 3,
-   "actor": "当事国政府",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_koreatimes",
-   "title_zh": "战时将作战指挥权移交后，各盟国尚未敲定新的指挥架构",
-   "body_zh": "韩国和美国尚未就战时作战指挥权移交后的联合部队指挥结构达成一致。韩国国防部周一表示，此前有报道称，两国盟友正在考虑让各自部队分别置于独立指挥体系之下。该部称，两国既未敲定具体的指挥结构，也未将解散联合司令部视为既定事项。其回应没有明确说明，两国是否会保留双方2018年商定的由韩国主导的联合司令部。国防部发言人郑彬娜周一在一场简报会上说：“过去20年来，两国盟友一直在讨论作战指挥权移交后的联合指挥结构。双方并未敲定具体指挥结构，也未将解散联合司令部视为既定事项。”当地媒体周一报道称，美国提出了一套平行指挥结构，按照这一结构，两国将分别保留各自的指挥体系，韩国政府则表示愿意接受该提议。报道说，两国盟友在9月于釜山举行的韩美防长协商会议上缩小了分歧，并正就2028年底前完成移交展开磋商。釜山会谈后发表的公开声明称，两国将加强合作，加快推进以条件为基础的移交。声明没有列出目标年份，也没有提及分别设立指挥机构。根据2018年的协议，未来联合司令部将由一名韩国四星上将担任司令，美国四星上将担任副司令。转向各自设立指挥机构，将引发有关两支军队在危机中如何协调的问题。郑彬娜说，在双方商定的条件得到满足后，两国仍将按照协议移交战时作战指挥权。她说，国防部正与华盛顿密切磋商，以完成全部作战能力评估，并通过本月在华盛顿举行的防长会议和明年初举行的安全磋商会议，确定移交时间。国防部官员上周五说，双方仍在协调本月会议的日期。率领驻韩美军和联合司令部的泽维尔·布伦森将军上周被问及2018年协议是否仍然有效。他指出，两国仍通过包括军事委员会会议在内的协商程序开展磋商，该会议向安全磋商会议提出建议。布伦森周四在与记者举行的圆桌会议上说：“我会告诉你，应当让这些程序按其既定流程进行，随后双方将以双边方式共同确定未来作战指挥体系应采取何种结构。”布伦森拒绝透露华盛顿是否正在积极考虑分别设立指挥机构。当被问及美军是否认为全部作战能力认证已经完成时，他没有直接回答，而是表示，两国防长将根据评估结果和军方官员的建议作出判断。他在给记者的书面答复中表示，两国仍致力于推进以条件为基础的移交进程。韩国国防分析研究所研究员俞智勋说，分别设立指挥机构将迫使两国盟友重新思考如何实施和协调行动。他表示，两国必须考虑危机中由谁作出决策、如何部署美国增援部队，以及两支军队将如何利用情报资产。俞智勋说：“归根结底，关键在于作战指挥权移交后，两国盟友能否不间断地保持有效的联合防御态势。”",
-   "snippet_zh": ""
-  },
-  {
-   "title": "Nigeria plans producer price index to guide interest rate decisions",
-   "url": "https://businessday.ng/business-economy/article/nigeria-plans-producer-price-index-to-guide-interest-rate-decisions/",
-   "domain": "businessday.ng",
-   "source": "BusinessDay（尼日利亚）",
-   "published": "Mon, 07 Dec 2026 11:15:13 +0000",
-   "_dt": 1796642113.0,
-   "ageDays": 2.91,
-   "summary": "Nigeria plans to introduce a Producer Price Index (PPI) to help the Central Bank of Nigeria (CBN) distinguish between cost-driven read more Nigeria plans producer price index to guide interest rate decisions",
-   "summary_zh": "尼日利亚计划引入生产者价格指数（PPI），帮助尼日利亚中央银行（CBN）区分由成本推动和由其他因素引发的通胀；阅读更多：尼日利亚计划推出生产者价格指数，为利率决策提供依据",
-   "summarySource": "fulltext",
-   "body": "Nigeria plans to introduce a Producer Price Index (PPI) to help the Central Bank of Nigeria (CBN) distinguish between cost-driven read more Nigeria plans producer price index to guide interest rate decisions",
-   "bodyLevel": "excerpt",
-   "country": [
-    "ng"
-   ],
-   "topic": [
-    "pol"
-   ],
-   "tier": 3,
-   "actor": "当事国政府",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_businessday",
-   "title_zh": "尼日利亚计划制定生产者价格指数，为利率决策提供依据",
-   "body_zh": "尼日利亚计划引入生产者价格指数（PPI），帮助尼日利亚中央银行（CBN）区分由成本推动和由其他因素引发的通胀；阅读更多：尼日利亚计划推出生产者价格指数，为利率决策提供依据",
-   "snippet_zh": ""
-  },
-  {
-   "title": "The China Africa Project on Facebook: \"Nigeria’s probe into Chinese retailers exposes growing tensions over market access, local jobs, and …\"",
-   "url": "https://www.facebook.com/ChinaAfricaProject/posts/nigerias-probe-into-chinese-retailers-exposes-growing-tensions-over-market-acces/1593769269445668",
-   "domain": "facebook.com",
-   "source": "facebook.com",
-   "published": "Mon, 07 Dec 2026 11:02:18 GMT",
-   "_dt": 1796641338.0,
-   "ageDays": 2.92,
-   "summary": "据 facebook.com 报道：The China Africa Project on Facebook: \"Nigeria’s probe into Chinese retailers exposes growing tensions over market access, local jobs, and …\"。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summary_zh": "据 facebook.com 报道：The China Africa Project在Facebook上发布：“尼日利亚对中国零售商的调查暴露出围绕市场准入、本地就业等问题的紧张关系加剧……”。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summarySource": "index",
-   "body": "",
-   "bodyLevel": "excerpt",
-   "country": [
-    "ng"
-   ],
-   "topic": [
-    "pol"
-   ],
-   "tier": 1,
-   "actor": "中国",
-   "alsoUS": false,
-   "cnHit": true,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": true,
-   "riskKind": "经营纠纷、约谈调查",
-   "score": 0.0,
-   "tag": "cn_protest",
-   "title_zh": "The China Africa Project在Facebook上发布：“尼日利亚对中国零售商的调查暴露出围绕市场准入、本地就业等问题的紧张关系加剧……”",
-   "snippet_zh": "",
-   "body_zh": ""
-  },
-  {
-   "title": "Maxwell Klu Highlights Ghana’s Mining Opportunities at Dubai",
-   "url": "https://www.myjoyonline.com/maxwell-klu-highlights-ghanas-mining-opportunities-at-dubai/",
-   "domain": "myjoyonline.com",
-   "source": "MyJoyOnline（加纳）",
-   "published": "Mon, 07 Dec 2026 11:00:33 +0000",
-   "_dt": 1796641233.0,
-   "ageDays": 2.92,
-   "summary": "The Deputy Chief Executive Officer of the Minerals Commission in charge of Small-Scale Mining and Industrial Minerals, Maxwell Yao Akpene Klu, has called for increased investment in the country’s mining sector, with particular emphasis on formalising small-scale mining, improving gold traceability and expanding mineral value addition.",
-   "summary_zh": "矿产委员会主管小规模采矿和工业矿产的常务副首席执行官 Maxwell Yao Akpene Klu 呼吁加大对该国采矿业的投资，重点推动小规模采矿正规化、改善黄金可追溯性，并扩大矿产增值。",
-   "summarySource": "fulltext",
-   "body": "The Deputy Chief Executive Officer of the Minerals Commission in charge of Small-Scale Mining and Industrial Minerals, Maxwell Yao Akpene Klu, has called for increased investment in the country’s mining sector, with particular emphasis on formalising small-scale mining, improving gold traceability and expanding mineral value addition. He made the call at the 14th Dubai Precious Metals Conference in the United Arab Emirates, where he presented Ghana's mining opportunities and highlighted the need for stronger international partnerships to promote responsible mineral production and trade. Speaking on Ghana's mining potential, Mr Klu said the country's gold production of approximately 5.94 million ounces in 2025, compared with 4.82 million ounces in 2024, noting that the small-scale mining sector contributed just over half of national output. He said the growing contribution of the sector made formalisation, technical support, safe mining operations and environmental protection important priorities for the country. Mr Klu emphasised the need to strengthen licensing, training, environmental management and lawful channels for gold trading to ensure that small-scale miners operated within the formal economy. He also urged international investors to look beyond gold and explore opportunities across Ghana's wider mineral value chain, including bauxite and alumina, manganese, lithium, iron ore and other critical minerals. He said Ghana was seeking investment in geological exploration, appropriate mining technology, processing, skills development and supporting infrastructure, rather than limiting partnerships to the purchase of unprocessed minerals. On environmental concerns, Mr Klu acknowledged the continuing challenges associated with illegal mining and called for discussions based on shared evidence to address concerns about the impact of mining on the country's water bodies and other prohibited areas. His presentation also highlighted opportunities for cooperation in geological investigations, mining technology, automation, monitoring and traceability, following discussions at the China-Guangxi mining cooperation conference. At the Dubai conference, Mr Klu's participation received recognition from the Executive Chairman and Chief Executive Officer of the Dubai Multi Commodities Centre (DMCC), Ahmed Bin Sulayem, who acknowledged Ghana's position as a leading African gold producer and thanked him for attending. Mr Bin Sulayem underscored the importance of documentation, responsible sourcing, trusted refining, product integrity and access to regulated trading in building confidence in international precious metals markets. The Chief Executive Officer of the World Gold Council, David Tait, mentioned practical approaches to integrating artisanal and small-scale gold production into legitimate global supply chains. These he said include the use of technology to verify gold origins, centralised processing facilities to reduce mercury use and responsible official purchasing channels to encourage miners to sell through formal markets. The discussions align with Ghana's existing partnership with the World Gold Council, following the signing of a Memorandum of Understanding between the Government of Ghana, through the Ministry of Lands and Natural Resources, and the Council in July this year. The Memorandum of Understanding covers formalisation, processing, traceability, capacity building and responsible sourcing. The conference report recommended that Mr Klu's participation be followed by a coordinated programme involving the Minerals Commission, the Ministry of Lands and Natural Resources, the Ghana Gold Board and other relevant institutions. The proposed actions include developing pilot projects for licensed small-scale miners, improving gold traceability, promoting mercury-reducing processing methods and preparing investment opportunities in selected minerals. It also recommended technical engagement with the Dubai Multi Commodities Centre on responsible sourcing standards, refining requirements, traceability and potential investment partnerships. The report later acknowledged that the country’s position as a major gold producer presented significant opportunities, but sustaining international market confidence would require stronger standards, accountability and responsible practices throughout the gold supply chain",
-   "bodyLevel": "fulltext",
-   "country": [
-    "gh"
-   ],
-   "topic": [
-    "min",
-    "eco"
-   ],
-   "tier": 3,
-   "actor": "当事国政府",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_myjoyonline",
-   "title_zh": "麦克斯韦·克卢在迪拜介绍加纳的矿业机遇",
-   "body_zh": "矿产委员会负责小规模采矿和工业矿产的副首席执行官 Maxwell Yao Akpene Klu 呼吁加大对该国采矿业的投资，尤其要推动小规模采矿正规化、改善黄金溯源并扩大矿产增值。他是在阿拉伯联合酋长国举行的第14届迪拜贵金属会议上发出这一呼吁的，并在会上介绍了加纳的采矿机会，强调需要加强国际伙伴关系，以促进负责任的矿产生产和贸易。谈及加纳的采矿潜力，Klu 先生表示，加纳的黄金产量从2024年的482万盎司增至2025年的约594万盎司，小规模采矿业贡献了全国产量的一半以上。他说，随着该部门贡献不断增长，推动正规化、提供技术支持、保障安全采矿作业和环境保护已成为该国的重要优先事项。Klu 先生强调，需要加强许可管理、培训、环境管理和黄金交易的合法渠道，确保小规模采矿者在正规经济框架内经营。他还敦促国际投资者不要只关注黄金，而应探索加纳更广泛矿产价值链中的机会，包括铝土矿和氧化铝、锰、锂、铁矿石及其他关键矿产。他说，加纳寻求对地质勘探、适用的采矿技术、加工、技能开发和配套基础设施进行投资，而不是将合作关系局限于购买未经加工的矿产。在环境问题上，Klu 先生承认非法采矿持续带来挑战，并呼吁依据共同证据展开讨论，以解决有关采矿影响该国水体和其他禁入区域的担忧。他的演示还重点介绍了在地质调查、采矿技术、自动化、监测和溯源等方面开展合作的机会，此前各方曾在中国—广西矿业合作会议上进行讨论。在迪拜会议上，Klu 先生的参会活动获得了迪拜多种商品中心（DMCC）执行主席兼首席执行官 Ahmed Bin Sulayem 的认可。他承认加纳作为非洲主要黄金生产国的地位，并感谢Klu先生出席活动。Bin Sulayem 先生强调，在国际贵金属市场中建立信心，需要完善文件记录、负责任采购、可信的精炼、产品质量保障以及获得受监管交易渠道的机会。世界黄金协会首席执行官 David Tait 介绍了将手工采矿和小规模黄金生产纳入合法全球供应链的可行办法。他说，这些办法包括利用技术核实黄金来源、设立集中加工设施以减少汞的使用，以及建立负责任的官方采购渠道，鼓励采矿者通过正规市场出售产品。这些讨论与加纳同世界黄金协会现有的合作关系相衔接。此前，加纳政府通过土地和自然资源部与该协会于今年7月签署了谅解备忘录。谅解备忘录涵盖正规化、加工、溯源、能力建设和负责任采购。会议报告建议，在Klu先生参会后，由矿产委员会、土地和自然资源部、加纳黄金局及其他相关机构共同实施协调计划。拟采取的行动包括为获得许可的小规模采矿者制定试点项目、改善黄金溯源、推广减少汞使用的加工方法，以及为选定矿产准备投资机会。报告还建议就负责任采购标准、精炼要求、溯源和潜在投资伙伴关系，与迪拜多种商品中心进行技术对接。报告随后指出，该国作为主要黄金生产国具有显著优势，但维持国际市场对加纳的信心，需要在整条黄金供应链中实行更高标准、强化问责并落实负责任实践",
-   "snippet_zh": ""
-  },
-  {
-   "title": "EU: China's water cannon attack on PH vessel undermines South China Sea stability",
-   "url": "https://www.gmanetwork.com/news/topstories/nation/1011928/eu-china-s-water-cannon-attack-on-ph-vessel-undermines-south-china-sea-stability/story",
-   "domain": "gmanetwork.com",
-   "source": "gmanetwork.com",
-   "published": "Mon, 07 Dec 2026 10:52:53 GMT",
-   "_dt": 1796640773.0,
-   "ageDays": 2.93,
-   "summary": "据 gmanetwork.com 报道：EU: China's water cannon attack on PH vessel undermines South China Sea stability。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summary_zh": "据 gmanetwork.com 报道：欧盟：中国用水炮攻击菲律宾船只，破坏南海稳定。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summarySource": "index",
-   "body": "",
-   "bodyLevel": "excerpt",
-   "country": [
-    "ph",
-    "vn",
-    "eu"
-   ],
-   "topic": [
-    "sec"
-   ],
-   "tier": 1,
-   "actor": "中国",
-   "alsoUS": false,
-   "cnHit": true,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.0,
-   "tag": "eu_ph",
-   "title_zh": "欧盟：中国用水炮攻击菲律宾船只，破坏南海稳定",
-   "snippet_zh": "",
-   "body_zh": ""
-  },
-  {
-   "title": "Maatrubhumi review: Salman Khan’s Indo-China hug diplomacy is unbelievable!",
-   "url": "https://www.thehindu.com/videos/maatrubhumi-review-salman-khans-indo-china-hug-diplomacy-is-unbelievable/article71786674.ece",
-   "domain": "thehindu.com",
-   "source": "thehindu.com",
-   "published": "Mon, 07 Dec 2026 16:13:28 +0530",
-   "_dt": 1796640208.0,
-   "ageDays": 2.94,
-   "summary": "Sudhish Kamath reviews Apoorva Lakhia’s Maatrubhumi (previously titled Battle of Galwan), a film about the India-China border conflict that attempts to make humanity prevail through bear hugs, Bollywood diplomacy, Indian Chinese food and dialogue that make Bhai tweets sound coherent. From Salman Khan telling a Chinese commander to “Sort your s#!t out, bro” to a ten-minute emotional performance that tests the limits of human endurance, Maatrubhumi is quite the cinematic experience.",
-   "summary_zh": "苏迪什·卡马特评论阿普尔瓦·拉基亚执导的《Maatrubhumi》（原名《加勒万河谷之战》）。这部影片以印中边境冲突为题材，试图通过拥抱、宝莱坞式外交、印度菜以及对话，让人性占据上风，也让“兄弟”式发帖听起来言之成理。从萨尔曼·汗对一名中国指挥官说“兄弟，把你的破事处理好”，到一段考验人类耐力极限的十分钟情感表演，《Maatrubhumi》带来了一场相当特别的电影体验。",
-   "summarySource": "index",
-   "body": "Sudhish Kamath reviews Apoorva Lakhia’s Maatrubhumi (previously titled Battle of Galwan), a film about the India-China border conflict that attempts to make humanity prevail through bear hugs, Bollywood diplomacy, Indian Chinese food and dialogue that make Bhai tweets sound coherent. From Salman Khan telling a Chinese commander to “Sort your s#!t out, bro” to a ten-minute emotional performance that tests the limits of human endurance, Maatrubhumi is quite the cinematic experience. Is this an anti-war film, a patriotic drama or an extended communication breakdown between two countries? And most importantly, should you watch it?",
-   "bodyLevel": "excerpt",
-   "country": [
-    "in"
-   ],
-   "topic": [
-    "pol",
-    "sec"
-   ],
-   "tier": 1,
-   "actor": "中国",
-   "alsoUS": false,
-   "cnHit": true,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_thehindu",
-   "title_zh": "《Matrubhumi》评论：萨拉曼·汗以印中拥抱开展外交，难以置信！",
-   "body_zh": "苏迪什·卡马特评述了阿普尔瓦·拉基亚的《Maatrubhumi》（原名《加勒万之战》）。这是一部以中印边境冲突为题材的电影，试图通过熊抱、宝莱坞式外交、印度与中国饮食以及对话，让博伊的推文听起来合情合理，从而彰显人性。从萨尔曼·汗让一名中国指挥官“兄弟，把你的破事解决好”，到一段长达十分钟、考验人类耐力极限的情感表演，《Maatrubhumi》都是一场相当非凡的电影体验。它究竟是一部反战电影、一出爱国主义戏剧，还是两国之间一场旷日持久的沟通失灵？最重要的是，你应该去看吗？",
-   "snippet_zh": ""
-  },
-  {
-   "title": "The federal government’s naira-for-crude initiative earns Dangote’s commendation",
-   "url": "https://businessday.ng/opinion/article/the-federal-governments-naira-for-crude-initiative-earns-dangotes-commendation/",
-   "domain": "businessday.ng",
-   "source": "BusinessDay（尼日利亚）",
-   "published": "Mon, 07 Dec 2026 10:12:03 +0000",
-   "_dt": 1796638323.0,
-   "ageDays": 2.96,
-   "summary": "Aliko Dangote, President of the Dangote Group, has commended the Federal Government’s efforts to advance the Naira-for-Crude initiative through the read more The federal government’s naira-for-crude initiative earns Dangote’s commendation",
-   "summary_zh": "Dangote集团总裁阿里科·丹戈特赞扬了联邦政府为推进奈拉兑换原油计划所作的努力，阅读更多。联邦政府推行的奈拉兑换原油计划赢得丹戈特赞赏",
-   "summarySource": "index",
-   "body": "Aliko Dangote, President of the Dangote Group, has commended the Federal Government’s efforts to advance the Naira-for-Crude initiative through the read more The federal government’s naira-for-crude initiative earns Dangote’s commendation",
-   "bodyLevel": "excerpt",
-   "country": [
-    "ng"
-   ],
-   "topic": [
-    "eco",
-    "ene"
-   ],
-   "tier": 3,
-   "actor": "当事国政府",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_businessday",
-   "title_zh": "联邦政府以奈拉兑换原油的计划获丹戈特赞赏",
-   "body_zh": "Dangote集团总裁阿里科·丹戈特赞扬了联邦政府为推进奈拉兑换原油计划所作的努力，阅读更多。联邦政府推行的奈拉兑换原油计划赢得丹戈特赞赏",
-   "snippet_zh": ""
-  },
-  {
-   "title": "The Sahel Confederation put to the test: why the shift towards Russia is failing to halt the jihadist advance",
-   "url": "https://www.atalayar.com/en/politics/the-sahel-confederation-put-to-the-test-why-the-shift-towards-russia-is-failing-to-halt-the-jihadist-advance/20261203135806230981.html",
-   "domain": "atalayar.com",
-   "source": "atalayar.com",
-   "published": "Mon, 07 Dec 2026 10:00:00 GMT",
-   "_dt": 1796637600.0,
-   "ageDays": 2.97,
-   "summary": "据 atalayar.com 报道：The Sahel Confederation put to the test: why the shift towards Russia is failing to halt the jihadist advance。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summary_zh": "据 atalayar.com 报道：萨赫勒国家联盟面临考验：为何转向俄罗斯仍未能阻止圣战组织推进。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summarySource": "index",
-   "body": "",
-   "bodyLevel": "excerpt",
-   "country": [
-    "wa",
-    "ru"
-   ],
-   "topic": [
-    "sec"
-   ],
-   "tier": 4,
-   "actor": "第三方",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": true,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.0,
-   "tag": "ter_eigs",
-   "title_zh": "萨赫勒国家联盟面临考验：为何转向俄罗斯仍未能阻止圣战组织推进",
-   "snippet_zh": "",
-   "body_zh": ""
-  },
-  {
-   "title": "Zijin Longking ships battery trucks to Ghana’s Akyem gold mine",
-   "url": "https://mining.com.au/zijin-longking-ships-battery-trucks-to-ghanas-akyem-gold-mine",
-   "domain": "mining.com.au",
-   "source": "mining.com.au",
-   "published": "Mon, 07 Dec 2026 09:54:50 GMT",
-   "_dt": 1796637290.0,
-   "ageDays": 2.97,
-   "summary": "据 mining.com.au 报道：Zijin Longking ships battery trucks to Ghana’s Akyem gold mine。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summary_zh": "据 mining.com.au 报道：紫金龙净向加纳阿基姆金矿交付电动矿用卡车。该来源未开放正文与摘要，点击下方原文可查看完整内容。",
-   "summarySource": "index",
-   "body": "",
-   "bodyLevel": "excerpt",
-   "country": [
-    "gh"
-   ],
-   "topic": [
-    "min"
-   ],
-   "tier": 1,
-   "actor": "中国",
-   "alsoUS": false,
-   "cnHit": true,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.0,
-   "tag": "cn_gh2",
-   "title_zh": "紫金龙净向加纳阿基姆金矿交付电动矿用卡车",
-   "snippet_zh": "",
-   "body_zh": ""
-  },
-  {
-   "title": "Sokoto section of Sokoto-Badagry highway to be ready by July 2027",
-   "url": "https://www.vanguardngr.com/2026/12/sokoto-section-of-sokoto-badagry-highway-to-be-ready-by-july-2027-minister/",
-   "domain": "vanguardngr.com",
-   "source": "vanguardngr.com",
-   "published": "Mon, 07 Dec 2026 09:41:41 +0000",
-   "_dt": 1796636501.0,
-   "ageDays": 2.98,
-   "summary": "The Minister of State for Works, Mr Bello Goronyo, says the 120-kilometre Sokoto section of the Sokoto-Badagry superhighway project will be completed and ready by July 2027.",
-   "summary_zh": "工程部国务部长贝洛·戈罗尼奥表示，索科托至巴达格里超级高速公路项目中的120公里索科托路段将于2027年7月完工并具备通车条件。",
-   "summarySource": "index",
-   "body": "The Minister of State for Works, Mr Bello Goronyo, says the 120-kilometre Sokoto section of the Sokoto-Badagry superhighway project will be completed and ready by July 2027. The post appeared first on Vanguard News",
-   "bodyLevel": "excerpt",
-   "country": [
-    "ng"
-   ],
-   "topic": [
-    "pol",
-    "cor"
-   ],
-   "tier": 3,
-   "actor": "当事国政府",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_vanguard",
-   "title_zh": "索科托—巴达克里高速公路索科托段将于2027年7月前完工",
-   "body_zh": "工程国务部长贝洛·戈罗尼奥表示，索科托至巴达格里超级高速公路项目的120公里索科托路段将于2027年7月竣工并投入使用。该消息最初刊登于Vanguard News",
-   "snippet_zh": ""
-  },
-  {
-   "title": "Iran responsible for killing of Indian seafarers in Hormuz: U.S. Envoy to UN",
-   "url": "https://www.thehindu.com/news/international/iran-responsible-for-killing-of-indian-seafarers-in-hormuz-us-envoy-to-un/article71786375.ece",
-   "domain": "thehindu.com",
-   "source": "thehindu.com",
-   "published": "Mon, 07 Dec 2026 15:07:47 +0530",
-   "_dt": 1796636267.0,
-   "ageDays": 2.98,
-   "summary": "Last week, India's Envoy to the UN Harish Parvathaneni said 20 Indian seafarers have been killed in attacks on commercial shipping in West Asia and the Black Sea this year",
-   "summary_zh": "上周，印度常驻联合国代表哈里什·帕尔瓦塔内尼表示，今年已有20名印度海员在西亚和黑海针对商业航运的袭击中丧生。",
-   "summarySource": "index",
-   "body": "Last week, India's Envoy to the UN Harish Parvathaneni said 20 Indian seafarers have been killed in attacks on commercial shipping in West Asia and the Black Sea this year",
-   "bodyLevel": "excerpt",
-   "country": [
-    "in"
-   ],
-   "topic": [
-    "pol"
-   ],
-   "tier": 2,
-   "actor": "美国",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": true,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "score": 0.6,
-   "tag": "rss_thehindu",
-   "title_zh": "美国驻联合国特使：伊朗应为霍尔木兹海峡印度海员遇害负责",
-   "body_zh": "上周，印度常驻联合国代表哈里什·帕尔瓦塔内尼表示，今年已有20名印度海员在西亚和黑海针对商业航运的袭击中丧生。",
-   "snippet_zh": ""
   }
  ],
  "social": [
+  {
+   "platform": "facebook",
+   "title": "The Dangote Refinery is a national milestone - one that many Nigerians are proud of, as it positions us to refine our own products and reduce .",
+   "url": "https://www.facebook.com/NewsCentralAfrica/posts/energy-expert-jide-pratt-says-nigerias-proposed-fuel-price-modulation-system-cou/1706857281454031/",
+   "snippet": "12 hours ago · The Dangote Refinery is a national milestone - one that many Nigerians are proud of, as it positions us to refine our own products and reduce ...",
+   "body": "12 hours ago · The Dangote Refinery is a national milestone - one that many Nigerians are proud of, as it positions us to refine our own products and reduce ...",
+   "bodyLevel": "excerpt",
+   "author": "NewsCentralAfrica",
+   "handle": "@NewsCentralAfrica",
+   "country": [
+    "ng"
+   ],
+   "topic": [
+    "ene"
+   ],
+   "tier": 4,
+   "actor": "第三方",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "ageDays": 1.0,
+   "_ts": 1796877752.700412,
+   "postedAt": "2026-12-10 12:42",
+   "hasBody": false,
+   "grokSummary": false,
+   "engine": "",
+   "note": "该平台上游仅返回标题与摘要，无法取得正文，请点击原帖查看完整内容。",
+   "tag": "Nigeria NNPC refinery petrol electricity grid",
+   "title_zh": "丹戈特炼油厂是一个国家里程碑——许多尼日利亚人为此感到自豪，因为它使我们能够提炼自己的产品并减少。",
+   "snippet_zh": "12小时前 · 丹戈特炼油厂是一个国家里程碑——许多尼日利亚人为此感到自豪，因为它使我们能够提炼自己的产品并减少……",
+   "body_zh": "12小时前 · 丹戈特炼油厂是一个国家里程碑——许多尼日利亚人为此感到自豪，因为它使我们能够提炼自己的产品并减少……",
+   "summary_zh": ""
+  },
+  {
+   "platform": "facebook",
+   "title": "President Mahama says GoldBod's strong progress shows Ghana is taking control of its natural resources.",
+   "url": "https://www.facebook.com/gtvghana/posts/the-ghana-goldbod-is-on-track-and-more-importantly-we-are-changing-the-value-add/1146503497987373/",
+   "snippet": "1 day ago · President Mahama says GoldBod's strong progress shows Ghana is taking control of its natural resources. He notes that gold earnings have risen ...",
+   "body": "1 day ago · President Mahama says GoldBod's strong progress shows Ghana is taking control of its natural resources. He notes that gold earnings have risen ...",
+   "bodyLevel": "excerpt",
+   "author": "gtvghana",
+   "handle": "@gtvghana",
+   "country": [
+    "gh"
+   ],
+   "topic": [
+    "pol",
+    "min"
+   ],
+   "tier": 3,
+   "actor": "当事国政府",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "ageDays": 1.0,
+   "_ts": 1796877752.700412,
+   "postedAt": "2026-12-10 12:42",
+   "hasBody": false,
+   "grokSummary": false,
+   "engine": "",
+   "note": "该平台上游仅返回标题与摘要，无法取得正文，请点击原帖查看完整内容。",
+   "tag": "Ghana government ministry GoldBod Mahama policy",
+   "title_zh": "马哈马总统表示，加纳黄金局的强劲进展表明加纳正在掌控其自然资源。",
+   "snippet_zh": "1天前 · 马哈马总统表示，GoldBod取得的重大进展表明加纳正在掌控其自然资源。他指出黄金收入已经上升……",
+   "body_zh": "1天前 · 马哈马总统表示，GoldBod取得的重大进展表明加纳正在掌控其自然资源。他指出黄金收入已经上升……",
+   "summary_zh": ""
+  },
+  {
+   "platform": "facebook",
+   "title": "President Mahama says government is working to address the economic challenges driving young people into illegal mining by creating .",
+   "url": "https://www.facebook.com/TV3GH/posts/president-mahama-says-government-is-working-to-address-the-economic-challenges-d/1601967238631751/",
+   "snippet": "19 hours ago · President Mahama says government is working to address the economic challenges driving young people into illegal mining by creating ...",
+   "body": "19 hours ago · President Mahama says government is working to address the economic challenges driving young people into illegal mining by creating ...",
+   "bodyLevel": "excerpt",
+   "author": "TV3GH",
+   "handle": "@TV3GH",
+   "country": [
+    "gh"
+   ],
+   "topic": [
+    "pol",
+    "eco"
+   ],
+   "tier": 4,
+   "actor": "第三方",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "ageDays": 1.0,
+   "_ts": 1796877752.700412,
+   "postedAt": "2026-12-10 12:42",
+   "hasBody": false,
+   "grokSummary": false,
+   "engine": "",
+   "note": "该平台上游仅返回标题与摘要，无法取得正文，请点击原帖查看完整内容。",
+   "tag": "Ghana government ministry GoldBod Mahama policy",
+   "title_zh": "马哈马总统表示，政府正在努力解决导致年轻人从事非法采矿的经济挑战，通过创造。",
+   "snippet_zh": "19小时前 · 马哈马总统表示，政府正在努力解决导致年轻人从事非法采矿的经济挑战，方法是创造……",
+   "body_zh": "19小时前 · 马哈马总统表示，政府正在努力解决导致年轻人从事非法采矿的经济挑战，方法是创造……",
+   "summary_zh": ""
+  },
   {
    "platform": "x",
    "title": "Stellar Steel Company Limited is a subsidiary of China’s Galaxy Group (also called Inner Galaxy Group) and RSIN Group, both based in Fuzhou",
@@ -7794,7 +7465,7 @@ window.SITE_DATA = {
    "terrHit": false,
    "riskHit": false,
    "riskKind": "",
-   "ageDays": 0.62,
+   "ageDays": 1.43,
    "_ts": 1796840324.687,
    "postedAt": "2026-12-10 02:18",
    "hasBody": true,
@@ -7831,7 +7502,7 @@ window.SITE_DATA = {
    "terrHit": false,
    "riskHit": false,
    "riskKind": "",
-   "ageDays": 0.78,
+   "ageDays": 1.59,
    "_ts": 1796826632.058,
    "postedAt": "2026-12-09 22:30",
    "hasBody": true,
@@ -7867,7 +7538,7 @@ window.SITE_DATA = {
    "terrHit": false,
    "riskHit": false,
    "riskKind": "",
-   "ageDays": 0.93,
+   "ageDays": 1.74,
    "_ts": 1796813603.867,
    "postedAt": "2026-12-09 18:53",
    "hasBody": true,
@@ -7904,7 +7575,7 @@ window.SITE_DATA = {
    "terrHit": false,
    "riskHit": false,
    "riskKind": "",
-   "ageDays": 0.98,
+   "ageDays": 1.79,
    "_ts": 1796809191.893,
    "postedAt": "2026-12-09 17:39",
    "hasBody": true,
@@ -7915,116 +7586,6 @@ window.SITE_DATA = {
    "title_zh": "土地与自然资源部长Emmanuel Armah-Kofi Buah提议设立加纳—中国联合机制委员会",
    "snippet_zh": "土地与自然资源部长Emmanuel Armah-Kofi Buah在会见中国驻加纳大使Cong Song时提议成立加纳—中国联合机制委员会，以加强两国在采矿、矿产加工、精炼和制造领域的双边合作。\n\n#UTVGhana",
    "body_zh": "土地与自然资源部长Emmanuel Armah-Kofi Buah在会见中国驻加纳大使Cong Song时提议成立加纳—中国联合机制委员会，以加强两国在采矿、矿产加工、精炼和制造领域的双边合作。\n\n#UTVGhana",
-   "summary_zh": ""
-  },
-  {
-   "platform": "facebook",
-   "title": "The Dangote Refinery is a national milestone - one that many Nigerians are proud of, as it positions us to refine our own products and reduce .",
-   "url": "https://www.facebook.com/NewsCentralAfrica/posts/energy-expert-jide-pratt-says-nigerias-proposed-fuel-price-modulation-system-cou/1706857281454031/",
-   "snippet": "12 hours ago · The Dangote Refinery is a national milestone - one that many Nigerians are proud of, as it positions us to refine our own products and reduce ...",
-   "body": "12 hours ago · The Dangote Refinery is a national milestone - one that many Nigerians are proud of, as it positions us to refine our own products and reduce ...",
-   "bodyLevel": "excerpt",
-   "author": "NewsCentralAfrica",
-   "handle": "@NewsCentralAfrica",
-   "country": [
-    "ng"
-   ],
-   "topic": [
-    "ene"
-   ],
-   "tier": 4,
-   "actor": "第三方",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "ageDays": 1.0,
-   "_ts": 1796807429.296419,
-   "postedAt": "2026-12-09 17:10",
-   "hasBody": false,
-   "grokSummary": false,
-   "engine": "",
-   "note": "该平台上游仅返回标题与摘要，无法取得正文，请点击原帖查看完整内容。",
-   "tag": "Nigeria NNPC refinery petrol electricity grid",
-   "title_zh": "丹戈特炼油厂是一个国家里程碑——许多尼日利亚人为此感到自豪，因为它使我们能够提炼自己的产品并减少。",
-   "snippet_zh": "12小时前 · 丹戈特炼油厂是一个国家里程碑——许多尼日利亚人为此感到自豪，因为它使我们能够提炼自己的产品并减少……",
-   "body_zh": "12小时前 · 丹戈特炼油厂是一个国家里程碑——许多尼日利亚人为此感到自豪，因为它使我们能够提炼自己的产品并减少……",
-   "summary_zh": ""
-  },
-  {
-   "platform": "facebook",
-   "title": "President Mahama says GoldBod's strong progress shows Ghana is taking control of its natural resources.",
-   "url": "https://www.facebook.com/gtvghana/posts/the-ghana-goldbod-is-on-track-and-more-importantly-we-are-changing-the-value-add/1146503497987373/",
-   "snippet": "1 day ago · President Mahama says GoldBod's strong progress shows Ghana is taking control of its natural resources. He notes that gold earnings have risen ...",
-   "body": "1 day ago · President Mahama says GoldBod's strong progress shows Ghana is taking control of its natural resources. He notes that gold earnings have risen ...",
-   "bodyLevel": "excerpt",
-   "author": "gtvghana",
-   "handle": "@gtvghana",
-   "country": [
-    "gh"
-   ],
-   "topic": [
-    "pol",
-    "min"
-   ],
-   "tier": 3,
-   "actor": "当事国政府",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "ageDays": 1.0,
-   "_ts": 1796807429.296419,
-   "postedAt": "2026-12-09 17:10",
-   "hasBody": false,
-   "grokSummary": false,
-   "engine": "",
-   "note": "该平台上游仅返回标题与摘要，无法取得正文，请点击原帖查看完整内容。",
-   "tag": "Ghana government ministry GoldBod Mahama policy",
-   "title_zh": "马哈马总统表示，加纳黄金局的强劲进展表明加纳正在掌控其自然资源。",
-   "snippet_zh": "1天前 · 马哈马总统表示，GoldBod取得的重大进展表明加纳正在掌控其自然资源。他指出黄金收入已经上升……",
-   "body_zh": "1天前 · 马哈马总统表示，GoldBod取得的重大进展表明加纳正在掌控其自然资源。他指出黄金收入已经上升……",
-   "summary_zh": ""
-  },
-  {
-   "platform": "facebook",
-   "title": "President Mahama says government is working to address the economic challenges driving young people into illegal mining by creating .",
-   "url": "https://www.facebook.com/TV3GH/posts/president-mahama-says-government-is-working-to-address-the-economic-challenges-d/1601967238631751/",
-   "snippet": "19 hours ago · President Mahama says government is working to address the economic challenges driving young people into illegal mining by creating ...",
-   "body": "19 hours ago · President Mahama says government is working to address the economic challenges driving young people into illegal mining by creating ...",
-   "bodyLevel": "excerpt",
-   "author": "TV3GH",
-   "handle": "@TV3GH",
-   "country": [
-    "gh"
-   ],
-   "topic": [
-    "pol",
-    "eco"
-   ],
-   "tier": 4,
-   "actor": "第三方",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "ageDays": 1.0,
-   "_ts": 1796807429.296419,
-   "postedAt": "2026-12-09 17:10",
-   "hasBody": false,
-   "grokSummary": false,
-   "engine": "",
-   "note": "该平台上游仅返回标题与摘要，无法取得正文，请点击原帖查看完整内容。",
-   "tag": "Ghana government ministry GoldBod Mahama policy",
-   "title_zh": "马哈马总统表示，政府正在努力解决导致年轻人从事非法采矿的经济挑战，通过创造。",
-   "snippet_zh": "19小时前 · 马哈马总统表示，政府正在努力解决导致年轻人从事非法采矿的经济挑战，方法是创造……",
-   "body_zh": "19小时前 · 马哈马总统表示，政府正在努力解决导致年轻人从事非法采矿的经济挑战，方法是创造……",
    "summary_zh": ""
   },
   {
@@ -8051,7 +7612,7 @@ window.SITE_DATA = {
    "terrHit": false,
    "riskHit": false,
    "riskKind": "",
-   "ageDays": 1.16,
+   "ageDays": 1.97,
    "_ts": 1796793645.542,
    "postedAt": "2026-12-09 13:20",
    "hasBody": true,
@@ -8062,6 +7623,79 @@ window.SITE_DATA = {
    "title_zh": "《非洲共同立场与中非协调框架》、非洲—中国高级别矿业论坛，北京。",
    "snippet_zh": "非洲共同立场与中非协调框架、中非矿业高级别论坛，北京。\n\n首场会议召集非洲高级外交官和私营部门专家，推动在AMV和AGMS框架下建立协调一致的矿业治理体系。\n\n发言嘉宾：Oliver Wonekha女士阁下（乌干达驻华大使）、Dipuo Letsatsi-Duba女士阁下（南非驻华大使）、Lynette Mwende Ndile大使（肯尼亚驻华使馆副馆长）、Humphrey Asiimwe先生（乌干达能源与矿产商会首席执行官）。\n\n讨论重点是为矿产资源增值构建统一的非洲立场。一个协调一致的非洲大陆框架将简化与中国投资者的合作流程，降低交易风险，维护非洲国家主权，从而支持非洲本地工业化、环境保护、青年就业以及关键矿产供应链的稳定，实现互利共赢。本场会议由加纳副馆长Harry Zevon博士主持。\n\n#AfricaChinaMining #CriticalMinerals #AMDC #AfricanMiningVision。",
    "body_zh": "非洲共同立场与中非协调框架、中非矿业高级别论坛，北京。\n\n首场会议召集非洲高级外交官和私营部门专家，推动在AMV和AGMS框架下建立协调一致的矿业治理体系。\n\n发言嘉宾：Oliver Wonekha女士阁下（乌干达驻华大使）、Dipuo Letsatsi-Duba女士阁下（南非驻华大使）、Lynette Mwende Ndile大使（肯尼亚驻华使馆副馆长）、Humphrey Asiimwe先生（乌干达能源与矿产商会首席执行官）。\n\n讨论重点是为矿产资源增值构建统一的非洲立场。一个协调一致的非洲大陆框架将简化与中国投资者的合作流程，降低交易风险，维护非洲国家主权，从而支持非洲本地工业化、环境保护、青年就业以及关键矿产供应链的稳定，实现互利共赢。本场会议由加纳副馆长Harry Zevon博士主持。\n\n#AfricaChinaMining #CriticalMinerals #AMDC #AfricanMiningVision。",
+   "summary_zh": ""
+  },
+  {
+   "platform": "facebook",
+   "title": "NPP's silence on economic indicators suggests Mahama is doing better",
+   "url": "https://www.facebook.com/JoyNewsOnTV/posts/npps-silence-on-economic-indicators-suggests-mahama-is-doing-better-haruna-iddri/1466491702341891/",
+   "snippet": "2 days ago · Reflecting on Mahama's tenure, Opare-Ansah noted that the economy experienced an annual growth rate of 8.8% from 2012 but dropped to 3.4% by the ...",
+   "body": "2 days ago · Reflecting on Mahama's tenure, Opare-Ansah noted that the economy experienced an annual growth rate of 8.8% from 2012 but dropped to 3.4% by the ...",
+   "bodyLevel": "excerpt",
+   "author": "JoyNewsOnTV",
+   "handle": "@JoyNewsOnTV",
+   "country": [
+    "gh"
+   ],
+   "topic": [
+    "eco"
+   ],
+   "tier": 4,
+   "actor": "第三方",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "ageDays": 2.0,
+   "_ts": 1796791352.700412,
+   "postedAt": "2026-12-09 12:42",
+   "hasBody": false,
+   "grokSummary": false,
+   "engine": "",
+   "note": "该平台上游仅返回标题与摘要，无法取得正文，请点击原帖查看完整内容。",
+   "tag": "Ghana government ministry GoldBod Mahama policy",
+   "title_zh": "NPP 对经济指标的沉默表明马哈马做得更好",
+   "snippet_zh": "2天前 · 回顾马哈马的任期，奥帕雷-安萨指出，经济从2012年起经历了8.8%的年增长率，但到……",
+   "body_zh": "2天前 · 回顾马哈马的任期，奥帕雷-安萨指出，经济从2012年起经历了8.8%的年增长率，但到……",
+   "summary_zh": ""
+  },
+  {
+   "platform": "facebook",
+   "title": "GoldBod terminates US$1 billion Goldstream deal in Ghana",
+   "url": "https://www.facebook.com/gomashie.wisdomfaraday/posts/the-africa-policy-lens-on-the-matters-of-ghana-gold-board-goldbod-dealings-with-/28121184304225648/",
+   "snippet": "2 days ago · The post criticizes the Gold Board of Ghana, Sammy Gyamfi, and John Dramani Mahama for abandoning the first national refinery, questioning the ...",
+   "body": "2 days ago · The post criticizes the Gold Board of Ghana, Sammy Gyamfi, and John Dramani Mahama for abandoning the first national refinery, questioning the ...",
+   "bodyLevel": "excerpt",
+   "author": "gomashie.wisdomfaraday",
+   "handle": "@gomashie.wisdomfaraday",
+   "country": [
+    "gh"
+   ],
+   "topic": [
+    "ene",
+    "min"
+   ],
+   "tier": 3,
+   "actor": "当事国政府",
+   "alsoUS": false,
+   "cnHit": false,
+   "usHit": false,
+   "terrHit": false,
+   "riskHit": false,
+   "riskKind": "",
+   "ageDays": 2.0,
+   "_ts": 1796791352.700412,
+   "postedAt": "2026-12-09 12:42",
+   "hasBody": false,
+   "grokSummary": false,
+   "engine": "",
+   "note": "该平台上游仅返回标题与摘要，无法取得正文，请点击原帖查看完整内容。",
+   "tag": "Ghana government ministry GoldBod Mahama policy",
+   "title_zh": "加纳黄金局终止与Goldstream的10亿美元交易",
+   "snippet_zh": "2天前·该帖子批评加纳黄金局、萨米·贾姆菲和约翰·德拉马尼·马哈马放弃了第一个国家炼油厂，对……提出质疑……",
+   "body_zh": "2天前·该帖子批评加纳黄金局、萨米·贾姆菲和约翰·德拉马尼·马哈马放弃了第一个国家炼油厂，对……提出质疑……",
    "summary_zh": ""
   },
   {
@@ -8088,7 +7722,7 @@ window.SITE_DATA = {
    "terrHit": false,
    "riskHit": false,
    "riskKind": "",
-   "ageDays": 1.46,
+   "ageDays": 2.28,
    "_ts": 1796767291.256,
    "postedAt": "2026-12-09 06:01",
    "hasBody": true,
@@ -8125,7 +7759,7 @@ window.SITE_DATA = {
    "terrHit": false,
    "riskHit": false,
    "riskKind": "",
-   "ageDays": 1.48,
+   "ageDays": 2.3,
    "_ts": 1796765680.466,
    "postedAt": "2026-12-09 05:34",
    "hasBody": true,
@@ -8161,7 +7795,7 @@ window.SITE_DATA = {
    "terrHit": false,
    "riskHit": false,
    "riskKind": "",
-   "ageDays": 1.93,
+   "ageDays": 2.75,
    "_ts": 1796726778.528,
    "postedAt": "2026-12-08 18:46",
    "hasBody": true,
@@ -8198,7 +7832,7 @@ window.SITE_DATA = {
    "terrHit": false,
    "riskHit": false,
    "riskKind": "",
-   "ageDays": 1.96,
+   "ageDays": 2.78,
    "_ts": 1796724177.351,
    "postedAt": "2026-12-08 18:02",
    "hasBody": true,
@@ -8234,7 +7868,7 @@ window.SITE_DATA = {
    "terrHit": false,
    "riskHit": false,
    "riskKind": "",
-   "ageDays": 2.0,
+   "ageDays": 2.81,
    "_ts": 1796721135.835,
    "postedAt": "2026-12-08 17:12",
    "hasBody": true,
@@ -8245,225 +7879,6 @@ window.SITE_DATA = {
    "title_zh": "🇬🇭 一名司机对一些在加纳经营的中资企业涉嫌恶劣对待加纳员工提出关切，称",
    "snippet_zh": "🇬🇭 一名司机对一些在加纳经营的中资企业据称恶劣对待加纳员工提出担忧，称员工每月工资低至GH¢700，最多15人共住一间通风条件有限的宿舍，而据报中国员工享有更舒适的住宿条件。",
    "body_zh": "🇬🇭 一名司机对一些在加纳经营的中资企业据称恶劣对待加纳员工提出担忧，称员工每月工资低至GH¢700，最多15人共住一间通风条件有限的宿舍，而据报中国员工享有更舒适的住宿条件。",
-   "summary_zh": ""
-  },
-  {
-   "platform": "facebook",
-   "title": "NPP's silence on economic indicators suggests Mahama is doing better",
-   "url": "https://www.facebook.com/JoyNewsOnTV/posts/npps-silence-on-economic-indicators-suggests-mahama-is-doing-better-haruna-iddri/1466491702341891/",
-   "snippet": "2 days ago · Reflecting on Mahama's tenure, Opare-Ansah noted that the economy experienced an annual growth rate of 8.8% from 2012 but dropped to 3.4% by the ...",
-   "body": "2 days ago · Reflecting on Mahama's tenure, Opare-Ansah noted that the economy experienced an annual growth rate of 8.8% from 2012 but dropped to 3.4% by the ...",
-   "bodyLevel": "excerpt",
-   "author": "JoyNewsOnTV",
-   "handle": "@JoyNewsOnTV",
-   "country": [
-    "gh"
-   ],
-   "topic": [
-    "eco"
-   ],
-   "tier": 4,
-   "actor": "第三方",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "ageDays": 2.0,
-   "_ts": 1796721029.296419,
-   "postedAt": "2026-12-08 17:10",
-   "hasBody": false,
-   "grokSummary": false,
-   "engine": "",
-   "note": "该平台上游仅返回标题与摘要，无法取得正文，请点击原帖查看完整内容。",
-   "tag": "Ghana government ministry GoldBod Mahama policy",
-   "title_zh": "NPP 对经济指标的沉默表明马哈马做得更好",
-   "snippet_zh": "2天前 · 回顾马哈马的任期，奥帕雷-安萨指出，经济从2012年起经历了8.8%的年增长率，但到……",
-   "body_zh": "2天前 · 回顾马哈马的任期，奥帕雷-安萨指出，经济从2012年起经历了8.8%的年增长率，但到……",
-   "summary_zh": ""
-  },
-  {
-   "platform": "facebook",
-   "title": "GoldBod terminates US$1 billion Goldstream deal in Ghana",
-   "url": "https://www.facebook.com/gomashie.wisdomfaraday/posts/the-africa-policy-lens-on-the-matters-of-ghana-gold-board-goldbod-dealings-with-/28121184304225648/",
-   "snippet": "2 days ago · The post criticizes the Gold Board of Ghana, Sammy Gyamfi, and John Dramani Mahama for abandoning the first national refinery, questioning the ...",
-   "body": "2 days ago · The post criticizes the Gold Board of Ghana, Sammy Gyamfi, and John Dramani Mahama for abandoning the first national refinery, questioning the ...",
-   "bodyLevel": "excerpt",
-   "author": "gomashie.wisdomfaraday",
-   "handle": "@gomashie.wisdomfaraday",
-   "country": [
-    "gh"
-   ],
-   "topic": [
-    "ene",
-    "min"
-   ],
-   "tier": 3,
-   "actor": "当事国政府",
-   "alsoUS": false,
-   "cnHit": false,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "ageDays": 2.0,
-   "_ts": 1796721029.296419,
-   "postedAt": "2026-12-08 17:10",
-   "hasBody": false,
-   "grokSummary": false,
-   "engine": "",
-   "note": "该平台上游仅返回标题与摘要，无法取得正文，请点击原帖查看完整内容。",
-   "tag": "Ghana government ministry GoldBod Mahama policy",
-   "title_zh": "加纳黄金局终止与Goldstream的10亿美元交易",
-   "snippet_zh": "2天前·该帖子批评加纳黄金局、萨米·贾姆菲和约翰·德拉马尼·马哈马放弃了第一个国家炼油厂，对……提出质疑……",
-   "body_zh": "2天前·该帖子批评加纳黄金局、萨米·贾姆菲和约翰·德拉马尼·马哈马放弃了第一个国家炼油厂，对……提出质疑……",
-   "summary_zh": ""
-  },
-  {
-   "platform": "x",
-   "title": "A Chinese consortium signed an agreement with NNPC covering Nigeria's Warri and Port Harcourt refineries, ThisDay reported.",
-   "url": "https://x.com/ChinaFirstRead/status/2130116664410681535",
-   "snippet": "A Chinese consortium signed an agreement with NNPC covering Nigeria's Warri and Port Harcourt refineries, ThisDay reported. A 2.4mn-tonne-a-year methanol plant is targeted for 2030.\n\nhttps://www.chinafirstread.com/robot-export-curbs-start-december-29-tencent-turns-to-chinese-ai-chips-and-comac-books-210-c919s-at-zhuhai/",
-   "body": "A Chinese consortium signed an agreement with NNPC covering Nigeria's Warri and Port Harcourt refineries, ThisDay reported. A 2.4mn-tonne-a-year methanol plant is targeted for 2030.\n\nhttps://www.chinafirstread.com/robot-export-curbs-start-december-29-tencent-turns-to-chinese-ai-chips-and-comac-books-210-c919s-at-zhuhai/",
-   "bodyLevel": "post",
-   "author": "",
-   "handle": "@ChinaFirstRead",
-   "country": [
-    "ng"
-   ],
-   "topic": [
-    "ene",
-    "cor"
-   ],
-   "tier": 1,
-   "actor": "中国",
-   "alsoUS": false,
-   "cnHit": true,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "ageDays": 2.31,
-   "_ts": 1796694363.106,
-   "postedAt": "2026-12-08 09:46",
-   "hasBody": true,
-   "grokSummary": false,
-   "engine": "xai-xsearch",
-   "note": "",
-   "tag": "soc_cn_ng",
-   "title_zh": "ThisDay报道称，一个中国财团与NNPC签署了涵盖尼日利亚Warri和Port Harcourt炼油厂的协议。",
-   "snippet_zh": "据ThisDay报道，一个中国企业财团与NNPC签署协议，涉及尼日利亚的Warri和Port Harcourt炼油厂。该协议计划于2030年前建成一座年产能240万吨的甲醇厂。\n\nhttps://www.chinafirstread.com/robot-export-curbs-start-december-29-tencent-turns-to-chinese-ai-chips-and-comac-books-210-c919s-at-zhuhai/",
-   "body_zh": "据ThisDay报道，一个中国企业财团与NNPC签署协议，涉及尼日利亚的Warri和Port Harcourt炼油厂。该协议计划于2030年前建成一座年产能240万吨的甲醇厂。\n\nhttps://www.chinafirstread.com/robot-export-curbs-start-december-29-tencent-turns-to-chinese-ai-chips-and-comac-books-210-c919s-at-zhuhai/",
-   "summary_zh": ""
-  },
-  {
-   "platform": "x",
-   "title": "Two deals in one week point to growing Chinese interest in Nigeria's energy sector.",
-   "url": "https://x.com/ChinaGSProject/status/2130014270532235608",
-   "snippet": "Two deals in one week point to growing Chinese interest in Nigeria's energy sector. From a $500 million LNG financing agreement to plans to revive two state-owned refineries, the relationship is gaining momentum. https://chinaglobalsouth.com/2026/12/07/china-nigeria-energy-investment-lng-refineries/",
-   "body": "Two deals in one week point to growing Chinese interest in Nigeria's energy sector. From a $500 million LNG financing agreement to plans to revive two state-owned refineries, the relationship is gaining momentum. https://chinaglobalsouth.com/2026/12/07/china-nigeria-energy-investment-lng-refineries/",
-   "bodyLevel": "post",
-   "author": "",
-   "handle": "@ChinaGSProject",
-   "country": [
-    "ng"
-   ],
-   "topic": [
-    "ene",
-    "eco"
-   ],
-   "tier": 1,
-   "actor": "中国",
-   "alsoUS": false,
-   "cnHit": true,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "ageDays": 2.59,
-   "_ts": 1796669950.503,
-   "postedAt": "2026-12-08 02:59",
-   "hasBody": true,
-   "grokSummary": false,
-   "engine": "xai-xsearch",
-   "note": "",
-   "tag": "soc_cn_ng",
-   "title_zh": "一周内签署的两项协议表明，中国对尼日利亚能源行业的兴趣日益增长。",
-   "snippet_zh": "一周内的两项协议表明，中国对尼日利亚能源领域的兴趣日益增长。从一项5亿美元的液化天然气融资协议，到重启两家国有炼油厂的计划，两国关系正不断向前发展。https://chinaglobalsouth.com/2026/12/07/china-nigeria-energy-investment-lng-refineries/",
-   "body_zh": "一周内的两项协议表明，中国对尼日利亚能源领域的兴趣日益增长。从一项5亿美元的液化天然气融资协议，到重启两家国有炼油厂的计划，两国关系正不断向前发展。https://chinaglobalsouth.com/2026/12/07/china-nigeria-energy-investment-lng-refineries/",
-   "summary_zh": ""
-  },
-  {
-   "platform": "x",
-   "title": "[🇬🇭 GHANA–🇨🇳 CHINE] Accra hausse le ton face à Pékin.",
-   "url": "https://x.com/EyeThink_/status/2129999383580012638",
-   "snippet": "[🇬🇭 GHANA–🇨🇳 CHINE]\n\nAccra hausse le ton face à Pékin.\nAprès plusieurs arrestations de ressortissants chinois pour extraction minière illégale, le Ghana réclame une coopération pour démanteler les réseaux. Pollution et destruction des terres sont devenues un enjeu de sécurité nationale.",
-   "body": "[🇬🇭 GHANA–🇨🇳 CHINE]\n\nAccra hausse le ton face à Pékin.\nAprès plusieurs arrestations de ressortissants chinois pour extraction minière illégale, le Ghana réclame une coopération pour démanteler les réseaux. Pollution et destruction des terres sont devenues un enjeu de sécurité nationale.",
-   "bodyLevel": "post",
-   "author": "",
-   "handle": "@EyeThink_",
-   "country": [
-    "gh"
-   ],
-   "topic": [
-    "pol"
-   ],
-   "tier": 1,
-   "actor": "中国",
-   "alsoUS": false,
-   "cnHit": true,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "ageDays": 2.63,
-   "_ts": 1796666401.177,
-   "postedAt": "2026-12-08 02:00",
-   "hasBody": true,
-   "grokSummary": false,
-   "engine": "xai-xsearch",
-   "note": "",
-   "tag": "soc_cn_gh",
-   "title_zh": "[🇬🇭 加纳–🇨🇳 中国] 阿克拉对北京提高强硬姿态。",
-   "snippet_zh": "[🇬🇭 加纳—🇨🇳 中国]\n\n阿克拉对北京提高声调。\n\n在多名中国公民因非法采矿被捕后，加纳要求中国合作 dismantlement 非法采矿网络。污染和土地破坏已成为国家安全问题。",
-   "body_zh": "[🇬🇭 加纳—🇨🇳 中国]\n\n阿克拉对北京提高声调。\n\n在多名中国公民因非法采矿被捕后，加纳要求中国合作 dismantlement 非法采矿网络。污染和土地破坏已成为国家安全问题。",
-   "summary_zh": ""
-  },
-  {
-   "platform": "x",
-   "title": "#Ghana: face à la multiplication des #Chinois arrêtés pour extraction minière illégale, Accra en appelle à Pékin",
-   "url": "https://x.com/ADFmagazine/status/2129889957623816337",
-   "snippet": "#Ghana: face à la multiplication des #Chinois arrêtés pour extraction minière illégale, Accra en appelle à Pékin - https://www.rfi.fr/fr/afrique/20261206-ghana-face-%C3%A0-la-multiplication-des-chinois-arr%C3%AAt%C3%A9s-pour-extraction-mini%C3%A8re-ill%C3%A9gale-accra-en-appelle-%C3%A0-p%C3%A9kin",
-   "body": "#Ghana: face à la multiplication des #Chinois arrêtés pour extraction minière illégale, Accra en appelle à Pékin - https://www.rfi.fr/fr/afrique/20261206-ghana-face-%C3%A0-la-multiplication-des-chinois-arr%C3%AAt%C3%A9s-pour-extraction-mini%C3%A8re-ill%C3%A9gale-accra-en-appelle-%C3%A0-p%C3%A9kin",
-   "bodyLevel": "post",
-   "author": "",
-   "handle": "@ADFmagazine",
-   "country": [
-    "gh"
-   ],
-   "topic": [
-    "pol"
-   ],
-   "tier": 1,
-   "actor": "中国",
-   "alsoUS": false,
-   "cnHit": true,
-   "usHit": false,
-   "terrHit": false,
-   "riskHit": false,
-   "riskKind": "",
-   "ageDays": 2.93,
-   "_ts": 1796640311.996,
-   "postedAt": "2026-12-07 18:45",
-   "hasBody": true,
-   "grokSummary": false,
-   "engine": "xai-xsearch",
-   "note": "",
-   "tag": "soc_cn_gh",
-   "title_zh": "#加纳：面对越来越多因非法采矿被捕的#中国人，阿克拉呼吁北京采取行动",
-   "snippet_zh": "#加纳：面对因非法采矿被捕的#中国人数量不断增加，阿克拉呼吁北京采取行动 - https://www.rfi.fr/fr/afrique/20261206-ghana-face-%C3%A0-la-multiplication-des-chinois-arr%C3%AAt%C3%A9s-pour-extraction-mini%C3%A8re-ill%C3%A9gale-accra-en-appelle-%C3%A0-p%C3%A9kin",
-   "body_zh": "#加纳：面对因非法采矿被捕的#中国人数量不断增加，阿克拉呼吁北京采取行动 - https://www.rfi.fr/fr/afrique/20261206-ghana-face-%C3%A0-la-multiplication-des-chinois-arr%C3%AAt%C3%A9s-pour-extraction-mini%C3%A8re-ill%C3%A9gale-accra-en-appelle-%C3%A0-p%C3%A9kin",
    "summary_zh": ""
   }
  ],
@@ -8521,87 +7936,6 @@ window.SITE_DATA = {
    "basis": "本次采集自该账号公开帖文 2 条（X）",
    "contact": "经 X 公开主页联络",
    "duty": "机构账号，关注尼日利亚、加纳的矿产、政治议题，主要涉及非洲的中国犯罪网络主要从事。其发布内容可作为该机构对外表态的参考。"
-  },
-  {
-   "name": "ChinaGSProject",
-   "type": "机构",
-   "role": "机构账号 / 信息发布方",
-   "org": "ChinaGSProject",
-   "country": [
-    "ng"
-   ],
-   "profiles": [
-    {
-     "platform": "x",
-     "url": "https://x.com/ChinaGSProject",
-     "handle": "@ChinaGSProject"
-    }
-   ],
-   "items": 2,
-   "topics": [
-    "eco",
-    "ene"
-   ],
-   "roleHint": "",
-   "verified": false,
-   "verifiedNote": "账号身份来自搜索引擎索引，未回原页二次确认",
-   "basis": "本次采集自该账号公开帖文 2 条（X）",
-   "contact": "经 X 公开主页联络",
-   "duty": "机构账号，关注尼日利亚的经济、能源议题，主要涉及中国进军尼日利亚能源行业的步伐正超越液化天然气和基础设施合同，一项拟议的股权合作。其发布内容可作为该机构对外表态的参考。"
-  },
-  {
-   "name": "TRTPidgin",
-   "type": "机构",
-   "role": "机构账号 / 信息发布方",
-   "org": "TRTPidgin",
-   "country": [
-    "ng"
-   ],
-   "profiles": [
-    {
-     "platform": "x",
-     "url": "https://x.com/TRTPidgin",
-     "handle": "@TRTPidgin"
-    }
-   ],
-   "items": 1,
-   "topics": [
-    "cor",
-    "pol"
-   ],
-   "roleHint": "",
-   "verified": false,
-   "verifiedNote": "账号身份来自搜索引擎索引，未回原页二次确认",
-   "basis": "本次采集自该账号公开帖文 1 条（X）",
-   "contact": "经 X 公开主页联络",
-   "duty": "机构账号，关注尼日利亚的政治议题，主要涉及“这是10年来头一回，Bola Ahmed Tinubu总统批准为Ajaokut。其发布内容可作为该机构对外表态的参考。"
-  },
-  {
-   "name": "utvghana",
-   "type": "机构",
-   "role": "机构账号 / 信息发布方",
-   "org": "utvghana",
-   "country": [
-    "gh"
-   ],
-   "profiles": [
-    {
-     "platform": "x",
-     "url": "https://x.com/utvghana",
-     "handle": "@utvghana"
-    }
-   ],
-   "items": 1,
-   "topics": [
-    "min",
-    "pol"
-   ],
-   "roleHint": "",
-   "verified": false,
-   "verifiedNote": "账号身份来自搜索引擎索引，未回原页二次确认",
-   "basis": "本次采集自该账号公开帖文 1 条（X）",
-   "contact": "经 X 公开主页联络",
-   "duty": "机构账号，关注加纳的矿产、政治议题，主要涉及土地与自然资源部长Emmanuel Armah-Kofi Buah提议设立加纳—。其发布内容可作为该机构对外表态的参考。"
   },
   {
    "name": "NewsCentralAfrica",
@@ -8684,6 +8018,60 @@ window.SITE_DATA = {
    "duty": "机构账号，关注加纳的经济、政治议题，主要涉及马哈马总统表示，政府正在努力解决导致年轻人从事非法采矿的经济挑战，通过创造。。其发布内容可作为该机构对外表态的参考。"
   },
   {
+   "name": "TRTPidgin",
+   "type": "机构",
+   "role": "机构账号 / 信息发布方",
+   "org": "TRTPidgin",
+   "country": [
+    "ng"
+   ],
+   "profiles": [
+    {
+     "platform": "x",
+     "url": "https://x.com/TRTPidgin",
+     "handle": "@TRTPidgin"
+    }
+   ],
+   "items": 1,
+   "topics": [
+    "cor",
+    "pol"
+   ],
+   "roleHint": "",
+   "verified": false,
+   "verifiedNote": "账号身份来自搜索引擎索引，未回原页二次确认",
+   "basis": "本次采集自该账号公开帖文 1 条（X）",
+   "contact": "经 X 公开主页联络",
+   "duty": "机构账号，关注尼日利亚的政治议题，主要涉及“这是10年来头一回，Bola Ahmed Tinubu总统批准为Ajaokut。其发布内容可作为该机构对外表态的参考。"
+  },
+  {
+   "name": "utvghana",
+   "type": "机构",
+   "role": "机构账号 / 信息发布方",
+   "org": "utvghana",
+   "country": [
+    "gh"
+   ],
+   "profiles": [
+    {
+     "platform": "x",
+     "url": "https://x.com/utvghana",
+     "handle": "@utvghana"
+    }
+   ],
+   "items": 1,
+   "topics": [
+    "min",
+    "pol"
+   ],
+   "roleHint": "",
+   "verified": false,
+   "verifiedNote": "账号身份来自搜索引擎索引，未回原页二次确认",
+   "basis": "本次采集自该账号公开帖文 1 条（X）",
+   "contact": "经 X 公开主页联络",
+   "duty": "机构账号，关注加纳的矿产、政治议题，主要涉及土地与自然资源部长Emmanuel Armah-Kofi Buah提议设立加纳—。其发布内容可作为该机构对外表态的参考。"
+  },
+  {
    "name": "AUMission_China",
    "type": "机构",
    "role": "机构账号 / 信息发布方",
@@ -8709,6 +8097,86 @@ window.SITE_DATA = {
    "basis": "本次采集自该账号公开帖文 1 条（X）",
    "contact": "经 X 公开主页联络",
    "duty": "机构账号，关注加纳的矿产、政治议题，主要涉及《非洲共同立场与中非协调框架》、非洲—中国高级别矿业论坛，北京。。其发布内容可作为该机构对外表态的参考。"
+  },
+  {
+   "name": "JoyNewsOnTV",
+   "type": "机构",
+   "role": "机构账号 / 信息发布方",
+   "org": "JoyNewsOnTV",
+   "country": [
+    "gh"
+   ],
+   "profiles": [
+    {
+     "platform": "facebook",
+     "url": "https://www.facebook.com/JoyNewsOnTV",
+     "handle": "@JoyNewsOnTV"
+    }
+   ],
+   "items": 1,
+   "topics": [
+    "eco"
+   ],
+   "roleHint": "",
+   "verified": false,
+   "verifiedNote": "账号身份来自搜索引擎索引，未回原页二次确认",
+   "basis": "本次采集自该账号公开帖文 1 条（Facebook）",
+   "contact": "经 Facebook 公开主页联络",
+   "duty": "机构账号，关注加纳的经济议题，主要涉及NPP 对经济指标的沉默表明马哈马做得更好。其发布内容可作为该机构对外表态的参考。"
+  },
+  {
+   "name": "gomashie.wisdomfaraday",
+   "type": "机构",
+   "role": "机构账号 / 信息发布方",
+   "org": "gomashie.wisdomfaraday",
+   "country": [
+    "gh"
+   ],
+   "profiles": [
+    {
+     "platform": "facebook",
+     "url": "https://www.facebook.com/gomashie.wisdomfaraday",
+     "handle": "@gomashie.wisdomfaraday"
+    }
+   ],
+   "items": 1,
+   "topics": [
+    "ene",
+    "min"
+   ],
+   "roleHint": "",
+   "verified": false,
+   "verifiedNote": "账号身份来自搜索引擎索引，未回原页二次确认",
+   "basis": "本次采集自该账号公开帖文 1 条（Facebook）",
+   "contact": "经 Facebook 公开主页联络",
+   "duty": "机构账号，关注加纳的能源、矿产议题，主要涉及加纳黄金局终止与Goldstream的10亿美元交易。其发布内容可作为该机构对外表态的参考。"
+  },
+  {
+   "name": "ChinaGSProject",
+   "type": "机构",
+   "role": "机构账号 / 信息发布方",
+   "org": "ChinaGSProject",
+   "country": [
+    "ng"
+   ],
+   "profiles": [
+    {
+     "platform": "x",
+     "url": "https://x.com/ChinaGSProject",
+     "handle": "@ChinaGSProject"
+    }
+   ],
+   "items": 1,
+   "topics": [
+    "eco",
+    "ene"
+   ],
+   "roleHint": "",
+   "verified": false,
+   "verifiedNote": "账号身份来自搜索引擎索引，未回原页二次确认",
+   "basis": "本次采集自该账号公开帖文 1 条（X）",
+   "contact": "经 X 公开主页联络",
+   "duty": "机构账号，关注尼日利亚的经济、能源议题，主要涉及中国进军尼日利亚能源行业的步伐正超越液化天然气和基础设施合同，一项拟议的股权合作。其发布内容可作为该机构对外表态的参考。"
   },
   {
    "name": "newsthemegh",
@@ -8790,138 +8258,6 @@ window.SITE_DATA = {
    "duty": "机构账号，关注加纳的政治议题，主要涉及🇬🇭 一名司机对一些在加纳经营的中资企业涉嫌恶劣对待加纳员工提出关切，称。其发布内容可作为该机构对外表态的参考。"
   },
   {
-   "name": "JoyNewsOnTV",
-   "type": "机构",
-   "role": "机构账号 / 信息发布方",
-   "org": "JoyNewsOnTV",
-   "country": [
-    "gh"
-   ],
-   "profiles": [
-    {
-     "platform": "facebook",
-     "url": "https://www.facebook.com/JoyNewsOnTV",
-     "handle": "@JoyNewsOnTV"
-    }
-   ],
-   "items": 1,
-   "topics": [
-    "eco"
-   ],
-   "roleHint": "",
-   "verified": false,
-   "verifiedNote": "账号身份来自搜索引擎索引，未回原页二次确认",
-   "basis": "本次采集自该账号公开帖文 1 条（Facebook）",
-   "contact": "经 Facebook 公开主页联络",
-   "duty": "机构账号，关注加纳的经济议题，主要涉及NPP 对经济指标的沉默表明马哈马做得更好。其发布内容可作为该机构对外表态的参考。"
-  },
-  {
-   "name": "gomashie.wisdomfaraday",
-   "type": "机构",
-   "role": "机构账号 / 信息发布方",
-   "org": "gomashie.wisdomfaraday",
-   "country": [
-    "gh"
-   ],
-   "profiles": [
-    {
-     "platform": "facebook",
-     "url": "https://www.facebook.com/gomashie.wisdomfaraday",
-     "handle": "@gomashie.wisdomfaraday"
-    }
-   ],
-   "items": 1,
-   "topics": [
-    "ene",
-    "min"
-   ],
-   "roleHint": "",
-   "verified": false,
-   "verifiedNote": "账号身份来自搜索引擎索引，未回原页二次确认",
-   "basis": "本次采集自该账号公开帖文 1 条（Facebook）",
-   "contact": "经 Facebook 公开主页联络",
-   "duty": "机构账号，关注加纳的能源、矿产议题，主要涉及加纳黄金局终止与Goldstream的10亿美元交易。其发布内容可作为该机构对外表态的参考。"
-  },
-  {
-   "name": "ChinaFirstRead",
-   "type": "机构",
-   "role": "机构账号 / 信息发布方",
-   "org": "ChinaFirstRead",
-   "country": [
-    "ng"
-   ],
-   "profiles": [
-    {
-     "platform": "x",
-     "url": "https://x.com/ChinaFirstRead",
-     "handle": "@ChinaFirstRead"
-    }
-   ],
-   "items": 1,
-   "topics": [
-    "cor",
-    "ene"
-   ],
-   "roleHint": "",
-   "verified": false,
-   "verifiedNote": "账号身份来自搜索引擎索引，未回原页二次确认",
-   "basis": "本次采集自该账号公开帖文 1 条（X）",
-   "contact": "经 X 公开主页联络",
-   "duty": "机构账号，关注尼日利亚的能源议题，主要涉及ThisDay报道称，一个中国财团与NNPC签署了涵盖尼日利亚Warri和Por。其发布内容可作为该机构对外表态的参考。"
-  },
-  {
-   "name": "EyeThink_",
-   "type": "机构",
-   "role": "机构账号 / 信息发布方",
-   "org": "EyeThink_",
-   "country": [
-    "gh"
-   ],
-   "profiles": [
-    {
-     "platform": "x",
-     "url": "https://x.com/EyeThink_",
-     "handle": "@EyeThink_"
-    }
-   ],
-   "items": 1,
-   "topics": [
-    "pol"
-   ],
-   "roleHint": "",
-   "verified": false,
-   "verifiedNote": "账号身份来自搜索引擎索引，未回原页二次确认",
-   "basis": "本次采集自该账号公开帖文 1 条（X）",
-   "contact": "经 X 公开主页联络",
-   "duty": "机构账号，关注加纳的政治议题，主要涉及[🇬🇭 加纳–🇨🇳 中国] 阿克拉对北京提高强硬姿态。。其发布内容可作为该机构对外表态的参考。"
-  },
-  {
-   "name": "ADFmagazine",
-   "type": "机构",
-   "role": "机构账号 / 信息发布方",
-   "org": "ADFmagazine",
-   "country": [
-    "gh"
-   ],
-   "profiles": [
-    {
-     "platform": "x",
-     "url": "https://x.com/ADFmagazine",
-     "handle": "@ADFmagazine"
-    }
-   ],
-   "items": 1,
-   "topics": [
-    "pol"
-   ],
-   "roleHint": "",
-   "verified": false,
-   "verifiedNote": "账号身份来自搜索引擎索引，未回原页二次确认",
-   "basis": "本次采集自该账号公开帖文 1 条（X）",
-   "contact": "经 X 公开主页联络",
-   "duty": "机构账号，关注加纳的政治议题，主要涉及加纳：面对越来越多因非法采矿被捕的#中国人，阿克拉呼吁北京采取行动。其发布内容可作为该机构对外表态的参考。"
-  },
-  {
    "name": "koreatimes.co.kr 编辑部",
    "type": "媒体机构",
    "role": "报道发布方（编辑部）",
@@ -8936,37 +8272,37 @@ window.SITE_DATA = {
      "handle": ""
     }
    ],
-   "items": 35,
+   "items": 26,
    "topics": [],
    "roleHint": "",
    "verified": true,
    "verifiedNote": "机构主页，本次已实测可访问",
-   "basis": "本次采集自该媒体公开报道 35 条",
+   "basis": "本次采集自该媒体公开报道 26 条",
    "contact": "https://koreatimes.co.kr（机构主页）",
    "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
   },
   {
-   "name": "Punch（尼日利亚） 编辑部",
+   "name": "ThisDay（尼日利亚） 编辑部",
    "type": "媒体机构",
    "role": "报道发布方（编辑部）",
-   "org": "Punch（尼日利亚）",
+   "org": "ThisDay（尼日利亚）",
    "country": [
     "ng"
    ],
    "profiles": [
     {
      "platform": "news",
-     "url": "https://punchng.com/",
+     "url": "https://www.thisdaylive.com/",
      "handle": ""
     }
    ],
-   "items": 14,
+   "items": 17,
    "topics": [],
    "roleHint": "",
    "verified": true,
    "verifiedNote": "机构主页，本次已实测可访问",
-   "basis": "本次采集自该媒体公开报道 14 条",
-   "contact": "https://punchng.com/（机构主页）",
+   "basis": "本次采集自该媒体公开报道 17 条",
+   "contact": "https://www.thisdaylive.com/（机构主页）",
    "duty": "该媒体的编辑部，负责尼日利亚等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
   },
   {
@@ -8984,12 +8320,12 @@ window.SITE_DATA = {
      "handle": ""
     }
    ],
-   "items": 12,
+   "items": 14,
    "topics": [],
    "roleHint": "",
    "verified": true,
    "verifiedNote": "机构主页，本次已实测可访问",
-   "basis": "本次采集自该媒体公开报道 12 条",
+   "basis": "本次采集自该媒体公开报道 14 条",
    "contact": "https://facebook.com（机构主页）",
    "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
   },
@@ -9018,28 +8354,76 @@ window.SITE_DATA = {
    "duty": "该媒体的编辑部，负责加纳等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
   },
   {
-   "name": "ThisDay（尼日利亚） 编辑部",
+   "name": "Punch（尼日利亚） 编辑部",
    "type": "媒体机构",
    "role": "报道发布方（编辑部）",
-   "org": "ThisDay（尼日利亚）",
+   "org": "Punch（尼日利亚）",
    "country": [
     "ng"
    ],
    "profiles": [
     {
      "platform": "news",
-     "url": "https://www.thisdaylive.com/",
+     "url": "https://punchng.com/",
      "handle": ""
     }
    ],
-   "items": 8,
+   "items": 10,
    "topics": [],
    "roleHint": "",
    "verified": true,
    "verifiedNote": "机构主页，本次已实测可访问",
-   "basis": "本次采集自该媒体公开报道 8 条",
-   "contact": "https://www.thisdaylive.com/（机构主页）",
+   "basis": "本次采集自该媒体公开报道 10 条",
+   "contact": "https://punchng.com/（机构主页）",
    "duty": "该媒体的编辑部，负责尼日利亚等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
+  },
+  {
+   "name": "instagram.com 编辑部",
+   "type": "媒体机构",
+   "role": "报道发布方（编辑部）",
+   "org": "instagram.com",
+   "country": [
+    "af"
+   ],
+   "profiles": [
+    {
+     "platform": "news",
+     "url": "https://instagram.com",
+     "handle": ""
+    }
+   ],
+   "items": 10,
+   "topics": [],
+   "roleHint": "",
+   "verified": true,
+   "verifiedNote": "机构主页，本次已实测可访问",
+   "basis": "本次采集自该媒体公开报道 10 条",
+   "contact": "https://instagram.com（机构主页）",
+   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
+  },
+  {
+   "name": "hindustantimes.com 编辑部",
+   "type": "媒体机构",
+   "role": "报道发布方（编辑部）",
+   "org": "hindustantimes.com",
+   "country": [
+    "af"
+   ],
+   "profiles": [
+    {
+     "platform": "news",
+     "url": "https://hindustantimes.com",
+     "handle": ""
+    }
+   ],
+   "items": 9,
+   "topics": [],
+   "roleHint": "",
+   "verified": true,
+   "verifiedNote": "机构主页，本次已实测可访问",
+   "basis": "本次采集自该媒体公开报道 9 条",
+   "contact": "https://hindustantimes.com（机构主页）",
+   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
   },
   {
    "name": "Daily Trust（尼日利亚） 编辑部",
@@ -9066,78 +8450,6 @@ window.SITE_DATA = {
    "duty": "该媒体的编辑部，负责尼日利亚等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
   },
   {
-   "name": "instagram.com 编辑部",
-   "type": "媒体机构",
-   "role": "报道发布方（编辑部）",
-   "org": "instagram.com",
-   "country": [
-    "af"
-   ],
-   "profiles": [
-    {
-     "platform": "news",
-     "url": "https://instagram.com",
-     "handle": ""
-    }
-   ],
-   "items": 7,
-   "topics": [],
-   "roleHint": "",
-   "verified": true,
-   "verifiedNote": "机构主页，本次已实测可访问",
-   "basis": "本次采集自该媒体公开报道 7 条",
-   "contact": "https://instagram.com（机构主页）",
-   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
-  },
-  {
-   "name": "BusinessDay（尼日利亚） 编辑部",
-   "type": "媒体机构",
-   "role": "报道发布方（编辑部）",
-   "org": "BusinessDay（尼日利亚）",
-   "country": [
-    "ng"
-   ],
-   "profiles": [
-    {
-     "platform": "news",
-     "url": "https://www.businessday.ng/contact-us/",
-     "handle": ""
-    }
-   ],
-   "items": 6,
-   "topics": [],
-   "roleHint": "",
-   "verified": true,
-   "verifiedNote": "机构公开页面，本次已实测可访问",
-   "basis": "本次采集自该媒体公开报道 6 条",
-   "contact": "https://www.businessday.ng/contact-us/（机构对外联络页）",
-   "duty": "该媒体的编辑部，负责尼日利亚等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
-  },
-  {
-   "name": "inquirer.net 编辑部",
-   "type": "媒体机构",
-   "role": "报道发布方（编辑部）",
-   "org": "inquirer.net",
-   "country": [
-    "af"
-   ],
-   "profiles": [
-    {
-     "platform": "news",
-     "url": "https://inquirer.net",
-     "handle": ""
-    }
-   ],
-   "items": 5,
-   "topics": [],
-   "roleHint": "",
-   "verified": true,
-   "verifiedNote": "机构主页，本次已实测可访问",
-   "basis": "本次采集自该媒体公开报道 5 条",
-   "contact": "https://inquirer.net（机构主页）",
-   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
-  },
-  {
    "name": "thehindu.com 编辑部",
    "type": "媒体机构",
    "role": "报道发布方（编辑部）",
@@ -9162,17 +8474,17 @@ window.SITE_DATA = {
    "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
   },
   {
-   "name": "yna.co.kr 编辑部",
+   "name": "BBC News Africa 编辑部",
    "type": "媒体机构",
    "role": "报道发布方（编辑部）",
-   "org": "yna.co.kr",
+   "org": "BBC News Africa",
    "country": [
     "af"
    ],
    "profiles": [
     {
      "platform": "news",
-     "url": "https://yna.co.kr",
+     "url": "https://www.bbc.com/news/africa",
      "handle": ""
     }
    ],
@@ -9182,55 +8494,7 @@ window.SITE_DATA = {
    "verified": true,
    "verifiedNote": "机构主页，本次已实测可访问",
    "basis": "本次采集自该媒体公开报道 4 条",
-   "contact": "https://yna.co.kr（机构主页）",
-   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
-  },
-  {
-   "name": "Premium Times（尼日利亚） 编辑部",
-   "type": "媒体机构",
-   "role": "报道发布方（编辑部）",
-   "org": "Premium Times（尼日利亚）",
-   "country": [
-    "ng"
-   ],
-   "profiles": [
-    {
-     "platform": "news",
-     "url": "https://www.premiumtimesng.com/contact-us",
-     "handle": ""
-    }
-   ],
-   "items": 4,
-   "topics": [],
-   "roleHint": "",
-   "verified": true,
-   "verifiedNote": "机构公开页面，本次已实测可访问",
-   "basis": "本次采集自该媒体公开报道 4 条",
-   "contact": "https://www.premiumtimesng.com/contact-us（机构对外联络页）",
-   "duty": "该媒体的编辑部，负责尼日利亚等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
-  },
-  {
-   "name": "hindustantimes.com 编辑部",
-   "type": "媒体机构",
-   "role": "报道发布方（编辑部）",
-   "org": "hindustantimes.com",
-   "country": [
-    "af"
-   ],
-   "profiles": [
-    {
-     "platform": "news",
-     "url": "https://hindustantimes.com",
-     "handle": ""
-    }
-   ],
-   "items": 4,
-   "topics": [],
-   "roleHint": "",
-   "verified": true,
-   "verifiedNote": "机构主页，本次已实测可访问",
-   "basis": "本次采集自该媒体公开报道 4 条",
-   "contact": "https://hindustantimes.com（机构主页）",
+   "contact": "https://www.bbc.com/news/africa（机构主页）",
    "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
   },
   {
@@ -9258,6 +8522,30 @@ window.SITE_DATA = {
    "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
   },
   {
+   "name": "scmp.com 编辑部",
+   "type": "媒体机构",
+   "role": "报道发布方（编辑部）",
+   "org": "scmp.com",
+   "country": [
+    "af"
+   ],
+   "profiles": [
+    {
+     "platform": "news",
+     "url": "https://scmp.com",
+     "handle": ""
+    }
+   ],
+   "items": 4,
+   "topics": [],
+   "roleHint": "",
+   "verified": true,
+   "verifiedNote": "机构主页，本次已实测可访问",
+   "basis": "本次采集自该媒体公开报道 4 条",
+   "contact": "https://scmp.com（机构主页）",
+   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
+  },
+  {
    "name": "euronews.com 编辑部",
    "type": "媒体机构",
    "role": "报道发布方（编辑部）",
@@ -9282,65 +8570,41 @@ window.SITE_DATA = {
    "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
   },
   {
-   "name": "rapporteur.com 编辑部",
+   "name": "yna.co.kr 编辑部",
    "type": "媒体机构",
    "role": "报道发布方（编辑部）",
-   "org": "rapporteur.com",
+   "org": "yna.co.kr",
    "country": [
     "af"
    ],
    "profiles": [
     {
      "platform": "news",
-     "url": "https://rapporteur.com",
+     "url": "https://yna.co.kr",
      "handle": ""
     }
    ],
-   "items": 4,
+   "items": 3,
    "topics": [],
    "roleHint": "",
    "verified": true,
    "verifiedNote": "机构主页，本次已实测可访问",
-   "basis": "本次采集自该媒体公开报道 4 条",
-   "contact": "https://rapporteur.com（机构主页）",
+   "basis": "本次采集自该媒体公开报道 3 条",
+   "contact": "https://yna.co.kr（机构主页）",
    "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
   },
   {
-   "name": "Leadership（尼日利亚） 编辑部",
+   "name": "france24.com 编辑部",
    "type": "媒体机构",
    "role": "报道发布方（编辑部）",
-   "org": "Leadership（尼日利亚）",
-   "country": [
-    "ng"
-   ],
-   "profiles": [
-    {
-     "platform": "news",
-     "url": "https://leadership.ng/",
-     "handle": ""
-    }
-   ],
-   "items": 3,
-   "topics": [],
-   "roleHint": "",
-   "verified": true,
-   "verifiedNote": "机构主页，本次已实测可访问",
-   "basis": "本次采集自该媒体公开报道 3 条",
-   "contact": "https://leadership.ng/（机构主页）",
-   "duty": "该媒体的编辑部，负责尼日利亚等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
-  },
-  {
-   "name": "scmp.com 编辑部",
-   "type": "媒体机构",
-   "role": "报道发布方（编辑部）",
-   "org": "scmp.com",
+   "org": "france24.com",
    "country": [
     "af"
    ],
    "profiles": [
     {
      "platform": "news",
-     "url": "https://scmp.com",
+     "url": "https://france24.com",
      "handle": ""
     }
    ],
@@ -9350,7 +8614,7 @@ window.SITE_DATA = {
    "verified": true,
    "verifiedNote": "机构主页，本次已实测可访问",
    "basis": "本次采集自该媒体公开报道 3 条",
-   "contact": "https://scmp.com（机构主页）",
+   "contact": "https://france24.com（机构主页）",
    "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
   },
   {
@@ -9378,41 +8642,41 @@ window.SITE_DATA = {
    "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
   },
   {
-   "name": "Le Sahel（尼日尔官方报·法语） 编辑部",
+   "name": "路透社 编辑部",
    "type": "媒体机构",
    "role": "报道发布方（编辑部）",
-   "org": "Le Sahel（尼日尔官方报·法语）",
-   "country": [
-    "ne"
-   ],
-   "profiles": [
-    {
-     "platform": "news",
-     "url": "https://www.lesahel.org/",
-     "handle": ""
-    }
-   ],
-   "items": 2,
-   "topics": [],
-   "roleHint": "",
-   "verified": true,
-   "verifiedNote": "机构主页，本次已实测可访问",
-   "basis": "本次采集自该媒体公开报道 2 条",
-   "contact": "https://www.lesahel.org/（机构主页）",
-   "duty": "该媒体的编辑部，负责尼日尔等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
-  },
-  {
-   "name": "france24.com 编辑部",
-   "type": "媒体机构",
-   "role": "报道发布方（编辑部）",
-   "org": "france24.com",
+   "org": "路透社",
    "country": [
     "af"
    ],
    "profiles": [
     {
      "platform": "news",
-     "url": "https://france24.com",
+     "url": "https://www.reuters.com/world/africa/",
+     "handle": ""
+    }
+   ],
+   "items": 3,
+   "topics": [],
+   "roleHint": "",
+   "verified": true,
+   "verifiedNote": "机构主页，本次已实测可访问",
+   "basis": "本次采集自该媒体公开报道 3 条",
+   "contact": "https://www.reuters.com/world/africa/（机构主页）",
+   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
+  },
+  {
+   "name": "Ecofin Agency（非洲法语区财经） 编辑部",
+   "type": "媒体机构",
+   "role": "报道发布方（编辑部）",
+   "org": "Ecofin Agency（非洲法语区财经）",
+   "country": [
+    "af"
+   ],
+   "profiles": [
+    {
+     "platform": "news",
+     "url": "https://www.ecofinagency.com/",
      "handle": ""
     }
    ],
@@ -9422,7 +8686,31 @@ window.SITE_DATA = {
    "verified": true,
    "verifiedNote": "机构主页，本次已实测可访问",
    "basis": "本次采集自该媒体公开报道 2 条",
-   "contact": "https://france24.com（机构主页）",
+   "contact": "https://www.ecofinagency.com/（机构主页）",
+   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
+  },
+  {
+   "name": "africansecurityanalysis.com 编辑部",
+   "type": "媒体机构",
+   "role": "报道发布方（编辑部）",
+   "org": "africansecurityanalysis.com",
+   "country": [
+    "af"
+   ],
+   "profiles": [
+    {
+     "platform": "news",
+     "url": "https://africansecurityanalysis.com",
+     "handle": ""
+    }
+   ],
+   "items": 2,
+   "topics": [],
+   "roleHint": "",
+   "verified": true,
+   "verifiedNote": "机构主页，本次已实测可访问",
+   "basis": "本次采集自该媒体公开报道 2 条",
+   "contact": "https://africansecurityanalysis.com（机构主页）",
    "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
   },
   {
@@ -9450,17 +8738,17 @@ window.SITE_DATA = {
    "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
   },
   {
-   "name": "x.com 编辑部",
+   "name": "Leadership（尼日利亚） 编辑部",
    "type": "媒体机构",
    "role": "报道发布方（编辑部）",
-   "org": "x.com",
+   "org": "Leadership（尼日利亚）",
    "country": [
-    "af"
+    "ng"
    ],
    "profiles": [
     {
      "platform": "news",
-     "url": "https://x.com",
+     "url": "https://leadership.ng/",
      "handle": ""
     }
    ],
@@ -9470,32 +8758,8 @@ window.SITE_DATA = {
    "verified": true,
    "verifiedNote": "机构主页，本次已实测可访问",
    "basis": "本次采集自该媒体公开报道 2 条",
-   "contact": "https://x.com（机构主页）",
-   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
-  },
-  {
-   "name": "politico.eu 编辑部",
-   "type": "媒体机构",
-   "role": "报道发布方（编辑部）",
-   "org": "politico.eu",
-   "country": [
-    "af"
-   ],
-   "profiles": [
-    {
-     "platform": "news",
-     "url": "https://politico.eu",
-     "handle": ""
-    }
-   ],
-   "items": 2,
-   "topics": [],
-   "roleHint": "",
-   "verified": true,
-   "verifiedNote": "机构主页，本次已实测可访问",
-   "basis": "本次采集自该媒体公开报道 2 条",
-   "contact": "https://politico.eu（机构主页）",
-   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
+   "contact": "https://leadership.ng/（机构主页）",
+   "duty": "该媒体的编辑部，负责尼日利亚等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
   },
   {
    "name": "Malijet（马里·法语） 编辑部",
@@ -9546,17 +8810,41 @@ window.SITE_DATA = {
    "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
   },
   {
-   "name": "路透社 编辑部",
+   "name": "Premium Times（尼日利亚） 编辑部",
    "type": "媒体机构",
    "role": "报道发布方（编辑部）",
-   "org": "路透社",
+   "org": "Premium Times（尼日利亚）",
+   "country": [
+    "ng"
+   ],
+   "profiles": [
+    {
+     "platform": "news",
+     "url": "https://www.premiumtimesng.com/contact-us",
+     "handle": ""
+    }
+   ],
+   "items": 2,
+   "topics": [],
+   "roleHint": "",
+   "verified": true,
+   "verifiedNote": "机构公开页面，本次已实测可访问",
+   "basis": "本次采集自该媒体公开报道 2 条",
+   "contact": "https://www.premiumtimesng.com/contact-us（机构对外联络页）",
+   "duty": "该媒体的编辑部，负责尼日利亚等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
+  },
+  {
+   "name": "inquirer.net 编辑部",
+   "type": "媒体机构",
+   "role": "报道发布方（编辑部）",
+   "org": "inquirer.net",
    "country": [
     "af"
    ],
    "profiles": [
     {
      "platform": "news",
-     "url": "https://www.reuters.com/world/africa/",
+     "url": "https://inquirer.net",
      "handle": ""
     }
    ],
@@ -9566,21 +8854,21 @@ window.SITE_DATA = {
    "verified": true,
    "verifiedNote": "机构主页，本次已实测可访问",
    "basis": "本次采集自该媒体公开报道 2 条",
-   "contact": "https://www.reuters.com/world/africa/（机构主页）",
+   "contact": "https://inquirer.net（机构主页）",
    "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
   },
   {
-   "name": "BBC News Africa 编辑部",
+   "name": "rapporteur.com 编辑部",
    "type": "媒体机构",
    "role": "报道发布方（编辑部）",
-   "org": "BBC News Africa",
+   "org": "rapporteur.com",
    "country": [
     "af"
    ],
    "profiles": [
     {
      "platform": "news",
-     "url": "https://www.bbc.com/news/africa",
+     "url": "https://rapporteur.com",
      "handle": ""
     }
    ],
@@ -9590,7 +8878,7 @@ window.SITE_DATA = {
    "verified": true,
    "verifiedNote": "机构主页，本次已实测可访问",
    "basis": "本次采集自该媒体公开报道 2 条",
-   "contact": "https://www.bbc.com/news/africa（机构主页）",
+   "contact": "https://rapporteur.com（机构主页）",
    "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
   },
   {
@@ -9618,65 +8906,17 @@ window.SITE_DATA = {
    "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
   },
   {
-   "name": "finance.yahoo.com 编辑部",
+   "name": "asiatimes.com 编辑部",
    "type": "媒体机构",
    "role": "报道发布方（编辑部）",
-   "org": "finance.yahoo.com",
+   "org": "asiatimes.com",
    "country": [
     "af"
    ],
    "profiles": [
     {
      "platform": "news",
-     "url": "https://finance.yahoo.com",
-     "handle": ""
-    }
-   ],
-   "items": 2,
-   "topics": [],
-   "roleHint": "",
-   "verified": true,
-   "verifiedNote": "机构主页，本次已实测可访问",
-   "basis": "本次采集自该媒体公开报道 2 条",
-   "contact": "https://finance.yahoo.com（机构主页）",
-   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
-  },
-  {
-   "name": "bloomberg.com 编辑部",
-   "type": "媒体机构",
-   "role": "报道发布方（编辑部）",
-   "org": "bloomberg.com",
-   "country": [
-    "af"
-   ],
-   "profiles": [
-    {
-     "platform": "news",
-     "url": "https://bloomberg.com",
-     "handle": ""
-    }
-   ],
-   "items": 2,
-   "topics": [],
-   "roleHint": "",
-   "verified": true,
-   "verifiedNote": "机构主页，本次已实测可访问",
-   "basis": "本次采集自该媒体公开报道 2 条",
-   "contact": "https://bloomberg.com（机构主页）",
-   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
-  },
-  {
-   "name": "technode.global 编辑部",
-   "type": "媒体机构",
-   "role": "报道发布方（编辑部）",
-   "org": "technode.global",
-   "country": [
-    "af"
-   ],
-   "profiles": [
-    {
-     "platform": "news",
-     "url": "https://technode.global",
+     "url": "https://asiatimes.com",
      "handle": ""
     }
    ],
@@ -9686,21 +8926,21 @@ window.SITE_DATA = {
    "verified": true,
    "verifiedNote": "机构主页，本次已实测可访问",
    "basis": "本次采集自该媒体公开报道 1 条",
-   "contact": "https://technode.global（机构主页）",
+   "contact": "https://asiatimes.com（机构主页）",
    "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
   },
   {
-   "name": "mb.com.ph 编辑部",
+   "name": "rappler.com 编辑部",
    "type": "媒体机构",
    "role": "报道发布方（编辑部）",
-   "org": "mb.com.ph",
+   "org": "rappler.com",
    "country": [
     "af"
    ],
    "profiles": [
     {
      "platform": "news",
-     "url": "https://mb.com.ph",
+     "url": "https://rappler.com",
      "handle": ""
     }
    ],
@@ -9710,7 +8950,151 @@ window.SITE_DATA = {
    "verified": true,
    "verifiedNote": "机构主页，本次已实测可访问",
    "basis": "本次采集自该媒体公开报道 1 条",
-   "contact": "https://mb.com.ph（机构主页）",
+   "contact": "https://rappler.com（机构主页）",
+   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
+  },
+  {
+   "name": "asia.nikkei.com 编辑部",
+   "type": "媒体机构",
+   "role": "报道发布方（编辑部）",
+   "org": "asia.nikkei.com",
+   "country": [
+    "af"
+   ],
+   "profiles": [
+    {
+     "platform": "news",
+     "url": "https://asia.nikkei.com",
+     "handle": ""
+    }
+   ],
+   "items": 1,
+   "topics": [],
+   "roleHint": "",
+   "verified": true,
+   "verifiedNote": "机构主页，本次已实测可访问",
+   "basis": "本次采集自该媒体公开报道 1 条",
+   "contact": "https://asia.nikkei.com（机构主页）",
+   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
+  },
+  {
+   "name": "gnlm.com.mm 编辑部",
+   "type": "媒体机构",
+   "role": "报道发布方（编辑部）",
+   "org": "gnlm.com.mm",
+   "country": [
+    "af"
+   ],
+   "profiles": [
+    {
+     "platform": "news",
+     "url": "https://gnlm.com.mm",
+     "handle": ""
+    }
+   ],
+   "items": 1,
+   "topics": [],
+   "roleHint": "",
+   "verified": true,
+   "verifiedNote": "机构主页，本次已实测可访问",
+   "basis": "本次采集自该媒体公开报道 1 条",
+   "contact": "https://gnlm.com.mm（机构主页）",
+   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
+  },
+  {
+   "name": "modernghana.com 编辑部",
+   "type": "媒体机构",
+   "role": "报道发布方（编辑部）",
+   "org": "modernghana.com",
+   "country": [
+    "af"
+   ],
+   "profiles": [
+    {
+     "platform": "news",
+     "url": "https://modernghana.com",
+     "handle": ""
+    }
+   ],
+   "items": 1,
+   "topics": [],
+   "roleHint": "",
+   "verified": true,
+   "verifiedNote": "机构主页，本次已实测可访问",
+   "basis": "本次采集自该媒体公开报道 1 条",
+   "contact": "https://modernghana.com（机构主页）",
+   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
+  },
+  {
+   "name": "foxnews.com 编辑部",
+   "type": "媒体机构",
+   "role": "报道发布方（编辑部）",
+   "org": "foxnews.com",
+   "country": [
+    "af"
+   ],
+   "profiles": [
+    {
+     "platform": "news",
+     "url": "https://foxnews.com",
+     "handle": ""
+    }
+   ],
+   "items": 1,
+   "topics": [],
+   "roleHint": "",
+   "verified": true,
+   "verifiedNote": "机构主页，本次已实测可访问",
+   "basis": "本次采集自该媒体公开报道 1 条",
+   "contact": "https://foxnews.com（机构主页）",
+   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
+  },
+  {
+   "name": "brookings.edu 编辑部",
+   "type": "媒体机构",
+   "role": "报道发布方（编辑部）",
+   "org": "brookings.edu",
+   "country": [
+    "af"
+   ],
+   "profiles": [
+    {
+     "platform": "news",
+     "url": "https://brookings.edu",
+     "handle": ""
+    }
+   ],
+   "items": 1,
+   "topics": [],
+   "roleHint": "",
+   "verified": true,
+   "verifiedNote": "机构主页，本次已实测可访问",
+   "basis": "本次采集自该媒体公开报道 1 条",
+   "contact": "https://brookings.edu（机构主页）",
+   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
+  },
+  {
+   "name": "theconversation.com 编辑部",
+   "type": "媒体机构",
+   "role": "报道发布方（编辑部）",
+   "org": "theconversation.com",
+   "country": [
+    "af"
+   ],
+   "profiles": [
+    {
+     "platform": "news",
+     "url": "https://theconversation.com",
+     "handle": ""
+    }
+   ],
+   "items": 1,
+   "topics": [],
+   "roleHint": "",
+   "verified": true,
+   "verifiedNote": "机构主页，本次已实测可访问",
+   "basis": "本次采集自该媒体公开报道 1 条",
+   "contact": "https://theconversation.com（机构主页）",
    "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
   },
   {
@@ -9738,6 +9122,150 @@ window.SITE_DATA = {
    "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
   },
   {
+   "name": "news.frontierafricareports.com 编辑部",
+   "type": "媒体机构",
+   "role": "报道发布方（编辑部）",
+   "org": "news.frontierafricareports.com",
+   "country": [
+    "af"
+   ],
+   "profiles": [
+    {
+     "platform": "news",
+     "url": "https://news.frontierafricareports.com",
+     "handle": ""
+    }
+   ],
+   "items": 1,
+   "topics": [],
+   "roleHint": "",
+   "verified": true,
+   "verifiedNote": "机构主页，本次已实测可访问",
+   "basis": "本次采集自该媒体公开报道 1 条",
+   "contact": "https://news.frontierafricareports.com（机构主页）",
+   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
+  },
+  {
+   "name": "legal500.com 编辑部",
+   "type": "媒体机构",
+   "role": "报道发布方（编辑部）",
+   "org": "legal500.com",
+   "country": [
+    "af"
+   ],
+   "profiles": [
+    {
+     "platform": "news",
+     "url": "https://legal500.com",
+     "handle": ""
+    }
+   ],
+   "items": 1,
+   "topics": [],
+   "roleHint": "",
+   "verified": true,
+   "verifiedNote": "机构主页，本次已实测可访问",
+   "basis": "本次采集自该媒体公开报道 1 条",
+   "contact": "https://legal500.com（机构主页）",
+   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
+  },
+  {
+   "name": "all-about-industries.com 编辑部",
+   "type": "媒体机构",
+   "role": "报道发布方（编辑部）",
+   "org": "all-about-industries.com",
+   "country": [
+    "af"
+   ],
+   "profiles": [
+    {
+     "platform": "news",
+     "url": "https://all-about-industries.com",
+     "handle": ""
+    }
+   ],
+   "items": 1,
+   "topics": [],
+   "roleHint": "",
+   "verified": true,
+   "verifiedNote": "机构主页，本次已实测可访问",
+   "basis": "本次采集自该媒体公开报道 1 条",
+   "contact": "https://all-about-industries.com（机构主页）",
+   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
+  },
+  {
+   "name": "technode.global 编辑部",
+   "type": "媒体机构",
+   "role": "报道发布方（编辑部）",
+   "org": "technode.global",
+   "country": [
+    "af"
+   ],
+   "profiles": [
+    {
+     "platform": "news",
+     "url": "https://technode.global",
+     "handle": ""
+    }
+   ],
+   "items": 1,
+   "topics": [],
+   "roleHint": "",
+   "verified": true,
+   "verifiedNote": "机构主页，本次已实测可访问",
+   "basis": "本次采集自该媒体公开报道 1 条",
+   "contact": "https://technode.global（机构主页）",
+   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
+  },
+  {
+   "name": "von.gov.ng 编辑部",
+   "type": "媒体机构",
+   "role": "报道发布方（编辑部）",
+   "org": "von.gov.ng",
+   "country": [
+    "af"
+   ],
+   "profiles": [
+    {
+     "platform": "news",
+     "url": "https://von.gov.ng",
+     "handle": ""
+    }
+   ],
+   "items": 1,
+   "topics": [],
+   "roleHint": "",
+   "verified": true,
+   "verifiedNote": "机构主页，本次已实测可访问",
+   "basis": "本次采集自该媒体公开报道 1 条",
+   "contact": "https://von.gov.ng（机构主页）",
+   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
+  },
+  {
+   "name": "mb.com.ph 编辑部",
+   "type": "媒体机构",
+   "role": "报道发布方（编辑部）",
+   "org": "mb.com.ph",
+   "country": [
+    "af"
+   ],
+   "profiles": [
+    {
+     "platform": "news",
+     "url": "https://mb.com.ph",
+     "handle": ""
+    }
+   ],
+   "items": 1,
+   "topics": [],
+   "roleHint": "",
+   "verified": true,
+   "verifiedNote": "机构主页，本次已实测可访问",
+   "basis": "本次采集自该媒体公开报道 1 条",
+   "contact": "https://mb.com.ph（机构主页）",
+   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
+  },
+  {
    "name": "bbc.co.uk 编辑部",
    "type": "媒体机构",
    "role": "报道发布方（编辑部）",
@@ -9762,30 +9290,6 @@ window.SITE_DATA = {
    "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
   },
   {
-   "name": "c6f.navy.mil 编辑部",
-   "type": "媒体机构",
-   "role": "报道发布方（编辑部）",
-   "org": "c6f.navy.mil",
-   "country": [
-    "af"
-   ],
-   "profiles": [
-    {
-     "platform": "news",
-     "url": "https://c6f.navy.mil",
-     "handle": ""
-    }
-   ],
-   "items": 1,
-   "topics": [],
-   "roleHint": "",
-   "verified": true,
-   "verifiedNote": "机构主页，本次已实测可访问",
-   "basis": "本次采集自该媒体公开报道 1 条",
-   "contact": "https://c6f.navy.mil（机构主页）",
-   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
-  },
-  {
    "name": "nigeriaworld.com 编辑部",
    "type": "媒体机构",
    "role": "报道发布方（编辑部）",
@@ -9807,6 +9311,54 @@ window.SITE_DATA = {
    "verifiedNote": "机构主页，本次已实测可访问",
    "basis": "本次采集自该媒体公开报道 1 条",
    "contact": "https://nigeriaworld.com（机构主页）",
+   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
+  },
+  {
+   "name": "youtube.com 编辑部",
+   "type": "媒体机构",
+   "role": "报道发布方（编辑部）",
+   "org": "youtube.com",
+   "country": [
+    "af"
+   ],
+   "profiles": [
+    {
+     "platform": "news",
+     "url": "https://youtube.com",
+     "handle": ""
+    }
+   ],
+   "items": 1,
+   "topics": [],
+   "roleHint": "",
+   "verified": true,
+   "verifiedNote": "机构主页，本次已实测可访问",
+   "basis": "本次采集自该媒体公开报道 1 条",
+   "contact": "https://youtube.com（机构主页）",
+   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
+  },
+  {
+   "name": "globalsanctions.com 编辑部",
+   "type": "媒体机构",
+   "role": "报道发布方（编辑部）",
+   "org": "globalsanctions.com",
+   "country": [
+    "af"
+   ],
+   "profiles": [
+    {
+     "platform": "news",
+     "url": "https://globalsanctions.com",
+     "handle": ""
+    }
+   ],
+   "items": 1,
+   "topics": [],
+   "roleHint": "",
+   "verified": true,
+   "verifiedNote": "机构主页，本次已实测可访问",
+   "basis": "本次采集自该媒体公开报道 1 条",
+   "contact": "https://globalsanctions.com（机构主页）",
    "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
   },
   {
@@ -9858,6 +9410,54 @@ window.SITE_DATA = {
    "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
   },
   {
+   "name": "x.com 编辑部",
+   "type": "媒体机构",
+   "role": "报道发布方（编辑部）",
+   "org": "x.com",
+   "country": [
+    "af"
+   ],
+   "profiles": [
+    {
+     "platform": "news",
+     "url": "https://x.com",
+     "handle": ""
+    }
+   ],
+   "items": 1,
+   "topics": [],
+   "roleHint": "",
+   "verified": true,
+   "verifiedNote": "机构主页，本次已实测可访问",
+   "basis": "本次采集自该媒体公开报道 1 条",
+   "contact": "https://x.com（机构主页）",
+   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
+  },
+  {
+   "name": "legit.ng 编辑部",
+   "type": "媒体机构",
+   "role": "报道发布方（编辑部）",
+   "org": "legit.ng",
+   "country": [
+    "af"
+   ],
+   "profiles": [
+    {
+     "platform": "news",
+     "url": "https://legit.ng",
+     "handle": ""
+    }
+   ],
+   "items": 1,
+   "topics": [],
+   "roleHint": "",
+   "verified": true,
+   "verifiedNote": "机构主页，本次已实测可访问",
+   "basis": "本次采集自该媒体公开报道 1 条",
+   "contact": "https://legit.ng（机构主页）",
+   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
+  },
+  {
    "name": "moroccomail.fr 编辑部",
    "type": "媒体机构",
    "role": "报道发布方（编辑部）",
@@ -9882,17 +9482,17 @@ window.SITE_DATA = {
    "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
   },
   {
-   "name": "steelradar.com 编辑部",
+   "name": "politico.eu 编辑部",
    "type": "媒体机构",
    "role": "报道发布方（编辑部）",
-   "org": "steelradar.com",
+   "org": "politico.eu",
    "country": [
     "af"
    ],
    "profiles": [
     {
      "platform": "news",
-     "url": "https://steelradar.com",
+     "url": "https://politico.eu",
      "handle": ""
     }
    ],
@@ -9902,7 +9502,7 @@ window.SITE_DATA = {
    "verified": true,
    "verifiedNote": "机构主页，本次已实测可访问",
    "basis": "本次采集自该媒体公开报道 1 条",
-   "contact": "https://steelradar.com（机构主页）",
+   "contact": "https://politico.eu（机构主页）",
    "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
   },
   {
@@ -9954,17 +9554,17 @@ window.SITE_DATA = {
    "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
   },
   {
-   "name": "the-report.com 编辑部",
+   "name": "BusinessDay（尼日利亚） 编辑部",
    "type": "媒体机构",
    "role": "报道发布方（编辑部）",
-   "org": "the-report.com",
+   "org": "BusinessDay（尼日利亚）",
    "country": [
-    "af"
+    "ng"
    ],
    "profiles": [
     {
      "platform": "news",
-     "url": "https://the-report.com",
+     "url": "https://www.businessday.ng/contact-us/",
      "handle": ""
     }
    ],
@@ -9972,10 +9572,10 @@ window.SITE_DATA = {
    "topics": [],
    "roleHint": "",
    "verified": true,
-   "verifiedNote": "机构主页，本次已实测可访问",
+   "verifiedNote": "机构公开页面，本次已实测可访问",
    "basis": "本次采集自该媒体公开报道 1 条",
-   "contact": "https://the-report.com（机构主页）",
-   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
+   "contact": "https://www.businessday.ng/contact-us/（机构对外联络页）",
+   "duty": "该媒体的编辑部，负责尼日利亚等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
   },
   {
    "name": "e.vnexpress.net 编辑部",
@@ -9999,30 +9599,6 @@ window.SITE_DATA = {
    "verifiedNote": "机构主页，本次已实测可访问",
    "basis": "本次采集自该媒体公开报道 1 条",
    "contact": "https://e.vnexpress.net（机构主页）",
-   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
-  },
-  {
-   "name": "research.diis.dk 编辑部",
-   "type": "媒体机构",
-   "role": "报道发布方（编辑部）",
-   "org": "research.diis.dk",
-   "country": [
-    "af"
-   ],
-   "profiles": [
-    {
-     "platform": "news",
-     "url": "https://research.diis.dk",
-     "handle": ""
-    }
-   ],
-   "items": 1,
-   "topics": [],
-   "roleHint": "",
-   "verified": true,
-   "verifiedNote": "机构主页，本次已实测可访问",
-   "basis": "本次采集自该媒体公开报道 1 条",
-   "contact": "https://research.diis.dk（机构主页）",
    "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
   },
   {
@@ -10050,17 +9626,17 @@ window.SITE_DATA = {
    "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
   },
   {
-   "name": "Ecofin Agency（非洲法语区财经） 编辑部",
+   "name": "c6f.navy.mil 编辑部",
    "type": "媒体机构",
    "role": "报道发布方（编辑部）",
-   "org": "Ecofin Agency（非洲法语区财经）",
+   "org": "c6f.navy.mil",
    "country": [
     "af"
    ],
    "profiles": [
     {
      "platform": "news",
-     "url": "https://www.ecofinagency.com/",
+     "url": "https://c6f.navy.mil",
      "handle": ""
     }
    ],
@@ -10070,7 +9646,7 @@ window.SITE_DATA = {
    "verified": true,
    "verifiedNote": "机构主页，本次已实测可访问",
    "basis": "本次采集自该媒体公开报道 1 条",
-   "contact": "https://www.ecofinagency.com/（机构主页）",
+   "contact": "https://c6f.navy.mil（机构主页）",
    "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
   },
   {
@@ -10119,6 +9695,102 @@ window.SITE_DATA = {
    "verifiedNote": "机构主页，本次已实测可访问",
    "basis": "本次采集自该媒体公开报道 1 条",
    "contact": "https://the-independent.com（机构主页）",
+   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
+  },
+  {
+   "name": "steelradar.com 编辑部",
+   "type": "媒体机构",
+   "role": "报道发布方（编辑部）",
+   "org": "steelradar.com",
+   "country": [
+    "af"
+   ],
+   "profiles": [
+    {
+     "platform": "news",
+     "url": "https://steelradar.com",
+     "handle": ""
+    }
+   ],
+   "items": 1,
+   "topics": [],
+   "roleHint": "",
+   "verified": true,
+   "verifiedNote": "机构主页，本次已实测可访问",
+   "basis": "本次采集自该媒体公开报道 1 条",
+   "contact": "https://steelradar.com（机构主页）",
+   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
+  },
+  {
+   "name": "energynow.com 编辑部",
+   "type": "媒体机构",
+   "role": "报道发布方（编辑部）",
+   "org": "energynow.com",
+   "country": [
+    "af"
+   ],
+   "profiles": [
+    {
+     "platform": "news",
+     "url": "https://energynow.com",
+     "handle": ""
+    }
+   ],
+   "items": 1,
+   "topics": [],
+   "roleHint": "",
+   "verified": true,
+   "verifiedNote": "机构主页，本次已实测可访问",
+   "basis": "本次采集自该媒体公开报道 1 条",
+   "contact": "https://energynow.com（机构主页）",
+   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
+  },
+  {
+   "name": "beninwebtv.com 编辑部",
+   "type": "媒体机构",
+   "role": "报道发布方（编辑部）",
+   "org": "beninwebtv.com",
+   "country": [
+    "af"
+   ],
+   "profiles": [
+    {
+     "platform": "news",
+     "url": "https://beninwebtv.com",
+     "handle": ""
+    }
+   ],
+   "items": 1,
+   "topics": [],
+   "roleHint": "",
+   "verified": true,
+   "verifiedNote": "机构主页，本次已实测可访问",
+   "basis": "本次采集自该媒体公开报道 1 条",
+   "contact": "https://beninwebtv.com（机构主页）",
+   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
+  },
+  {
+   "name": "research.diis.dk 编辑部",
+   "type": "媒体机构",
+   "role": "报道发布方（编辑部）",
+   "org": "research.diis.dk",
+   "country": [
+    "af"
+   ],
+   "profiles": [
+    {
+     "platform": "news",
+     "url": "https://research.diis.dk",
+     "handle": ""
+    }
+   ],
+   "items": 1,
+   "topics": [],
+   "roleHint": "",
+   "verified": true,
+   "verifiedNote": "机构主页，本次已实测可访问",
+   "basis": "本次采集自该媒体公开报道 1 条",
+   "contact": "https://research.diis.dk（机构主页）",
    "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
   },
   {
@@ -10216,30 +9888,6 @@ window.SITE_DATA = {
    "basis": "本次采集自该媒体公开报道 1 条",
    "contact": "https://ewtnnews.com（机构主页）",
    "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
-  },
-  {
-   "name": "GhanaWeb（加纳） 编辑部",
-   "type": "媒体机构",
-   "role": "报道发布方（编辑部）",
-   "org": "GhanaWeb（加纳）",
-   "country": [
-    "gh"
-   ],
-   "profiles": [
-    {
-     "platform": "news",
-     "url": "https://www.ghanaweb.com/",
-     "handle": ""
-    }
-   ],
-   "items": 1,
-   "topics": [],
-   "roleHint": "",
-   "verified": true,
-   "verifiedNote": "机构主页，本次已实测可访问",
-   "basis": "本次采集自该媒体公开报道 1 条",
-   "contact": "https://www.ghanaweb.com/（机构主页）",
-   "duty": "该媒体的编辑部，负责加纳等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
   },
   {
    "name": "opemsuo.com 编辑部",
@@ -10359,6 +10007,30 @@ window.SITE_DATA = {
    "verifiedNote": "机构主页，本次已实测可访问",
    "basis": "本次采集自该媒体公开报道 1 条",
    "contact": "https://tass.com（机构主页）",
+   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
+  },
+  {
+   "name": "finance.yahoo.com 编辑部",
+   "type": "媒体机构",
+   "role": "报道发布方（编辑部）",
+   "org": "finance.yahoo.com",
+   "country": [
+    "af"
+   ],
+   "profiles": [
+    {
+     "platform": "news",
+     "url": "https://finance.yahoo.com",
+     "handle": ""
+    }
+   ],
+   "items": 1,
+   "topics": [],
+   "roleHint": "",
+   "verified": true,
+   "verifiedNote": "机构主页，本次已实测可访问",
+   "basis": "本次采集自该媒体公开报道 1 条",
+   "contact": "https://finance.yahoo.com（机构主页）",
    "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
   },
   {
@@ -10506,6 +10178,30 @@ window.SITE_DATA = {
    "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
   },
   {
+   "name": "Le Sahel（尼日尔官方报·法语） 编辑部",
+   "type": "媒体机构",
+   "role": "报道发布方（编辑部）",
+   "org": "Le Sahel（尼日尔官方报·法语）",
+   "country": [
+    "ne"
+   ],
+   "profiles": [
+    {
+     "platform": "news",
+     "url": "https://www.lesahel.org/",
+     "handle": ""
+    }
+   ],
+   "items": 1,
+   "topics": [],
+   "roleHint": "",
+   "verified": true,
+   "verifiedNote": "机构主页，本次已实测可访问",
+   "basis": "本次采集自该媒体公开报道 1 条",
+   "contact": "https://www.lesahel.org/（机构主页）",
+   "duty": "该媒体的编辑部，负责尼日尔等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
+  },
+  {
    "name": "eagleintelreports.com 编辑部",
    "type": "媒体机构",
    "role": "报道发布方（编辑部）",
@@ -10527,6 +10223,30 @@ window.SITE_DATA = {
    "verifiedNote": "机构主页，本次已实测可访问",
    "basis": "本次采集自该媒体公开报道 1 条",
    "contact": "https://eagleintelreports.com（机构主页）",
+   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
+  },
+  {
+   "name": "bloomberg.com 编辑部",
+   "type": "媒体机构",
+   "role": "报道发布方（编辑部）",
+   "org": "bloomberg.com",
+   "country": [
+    "af"
+   ],
+   "profiles": [
+    {
+     "platform": "news",
+     "url": "https://bloomberg.com",
+     "handle": ""
+    }
+   ],
+   "items": 1,
+   "topics": [],
+   "roleHint": "",
+   "verified": true,
+   "verifiedNote": "机构主页，本次已实测可访问",
+   "basis": "本次采集自该媒体公开报道 1 条",
+   "contact": "https://bloomberg.com（机构主页）",
    "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
   },
   {
@@ -10623,558 +10343,6 @@ window.SITE_DATA = {
    "verifiedNote": "机构主页，本次已实测可访问",
    "basis": "本次采集自该媒体公开报道 1 条",
    "contact": "https://myanmarembassy.com（机构主页）",
-   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
-  },
-  {
-   "name": "theheraldghana.com 编辑部",
-   "type": "媒体机构",
-   "role": "报道发布方（编辑部）",
-   "org": "theheraldghana.com",
-   "country": [
-    "af"
-   ],
-   "profiles": [
-    {
-     "platform": "news",
-     "url": "https://theheraldghana.com",
-     "handle": ""
-    }
-   ],
-   "items": 1,
-   "topics": [],
-   "roleHint": "",
-   "verified": true,
-   "verifiedNote": "机构主页，本次已实测可访问",
-   "basis": "本次采集自该媒体公开报道 1 条",
-   "contact": "https://theheraldghana.com（机构主页）",
-   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
-  },
-  {
-   "name": "magzter.com 编辑部",
-   "type": "媒体机构",
-   "role": "报道发布方（编辑部）",
-   "org": "magzter.com",
-   "country": [
-    "af"
-   ],
-   "profiles": [
-    {
-     "platform": "news",
-     "url": "https://magzter.com",
-     "handle": ""
-    }
-   ],
-   "items": 1,
-   "topics": [],
-   "roleHint": "",
-   "verified": true,
-   "verifiedNote": "机构主页，本次已实测可访问",
-   "basis": "本次采集自该媒体公开报道 1 条",
-   "contact": "https://magzter.com（机构主页）",
-   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
-  },
-  {
-   "name": "espn.com 编辑部",
-   "type": "媒体机构",
-   "role": "报道发布方（编辑部）",
-   "org": "espn.com",
-   "country": [
-    "af"
-   ],
-   "profiles": [
-    {
-     "platform": "news",
-     "url": "https://espn.com",
-     "handle": ""
-    }
-   ],
-   "items": 1,
-   "topics": [],
-   "roleHint": "",
-   "verified": true,
-   "verifiedNote": "机构主页，本次已实测可访问",
-   "basis": "本次采集自该媒体公开报道 1 条",
-   "contact": "https://espn.com（机构主页）",
-   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
-  },
-  {
-   "name": "The Nation（尼日利亚） 编辑部",
-   "type": "媒体机构",
-   "role": "报道发布方（编辑部）",
-   "org": "The Nation（尼日利亚）",
-   "country": [
-    "ng"
-   ],
-   "profiles": [
-    {
-     "platform": "news",
-     "url": "https://thenationonlineng.net/",
-     "handle": ""
-    }
-   ],
-   "items": 1,
-   "topics": [],
-   "roleHint": "",
-   "verified": true,
-   "verifiedNote": "机构主页，本次已实测可访问",
-   "basis": "本次采集自该媒体公开报道 1 条",
-   "contact": "https://thenationonlineng.net/（机构主页）",
-   "duty": "该媒体的编辑部，负责尼日利亚等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
-  },
-  {
-   "name": "straitstimes.com 编辑部",
-   "type": "媒体机构",
-   "role": "报道发布方（编辑部）",
-   "org": "straitstimes.com",
-   "country": [
-    "af"
-   ],
-   "profiles": [
-    {
-     "platform": "news",
-     "url": "https://straitstimes.com",
-     "handle": ""
-    }
-   ],
-   "items": 1,
-   "topics": [],
-   "roleHint": "",
-   "verified": true,
-   "verifiedNote": "机构主页，本次已实测可访问",
-   "basis": "本次采集自该媒体公开报道 1 条",
-   "contact": "https://straitstimes.com（机构主页）",
-   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
-  },
-  {
-   "name": "asiae.co.kr 编辑部",
-   "type": "媒体机构",
-   "role": "报道发布方（编辑部）",
-   "org": "asiae.co.kr",
-   "country": [
-    "af"
-   ],
-   "profiles": [
-    {
-     "platform": "news",
-     "url": "https://asiae.co.kr",
-     "handle": ""
-    }
-   ],
-   "items": 1,
-   "topics": [],
-   "roleHint": "",
-   "verified": true,
-   "verifiedNote": "机构主页，本次已实测可访问",
-   "basis": "本次采集自该媒体公开报道 1 条",
-   "contact": "https://asiae.co.kr（机构主页）",
-   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
-  },
-  {
-   "name": "foxnews.com 编辑部",
-   "type": "媒体机构",
-   "role": "报道发布方（编辑部）",
-   "org": "foxnews.com",
-   "country": [
-    "af"
-   ],
-   "profiles": [
-    {
-     "platform": "news",
-     "url": "https://foxnews.com",
-     "handle": ""
-    }
-   ],
-   "items": 1,
-   "topics": [],
-   "roleHint": "",
-   "verified": true,
-   "verifiedNote": "机构主页，本次已实测可访问",
-   "basis": "本次采集自该媒体公开报道 1 条",
-   "contact": "https://foxnews.com（机构主页）",
-   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
-  },
-  {
-   "name": "atlanticcouncil.org 编辑部",
-   "type": "媒体机构",
-   "role": "报道发布方（编辑部）",
-   "org": "atlanticcouncil.org",
-   "country": [
-    "af"
-   ],
-   "profiles": [
-    {
-     "platform": "news",
-     "url": "https://atlanticcouncil.org",
-     "handle": ""
-    }
-   ],
-   "items": 1,
-   "topics": [],
-   "roleHint": "",
-   "verified": true,
-   "verifiedNote": "机构主页，本次已实测可访问",
-   "basis": "本次采集自该媒体公开报道 1 条",
-   "contact": "https://atlanticcouncil.org（机构主页）",
-   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
-  },
-  {
-   "name": "gmfus.org 编辑部",
-   "type": "媒体机构",
-   "role": "报道发布方（编辑部）",
-   "org": "gmfus.org",
-   "country": [
-    "af"
-   ],
-   "profiles": [
-    {
-     "platform": "news",
-     "url": "https://gmfus.org",
-     "handle": ""
-    }
-   ],
-   "items": 1,
-   "topics": [],
-   "roleHint": "",
-   "verified": true,
-   "verifiedNote": "机构主页，本次已实测可访问",
-   "basis": "本次采集自该媒体公开报道 1 条",
-   "contact": "https://gmfus.org（机构主页）",
-   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
-  },
-  {
-   "name": "chinaglobalsouth.com 编辑部",
-   "type": "媒体机构",
-   "role": "报道发布方（编辑部）",
-   "org": "chinaglobalsouth.com",
-   "country": [
-    "af"
-   ],
-   "profiles": [
-    {
-     "platform": "news",
-     "url": "https://chinaglobalsouth.com",
-     "handle": ""
-    }
-   ],
-   "items": 1,
-   "topics": [],
-   "roleHint": "",
-   "verified": true,
-   "verifiedNote": "机构主页，本次已实测可访问",
-   "basis": "本次采集自该媒体公开报道 1 条",
-   "contact": "https://chinaglobalsouth.com（机构主页）",
-   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
-  },
-  {
-   "name": "globalpetrolprices.com 编辑部",
-   "type": "媒体机构",
-   "role": "报道发布方（编辑部）",
-   "org": "globalpetrolprices.com",
-   "country": [
-    "af"
-   ],
-   "profiles": [
-    {
-     "platform": "news",
-     "url": "https://globalpetrolprices.com",
-     "handle": ""
-    }
-   ],
-   "items": 1,
-   "topics": [],
-   "roleHint": "",
-   "verified": true,
-   "verifiedNote": "机构主页，本次已实测可访问",
-   "basis": "本次采集自该媒体公开报道 1 条",
-   "contact": "https://globalpetrolprices.com（机构主页）",
-   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
-  },
-  {
-   "name": "vortexa.com 编辑部",
-   "type": "媒体机构",
-   "role": "报道发布方（编辑部）",
-   "org": "vortexa.com",
-   "country": [
-    "af"
-   ],
-   "profiles": [
-    {
-     "platform": "news",
-     "url": "https://vortexa.com",
-     "handle": ""
-    }
-   ],
-   "items": 1,
-   "topics": [],
-   "roleHint": "",
-   "verified": true,
-   "verifiedNote": "机构主页，本次已实测可访问",
-   "basis": "本次采集自该媒体公开报道 1 条",
-   "contact": "https://vortexa.com（机构主页）",
-   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
-  },
-  {
-   "name": "modernghana.com 编辑部",
-   "type": "媒体机构",
-   "role": "报道发布方（编辑部）",
-   "org": "modernghana.com",
-   "country": [
-    "af"
-   ],
-   "profiles": [
-    {
-     "platform": "news",
-     "url": "https://modernghana.com",
-     "handle": ""
-    }
-   ],
-   "items": 1,
-   "topics": [],
-   "roleHint": "",
-   "verified": true,
-   "verifiedNote": "机构主页，本次已实测可访问",
-   "basis": "本次采集自该媒体公开报道 1 条",
-   "contact": "https://modernghana.com（机构主页）",
-   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
-  },
-  {
-   "name": "world-nuclear-news.org 编辑部",
-   "type": "媒体机构",
-   "role": "报道发布方（编辑部）",
-   "org": "world-nuclear-news.org",
-   "country": [
-    "af"
-   ],
-   "profiles": [
-    {
-     "platform": "news",
-     "url": "https://world-nuclear-news.org",
-     "handle": ""
-    }
-   ],
-   "items": 1,
-   "topics": [],
-   "roleHint": "",
-   "verified": true,
-   "verifiedNote": "机构主页，本次已实测可访问",
-   "basis": "本次采集自该媒体公开报道 1 条",
-   "contact": "https://world-nuclear-news.org（机构主页）",
-   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
-  },
-  {
-   "name": "sjearthquakes.com 编辑部",
-   "type": "媒体机构",
-   "role": "报道发布方（编辑部）",
-   "org": "sjearthquakes.com",
-   "country": [
-    "af"
-   ],
-   "profiles": [
-    {
-     "platform": "news",
-     "url": "https://sjearthquakes.com",
-     "handle": ""
-    }
-   ],
-   "items": 1,
-   "topics": [],
-   "roleHint": "",
-   "verified": true,
-   "verifiedNote": "机构主页，本次已实测可访问",
-   "basis": "本次采集自该媒体公开报道 1 条",
-   "contact": "https://sjearthquakes.com（机构主页）",
-   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
-  },
-  {
-   "name": "turkiyetoday.com 编辑部",
-   "type": "媒体机构",
-   "role": "报道发布方（编辑部）",
-   "org": "turkiyetoday.com",
-   "country": [
-    "af"
-   ],
-   "profiles": [
-    {
-     "platform": "news",
-     "url": "https://turkiyetoday.com",
-     "handle": ""
-    }
-   ],
-   "items": 1,
-   "topics": [],
-   "roleHint": "",
-   "verified": true,
-   "verifiedNote": "机构主页，本次已实测可访问",
-   "basis": "本次采集自该媒体公开报道 1 条",
-   "contact": "https://turkiyetoday.com（机构主页）",
-   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
-  },
-  {
-   "name": "news.radioalgerie.dz 编辑部",
-   "type": "媒体机构",
-   "role": "报道发布方（编辑部）",
-   "org": "news.radioalgerie.dz",
-   "country": [
-    "af"
-   ],
-   "profiles": [
-    {
-     "platform": "news",
-     "url": "https://news.radioalgerie.dz",
-     "handle": ""
-    }
-   ],
-   "items": 1,
-   "topics": [],
-   "roleHint": "",
-   "verified": true,
-   "verifiedNote": "机构主页，本次已实测可访问",
-   "basis": "本次采集自该媒体公开报道 1 条",
-   "contact": "https://news.radioalgerie.dz（机构主页）",
-   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
-  },
-  {
-   "name": "live.euronext.com 编辑部",
-   "type": "媒体机构",
-   "role": "报道发布方（编辑部）",
-   "org": "live.euronext.com",
-   "country": [
-    "af"
-   ],
-   "profiles": [
-    {
-     "platform": "news",
-     "url": "https://live.euronext.com",
-     "handle": ""
-    }
-   ],
-   "items": 1,
-   "topics": [],
-   "roleHint": "",
-   "verified": true,
-   "verifiedNote": "机构主页，本次已实测可访问",
-   "basis": "本次采集自该媒体公开报道 1 条",
-   "contact": "https://live.euronext.com（机构主页）",
-   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
-  },
-  {
-   "name": "clashreport.com 编辑部",
-   "type": "媒体机构",
-   "role": "报道发布方（编辑部）",
-   "org": "clashreport.com",
-   "country": [
-    "af"
-   ],
-   "profiles": [
-    {
-     "platform": "news",
-     "url": "https://clashreport.com",
-     "handle": ""
-    }
-   ],
-   "items": 1,
-   "topics": [],
-   "roleHint": "",
-   "verified": true,
-   "verifiedNote": "机构主页，本次已实测可访问",
-   "basis": "本次采集自该媒体公开报道 1 条",
-   "contact": "https://clashreport.com（机构主页）",
-   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
-  },
-  {
-   "name": "capitalfm.africa 编辑部",
-   "type": "媒体机构",
-   "role": "报道发布方（编辑部）",
-   "org": "capitalfm.africa",
-   "country": [
-    "af"
-   ],
-   "profiles": [
-    {
-     "platform": "news",
-     "url": "https://capitalfm.africa",
-     "handle": ""
-    }
-   ],
-   "items": 1,
-   "topics": [],
-   "roleHint": "",
-   "verified": true,
-   "verifiedNote": "机构主页，本次已实测可访问",
-   "basis": "本次采集自该媒体公开报道 1 条",
-   "contact": "https://capitalfm.africa（机构主页）",
-   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
-  },
-  {
-   "name": "gmanetwork.com 编辑部",
-   "type": "媒体机构",
-   "role": "报道发布方（编辑部）",
-   "org": "gmanetwork.com",
-   "country": [
-    "af"
-   ],
-   "profiles": [
-    {
-     "platform": "news",
-     "url": "https://gmanetwork.com",
-     "handle": ""
-    }
-   ],
-   "items": 1,
-   "topics": [],
-   "roleHint": "",
-   "verified": true,
-   "verifiedNote": "机构主页，本次已实测可访问",
-   "basis": "本次采集自该媒体公开报道 1 条",
-   "contact": "https://gmanetwork.com（机构主页）",
-   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
-  },
-  {
-   "name": "atalayar.com 编辑部",
-   "type": "媒体机构",
-   "role": "报道发布方（编辑部）",
-   "org": "atalayar.com",
-   "country": [
-    "af"
-   ],
-   "profiles": [
-    {
-     "platform": "news",
-     "url": "https://atalayar.com",
-     "handle": ""
-    }
-   ],
-   "items": 1,
-   "topics": [],
-   "roleHint": "",
-   "verified": true,
-   "verifiedNote": "机构主页，本次已实测可访问",
-   "basis": "本次采集自该媒体公开报道 1 条",
-   "contact": "https://atalayar.com（机构主页）",
-   "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
-  },
-  {
-   "name": "mining.com.au 编辑部",
-   "type": "媒体机构",
-   "role": "报道发布方（编辑部）",
-   "org": "mining.com.au",
-   "country": [
-    "af"
-   ],
-   "profiles": [
-    {
-     "platform": "news",
-     "url": "https://mining.com.au",
-     "handle": ""
-    }
-   ],
-   "items": 1,
-   "topics": [],
-   "roleHint": "",
-   "verified": true,
-   "verifiedNote": "机构主页，本次已实测可访问",
-   "basis": "本次采集自该媒体公开报道 1 条",
-   "contact": "https://mining.com.au（机构主页）",
    "duty": "该媒体的编辑部，负责非洲整体等国家与地区政治、经济、安全、能源、矿产领域新闻的采访、编辑与发布；本次采集到其公开报道。"
   }
  ],

@@ -2,10 +2,17 @@
  "success": true,
  "results": [
   {
-   "title": "The China Africa Project on Facebook: \"Niger’s $5 billion oil dispute with China’s CNPC has escalated into sanctions, withdrawn oilfield ri…\"",
-   "url": "https://www.facebook.com/ChinaAfricaProject/posts/nigers-5-billion-oil-dispute-with-chinas-cnpc-has-escalated-into-sanctions-withd/1592871739535421",
-   "snippet": "# The China Africa Project on Facebook: \"Niger’s $5 billion oil dispute with China’s CNPC has escalated into sanctions, withdrawn oilfield ri…\"\n\nNiger’s $5 billion oil dispute with China’s CNPC has escalated into sanctions, withdrawn oilfield rights, and pipeline charges, as Niamey pushes to reclaim control over its petroleum revenues and resources. [...] \n- Author: The China Africa Project\n- Post",
-   "published": "Sun, 06 Dec 2026 16:01:33 GMT",
+   "title": "Niamey Presses Suppliers Over Cooking Gas | The Rio Times",
+   "url": "https://www.riotimesonline.com/niger-cooking-gas-shortage-sonidep-suppliers",
+   "snippet": "NigerAfrica\n\n# Niamey Presses Suppliers Over Cooking Gas\n\nCooking gas is cheap by law in Niger, but part of it must be bought abroad. Suppliers say the fixed contract price no longer works.\n\nStreet vendors and carts on a market street in Niamey\n\nEnergy: Niger\n\nNiamey’s state petroleum products company, SONIDEP, pressed its gas suppliers on Monday, 7 December, according to national broadcaster RTN.",
+   "published": "Tue, 08 Dec 2026 23:36:38 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "NIAMEY: SONIDEP AND ITS PARTNERS MEET TO SECURE GAS SUPPLY",
+   "url": "https://www.youtube.com/watch?v=PviBJ5tB6KQ",
+   "snippet": "# NIAMEY: SONIDEP AND ITS PARTNERS MEET TO SECURE GAS SUPPLY\n## Transcript\nLe gaz domestique se fait rare par endroit depuis quelques temps au Niger une tension sur le marché qui inquiète les ménages. Pour y faire face, la société nigérienne de pétrole sonidep a réuni ce lundi 7 décembre 2026 à Niamé ses fournisseurs de gaz de pétrole liquéfié GPL. L'objectif est de faire le point sur l'exécution ",
+   "published": "Tue, 08 Dec 2026 00:00:00 GMT",
    "source": "tavily"
   },
   {
@@ -19,14 +26,21 @@
    "title": "Niger Gasoline prices, liter, 07-Dec-2026",
    "url": "https://www.globalpetrolprices.com/Niger/gasoline_prices",
    "snippet": "Niger: The price of octane-95 gasoline is 499 CFA Franc (west) per liter. For comparison, the average price of gasoline in the world for this period is 880.19",
-   "published": "Mon, 07 Dec 2026 08:00:00 GMT",
+   "published": "Mon, 07 Dec 2026 04:00:00 GMT",
    "source": "tavily"
   },
   {
    "title": "Niger Diesel prices, liter, 07-Dec-2026",
    "url": "https://www.globalpetrolprices.com/Niger/diesel_prices",
    "snippet": "Niger: The price of diesel is 618 CFA Franc (west) per litre. For comparison, the average price of diesel in the world for this period is 942.32 CFA Franc",
-   "published": "Mon, 07 Dec 2026 08:00:00 GMT",
+   "published": "Mon, 07 Dec 2026 04:00:00 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "Niger two thirds of SONIDEP's gas orders remain to be delivered",
+   "url": "https://beninwebtv.com/en/niger-two-thirds-of-sonideps-gas-orders-remain-to-be-delivered",
+   "snippet": "The Nigerien Petroleum Company (SONIDEP) had received only 18,198 tonnes of liquefied petroleum gas out of the 54,952 tonnes ordered under 43 import contracts",
+   "published": "Wed, 09 Dec 2026 04:00:00 GMT",
    "source": "tavily"
   }
  ],

@@ -1,14 +1,6 @@
 {
  "success": true,
- "results": [
-  {
-   "title": "Những Việt kiều trở về từ Thung lũng Silicon để xây dựng AI hiểu người Việt",
-   "url": "https://tuoitre.vn/nhung-viet-kieu-tro-ve-tu-thung-lung-silicon-de-xay-dung-ai-hieu-nguoi-viet-100261209210626406.htm",
-   "content": "Với niềm tin người Việt có thể làm những điều lớn lao, những trí thức Việt kiều của AI for Vietnam đã trở về, tình nguyện xây dựng cơ sở dữ liệu giúp AI hiểu ngôn ngữ, văn hóa Việt, góp phần làm chủ AI và giải quyết các bài toán trong nước.",
-   "published_date": "12/10/2026 12:45:00 PM",
-   "score": 0.6
-  }
- ],
+ "results": [],
  "engine": "rss",
  "_tag": "rss_tuoitre",
  "_query": "https://tuoitre.vn/rss/tin-moi-nhat.rss",
