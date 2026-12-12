@@ -2,6 +2,34 @@
  "success": true,
  "results": [
   {
+   "title": "Catalan independence leader arrives in Spain after nine-year exile",
+   "url": "https://www.rapporteur.com/news/catalan-independence-leader-arrives-in-spain-after-nine-year-exile/",
+   "content": "Both the Vox and PP leaders are bitterly opposed to Catalonia gaining independence",
+   "published_date": "Sat, 12 Dec 2026 10:10:24 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Hundreds injured, evacuations ordered after blasts near Belgrade",
+   "url": "https://www.rapporteur.com/news/hundreds-injured-evacuations-ordered-after-blasts-near-belgrade/",
+   "content": "All nearby hospitals have been mobilised, the health ministry said.",
+   "published_date": "Sat, 12 Dec 2026 09:35:13 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "EU carbon price reform endgame talks break down",
+   "url": "https://www.rapporteur.com/news/eu-carbon-price-reform-endgame-talks-break-down/",
+   "content": "Efforts to forge a compromise ended in acrimony as a blocking minority held firm",
+   "published_date": "Sat, 12 Dec 2026 07:18:37 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "ECONOMY BRIEF: Will ‘Made in Europe’ be made in China?",
+   "url": "https://www.rapporteur.com/news/economy-brief-will-made-in-europe-be-made-in-china/",
+   "content": "French-led efforts to revitalise EU manufacturing risk worsening the bloc's industrial malaise",
+   "published_date": "Sat, 12 Dec 2026 07:00:48 +0000",
+   "score": 0.6
+  },
+  {
    "title": "Council, Parliament hold fresh votes on privacy watchdog",
    "url": "https://www.rapporteur.com/news/council-parliament-hold-fresh-votes-on-privacy-watchdog/",
    "content": "The two institutions have been deadlocked over the appointment since 2024",
@@ -16,7 +44,7 @@
    "score": 0.6
   },
   {
-   "title": "Russia hits Ukraine buses, killing 25, as car bomb in Kyiv kills army figures",
+   "title": "Bus strikes kill 25 in Ukraine, as holiday truce takes shape",
    "url": "https://www.rapporteur.com/news/russia-hits-ukraine-buses-killing-25-as-car-bomb-in-kyiv-kills-army-figures/",
    "content": "A car bombing rocked the Ukrainian capital Kyiv, killing four people including senior military figures",
    "published_date": "Fri, 11 Dec 2026 15:50:07 +0000",
@@ -181,34 +209,6 @@
    "url": "https://www.rapporteur.com/news/ministers-push-back-on-reopening-ets-2-in-carbon-price-endgame/",
    "content": "Warsaw insists the fuel carbon price must be disarmed in crunch talks",
    "published_date": "Fri, 11 Dec 2026 10:14:09 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Von der Leyen urges EU ‘reset’ with new Israeli government",
-   "url": "https://www.rapporteur.com/news/von-der-leyen-urges-eu-reset-with-new-israeli-government/",
-   "content": "Gadi Eisenkot's minority coalition wants to improve Israel's battered international standing",
-   "published_date": "Fri, 11 Dec 2026 09:00:05 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "FIREPOWER: The deserter among us",
-   "url": "https://www.rapporteur.com/news/firepower-the-deserter-among-us/",
-   "content": "In today's edition: MFF delay, Mistral, defence innovation",
-   "published_date": "Fri, 11 Dec 2026 08:38:35 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "THE HACK: TikTok submits addictive design plan",
-   "url": "https://www.rapporteur.com/news/the-hack-tiktok-submits-addictive-design-plan/",
-   "content": "In today's edition: Eutelsat, telecom reform, Mistral push",
-   "published_date": "Fri, 11 Dec 2026 08:35:45 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "VOLTAGE: Carbon market talks crunch time",
-   "url": "https://www.rapporteur.com/news/voltage-carbon-market-talks-crunch-time/",
-   "content": "In today's edition: nuclear goals, Russian oil ban, PFAS",
-   "published_date": "Fri, 11 Dec 2026 08:30:00 +0000",
    "score": 0.6
   }
  ],

@@ -2,6 +2,13 @@
  "success": true,
  "results": [
   {
+   "title": "Putin Agrees to Holiday Ceasefire in Ukraine",
+   "url": "https://www.themoscowtimes.com/2026/12/11/putin-agrees-to-holiday-ceasefire-in-ukraine-a812512",
+   "content": "Donald Trump said he and the Kremlin leader also finalized a major prisoner exchange that was agreed to during previous peace talks.",
+   "published_date": "Fri, 11 Dec 2026 17:53:04 GMT",
+   "score": 0.6
+  },
+  {
    "title": "Russians Face Residency Hurdles in Armenia After Launch of New Migration Portal",
    "url": "https://www.themoscowtimes.com/2026/12/11/russians-face-residency-hurdles-in-armenia-after-launch-of-new-migration-portal-a812510",
    "content": "Armenia, along with Georgia and Kazakhstan, has been a major destination for Russians who left the country after Moscow launched its full-scale invasion of Ukraine in 2022.",
@@ -202,13 +209,6 @@
    "url": "https://www.themoscowtimes.com/2026/12/07/putin-authorizes-state-takeover-of-private-data-centers-that-fail-to-reserve-a812470",
    "content": "The order comes after Ukrainian drone strikes hit Russian data centers including facilities operated by Yandex, Sberbank and VK.",
    "published_date": "Mon, 07 Dec 2026 17:20:46 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Europe Is Ready For Peace Talks But Russia Isn’t, Rutte Tells MT",
-   "url": "https://www.themoscowtimes.com/2026/12/07/europe-is-ready-for-peace-talks-but-russia-isn-t-rutte-tells-mt-a812469",
-   "content": "“Any platform requires a two-way street. There is no two-way street. Russia is not there,” the NATO secretary general said.",
-   "published_date": "Mon, 07 Dec 2026 16:40:07 GMT",
    "score": 0.6
   }
  ],
