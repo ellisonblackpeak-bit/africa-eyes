@@ -2,10 +2,59 @@
  "success": true,
  "results": [
   {
+   "title": "Burnham says he will try to confront Putin over video call at G20",
+   "url": "https://www.politico.eu/article/andy-burnham-uk-says-he-will-try-to-confront-putin-over-video-call-g20/",
+   "content": "The British prime minister told reporters that if the Russian leader makes an appearance on a video call, he won't walk out of the room — despite the UK's non-engagement policy with Russia.",
+   "published_date": "Sun, 13 Dec 2026 20:01:00 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "France’s Lisnard takes aim at Macron’s heirs — and the EU — in first major campaign rally",
+   "url": "https://www.politico.eu/article/france-david-lisnard-takes-aim-at-macron-heirs-and-eu-first-major-campaign-rally/",
+   "content": "The Cannes mayor spoke about immigration and reducing the size of the state, and drew loud cheers by ripping off an EU-mandated cap attached to a water bottle.",
+   "published_date": "Sun, 13 Dec 2026 18:43:49 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Von der Leyen: Europe ‘ready to reset’ with Israel’s new government",
+   "url": "https://www.politico.eu/article/von-der-leyen-europe-ready-to-reset-with-israels-new-government/",
+   "content": "The Commission president said the plans announced by Israel's new government \"will contribute both to lasting peace and stability for the entire region.\"",
+   "published_date": "Sun, 13 Dec 2026 17:46:47 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Le Pen pushes for further delay to EU budget talks",
+   "url": "https://www.politico.eu/article/marine-le-pen-delay-eu-budget/",
+   "content": "French President Emmanuel Macron must leave responsibility for approving the budget to his successor, the far-right presidential candidate said Sunday.",
+   "published_date": "Sun, 13 Dec 2026 15:25:04 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Deal with Greens clears possible ‘path to victory’ in French election, says Mélenchon",
+   "url": "https://www.politico.eu/article/deal-greens-path-victory-france-election-jean-luc-melenchon/",
+   "content": "Green members voted to support the far-left veteran's candidacy in the French presidential election, the party announced Sunday.",
+   "published_date": "Sun, 13 Dec 2026 14:03:30 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Commission must be ‘put back in its place,’ says France’s Lisnard",
+   "url": "https://www.politico.eu/article/european-commission-david-lisnard-france-president-election/",
+   "content": "The Cannes mayor had some strong words for the European Commission ahead of his presidential campaign rally in Lyon Sunday.",
+   "published_date": "Sun, 13 Dec 2026 10:42:11 +0000",
+   "score": 0.6
+  },
+  {
    "title": "Security Sunday: AfD an der Macht – ein Risiko für Deutschlands Sicherheit? Mit Peter Neumann",
    "url": "https://www.politico.eu/podcast/berlin-playbook-podcast/security-sunday-afd-an-der-macht-ein-risiko-fur-deutschlands-sicherheit-mit-peter-neumann/",
    "content": "Das Szenario einer Machtübernahme durch Ulrich Siegmund löst bei internationalen Geheimdiensten höchste Alarmbereitschaft aus. Wenn eine als gesichert rechtsextrem eingestufte Partei Zugang zum Sicherheitsapparat erhält, steht die Kooperation mit ausländischen Partnern massiv auf dem Spiel. Sicherheitsexperte Peter Neumann vom King’s College London analysiert die Konsequenzen für die Spionageabwehr und den Verfassungsschutz. Er erklärt, was Deutschland […]",
    "published_date": "Sun, 13 Dec 2026 04:30:00 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Robots will rule the battlefield, says Ukraine’s former defense minister",
+   "url": "https://www.politico.eu/article/robots-rule-battlefield-ukraine-former-defense-minister-mykhailo-fedorov/",
+   "content": "Mykhailo Fedorov also said he was not speaking \"at all\" with Volodymyr Zelenskyy, a few months after the Ukrainian president ousted him.",
+   "published_date": "Sun, 13 Dec 2026 03:00:00 +0000",
    "score": 0.6
   },
   {
@@ -20,55 +69,6 @@
    "url": "https://www.politico.eu/podcast/berlin-playbook-podcast/die-afd-regiert-und-die-ara-schwesig-beginnt-mit-rasmus-buchsteiner/",
    "content": "Ein roter Machtkampf auf offener Bühne: Manuela Schwesig greift nach dem SPD-Vorsitz, doch der Platz an ihrer Seite wird zum Ränkespiel. Während Lars Klingbeil parteiintern bereits abgeschrieben scheint, bringt sich Hubertus Heil als Favorit in Stellung. Wer überlebt das niedersächsische Duell um die Parteispitze? Das Ringen um den Posten bedroht unmittelbar die Handlungsfähigkeit der Koalition. […]",
    "published_date": "Sat, 12 Dec 2026 13:04:38 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Trump wants Poland in the G20. Russia is standing in the way.",
-   "url": "https://www.politico.eu/article/trump-wants-poland-in-the-g20-russia-is-standing-in-the-way/",
-   "content": "Warsaw is courting skeptical emerging powers as it seeks a permanent place among the world’s leading economies.",
-   "published_date": "Sat, 12 Dec 2026 11:44:56 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Belgian PM De Wever resigns as budget stalemate fractures coalition",
-   "url": "https://www.politico.eu/article/belgium-prime-minister-bart-de-wever-government-resignation-budget/",
-   "content": "King Philippe asked Bart de Wever to carry on as caretaker.",
-   "published_date": "Sat, 12 Dec 2026 11:32:43 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "At least 1,600 injured, 11 killed by blast at Serbian explosives factory",
-   "url": "https://www.politico.eu/article/explosion-factory-serbia-prva-iskra/",
-   "content": "“There is hardly a house that hasn't been damaged” in the town of Barič, near Belgrade, a Serbian official said.",
-   "published_date": "Sat, 12 Dec 2026 10:48:55 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Sánchez passes poisoned EU budget chalice to Feijóo",
-   "url": "https://www.politico.eu/article/sanchez-passes-poisoned-eu-budget-chalice-to-feijoo/",
-   "content": "Spain's incoming right-wing administration is fuming about the way that Pedro Sánchez's outgoing Socialists passed over an unpopular EU budget decision.",
-   "published_date": "Sat, 12 Dec 2026 03:00:00 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Le Pen doesn’t want to speak English. Will she have a choice?",
-   "url": "https://www.politico.eu/article/former-diplomats-split-over-le-pens-vow-to-shun-english/",
-   "content": "The far-right front-runner's refusal to learn English draws on an old French tradition. Diplomats are divided over what it would cost Paris.",
-   "published_date": "Sat, 12 Dec 2026 03:00:00 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "France’s Mélenchon still eyes quick NATO exit despite deal with Greens",
-   "url": "https://www.politico.eu/article/natos-withdrawal-remains-melenchons-priority-despite-his-alliance-with-the-greens/",
-   "content": "Green Party members are currently voting on whether to endorse Mélenchon’s campaign.",
-   "published_date": "Fri, 11 Dec 2026 21:08:28 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Comment David Lisnard a explosé sur les réseaux sociaux",
-   "url": "https://www.politico.eu/article/comment-david-lisnard-a-explose-sur-les-reseaux-sociaux/",
-   "content": "Si les militants lisnardiens se sont pour beaucoup organisés spontanément, le parti du maire de Cannes a su en profiter et les soutenir.",
-   "published_date": "Fri, 11 Dec 2026 18:00:05 +0000",
    "score": 0.6
   }
  ],

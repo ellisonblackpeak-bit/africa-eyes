@@ -2,6 +2,20 @@
  "success": true,
  "results": [
   {
+   "title": "Masu adawa da gwamnatin Eisenkot sun yi zanga-zanga a Isra'ila",
+   "url": "https://www.bbc.co.uk/hausa/live/cqly4x4edg35t?at_medium=RSS&at_campaign=rss",
+   "content": "Wannan shafi ne da ke kawo muku muhimman abubuwan da ke faruwa a Najeriya da ƙasashe maƙwafta da sauran sassan duniya na ranar Lahadi 13 ga watan Disamba, 2026",
+   "published_date": "",
+   "score": 0.6
+  },
+  {
+   "title": "Da gaske ne yawan wanka na lalata fata?",
+   "url": "https://www.bbc.com/hausa/articles/c6y4j9jk747ro?at_medium=RSS&at_campaign=rss",
+   "content": "Ƙwararriyar likitar fata a Birtaniya, Dakta Emma Wedgeworth, ta ce yawan wanka fiye da ƙima na iya lalata tsarin kariyar fata, lamarin da kan sa fata ta bushe tare da haifar da ƙaiƙayi ko kumburi.",
+   "published_date": "Sun, 13 Dec 2026 16:10:23 GMT",
+   "score": 0.6
+  },
+  {
    "title": "Munanan sace-sacen ɗalibai biyar a lokacin mulkin Tinubu",
    "url": "https://www.bbc.com/hausa/articles/cv2d9y680dk9o?at_medium=RSS&at_campaign=rss",
    "content": "Ko da yake hukumomi sun samu nasarar kuɓutar da wasu daga cikin waɗanda aka sace, ko kuma suka samu nasarar tsira, har yanzu akwai waɗanda suke hannun mas garkuwar.",
@@ -9,10 +23,10 @@
    "score": 0.6
   },
   {
-   "title": "Man Utd za ta ɗauko Verbruggen, Arsenal ta fara cinikin Yildiz",
-   "url": "https://www.bbc.com/hausa/articles/c6j9md4ypvy8o?at_medium=RSS&at_campaign=rss",
-   "content": "Manchester United na bibiyar mai tsaron ragar Brighton Bart Verbruggen, Juventus na zawarcin ɗanwasan Nottingham Forest Liam Delap, yayin da Arsenal ta fara tuntuɓa domin sayen ɗanwasan gaban Turkiyya Kenan Yildiz da ɗanwasan gaban Brazil Breno Sales.",
-   "published_date": "Sun, 13 Dec 2026 03:55:44 GMT",
+   "title": "Yadda aka yi amfani da kurciya wajen kwance bama-bamai a yaƙin duniya",
+   "url": "https://www.bbc.com/hausa/articles/ckqx57jr875go?at_medium=RSS&at_campaign=rss",
+   "content": "A lokacin Yaƙin Duniya na Biyu, Rundunar Sojin Ruwan Amurka na daga cikin hukumomin da suka yi aiki tuƙuru wajen ƙera makamai masu iya bin inda aka nufa da su, domin taimaka wa ƙasashen ƙawance su yi nasara a yaƙin.",
+   "published_date": "Sun, 13 Dec 2026 14:45:11 GMT",
    "score": 0.6
   },
   {
@@ -51,10 +65,10 @@
    "score": 0.6
   },
   {
-   "title": "''Yadda Netanyahu ya fara kitsa sake dawowa mulki''",
-   "url": "https://www.bbc.com/hausa/articles/cmde1j1g381ro?at_medium=RSS&at_campaign=rss",
-   "content": "Bayan shekaru da dama a siyasa, kalmar \"ba mu yi murabus ba, muna yaƙi\", har yanzu tana bayyana ra'ayinsa na son zuciya, in ji babban wakilin BBC na ƙasashen waje.",
-   "published_date": "Sat, 12 Dec 2026 03:58:59 GMT",
+   "title": "Sauke manhaja",
+   "url": "https://www.bbc.com/hausa/articles/c68xkyvg0n81o?at_medium=RSS&at_campaign=rss",
+   "content": "Mahnajar BBC World News za ta ba ku damar samun labaran duniya da na cikin gida da ɗumi-ɗumi.",
+   "published_date": "Tue, 29 Sep 2026 13:46:57 GMT",
    "score": 0.6
   },
   {
@@ -65,10 +79,10 @@
    "score": 0.6
   },
   {
-   "title": "Sauke manhaja",
-   "url": "https://www.bbc.com/hausa/articles/c68xkyvg0n81o?at_medium=RSS&at_campaign=rss",
-   "content": "Mahnajar BBC World News za ta ba ku damar samun labaran duniya da na cikin gida da ɗumi-ɗumi.",
-   "published_date": "Tue, 29 Sep 2026 13:46:57 GMT",
+   "title": "Man Utd za ta ɗauko Verbruggen, Arsenal ta fara cinikin Yildiz",
+   "url": "https://www.bbc.com/hausa/articles/c6j9md4ypvy8o?at_medium=RSS&at_campaign=rss",
+   "content": "Manchester United na bibiyar mai tsaron ragar Brighton Bart Verbruggen, Juventus na zawarcin ɗanwasan Nottingham Forest Liam Delap, yayin da Arsenal ta fara tuntuɓa domin sayen ɗanwasan gaban Turkiyya Kenan Yildiz da ɗanwasan gaban Brazil Breno Sales.",
+   "published_date": "Sun, 13 Dec 2026 03:55:44 GMT",
    "score": 0.6
   },
   {
@@ -93,17 +107,10 @@
    "score": 0.6
   },
   {
-   "title": "Man United na harin Udogie, Brighton na fuskantar cikas kan Cisse",
-   "url": "https://www.bbc.com/hausa/articles/c6j9mpv87xkyo?at_medium=RSS&at_campaign=rss",
-   "content": "Manchester United da AC Milan da Juventus na cikin ƙungiyoyin da ke zawarcin ɗan wasan Tottenham da Italiya, Destiny Udogie.",
-   "published_date": "Wed, 09 Dec 2026 03:57:58 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Yadda rasuwar mahaifina ta rage min sha'awar ƙwallon ƙafa - Messi",
-   "url": "https://www.bbc.com/hausa/articles/cqn70pr8mr77o?at_medium=RSS&at_campaign=rss",
-   "content": "Lionel Messi ya ce zai ci gaba da yanke shawara kan yin ritaya ɗungurungum daga ƙwallon ƙafa shekara bayan shekara, yayin da yake neman sake gano garɗin ƙwallon ƙafa bayan \"watanni shida masu wahala\" da ya tsinci kansa a ciki.",
-   "published_date": "Tue, 08 Dec 2026 14:06:07 GMT",
+   "title": "''Yadda Netanyahu ya fara kitsa sake dawowa mulki''",
+   "url": "https://www.bbc.com/hausa/articles/cmde1j1g381ro?at_medium=RSS&at_campaign=rss",
+   "content": "Bayan shekaru da dama a siyasa, kalmar \"ba mu yi murabus ba, muna yaƙi\", har yanzu tana bayyana ra'ayinsa na son zuciya, in ji babban wakilin BBC na ƙasashen waje.",
+   "published_date": "Sat, 12 Dec 2026 03:58:59 GMT",
    "score": 0.6
   },
   {
@@ -202,13 +209,6 @@
    "url": "https://www.bbc.co.uk/hausa/live/cv36g28grg1jt?at_medium=RSS&at_campaign=rss",
    "content": "Wannan shafi ne da ke kawo muku muhimman abubuwan da ke faruwa a Najeriya da ƙasashe maƙwafta da sauran sassan duniya na ranar Laraba 9 ga watan Disamba, 2026",
    "published_date": "",
-   "score": 0.6
-  },
-  {
-   "title": "Jihohi shida da suka fi fama da mummunan hazo a arewacin Najeriya",
-   "url": "https://www.bbc.com/hausa/articles/cqlympp3jykvo?at_medium=RSS&at_campaign=rss",
-   "content": "Tun bayan shiga watannin ƙarshen shekarar 2026, jihohin arewacin Najeriya ke fama da hazo. Yayin da wasu yankunan ke samun hazon sama-sama wasu kuma na fama ne da hazo mai yawa.",
-   "published_date": "Wed, 09 Dec 2026 19:00:11 GMT",
    "score": 0.6
   }
  ],

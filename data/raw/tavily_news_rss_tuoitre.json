@@ -1,14 +1,6 @@
 {
  "success": true,
- "results": [
-  {
-   "title": "Từ ký ức quê nhà đến hành trình ra thế giới: Câu chuyện 10 năm Ngày của Phở",
-   "url": "https://tuoitre.vn/tu-ky-uc-que-nha-den-hanh-trinh-ra-the-gioi-cau-chuyen-10-nam-ngay-cua-pho-100261213082923385.htm",
-   "content": "Nhìn lại chặng đường Ngày của Phở từ hương vị thân thuộc trong ký ức, những chuyến Phở yêu thương sẻ chia khắp mọi miền đến dấu ấn Vietnam Phở Festival tại Nhật Bản, Hàn Quốc, Singapore và nhịp nối tiếp cho tương lai.",
-   "published_date": "12/13/2026 9:22:00 AM",
-   "score": 0.6
-  }
- ],
+ "results": [],
  "engine": "rss",
  "_tag": "rss_tuoitre",
  "_query": "https://tuoitre.vn/rss/tin-moi-nhat.rss",
