@@ -2,16 +2,30 @@
  "success": true,
  "results": [
   {
-   "title": "Catalan independence leader arrives in Spain after nine-year exile",
+   "title": "Belgian government resigns after budget talks fail",
+   "url": "https://www.rapporteur.com/news/belgian-king-accepts-resignation-of-government-after-budget-talks-fail-palace/",
+   "content": "Months of wrangling over €10 billion in budget savings have brought down Belgium's five-party governing coalition",
+   "published_date": "Sat, 12 Dec 2026 14:27:40 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Costa welcomes possible holiday truce in Ukraine",
+   "url": "https://www.rapporteur.com/news/costa-welcomes-possible-holiday-truce-in-ukraine/",
+   "content": "European Council president invites Zelenskyy to Brussels for talks next Thursday.",
+   "published_date": "Sat, 12 Dec 2026 13:52:06 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Catalan independence leader renews separatism call",
    "url": "https://www.rapporteur.com/news/catalan-independence-leader-arrives-in-spain-after-nine-year-exile/",
    "content": "Both the Vox and PP leaders are bitterly opposed to Catalonia gaining independence",
    "published_date": "Sat, 12 Dec 2026 10:10:24 +0000",
    "score": 0.6
   },
   {
-   "title": "Hundreds injured, evacuations ordered after blasts near Belgrade",
+   "title": "Massive blasts from Serbia factory kill 11, injure 1,600",
    "url": "https://www.rapporteur.com/news/hundreds-injured-evacuations-ordered-after-blasts-near-belgrade/",
-   "content": "All nearby hospitals have been mobilised, the health ministry said.",
+   "content": "Serbian authorities have declared a state of emergency and are not ruling out sabotage as the cause of the deadly blasts",
    "published_date": "Sat, 12 Dec 2026 09:35:13 +0000",
    "score": 0.6
   },
@@ -195,20 +209,6 @@
    "url": "https://www.rapporteur.com/news/exclusive-dublin-bets-on-breakout-groups-to-clinch-carbon-price-deal/",
    "content": "Five regional groups will decide whether a deal on the ETS is in the offing as officials brace for a long night",
    "published_date": "Fri, 11 Dec 2026 10:56:39 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "French court sharpens Le Pen’s biggest dilemma",
-   "url": "https://www.rapporteur.com/news/french-court-sharpen-le-pens-biggest-dilemma/",
-   "content": "To run or not to run with a final criminal conviction, that is her question",
-   "published_date": "Fri, 11 Dec 2026 10:56:20 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Ministers push back on reopening ETS 2 in carbon price endgame",
-   "url": "https://www.rapporteur.com/news/ministers-push-back-on-reopening-ets-2-in-carbon-price-endgame/",
-   "content": "Warsaw insists the fuel carbon price must be disarmed in crunch talks",
-   "published_date": "Fri, 11 Dec 2026 10:14:09 +0000",
    "score": 0.6
   }
  ],

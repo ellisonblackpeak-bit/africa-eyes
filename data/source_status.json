@@ -2,7 +2,7 @@
  "tavily": {
   "ok": true,
   "detail": "ok",
-  "at": "2026-12-12T12:18:10+00:00"
+  "at": "2026-12-13T05:37:29+00:00"
  },
  "gdelt": {
   "ok": false,
@@ -12,6 +12,6 @@
  "xai": {
   "ok": false,
   "detail": "HTTP Error 402: Payment Required",
-  "at": "2026-12-12T12:31:51+00:00"
+  "at": "2026-12-13T05:51:04+00:00"
  }
 }

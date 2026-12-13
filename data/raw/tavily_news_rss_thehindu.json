@@ -2,52 +2,108 @@
  "success": true,
  "results": [
   {
-   "title": "Delhi tops road accident deaths among cities with over 1 million population in 2025",
-   "url": "https://www.thehindu.com/news/national/delhi-tops-road-accident-deaths-among-cities-with-over-1-million-population-in-2025/article71807429.ece",
-   "content": "Tamil Nadu has the highest number of road accidents among States in 2025",
-   "published_date": "Sat, 12 Dec 2026 17:42:02 +0530",
+   "title": "PM Modi four-nation tour LIVE: PM to meet Trump, attend G20 leaders’ meeting in U.S.",
+   "url": "https://www.thehindu.com/news/national/pm-narendra-modi-four-nation-tour-canada-mark-carney-usa-g20-meet-trump-bilateral-talks-live-updates-december-13-2026/article71809879.ece",
+   "content": "Narendra Modi said India and Canada will work together to counter terrorism, extremism and radicalisation, after holding talks with Canadian PM Mark Carney",
+   "published_date": "Sun, 13 Dec 2026 10:52:38 +0530",
    "score": 0.6
   },
   {
-   "title": "PM Modi four-nation tour LIVE: India, Canada eye trade deal as Modi begins Ottawa leg",
+   "title": "Why India needs to worry about students who can generate answers but struggle to think independently",
+   "url": "https://www.thehindu.com/education/why-india-needs-to-worry-about-students-who-can-generate-answers-but-struggle-to-think-independently/article71788871.ece",
+   "content": "What is needed is not a ban on AI but to remove the value of the shortcut altogether",
+   "published_date": "Sun, 13 Dec 2026 10:33:32 +0530",
+   "score": 0.6
+  },
+  {
+   "title": "Chennai’s Lagaan moment: training at a free government gym, these four men slay national powerlifting giants who train at grand private gyms",
+   "url": "https://www.thehindu.com/news/cities/chennai/these-four-men-train-at-a-greater-chennai-corporation-gym-and-slay-national-powerlifting-giants-who-train-at-grand-private-gyms/article71809956.ece",
+   "content": "School van driver U. Ponraj, college lab technician R. Shamsudeen, tailor K. Nagaraj and a Corporation gym manager Y. Francis make the most of a neighbourhood Greater Chennai Corporation gym on Conran Smith Road in Gopalapuram and win gold medals at a national powerlifting championship held recently at Delhi. It was a crowded fray with participants from across the country",
+   "published_date": "Sun, 13 Dec 2026 09:59:54 +0530",
+   "score": 0.6
+  },
+  {
+   "title": "25 years of the Parliament attack: Revisiting the events of December 13, 2001",
+   "url": "https://www.thehindu.com/news/national/2001-parliament-terrorist-attack-25th-year-anniversary-afzal-guru-sar-geelani-india-fight-terrorism/article71807485.ece",
+   "content": "The citadel of ‘Indian Democracy’ came under attack on December 13, 2001, by a terrorist squad. Here is a chilling account of the events that transpired on the fateful day.",
+   "published_date": "Sun, 13 Dec 2026 09:39:48 +0530",
+   "score": 0.6
+  },
+  {
+   "title": "Pavan Kapoor | Playing it cool",
+   "url": "https://www.thehindu.com/news/national/pavan-kapoor-playing-it-cool/article71808730.ece",
+   "content": "India’s former Ambassador to Russia and Israel, who is currently serving as deputy National Security Adviser, will take over as Foreign Secretary on December 30",
+   "published_date": "Sun, 13 Dec 2026 09:31:18 +0530",
+   "score": 0.6
+  },
+  {
+   "title": "Christmas celebrated in Chennai with varied flavours",
+   "url": "https://www.thehindu.com/news/cities/chennai/christmas-celebrated-with-distant-flavours/article71809911.ece",
+   "content": "Adyar resident Klimfelmawii and Chinna Neelakarai resident Dingdi Gangte bring a pinch of the North East to Yuletide celebrations in Chennai with a special dish. One may also try out Pinwheel Cookies, a Western-style Christmas cookie, with Perumbakkam resident Priti Cherian; or Buffath, an Anglo-Indian speciality, with Perambur resident Eva Fonseca",
+   "published_date": "Sun, 13 Dec 2026 08:24:40 +0530",
+   "score": 0.6
+  },
+  {
+   "title": "Morning Digest: Escaped Vandalur tiger ‘safely recaptured alive’; India and Canada seal mega trade pact, and more",
+   "url": "https://www.thehindu.com/news/the-hindu-morning-digest-december-13-2026/article71809011.ece",
+   "content": "Here is a select list of stories to start the day",
+   "published_date": "Sun, 13 Dec 2026 07:40:35 +0530",
+   "score": 0.6
+  },
+  {
+   "title": "Modi, Carney announce India-Canada trade deal and a new era in ties",
+   "url": "https://www.thehindu.com/news/national/pm-modi-carney-hold-high-stakes-talks-in-canada-all-eyes-on-trade-deal/article71809003.ece",
+   "content": "Commerce Minister Piyush Goyal who led the negotiations for India said the agreement will be operational “within four to five months”",
+   "published_date": "Sun, 13 Dec 2026 07:35:39 +0530",
+   "score": 0.6
+  },
+  {
+   "title": "Delhi’s busiest traffic corridors categorised to cut waiting time by up to 20% under ITMS",
+   "url": "https://www.thehindu.com/news/cities/Delhi/delhis-busiest-traffic-corridors-categorised-to-cut-waiting-time-by-up-to-20-under-itms/article71807812.ece",
+   "content": "42 corridors covering 80% of the capital’s key congested routes are assigned different performance targets",
+   "published_date": "Sun, 13 Dec 2026 07:32:37 +0530",
+   "score": 0.6
+  },
+  {
+   "title": "PM Modi four-nation tour highlights: Modi, Carney witness declaration on India-Canada trade pact",
    "url": "https://www.thehindu.com/news/international/pm-narendra-modi-four-nation-tour-canada-toronto-rally-mark-carney-trade-deal-us-belgium-live-updates-december-12-2026/article71806755.ece",
-   "content": "PM Mark Carney was not present, but PM Modi credited his \"visionary leadership\" for the new energy and momentum in bilateral ties",
-   "published_date": "Sat, 12 Dec 2026 17:36:15 +0530",
+   "content": "Prime Minister Narendra Modi thanked the Indian diaspora for the warm welcome in Ottawa",
+   "published_date": "Sun, 13 Dec 2026 07:24:37 +0530",
    "score": 0.6
   },
   {
-   "title": "Three held for extorting money from doctors posing as FDA officials in Mumbai",
-   "url": "https://www.thehindu.com/todays-paper/tp-national/tp-mumbai/three-held-for-extorting-money-from-doctors-posing-as-fda-officials-in-mumbai/article71803359.ece",
-   "content": "Accused allegedly extorted ₹80,000 from two doctors in Chembur and Tilak Nagar",
-   "published_date": "Sat, 12 Dec 2026 16:44:32 +0530",
+   "title": "Modi says India, Canada to work together against terrorism; backs Ottawa's Indo-Pacific role",
+   "url": "https://www.thehindu.com/news/national/modi-says-india-canada-to-work-together-against-terrorism-backs-ottawas-indo-pacific-role/article71809019.ece",
+   "content": "The remarks assume significance amid New Delhi's continuing concerns over the activities of pro-Khalistani elements on Canadian soil",
+   "published_date": "Sun, 13 Dec 2026 06:46:12 +0530",
    "score": 0.6
   },
   {
-   "title": "From ‘Ramayana’ to ‘Suzume’: How Indian cinephiles are embracing Japanese cinema",
-   "url": "https://www.thehindu.com/entertainment/movies/ramayana-suzume-japanese-film-festival-japan-foundation-chennai-jff-2026/article71734816.ece",
-   "content": "As Japanese films find an increasingly enthusiastic audience in India, the Chennai edition of The Japan Foundation’s Japanese Film Festival offered a glimpse of a growing appetite that extends well beyond anime",
-   "published_date": "Sat, 12 Dec 2026 16:08:47 +0530",
+   "title": "It is a done deal: Goyal on conclusion of India-Canada trade pact",
+   "url": "https://www.thehindu.com/news/national/it-is-a-done-deal-goyal-on-conclusion-of-india-canada-trade-pact/article71809864.ece",
+   "content": "The two countries announced the closure of negotiations for the CEPA during Prime Minister Narendra Modi's visit to Ottawa",
+   "published_date": "Sun, 13 Dec 2026 06:03:27 +0530",
    "score": 0.6
   },
   {
-   "title": "Sree Lakshmi’s football dreams to take her from Mundamveli to Mexico",
-   "url": "https://www.thehindu.com/sport/football/sree-lakshmis-football-dreams-to-take-her-from-mundamveli-to-mexico/article71807101.ece",
-   "content": "‘She is the first Malayali woman to be part of the Indian team in this international event; Sree Lakshmi will be an inspiration for a new generation of girls to take up the game,’ said Thomas Mayjo",
-   "published_date": "Sat, 12 Dec 2026 15:37:32 +0530",
+   "title": "Modi says India, Canada to deepen energy partnership; eyes greater nuclear cooperation",
+   "url": "https://www.thehindu.com/news/national/modi-says-india-canada-to-deepen-energy-partnership-eyes-greater-nuclear-cooperation/article71809016.ece",
+   "content": "PM Modi is visiting Canada as part of a four-nation tour that also includes the Czech Republic, the U.S. and Belgium",
+   "published_date": "Sun, 13 Dec 2026 05:04:11 +0530",
    "score": 0.6
   },
   {
-   "title": "NCP (SP) workers throng Sharad Pawar's Mumbai home on his birthday",
-   "url": "https://www.thehindu.com/news/national/maharashtra/ncp-sp-workers-throng-sharad-pawars-mumbai-home-on-his-birthday/article71807409.ece",
-   "content": "Prime Minister Narendra Modi greeted Mr. Pawar and prayed for his long and healthy life",
-   "published_date": "Sat, 12 Dec 2026 15:33:42 +0530",
+   "title": "Two arrested after group attacks family with bricks in northwest Delhi’s Punjabi Camp",
+   "url": "https://www.thehindu.com/news/cities/Delhi/stone-hurling-at-house-in-delhis-punjabi-camp-several-injured/article71806822.ece",
+   "content": "Police register attempt to murder, Arms Act and other charges; preliminary probe points to neighbourhood dispute, accused allegedly threatened family with revolver",
+   "published_date": "Sun, 13 Dec 2026 01:47:27 +0530",
    "score": 0.6
   },
   {
-   "title": "PM Modi addresses Indian diaspora in Toronto during two-day Canada visit",
-   "url": "https://www.thehindu.com/videos/shorts/pm-modi-addresses-indian-diaspora-in-toronto-during-two-day-canada-visit/article71807376.ece",
-   "content": "",
-   "published_date": "Sat, 12 Dec 2026 15:06:20 +0530",
+   "title": "Vice-President felicitates doctor",
+   "url": "https://www.thehindu.com/news/cities/chennai/vice-president-felicitates-doctor/article71807948.ece",
+   "content": "The Vice-President also highlighted India’s potential to emerge as a preferred global destination for advanced dental treatment, observing that the high cost of dental care in several other countries, coupled with India’s growing medical capabilities",
+   "published_date": "Sun, 13 Dec 2026 00:55:29 +0530",
    "score": 0.6
   }
  ],
