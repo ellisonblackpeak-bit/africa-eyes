@@ -2,9 +2,16 @@
  "success": true,
  "results": [
   {
+   "title": "Ghana Policy Brief",
+   "url": "https://thedocs.worldbank.org/en/doc/04550683ea33769b1bea8f189e73d289-0320082026/original/WaterSAP-Ghana-Brief-Policy-V5-compressed.pdf",
+   "snippet": "• Policy framework for PSP is solid, but implementation is mixed: Ghana has a solid PSP policy framework (anchored in the PPP Act, 2020, now operationalized by the PPP Regulations, 2025) and clear institutional arrangements. Yet the key challenge remains translating policy into investor-ready projects.²³ • Financial instruments exist, but water and irrigation are not yet a priority. [...] Governme",
+   "published": "Fri, 11 Dec 2026 17:00:00 GMT",
+   "source": "tavily"
+  },
+  {
    "title": "8288-2027-budget-statement-and-economic-policy-of-the-government-of-ghana.html",
    "url": "https://www.tralac.org/documents/resources/by-country/ghana/8288-2027-budget-statement-and-economic-policy-of-the-government-of-ghana.html",
-   "snippet": "Fiscal Policy Objectives\ninvestments that will accelerate growth and transform the economy. 799. More specifically, our fiscal policy priorities for 2027 are to: [...] \n889. Mr. Speaker, the current Medium-Term Revenue Strategy (MTRS) expires at the end of 2027. Government has therefore begun developing a new MTRS, which we will finalise by the end of July 2027, in line with our commitments under ",
+   "snippet": "Fiscal Policy Objectives\ninvestments that will accelerate growth and transform the economy. 799. More specifically, our fiscal policy priorities for 2027 are to: [...] 111\nGovernment has fully recapitalised the National Investment Bank, Agricultural Development Bank and Consolidated Bank Ghana to restore their financial strength and enable compliance with Bank of Ghana’s capital requirements. In 2",
    "published": "Mon, 07 Dec 2026 20:24:18 GMT",
    "source": "tavily"
   },
@@ -23,24 +30,10 @@
    "source": "tavily"
   },
   {
-   "title": "Ghana Policy Brief",
-   "url": "https://thedocs.worldbank.org/en/doc/04550683ea33769b1bea8f189e73d289-0320082026/original/WaterSAP-Ghana-Brief-Policy-V5-compressed.pdf",
-   "snippet": "For irrigation, the Government Agri-Connect Compact set a target to expand irrigated area from 230,000 ha to 320,000 ha by 2035. Public spending on agriculture",
-   "published": "Fri, 11 Dec 2026 23:00:00 GMT",
-   "source": "tavily"
-  },
-  {
-   "title": "Bawumia challenges government to name policies driving Ghana's ...",
-   "url": "https://www.modernghana.com/videonews/joynews/2/769959",
-   "snippet": "Bawumia challenges government to name policies driving Ghana's economic stability · 3rd-Term 'noise': Mahama's stance is clear, this is a nonissue.",
-   "published": "Thu, 10 Dec 2026 23:00:00 GMT",
-   "source": "tavily"
-  },
-  {
-   "title": "Research",
-   "url": "https://www.mofep.gov.gh/divisions/r/overview",
-   "snippet": "To inform and guide government's macro-fiscal policies through the provision of high-quality economic analysis, research and policy advice.",
-   "published": "Tue, 08 Dec 2026 23:00:00 GMT",
+   "title": "Regional creation and development transition in the Savannah Region of ...",
+   "url": "https://asarev.net/ojs/index.php/asarev/article/view/103",
+   "snippet": "by MI Mordzeh-Ekpampo · 2026 — This paper examines the nexus between regional creation and development transition in Ghana's Savannah Region following the establishment of new administrative",
+   "published": "",
    "source": "tavily"
   }
  ],

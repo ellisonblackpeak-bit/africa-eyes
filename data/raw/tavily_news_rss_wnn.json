@@ -9,27 +9,6 @@
    "score": 0.6
   },
   {
-   "title": "Polish city of Łódź to consider SMR deployment",
-   "url": "https://www.world-nuclear-news.org/articles/polish-city-of-lodz-to-consider-smr-deployment",
-   "content": "The City of Łódź has signed a letter of intent with Orlen Synthos Green Energy to assess the potential deployment of up to four BWRX-300 small modular reactors in the city in central Poland.",
-   "published_date": "Mon, 30 Nov 2026 14:54:47 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Milestone submissions for Bruce C project",
-   "url": "https://www.world-nuclear-news.org/articles/milestone-submissions-for-bruce-c-project",
-   "content": "Bruce Power has submitted a Project Impact Statement and Licence to Prepare Site Application for the Bruce C project, the next step in the federally integrated Impact Assessment process to build up to 4,800 MW of new nuclear capacity at the site in Ontario.",
-   "published_date": "Mon, 30 Nov 2026 15:18:35 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Palisades enters cold shutdown on road to restart",
-   "url": "https://www.world-nuclear-news.org/articles/palisades-enters-cold-shutdown-on-road-to-restart",
-   "content": "With fuel loading completed and the reactor head reassembled, the Palisades Nuclear Power Plant is now in Cold Shutdown, Holtec International has announced.",
-   "published_date": "Mon, 30 Nov 2026 15:51:43 GMT",
-   "score": 0.6
-  },
-  {
    "title": "INL to support Bluecore reactor testing and development",
    "url": "https://www.world-nuclear-news.org/articles/inl-to-support-bluecore-reactor-testing-development",
    "content": "California-based maritime nuclear energy system developer Bluecore Energy has announced a partnership with the US Department of Energy's Idaho National Laboratory to test its reactor and work toward a criticality demonstration.",
@@ -198,6 +177,20 @@
    "score": 0.6
   },
   {
+   "title": "Fleet Nuclear eyes 2032 deployment of demonstration unit",
+   "url": "https://www.world-nuclear-news.org/articles/fleet-nuclear-eyes-2032-deployment-of-demonstration-unit",
+   "content": "Fleet Nuclear, which plans to build complete grid-scale floating nuclear power plants in shipyards, has signed a strategic framework agreement with South Korean shipbuilder Hanwha Ocean to build the USA-based company's first demonstration plant.",
+   "published_date": "Mon, 14 Dec 2026 12:23:59 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Second reactor at China's San'ao plant connected to grid",
+   "url": "https://www.world-nuclear-news.org/articles/second-reactor-at-chinas-sanao-connected-to-grid",
+   "content": "Unit 2 of the San'ao nuclear power plant has begun supplying electricity to the grid for the first time, China General Nuclear announced. The landmark moment came less than five years after first concrete was poured.",
+   "published_date": "Mon, 14 Dec 2026 14:47:09 GMT",
+   "score": 0.6
+  },
+  {
    "title": "Zaporizhzhia's external power supply restored",
    "url": "https://www.world-nuclear-news.org/articles/zaporizhzhias-external-power-supply-restored",
    "content": "External power has been restored to Zaporizhzhia Nuclear Power Plant, ending eleven days of relying on backup diesel generators. A localised ceasefire allowed the repair work to take place.",
@@ -209,6 +202,13 @@
    "url": "https://www.world-nuclear-news.org/articles/tesser-maritime-technology-placed-under-civil-nuclear-export-rules",
    "content": "US nuclear technology company Tesser Atomics has welcomed the US Department of State's determination that its Triton reactor, balance of plant systems and equipment, and associated technology are not subject to military export control rules, opening the way for international cooperation.",
    "published_date": "Tue, 08 Dec 2026 13:34:13 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "France set to expand new nuclear programme",
+   "url": "https://www.world-nuclear-news.org/articles/france-launches-second-phase-of-epr2-programme",
+   "content": "With a final investment decision on the construction of the first six EPR2 reactors due by the end of this year, France's Nuclear Policy Council has called for the construction of an additional eight EPR2s - and is considering further units beyond those.",
+   "published_date": "Tue, 08 Dec 2026 14:27:23 GMT",
    "score": 0.6
   }
  ],

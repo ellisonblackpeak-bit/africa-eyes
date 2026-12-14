@@ -2,14 +2,49 @@
  "success": true,
  "results": [
   {
-   "title": "Ukraine’s Zelensky Urges Allies Not To Ignore Intensifying Russian Attacks",
+   "title": "Russia Expands Holiday Ceasefire in Ukraine to Cover Dec. 25 Christmas",
+   "url": "https://www.themoscowtimes.com/2026/12/14/russia-expands-holiday-ceasefire-in-ukraine-to-cover-dec-25-christmas-a812521",
+   "content": "The Russian army said it will also halt offensive operations during the New Year holiday and Orthodox Christmas, which takes place Jan. 6 to Jan. 8.",
+   "published_date": "Mon, 14 Dec 2026 13:52:12 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Kremlin Awaits U.S. Response to Proposal for Joint Ukraine Reconstruction Fund",
+   "url": "https://www.themoscowtimes.com/2026/12/14/kremlin-awaits-us-response-to-proposal-for-joint-ukraine-reconstruction-fund-a812520",
+   "content": "“This isn’t a plan. It’s a proposal. And so far there has been no response from the United States,” Kremlin spokesman Dmitry Peskov said.",
+   "published_date": "Mon, 14 Dec 2026 13:30:15 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "FSB Kills 2 People Accused of Plotting Terror Attacks in Kabardino-Balkaria",
+   "url": "https://www.themoscowtimes.com/2026/12/14/fsb-kills-2-people-accused-of-plotting-terror-attacks-in-kabardino-balkaria-a812519",
+   "content": "An FSB spokesperson said the two individuals belonged to an “international terrorist organization banned in Russia,” but did not provide more details.",
+   "published_date": "Mon, 14 Dec 2026 11:58:26 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Russian Antitrust Service to Enforce Advertising Ban on Telegram and YouTube Starting in January",
+   "url": "https://www.themoscowtimes.com/2026/12/14/russian-antitrust-service-to-enforce-advertising-ban-on-telegram-and-youtube-a812518",
+   "content": "Officials say the ban is linked to restrictions against online platforms over accusations of “extremism” and failing to protect user data and moderate criminal activity.",
+   "published_date": "Mon, 14 Dec 2026 10:57:14 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "FM Lavrov Arrives in Miami for G20 Summit",
+   "url": "https://www.themoscowtimes.com/2026/12/14/fm-lavrov-arrives-in-miami-for-g20-summit-a812516",
+   "content": "Sergei Lavrov will lead a delegation of Russian officials, while President Vladimir Putin is expected to join the event by video link.",
+   "published_date": "Mon, 14 Dec 2026 08:56:55 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Ukraine’s Zelensky Urges Allies Not to Ignore Intensifying Russian Attacks",
    "url": "https://www.themoscowtimes.com/2026/12/13/ukraines-zelensky-urges-allies-not-to-ignore-intensifying-russian-attacks-a812515",
    "content": "The comments came on the eve of a G20 leaders' summit in Miami, which Russian President Vladimir Putin is due to attend remotely.",
    "published_date": "Sun, 13 Dec 2026 13:43:13 GMT",
    "score": 0.6
   },
   {
-   "title": "Putin Says Russia Has Put Sarmat Nuclear Missile Into Operational Service - TASS",
+   "title": "Putin Says Russia Has Put Sarmat Nuclear Missile Into Operational Service – TASS",
    "url": "https://www.themoscowtimes.com/2026/12/13/putin-says-russia-has-put-sarmat-nuclear-missile-into-operational-service-tass-a812514",
    "content": "Putin said in May that Russia planned to deploy the missile by the end of 2026.",
    "published_date": "Sun, 13 Dec 2026 09:19:32 GMT",
@@ -174,41 +209,6 @@
    "url": "https://www.themoscowtimes.com/2026/12/09/disney-executive-jailed-in-russia-asks-putin-for-pardon-a812481",
    "content": "Jugal Daterao, an Indian citizen with U.S. permanent residency, was detained in Moscow in January after customs officers found THC-infused gummy candies in his luggage.",
    "published_date": "Wed, 09 Dec 2026 09:01:49 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Moscow Protests Japan’s Plan to Deploy Hypersonic Missiles Near Disputed Islands",
-   "url": "https://www.themoscowtimes.com/2026/12/08/moscow-protests-japan-s-plan-to-deploy-hypersonic-missiles-near-disputed-islands-a812480",
-   "content": "Russia’s Foreign Ministry warned that Moscow would take countermeasures if the missile deployment goes ahead as planned.",
-   "published_date": "Tue, 08 Dec 2026 17:51:53 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Moscow Court Acquits Businessmen Maslovsky and Yakubovsky of Organized Crime Charges",
-   "url": "https://www.themoscowtimes.com/2026/12/08/moscow-court-acquits-businessmen-maslovsky-and-yakubovsky-of-organized-crime-a812479",
-   "content": "A judge acquitted the two men of organizing a criminal syndicate and exempted them from prison time on an embezzlement conviction due to the statute of limitations expiring.",
-   "published_date": "Tue, 08 Dec 2026 15:52:06 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "In Kaliningrad, Moscow’s Claims of a European Blockade Stir Unease but Little Alarm",
-   "url": "https://www.themoscowtimes.com/2026/12/08/in-kaliningrad-moscow-s-claims-of-a-european-blockade-stir-unease-but-little-a812477",
-   "content": "As Moscow seizes on a fabricated transcript to accuse European leaders of plotting to cut off the Baltic exclave, locals say daily life in Kaliningrad is largely carrying on as usual.",
-   "published_date": "Tue, 08 Dec 2026 14:14:31 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Russia Shows Off Weapons and Upgraded Helicopter at Chinese Air Show",
-   "url": "https://www.themoscowtimes.com/2026/12/08/russia-shows-off-weapons-and-upgraded-helicopter-at-chinese-air-show-a812475",
-   "content": "In Zhuhai, Russian defense companies occupied a cluster of booths in one of the show’s main exhibition halls.",
-   "published_date": "Tue, 08 Dec 2026 13:59:02 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Putin Authorizes Sale of ING Bank’s Russian Subsidiary",
-   "url": "https://www.themoscowtimes.com/2026/12/08/putin-authorizes-sale-of-ing-bank-s-russian-subsidiary-a812474",
-   "content": "The Dutch banking group said it would “assess this new information” after stating earlier this year that it did not expect the Kremlin to approve the sell-off deal.",
-   "published_date": "Tue, 08 Dec 2026 12:19:05 GMT",
    "score": 0.6
   }
  ],
