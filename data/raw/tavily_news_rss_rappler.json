@@ -1,6 +1,28 @@
 {
  "success": true,
- "results": [],
+ "results": [
+  {
+   "title": "UP reviews Upsilon’s org status | The wRap",
+   "url": "https://www.rappler.com/video/daily-wrap/december-15-2026/",
+   "content": "Here are today’s headlines – the latest news in the Philippines and around the world: Student officers of Upsilon Sigma",
+   "published_date": "Tue, 15 Dec 2026 22:30:52 +0800",
+   "score": 0.6
+  },
+  {
+   "title": "UP Diliman suspends Upsilon student officers, reviews fraternity’s status",
+   "url": "https://www.rappler.com/people/crimes/up-diliman-suspends-student-officers-upsilon-sigma-phi/",
+   "content": "Upsilon Sigma Phi will also not be granted permits for future activities until further notice, says the University of the Philippines Diliman",
+   "published_date": "Tue, 15 Dec 2026 18:17:14 +0800",
+   "score": 0.6
+  },
+  {
+   "title": "FACT CHECK: Video of ICC judge unhappy with witnesses is AI-generated",
+   "url": "https://www.rappler.com/newsbreak/fact-check/icc-judge-ai-generated-video-dissatisfied-testimony/",
+   "content": "ICC Presiding Judge Joanna Korner’s use of the Filipino language in the latter part of her statement is also suspicious; it can be recalled that in the fifth pre-trial conference, Korner herself rejected the victims’ request to use Tagalog in the opening statement, saying that English must be used throughout the trial",
+   "published_date": "Tue, 15 Dec 2026 17:09:58 +0800",
+   "score": 0.6
+  }
+ ],
  "engine": "rss",
  "_tag": "rss_rappler",
  "_query": "https://www.rappler.com/feed/",

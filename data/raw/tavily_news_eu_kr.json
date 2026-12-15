@@ -2,13 +2,6 @@
  "success": true,
  "results": [
   {
-   "title": "K-Defense in Europe: rearming the continent, redefining industrial dynamics | Korea Security and Diplomacy Program | Foundation for Strategic Research | FRS",
-   "url": "https://www.frstrategie.org/en/programs/korea-security-and-diplomacy-program/k-defense-europe-rearming-continent-redefining-industrial-dynamics-2026",
-   "snippet": "Europe now absorbs more than half of South Korean overseas arms sales, largely due to major contracts with Poland.\n\nThis development raises several strategic questions. On the one hand, K-Defense contributes to strengthening the military capabilities of European states facing the return of large-scale warfare on the continent. On the other hand, it is reshaping Europe’s industrial balances by intr",
-   "published": "Tue, 08 Dec 2026 08:00:00 GMT",
-   "source": "tavily"
-  },
-  {
    "title": "Beyond Warsaw: The Future of ROK–Europe Defence Cooperation",
    "url": "https://www.youtube.com/watch?v=xqE6mjA9kHM",
    "snippet": "# Beyond Warsaw: The Future of ROK–Europe Defence Cooperation\n## Transcript\nEurope needs an integrative architecture capable of turning a collection of national forces and capabilities into coherent combat power. That is\n\nconsiderably harder than simply buying another 100 aircraft or another thousand armored vehicles. Let's turn to where South Korea fits into this picture. You've highlighted sever",
@@ -37,6 +30,13 @@
    "source": "tavily"
   },
   {
+   "title": "Europe needs South Korea’s nuclear industry, but with whose technology and on what terms?",
+   "url": "https://www.ceps.eu/europe-needs-south-koreas-nuclear-industry-but-with-whose-technology-and-on-what-terms",
+   "snippet": "# Europe needs South Korea’s nuclear industry, but with whose technology and on what terms?\n## What does this mean for the EU?\nCompetition in the civil nuclear industry has never been purely commercial – it’s a form of geoeconomic statecraft. The US is leveraging reactor exports to spur industrial renewal and increase strategic influence. For South Korea, these dynamics reflect long-standing asymm",
+   "published": "Tue, 15 Dec 2026 08:34:12 GMT",
+   "source": "tavily"
+  },
+  {
    "title": "The Korea JoongAng Daily on Facebook: \"Korea has sought to join the European Union’s Security Action for Europe (SAFE) defense lending prog…\"",
    "url": "https://www.facebook.com/KoreaJoongAngDaily/posts/korea-has-sought-to-join-the-european-unions-security-action-for-europe-safe-def/1582794993886052",
    "snippet": "# The Korea JoongAng Daily on Facebook: \"Korea has sought to join the European Union’s Security Action for Europe (SAFE) defense lending prog…\"\n\nKorea has sought to join the European Union’s Security Action for Europe (SAFE) defense lending program, but Brussels has yet to open negotiations more than a year after Seoul’s initial push. [...] \n- Author: The Korea JoongAng Daily\n- Posted: 2026-12-10T",
@@ -51,10 +51,17 @@
    "source": "tavily"
   },
   {
+   "title": "From K-pop to K-defence: how South Korea turned itself into a war machine",
+   "url": "https://www.thetimes.com/world/asia/article/south-korea-weapons-exports-rcrx226m3",
+   "snippet": "South Korea was the world's ninth-largest exporter of defence equipment by volume. ranks now just below Britain, and ahead of Spain.",
+   "published": "Mon, 14 Dec 2026 15:00:00 GMT",
+   "source": "tavily"
+  },
+  {
    "title": "Türkiye vs South Korea Defence Exports Compared",
    "url": "https://defencearabia.com/en/turkey-vs-south-korea-defence-exports-en",
-   "snippet": "Turkish and South Korean defence exports and two figures come up again and again: about US$10 billion for Türkiye and US$15.4 billion for South Korea in 2025.",
-   "published": "Sun, 13 Dec 2026 23:00:00 GMT",
+   "snippet": "# Türkiye vs South Korea: the economics of defence exports over time\nThe Korean official series is essentially the value of export orders, many of which are delivered over several years. The Stockholm International Peace Research Institute (SIPRI) offers a third yardstick that tracks the volume of major arms actually delivered.\n\nTurkish-made Bayraktar TB2 drone in Ukrainian service\n\n## Overview\n\nB",
+   "published": "Sun, 13 Dec 2026 22:20:00 GMT",
    "source": "tavily"
   }
  ],

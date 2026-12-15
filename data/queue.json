@@ -1,32 +1,44 @@
 [
  {
-  "key": "15c6480c33acd5a0",
-  "group": "news",
-  "field": "body",
-  "en": "Nigeria, which is not a G20 member, is attending the summit for the fourth consecutive year following an invitation from US President Donald Trump. The post appeared first on Premium Times Nigeria"
- },
- {
-  "key": "8d5356c78e8f7e73",
+  "key": "6c5d05f87ad983d5",
   "group": "news",
   "field": "summary",
-  "en": "*Accuses ex-VP of $1.2m sponsorship of anti-Tinubu campaign in US *Faults silence of other presidential candidates Deji Elumoye in Abuja The presidency has accused former Vice President Atiku Abubakar of"
+  "en": "Sunday Aborisade in Abuja Deputy President of the Senate, Senator Jibrin Barau, has predicted a sweeping victory for the All Progressives Congress (APC) in Kano State in the forthcoming general"
  },
  {
-  "key": "f8a797778a1b104f",
+  "key": "84e4374e3825a383",
   "group": "news",
   "field": "summary",
-  "en": "Nigeria, which is not a G20 member, is attending the summit for the fourth consecutive year following an invitation from US President Donald Trump."
+  "en": "The ICC was targeted in October by what it called coercive measures from Washington"
  },
  {
-  "key": "174065d7139452ea",
+  "key": "a19ba18fc218f5ca",
   "group": "news",
-  "field": "title",
-  "en": "932404 tinubu to seek us investment in nigerias 700bn solid minerals sector at g20 summit"
+  "field": "summary",
+  "en": "INEC present final 100.68 Million voter register to political parties for Abuja ahead of 2027 elections"
  },
  {
-  "key": "cc2e1ad0c88ecb4e",
+  "key": "1057cc99efb8bfd7",
   "group": "news",
   "field": "title",
-  "en": "Presidency: Atiku is Undermining Nigeria’s Dignity on Foreign Land with Defamation"
+  "en": "Inec publish final voter register, clear ova 100 million Nigerians to vote"
+ },
+ {
+  "key": "47f21c481e101239",
+  "group": "news",
+  "field": "title",
+  "en": "Centre to send two teams to Arunachal for consultations on Siang Valley dam project"
+ },
+ {
+  "key": "5d158568a01eb685",
+  "group": "news",
+  "field": "title",
+  "en": "ICC urges EU to act ‘now’ to protect it against US sanctions"
+ },
+ {
+  "key": "714aa16b9382baa4",
+  "group": "news",
+  "field": "title",
+  "en": "Barau Predicts APC Sweep in Kano, Says Crowds Signal Victory for Tinubu, Yusuf"
  }
 ]

@@ -2,10 +2,45 @@
  "success": true,
  "results": [
   {
-   "title": "Abu 4 kan muhawarar ƴantakarar gwamnan Zamfara da BBC za ta yi yau",
-   "url": "https://www.bbc.com/hausa/articles/c60rkejlldggo?at_medium=RSS&at_campaign=rss",
-   "content": "A yau ne sashen Hausa na BBC zai gudanar da muhawarar ƴantakarar gwamnan jihar Zamfara a cikin jerin muhawarar yantakarar gwamnonin da sasashen ya fara gudanarwa.",
-   "published_date": "Mon, 14 Dec 2026 14:20:37 GMT",
+   "title": "Gwamnatin Najeriya ta yi watsi da rahoton Acled",
+   "url": "https://www.bbc.co.uk/hausa/live/cw33gxemmjvnt?at_medium=RSS&at_campaign=rss",
+   "content": "Wannan shafi ne da ke kawo muku labaran abubuwan da ke faruwa a Najeriya da sauran sassan duniya, Talata 15/12/2026",
+   "published_date": "",
+   "score": 0.6
+  },
+  {
+   "title": "Abu huɗu da Tinubu ya faɗa wa Trump a taron G20",
+   "url": "https://www.bbc.com/hausa/articles/cmpw4g24qvv9o?at_medium=RSS&at_campaign=rss",
+   "content": "Wannan ne kuma karo na huɗu da Najeriya take halartar taron tsakanin 2023 zuwa 2026.",
+   "published_date": "Tue, 15 Dec 2026 12:49:56 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Ko ɗana aka ɗauka ba zan yi sulhu da ƴan bindiga ba - Dauda",
+   "url": "https://www.bbc.com/hausa/articles/cqjd7vvldx4go?at_medium=RSS&at_campaign=rss",
+   "content": "Gwamnan ya shaidawa BBC cewa ya taɓa fuskantar irin wannan yanayi bayan da ƴan bindiga suka yi garkuwa da ƙannensa biyu, amma ya ƙi biyan kuɗin fansar da suka nema.",
+   "published_date": "Tue, 15 Dec 2026 03:57:10 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Me dokar Najeriya ta ce kan karɓar gudunmawar maƙudan kuɗin zaɓe?",
+   "url": "https://www.bbc.com/hausa/articles/cw5y1ljdq88lo?at_medium=RSS&at_campaign=rss",
+   "content": "Yayin wani biki da gwamnatin Kano ta shirya don tara gudunmawar kuɗaɗen yaƙin neman zaɓe a ƙarshen mako, abokai da makusantan ɗan majalisa Abubakar Kabir Bichi su ne suka fi bayar da gudunmawa mafi tsoka har naira biliyan biyu, yayin da Dangote da shugaban kamfanin BUA da Abdussamad Rabiu, suka bayar da naira biliyan ɗaya kowannensu.",
+   "published_date": "Tue, 15 Dec 2026 03:56:54 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Amurka ta fara shirin gina gidajen zama a duniyar Wata",
+   "url": "https://www.bbc.com/hausa/articles/cm9w94qz4zrjo?at_medium=RSS&at_campaign=rss",
+   "content": "A ƙarƙashin yarjejeniyar da Hukumar Kula da Sararin Samaniya ta Italiya da NASA suka cimma, kamfanin Thales Alenia Space zai gina wani sashe na musamman da za a iya sarrafa matsin iskar da ke cikinsa, domin bai wa ƴan sama jannati damar zama a tashar da za a kafa a yankin kudancin Wata.",
+   "published_date": "Tue, 15 Dec 2026 03:56:18 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Abin da ya sa Najeriya ta zama ta biyu a jerin kasashen da aka fi kashe mutane a 2026",
+   "url": "https://www.bbc.com/hausa/articles/cmn4k52524xwo?at_medium=RSS&at_campaign=rss",
+   "content": "Rahoton cibiyar ACLED ya nuna cewa kusan mutum 15,500 ne suka mutu sakamakon rikice-rikice a Najeriya cikin watanni 12, daga ranar 1 ga Disamban 2025 zuwa 30 ga Nuwamban 2026.",
+   "published_date": "Mon, 14 Dec 2026 17:01:37 GMT",
    "score": 0.6
   },
   {
@@ -16,6 +51,13 @@
    "score": 0.6
   },
   {
+   "title": "Abu 4 kan muhawarar ƴantakarar gwamnan Zamfara da BBC za ta yi yau",
+   "url": "https://www.bbc.com/hausa/articles/c60rkejlldggo?at_medium=RSS&at_campaign=rss",
+   "content": "A yau ne sashen Hausa na BBC zai gudanar da muhawarar ƴantakarar gwamnan jihar Zamfara a cikin jerin muhawarar yantakarar gwamnonin da sasashen ya fara gudanarwa.",
+   "published_date": "Mon, 14 Dec 2026 14:20:37 GMT",
+   "score": 0.6
+  },
+  {
    "title": "Yanayin da za ku shiga idan kun kusa mutuwa",
    "url": "https://www.bbc.com/hausa/articles/c6n83m94j32go?at_medium=RSS&at_campaign=rss",
    "content": "Wasu mutane sun bayyana cewa a lokacin da wasu suka kusa mutuwa, su kan ji kamar ruhinsu ya fita daga jikinsu, har suna iya ganin kansu daga waje. Wasu kuma sun ce sun ga wani haske mai ƙarfi ko kuma sun bi ta cikin wani dogon rami kafin su dawo hayyacinsu.",
@@ -23,52 +65,17 @@
    "score": 0.6
   },
   {
-   "title": "Babu wanda zai juya ni idan na zama gwamna - Wadada",
-   "url": "https://www.bbc.com/hausa/articles/cq9vw9gjrmjno?at_medium=RSS&at_campaign=rss",
-   "content": "Ya ƙara da cewa babu ɗaya daga cikinsu da ya shigar da shi siyasa, sai dai yana girmama su ne a matsayin magabatansa, saboda haka ba zai bari wasu manyan ƴan siyasa su riƙa juya akalar gwamnatinsa ba.",
-   "published_date": "Mon, 14 Dec 2026 04:14:01 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Asalin rikicin manoma da makiyaya a Najeriya, da hanyoyin magance shi",
-   "url": "https://www.bbc.com/hausa/articles/cqevrpp19ey4o?at_medium=RSS&at_campaign=rss",
-   "content": "A cewarsa, manoma suna neman ƙasar noma yayin da makiyaya ke neman wuraren kiwo, kuma matsin lamba kan filaye ya ƙaru matuka a cikin shekarun baya-bayan nan.",
-   "published_date": "Mon, 14 Dec 2026 03:59:40 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Yadda shawarar ChatGPT ta kashe min ɗana",
-   "url": "https://www.bbc.com/hausa/articles/c8r4g74r12x0o?at_medium=RSS&at_campaign=rss",
-   "content": "Iyayen matasan da suka kashe kansu sun nemi a kafa wani ɓangare mai zaman kansa da zai iya tantance ƙirƙirarriyar basira kafin ta fara bayar da shawara game da lafiya ko tunani, bayan sun gano yadda ChatGPT ya nemi ƙulla abota da ƴaƴansu ta hanyar basu shawarar kashe kai cikin sauƙi",
-   "published_date": "Mon, 14 Dec 2026 03:59:57 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Masu adawa da gwamnatin Eisenkot sun yi zanga-zanga a Isra'ila",
-   "url": "https://www.bbc.co.uk/hausa/live/cqly4x4edg35t?at_medium=RSS&at_campaign=rss",
-   "content": "Wannan shafi ne da ke kawo muku muhimman abubuwan da ke faruwa a Najeriya da ƙasashe maƙwafta da sauran sassan duniya na ranar Lahadi 13 ga watan Disamba, 2026",
-   "published_date": "",
-   "score": 0.6
-  },
-  {
-   "title": "Da gaske ne yawan wanka na lalata fata?",
-   "url": "https://www.bbc.com/hausa/articles/c6y4j9jk747ro?at_medium=RSS&at_campaign=rss",
-   "content": "Ƙwararriyar likitar fata a Birtaniya, Dakta Emma Wedgeworth, ta ce yawan wanka fiye da ƙima na iya lalata tsarin kariyar fata, lamarin da kan sa fata ta bushe tare da haifar da ƙaiƙayi ko kumburi.",
-   "published_date": "Sun, 13 Dec 2026 16:10:23 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Munanan sace-sacen ɗalibai biyar a lokacin mulkin Tinubu",
-   "url": "https://www.bbc.com/hausa/articles/cv2d9y680dk9o?at_medium=RSS&at_campaign=rss",
-   "content": "Ko da yake hukumomi sun samu nasarar kuɓutar da wasu daga cikin waɗanda aka sace, ko kuma suka samu nasarar tsira, har yanzu akwai waɗanda suke hannun mas garkuwar.",
-   "published_date": "Sun, 13 Dec 2026 03:59:15 GMT",
-   "score": 0.6
-  },
-  {
    "title": "Sauke manhaja",
    "url": "https://www.bbc.com/hausa/articles/c68xkyvg0n81o?at_medium=RSS&at_campaign=rss",
    "content": "Mahnajar BBC World News za ta ba ku damar samun labaran duniya da na cikin gida da ɗumi-ɗumi.",
    "published_date": "Tue, 29 Sep 2026 13:46:57 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Osimhen na son komawa Man U, Arsenal da PSG na Zawarcin Nusa",
+   "url": "https://www.bbc.com/hausa/articles/c933gkxmzm83o?at_medium=RSS&at_campaign=rss",
+   "content": "Ɗan wasan Galatasaray da Najeriya, Victor Osimhen,na son komawa Manchester United,Arsenal ta fuskanci cikas kan Nusa saboda PSG.",
+   "published_date": "Tue, 15 Dec 2026 03:58:29 GMT",
    "score": 0.6
   },
   {
@@ -100,10 +107,45 @@
    "score": 0.6
   },
   {
-   "title": "De Bruyne zai bar Napoli, Chelsea na zawarcin Nusa",
-   "url": "https://www.bbc.com/hausa/articles/cq0mdyj11mjxo?at_medium=RSS&at_campaign=rss",
-   "content": "Chelsea na fatan sayen Antonio Nusa amma RB Leipzig ba ta da shirin sayar da ɗanwasan gefen, Richarlison zai yi maraba da tayin komawa Manchester United daga Tottenham, yayin da Liverpool ke zawarcin ɗanwasan tsakiyar Monaco Lamine Camara.",
-   "published_date": "Fri, 11 Dec 2026 03:57:24 GMT",
+   "title": "Yadda shawarar ChatGPT ta kashe min ɗana",
+   "url": "https://www.bbc.com/hausa/articles/c8r4g74r12x0o?at_medium=RSS&at_campaign=rss",
+   "content": "Iyayen matasan da suka kashe kansu sun nemi a kafa wani ɓangare mai zaman kansa da zai iya tantance ƙirƙirarriyar basira kafin ta fara bayar da shawara game da lafiya ko tunani, bayan sun gano yadda ChatGPT ya nemi ƙulla abota da ƴaƴansu ta hanyar basu shawarar kashe kai cikin sauƙi",
+   "published_date": "Mon, 14 Dec 2026 03:59:57 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Babu wanda zai juya ni idan na zama gwamna - Wadada",
+   "url": "https://www.bbc.com/hausa/articles/cq9vw9gjrmjno?at_medium=RSS&at_campaign=rss",
+   "content": "Ya ƙara da cewa babu ɗaya daga cikinsu da ya shigar da shi siyasa, sai dai yana girmama su ne a matsayin magabatansa, saboda haka ba zai bari wasu manyan ƴan siyasa su riƙa juya akalar gwamnatinsa ba.",
+   "published_date": "Mon, 14 Dec 2026 04:14:01 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Asalin rikicin manoma da makiyaya a Najeriya, da hanyoyin magance shi",
+   "url": "https://www.bbc.com/hausa/articles/cqevrpp19ey4o?at_medium=RSS&at_campaign=rss",
+   "content": "A cewarsa, manoma suna neman ƙasar noma yayin da makiyaya ke neman wuraren kiwo, kuma matsin lamba kan filaye ya ƙaru matuka a cikin shekarun baya-bayan nan.",
+   "published_date": "Mon, 14 Dec 2026 03:59:40 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Masu adawa da gwamnatin Eisenkot sun yi zanga-zanga a Isra'ila",
+   "url": "https://www.bbc.co.uk/hausa/live/cqly4x4edg35t?at_medium=RSS&at_campaign=rss",
+   "content": "Wannan shafi ne da ke kawo muku muhimman abubuwan da ke faruwa a Najeriya da ƙasashe maƙwafta da sauran sassan duniya na ranar Lahadi 13 ga watan Disamba, 2026",
+   "published_date": "",
+   "score": 0.6
+  },
+  {
+   "title": "Da gaske ne yawan wanka na lalata fata?",
+   "url": "https://www.bbc.com/hausa/articles/c6y4j9jk747ro?at_medium=RSS&at_campaign=rss",
+   "content": "Ƙwararriyar likitar fata a Birtaniya, Dakta Emma Wedgeworth, ta ce yawan wanka fiye da ƙima na iya lalata tsarin kariyar fata, lamarin da kan sa fata ta bushe tare da haifar da ƙaiƙayi ko kumburi.",
+   "published_date": "Sun, 13 Dec 2026 16:10:23 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Munanan sace-sacen ɗalibai biyar a lokacin mulkin Tinubu",
+   "url": "https://www.bbc.com/hausa/articles/cv2d9y680dk9o?at_medium=RSS&at_campaign=rss",
+   "content": "Ko da yake hukumomi sun samu nasarar kuɓutar da wasu daga cikin waɗanda aka sace, ko kuma suka samu nasarar tsira, har yanzu akwai waɗanda suke hannun mas garkuwar.",
+   "published_date": "Sun, 13 Dec 2026 03:59:15 GMT",
    "score": 0.6
   },
   {
@@ -167,48 +209,6 @@
    "url": "https://www.bbc.com/hausa/articles/cq99e288dy0ko?at_medium=RSS&at_campaign=rss",
    "content": "Ya yi alƙawarin kare dimokuraɗiyya a Isra'ila da kuma haɗa kan Isra'ilawa bayan shekara huɗu na rikici a ƙarƙashin Netanyahu.",
    "published_date": "Fri, 11 Dec 2026 18:49:50 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "An kashe mutum 25 a hari kan motar bas a Ukraine",
-   "url": "https://www.bbc.co.uk/hausa/live/c3wy0ll0n1e0t?at_medium=RSS&at_campaign=rss",
-   "content": "Wannan shafi ne da ke kawo muku muhimman abubuwan da ke faruwa a Najeriya da ƙasashe maƙwafta da sauran sassan duniya na ranar Juma'a 11 ga watan Disamba, 2026",
-   "published_date": "",
-   "score": 0.6
-  },
-  {
-   "title": "BBC ta ɗage muhawarar ƴantakarar gwamna a Kano da Gombe",
-   "url": "https://www.bbc.com/hausa/articles/cr2klylpd17yo?at_medium=RSS&at_campaign=rss",
-   "content": "BBC ta ɗauki matakin ɗage muhawarar ƴantakarar gwamnan jihohin biyu ne saboda wasu matsalolin da suka taso.",
-   "published_date": "Fri, 11 Dec 2026 16:35:21 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Yadda aka saci bayanan firaiminista da iyalan masarautar Birtaniya a Najeriya",
-   "url": "https://www.bbc.com/hausa/articles/c81dvy14zneqo?at_medium=RSS&at_campaign=rss",
-   "content": "Mai binciken tsaro a tsakiyar wannan kutse ya ce ya fallasa kurakurai a tsarin shige da fice na ƙasashe shida waɗanda suka ba shi damar samun miliyoyin fasfo da biza.",
-   "published_date": "Fri, 11 Dec 2026 11:08:21 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Eisenkot ya maye gurbin Netanyahu a matsayin Firaiministan Isra'ila",
-   "url": "https://www.bbc.com/hausa/articles/c98r72y4332xo?at_medium=RSS&at_campaign=rss",
-   "content": "Majalisar dokokin Isra'ila, Knesset, ta amince da sabuwar gwamnatin Gadi Eisenkot, lamarin da ya kawo ƙarshen mulkin Firaminista Benjamin Netanyahu, wanda ya shafe tsawon lokaci yana kan karagar mulki.",
-   "published_date": "Thu, 10 Dec 2026 18:18:32 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Me ya sa ƙasashen Larabawa ke ƙule da Trump?",
-   "url": "https://www.bbc.com/hausa/articles/cqkg504pyl8jo?at_medium=RSS&at_campaign=rss",
-   "content": "Wasu daga cikin sharhin jaridun duniya da aka wallafa a ranar Alhamis sun mayar da hankali kan batutuwa da suka haɗa da dangantakar ƙasashen yankin Gulf da Amurka da kuma taimakon Amurka ga Ukraine a yaƙinta da Rasha.",
-   "published_date": "Fri, 11 Dec 2026 03:58:37 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Me ya sa Trump ya gayyaci Tinubu Amurka, kuma me hakan ke nufi ga Najeriya?",
-   "url": "https://www.bbc.com/hausa/articles/c623jy00dxndo?at_medium=RSS&at_campaign=rss",
-   "content": "A cewarsa, duk wata alaƙa ta diflomasiyya da za a ƙulla tsakanin Najeriya da sauran ƙasashen duniya ya kamata ta kasance bisa muradun al'ummar Najeriya, tare da kare martaba, ƴanci da ci gaban ƙasar.",
-   "published_date": "Fri, 11 Dec 2026 03:57:47 GMT",
    "score": 0.6
   }
  ],
