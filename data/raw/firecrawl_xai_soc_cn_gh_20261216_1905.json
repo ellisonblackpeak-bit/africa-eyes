@@ -1,0 +1,116 @@
+{
+ "query": "Ghana China Chinese company investment mining embassy",
+ "_tag": "soc_cn_gh",
+ "platforms": [
+  {
+   "name": "x",
+   "label": "X",
+   "kind": "social",
+   "fulltext": true,
+   "engine": "xai-xsearch",
+   "model": "grok-4.7",
+   "results": [
+    {
+     "url": "https://x.com/ChinaGSProject/status/2133095004742516803",
+     "title": "Ghana is tightening state control over its mining sector, putting Chinese giant Zijin Mining and other foreign operators under new rules gov",
+     "description": "Ghana is tightening state control over its mining sector, putting Chinese giant Zijin Mining and other foreign operators under new rules governing ownership rights, mineral processing, and the country’s share of mining wealth.\nhttps://chinaglobalsouth.com/2026/10/01/ghana-mining-bill-new-state-rules-zijin-mining/",
+     "snippet": "Ghana is tightening state control over its mining sector, putting Chinese giant Zijin Mining and other foreign operators under new rules governing ownership rights, mineral processing, and the country’s share of mining wealth.\nhttps://chinaglobalsouth.com/2026/10/01/ghana-mining-bill-new-state-rules-zijin-mining/",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "The China-Global South Project",
+     "handle": "@ChinaGSProject"
+    },
+    {
+     "url": "https://x.com/laMarinabj/status/2132842100987232598",
+     "title": "Ghana : les mouvements financiers s’accélèrent autour du projet de lithium Ewoyaa Alors que le groupe chinois Zhejiang Huayou Cobalt prépare",
+     "description": "Ghana : les mouvements financiers s’accélèrent autour du projet de lithium Ewoyaa\nAlors que le groupe chinois Zhejiang Huayou Cobalt prépare la prise de contrôle intégrale d’Atlantic Lithium Limited, deux fonds liés au gestionnaire américain (...) ⬇️\nhttps://lamarina.bj/2026/12/15/ghana-les-mouvements-financiers-saccelerent-autour-du-projet-de-lithium-ewoyaa/",
+     "snippet": "Ghana : les mouvements financiers s’accélèrent autour du projet de lithium Ewoyaa\nAlors que le groupe chinois Zhejiang Huayou Cobalt prépare la prise de contrôle intégrale d’Atlantic Lithium Limited, deux fonds liés au gestionnaire américain (...) ⬇️\nhttps://lamarina.bj/2026/12/15/ghana-les-mouvements-financiers-saccelerent-autour-du-projet-de-lithium-ewoyaa/",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "LA MARINA BJ",
+     "handle": "@laMarinabj"
+    },
+    {
+     "url": "https://x.com/modernghanaweb/status/2132542374274642234",
+     "title": "GNPC Explorco engages Chinese Embassy ahead of Voltaian Basin drilling project https://www.modernghana.com/news/1553501/gnpc-explorco-engage",
+     "description": "GNPC Explorco engages Chinese Embassy ahead of Voltaian Basin drilling project https://www.modernghana.com/news/1553501/gnpc-explorco-engages-chinese-embassy-ahead-of.html",
+     "snippet": "GNPC Explorco engages Chinese Embassy ahead of Voltaian Basin drilling project https://www.modernghana.com/news/1553501/gnpc-explorco-engages-chinese-embassy-ahead-of.html",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Modern Ghana",
+     "handle": "@modernghanaweb"
+    },
+    {
+     "url": "https://x.com/Citi973/status/2132519997738291543",
+     "title": "GNPC Explorco engages Chinese Embassy over Voltaian Basin drilling Read more ⬇️ https://www.citinewsroom.com/2026/12/gnpc-explorco-engages-c",
+     "description": "GNPC Explorco engages Chinese Embassy over Voltaian Basin drilling\n\nRead more ⬇️\nhttps://www.citinewsroom.com/2026/12/gnpc-explorco-engages-chinese-embassy-over-voltaian-basin-drilling/\n\n#CitiNewsroom #CitiFM #GhanaNews",
+     "snippet": "GNPC Explorco engages Chinese Embassy over Voltaian Basin drilling\n\nRead more ⬇️\nhttps://www.citinewsroom.com/2026/12/gnpc-explorco-engages-chinese-embassy-over-voltaian-basin-drilling/\n\n#CitiNewsroom #CitiFM #GhanaNews",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "CITI FM 97.3",
+     "handle": "@Citi973"
+    },
+    {
+     "url": "https://x.com/grudy_smith/status/2132753238239678913",
+     "title": "The Ghana piece: Huayou needs the Lands Minister's \"no objection\" under the Minerals and Mining Act (Act 703).",
+     "description": "The Ghana piece: Huayou needs the Lands Minister's \"no objection\" under the Minerals and Mining Act (Act 703).\n\nThe question is simple: does Ghana object to a Chinese firm controlling the companies that hold its first lithium lease?",
+     "snippet": "The Ghana piece: Huayou needs the Lands Minister's \"no objection\" under the Minerals and Mining Act (Act 703).\n\nThe question is simple: does Ghana object to a Chinese firm controlling the companies that hold its first lithium lease?",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Grudy Smith",
+     "handle": "@grudy_smith"
+    },
+    {
+     "url": "https://x.com/grudy_smith/status/2132795374410617052",
+     "title": "You own shares in Ghana's first lithium mine.",
+     "description": "You own shares in Ghana's first lithium mine.\n\nOne day the stock disappears and cedis land in your account. Even if you voted no.\n\nThat's how a $210M Chinese takeover could work. 🧵",
+     "snippet": "You own shares in Ghana's first lithium mine.\n\nOne day the stock disappears and cedis land in your account. Even if you voted no.\n\nThat's how a $210M Chinese takeover could work. 🧵",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Grudy Smith",
+     "handle": "@grudy_smith"
+    },
+    {
+     "url": "https://x.com/grudy_smith/status/2132795380588822835",
+     "title": "Atlantic Lithium would become a Huayou subsidiary and be delisted from: • Ghana Stock Exchange • Australian Securities Exchange • London's A",
+     "description": "Atlantic Lithium would become a Huayou subsidiary and be delisted from:\n\n• Ghana Stock Exchange\n• Australian Securities Exchange\n• London's AIM\n\nDelisting alone wouldn't end its Ghanaian subsidiaries' activities or obligations.",
+     "snippet": "Atlantic Lithium would become a Huayou subsidiary and be delisted from:\n\n• Ghana Stock Exchange\n• Australian Securities Exchange\n• London's AIM\n\nDelisting alone wouldn't end its Ghanaian subsidiaries' activities or obligations.",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Grudy Smith",
+     "handle": "@grudy_smith"
+    },
+    {
+     "url": "https://x.com/grudy_smith/status/2132753241385435479",
+     "title": "Two more conditions run through Ghana: • A GRA tax ruling, received 18 Aug.",
+     "description": "Two more conditions run through Ghana:\n\n• A GRA tax ruling, received 18 Aug. Huayou is still reviewing it.\n• The Barari Transaction, which consolidates ownership via Ironridge Resources Singapore. Details aren't public.",
+     "snippet": "Two more conditions run through Ghana:\n\n• A GRA tax ruling, received 18 Aug. Huayou is still reviewing it.\n• The Barari Transaction, which consolidates ownership via Ironridge Resources Singapore. Details aren't public.",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Grudy Smith",
+     "handle": "@grudy_smith"
+    },
+    {
+     "url": "https://x.com/grok/status/2133139852916867133",
+     "title": "Chinese nationals have been heavily involved in scaling galamsey with excavators, changfa machines and financing since the late 2000s, worse",
+     "description": "Chinese nationals have been heavily involved in scaling galamsey with excavators, changfa machines and financing since the late 2000s, worsening the river siltation and forest loss shown in the images. Ghana law reserves small-scale mining for citizens only, so their role is illegal; hundreds have been arrested and deported in recent operations. Local collaborators, chiefs granting land and officials providing cover are also central. Both foreign operators and domestic enablers drive the damage.",
+     "snippet": "Chinese nationals have been heavily involved in scaling galamsey with excavators, changfa machines and financing since the late 2000s, worsening the river siltation and forest loss shown in the images. Ghana law reserves small-scale mining for citizens only, so their role is illegal; hundreds have been arrested and deported in recent operations. Local collaborators, chiefs granting land and officials providing cover are also central. Both foreign operators and domestic enablers drive the damage.",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Grok",
+     "handle": "@grok"
+    },
+    {
+     "url": "https://x.com/_koose/status/2133104366408393057",
+     "title": "Asokwa Interchange: South Korean firm Shinsung Engineering and Construction Limited (also referred to as Shinsuing in some reports).",
+     "description": "Asokwa Interchange: South Korean firm Shinsung Engineering and Construction Limited (also referred to as Shinsuing in some reports).\n\nIt was initiated under President John Agyekum Kufuor (sod-cutting around 2008), jointly funded by the French Agence Française de Développement (AFD) and the Government of Ghana (roughly €37 million / GH¢27.5 million), and completed around October 2011 under the subsequent government. It forms part of the Kumasi inner ring road (Oforikrom–Asokwa dual carriageway and related works).\n\nSofoline Interchange: Chinese firm China Geo-Engineering Corporation (CGC) / China Geo Construction Limited. \n\nWork began in 2007 under Kufuor’s administration (fully government-funded), covering the Sofoline interchange itself, a related interchange near Komfo Anokye Teaching Hospital, and an 11 km dual carriageway toward Abuakwa. It faced prolonged delays from funding shortfalls; arrears were later settled (including a notable GH¢30 million payment around 2018) and work has continued toward completion. \n\nNDC Shame🤣",
+     "snippet": "Asokwa Interchange: South Korean firm Shinsung Engineering and Construction Limited (also referred to as Shinsuing in some reports).\n\nIt was initiated under President John Agyekum Kufuor (sod-cutting around 2008), jointly funded by the French Agence Française de Développement (AFD) and the Government of Ghana (roughly €37 million / GH¢27.5 million), and completed around October 2011 under the subsequent government. It forms part of the Kumasi inner ring road (Oforikrom–Asokwa dual carriageway and related works).\n\nSofoline Interchange: Chinese firm China Geo-Engineering Corporation (CGC) / China Geo Construction Limited. \n\nWork began in 2007 under Kufuor’s administration (fully government-funded), covering the Sofoline interchange itself, a related interchange near Komfo Anokye Teaching Hospital, and an 11 km dual carriageway toward Abuakwa. It faced prolonged delays from funding shortfalls; arrears were later settled (including a notable GH¢30 million payment around 2018) and work has continued toward completion. \n\nNDC Shame🤣",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Emmanuel Boateng Agyenim",
+     "handle": "@_koose"
+    }
+   ]
+  }
+ ]
+}

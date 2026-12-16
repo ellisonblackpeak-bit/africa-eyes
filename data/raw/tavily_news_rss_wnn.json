@@ -16,27 +16,6 @@
    "score": 0.6
   },
   {
-   "title": "Concreting completed for Paks II unit's foundation",
-   "url": "https://www.world-nuclear-news.org/articles/concreting-completed-for-paks-ii-units-foundation",
-   "content": "The concreting of the foundation slab for the first new unit at the Paks II nuclear power plant in Hungary has been completed. It comes as the Hungarian government continues to review the project.",
-   "published_date": "Wed, 02 Dec 2026 09:16:40 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Main control room ready for use at Xudabao 1",
-   "url": "https://www.world-nuclear-news.org/articles/main-control-room-ready-for-use-at-xudabao-1",
-   "content": "The main control room and its auxiliary facilities at unit 1 of the Xudabao nuclear power plant in Liaoning Province have been fully installed, and related equipment is functioning normally and operating well, China National Nuclear Corporation announced.",
-   "published_date": "Wed, 02 Dec 2026 09:57:21 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "KHNP aims to cut SMR construction time with composite structure",
-   "url": "https://www.world-nuclear-news.org/articles/khnp-aims-to-cut-smr-construction-time-with-composite-structure",
-   "content": "Korea Hydro & Nuclear Power has completed construction of a full-scale steel-plate composite structure mock-up. It says the composite could reduce the construction period of small modular reactors by 40%.",
-   "published_date": "Wed, 02 Dec 2026 11:15:27 GMT",
-   "score": 0.6
-  },
-  {
    "title": "Copenhagen Atomics, IAEA agree molten salt reactor cooperation",
    "url": "https://www.world-nuclear-news.org/articles/copenhagen-atomics-iaea-agree-molten-salt-reactor-cooperation",
    "content": "The International Atomic Energy Agency and Copenhagen Atomics have signed an agreement to strengthen cooperation on molten salt reactor technology.",
@@ -184,6 +163,13 @@
    "score": 0.6
   },
   {
+   "title": "Approval sought for Polish SMR project",
+   "url": "https://www.world-nuclear-news.org/articles/approval-sought-for-polish-smr-project",
+   "content": "An application has been submitted to Poland's Minister of Energy Miłosz Motyka for a decision-in-principle on the construction of a nuclear power plant comprising six BWRX-300 small modular reactors at Pątnów.",
+   "published_date": "Wed, 16 Dec 2026 16:31:21 GMT",
+   "score": 0.6
+  },
+  {
    "title": "Zaporizhzhia's external power supply restored",
    "url": "https://www.world-nuclear-news.org/articles/zaporizhzhias-external-power-supply-restored",
    "content": "External power has been restored to Zaporizhzhia Nuclear Power Plant, ending eleven days of relying on backup diesel generators. A localised ceasefire allowed the repair work to take place.",
@@ -209,6 +195,20 @@
    "url": "https://www.world-nuclear-news.org/articles/study-highlights-economic-benefits-of-new-nuclear-in-finland",
    "content": "New nuclear power in Finland is likely to require support and risk-sharing mechanisms with the state, but its economic benefits could extend well beyond the costs of support, according to a study by AFRY Management Consulting Oy on behalf of Finnish utility Fortum.",
    "published_date": "Thu, 10 Dec 2026 13:48:27 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Texas announces recipients of USD345 million nuclear funding",
+   "url": "https://www.world-nuclear-news.org/articles/texas-announces-recipients-of-usd345-million-nuclear-funding",
+   "content": "Blue Energy's gas-to-nuclear project, Dow Chemical's Long Mott Generating Station and Fermi America's Project Matador Advanced Energy and Intelligence Campus have been allocated up to USD276 million of some USD345 million of grants in the first round of awards from the Texas Advanced Nuclear Development Fund.",
+   "published_date": "Mon, 14 Dec 2026 13:20:02 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Nuclear agreement still pending as Belgian government collapses",
+   "url": "https://www.world-nuclear-news.org/articles/nuclear-agreement-still-pending-as-belgian-government-collapses",
+   "content": "Discussions on the potential state acquisition of Belgium's seven nuclear power reactors have been put on hold following the resignation of Prime Minister Bart De Wever.",
+   "published_date": "Mon, 14 Dec 2026 15:37:35 GMT",
    "score": 0.6
   }
  ],

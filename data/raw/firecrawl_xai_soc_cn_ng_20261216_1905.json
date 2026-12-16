@@ -1,0 +1,116 @@
+{
+ "query": "Nigeria China Chinese company project investment embassy",
+ "_tag": "soc_cn_ng",
+ "platforms": [
+  {
+   "name": "x",
+   "label": "X",
+   "kind": "social",
+   "fulltext": true,
+   "engine": "xai-xsearch",
+   "model": "grok-4.7",
+   "results": [
+    {
+     "url": "https://x.com/NigeriaStories/status/2133236210206187912",
+     "title": "President Bola Tinubu has approved a fresh plan estimated to cost between $1.5 billion and $2 billion to revive the Ajaokuta Steel Company,",
+     "description": "President Bola Tinubu has approved a fresh plan estimated to cost between $1.5 billion and $2 billion to revive the Ajaokuta Steel Company, with the Federal Government engaging China Harbour Engineering Company Limited to provide critical infrastructure for the project.",
+     "snippet": "President Bola Tinubu has approved a fresh plan estimated to cost between $1.5 billion and $2 billion to revive the Ajaokuta Steel Company, with the Federal Government engaging China Harbour Engineering Company Limited to provide critical infrastructure for the project.",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Nigeria Stories",
+     "handle": "@NigeriaStories"
+    },
+    {
+     "url": "https://x.com/NigeriaStories/status/2132895284602572800",
+     "title": "JUST IN: The Nigerian National Petroleum Company Limited has agreed to cede a controlling 51 per cent equity stake in the Warri and Port Har",
+     "description": "JUST IN: The Nigerian National Petroleum Company Limited has agreed to cede a controlling 51 per cent equity stake in the Warri and Port Harcourt refineries to the Chinese-led Sanjiang–New Future Consortium under a Technical Equity Partnership. NNPC will retain 49 per cent ownership.",
+     "snippet": "JUST IN: The Nigerian National Petroleum Company Limited has agreed to cede a controlling 51 per cent equity stake in the Warri and Port Harcourt refineries to the Chinese-led Sanjiang–New Future Consortium under a Technical Equity Partnership. NNPC will retain 49 per cent ownership.",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Nigeria Stories",
+     "handle": "@NigeriaStories"
+    },
+    {
+     "url": "https://x.com/NigeriaStories/status/2132834105242812650",
+     "title": "JUST IN: President Bola Tinubu expects early works to begin at the Warri and Port Harcourt refineries in the first quarter of 2027.",
+     "description": "JUST IN: President Bola Tinubu expects early works to begin at the Warri and Port Harcourt refineries in the first quarter of 2027.\nHe made the disclosure while charging the board of the Nigerian National Petroleum Company Limited (NNPC Ltd) to protect and safeguard the agreements reached with its Chinese partners.",
+     "snippet": "JUST IN: President Bola Tinubu expects early works to begin at the Warri and Port Harcourt refineries in the first quarter of 2027.\nHe made the disclosure while charging the board of the Nigerian National Petroleum Company Limited (NNPC Ltd) to protect and safeguard the agreements reached with its Chinese partners.",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Nigeria Stories",
+     "handle": "@NigeriaStories"
+    },
+    {
+     "url": "https://x.com/enzotakez/status/2133240202453823883",
+     "title": "Nigeria's NNPC has agreed to give a Chinese consortium, Sanjiang–New Future, 51% ownership and operational control of the Warri and Port Har",
+     "description": "Nigeria's NNPC has agreed to give a Chinese consortium, Sanjiang–New Future, 51% ownership and operational control of the Warri and Port Harcourt refineries, retaining 49%. This development raises some serious questions that Nigerians deserve answers to. 🧵\n\nFirst, let's be clear: foreign investment is not the problem. Nigeria needs capital, technology and competent refinery management. But why should Nigerians accept another major transaction involving national assets without knowing the full financial terms?\n\nHow much are these two refineries worth? What independent valuation was conducted before agreeing to transfer 51% ownership? How much is the Chinese consortium actually investing, and is there an upfront payment? These are basic questions, not unreasonable demands.\n\nNigeria has spent enormous public resources on refinery rehabilitation over successive administrations. The Punch reports that NNPC's 2025 accounts put the combined carrying investment value at approximately ₦1.71 trillion, with funding exposure of about ₦6 trillion. Who is accounting for this history?\n\nWe must also understand the difference between retaining 49% equity and retaining control. The Chinese consortium will have majority ownership and operational leadership. What safeguards will ensure that Nigeria's domestic energy interests are protected?\n\nWho determines how much crude is supplied to these refineries? Who controls product allocation? How will revenue and profits be distributed? What happens if the consortium fails to meet its investment and rehabilitation commitments? Nigerians deserve to see the answers in the contractual framework.\n\nThere is also the question of accountability. Why did previous rehabilitation programmes fail after so much public money was committed? Have independent investigations established what went wrong? A new partnership should not become an excuse to bury the financial history of these facilities.\n\nThe proposed methanol plant and promised employment opportunities are welcome possibilities. But Nigerians have heard promises before. We need measurable local employment targets, technology transfer, Nigerian participation and enforceable community development obligations.\n\nThe government must publish the relevant valuation, investment commitments, ownership terms and performance conditions, subject to legitimate commercial confidentiality. Public assets are involved, and the public has a legitimate interest in understanding how they are being managed.\n\nNigeria does not need another announcement, another signing ceremony or another deadline that eventually passes. It needs refineries that work, transparent contracts, accountability for public expenditure and an arrangement that delivers measurable value to Nigerians. National assets must serve the national interest. 🇳🇬",
+     "snippet": "Nigeria's NNPC has agreed to give a Chinese consortium, Sanjiang–New Future, 51% ownership and operational control of the Warri and Port Harcourt refineries, retaining 49%. This development raises some serious questions that Nigerians deserve answers to. 🧵\n\nFirst, let's be clear: foreign investment is not the problem. Nigeria needs capital, technology and competent refinery management. But why should Nigerians accept another major transaction involving national assets without knowing the full financial terms?\n\nHow much are these two refineries worth? What independent valuation was conducted before agreeing to transfer 51% ownership? How much is the Chinese consortium actually investing, and is there an upfront payment? These are basic questions, not unreasonable demands.\n\nNigeria has spent enormous public resources on refinery rehabilitation over successive administrations. The Punch reports that NNPC's 2025 accounts put the combined carrying investment value at approximately ₦1.71 trillion, with funding exposure of about ₦6 trillion. Who is accounting for this history?\n\nWe must also understand the difference between retaining 49% equity and retaining control. The Chinese consortium will have majority ownership and operational leadership. What safeguards will ensure that Nigeria's domestic energy interests are protected?\n\nWho determines how much crude is supplied to these refineries? Who controls product allocation? How will revenue and profits be distributed? What happens if the consortium fails to meet its investment and rehabilitation commitments? Nigerians deserve to see the answers in the contractual framework.\n\nThere is also the question of accountability. Why did previous rehabilitation programmes fail after so much public money was committed? Have independent investigations established what went wrong? A new partnership should not become an excuse to bury the financial history of these facilities.\n\nThe proposed methanol plant and promised employment opportunities are welcome possibilities. But Nigerians have heard promises before. We need measurable local employment targets, technology transfer, Nigerian participation and enforceable community development obligations.\n\nThe government must publish the relevant valuation, investment commitments, ownership terms and performance conditions, subject to legitimate commercial confidentiality. Public assets are involved, and the public has a legitimate interest in understanding how they are being managed.\n\nNigeria does not need another announcement, another signing ceremony or another deadline that eventually passes. It needs refineries that work, transparent contracts, accountability for public expenditure and an arrangement that delivers measurable value to Nigerians. National assets must serve the national interest. 🇳🇬",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Enzo🦍",
+     "handle": "@enzotakez"
+    },
+    {
+     "url": "https://x.com/DGAfrica_MFA/status/2132737056547991582",
+     "title": "#Nigeria and #China have signed a #health pact aimed at boosting local manufacturing and strengthening public health response.",
+     "description": "#Nigeria and #China have signed a #health pact aimed at boosting local manufacturing and strengthening public health response. The agreement will support the production of medicines and medical supplies within Nigeria, while improving the country's capacity to prepare for and respond to health emergencies. 🇨🇳🇳🇬#HealthCooperation #FOCAC",
+     "snippet": "#Nigeria and #China have signed a #health pact aimed at boosting local manufacturing and strengthening public health response. The agreement will support the production of medicines and medical supplies within Nigeria, while improving the country's capacity to prepare for and respond to health emergencies. 🇨🇳🇳🇬#HealthCooperation #FOCAC",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "杜晓晖DU Xiaohui",
+     "handle": "@DGAfrica_MFA"
+    },
+    {
+     "url": "https://x.com/sir_salim5/status/2133239155383505301",
+     "title": "Seeing Is Believing: Tinubu Administration Completes 15.8km Lafia Bypass Road President Bola Ahmed Tinubu's Special Assistant on Media and P",
+     "description": "Seeing Is Believing: Tinubu Administration Completes 15.8km Lafia Bypass Road\n\nPresident Bola Ahmed Tinubu's Special Assistant on Media and Publicity, Abdul'aziz Abdul'aziz, has inspected the newly completed Lafia Bypass Road in Nasarawa State.\n\nThe 15.8-kilometre dual carriageway runs around Lafia town. It helps reduce traffic congestion within the city and makes travelling between Abuja, Makurdi, and other parts of eastern Nigeria easier.\n\nThe project was completed by the Federal Government under President Tinubu through the Federal Ministry of Works. China Harbour Engineering Company handled the construction, while Yolas Consultant and Yaroson Partnership supervised the project.\n\nChina Exim Bank provided 85% of the project funding, while the Federal Government contributed the remaining 15%.\n\nThe Lafia Bypass is part of a larger 266-kilometre road project, which also includes the dualisation of the 9th Mile (Enugu)–Otukpo–Makurdi highway.\n\nEngineer Shu'aibu Abdullahi, representing the Federal Controller of Works, provided further details about the project.\n\nSeeing Is Believing, President Tinubu's infrastructure projects speak for themselves.\n\nArewa, For Asiwaju\n\nTinubu 2027\n\n#ArewaforAsiwaju #A4A",
+     "snippet": "Seeing Is Believing: Tinubu Administration Completes 15.8km Lafia Bypass Road\n\nPresident Bola Ahmed Tinubu's Special Assistant on Media and Publicity, Abdul'aziz Abdul'aziz, has inspected the newly completed Lafia Bypass Road in Nasarawa State.\n\nThe 15.8-kilometre dual carriageway runs around Lafia town. It helps reduce traffic congestion within the city and makes travelling between Abuja, Makurdi, and other parts of eastern Nigeria easier.\n\nThe project was completed by the Federal Government under President Tinubu through the Federal Ministry of Works. China Harbour Engineering Company handled the construction, while Yolas Consultant and Yaroson Partnership supervised the project.\n\nChina Exim Bank provided 85% of the project funding, while the Federal Government contributed the remaining 15%.\n\nThe Lafia Bypass is part of a larger 266-kilometre road project, which also includes the dualisation of the 9th Mile (Enugu)–Otukpo–Makurdi highway.\n\nEngineer Shu'aibu Abdullahi, representing the Federal Controller of Works, provided further details about the project.\n\nSeeing Is Believing, President Tinubu's infrastructure projects speak for themselves.\n\nArewa, For Asiwaju\n\nTinubu 2027\n\n#ArewaforAsiwaju #A4A",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Sir salim.org",
+     "handle": "@sir_salim5"
+    },
+    {
+     "url": "https://x.com/IntelRegion/status/2132922734581882936",
+     "title": "After years of failed repairs, Nigeria gives Chinese firms 51% control of two refineries",
+     "description": "After years of failed repairs, Nigeria gives Chinese firms 51% control of two refineries",
+     "snippet": "After years of failed repairs, Nigeria gives Chinese firms 51% control of two refineries",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Intel Region",
+     "handle": "@IntelRegion"
+    },
+    {
+     "url": "https://x.com/diegobmilano/status/2132865751656653226",
+     "title": "First time I’m seeing in international news.",
+     "description": "First time I’m seeing in international news. Still in election rally mode, still non binding…. But it’s serious… and a multibillion dollar deal \n\nhttps://www.reuters.com/business/energy/nigerias-tinubu-says-nnpc-chinese-partners-sign-deal-revive-state-oil-refineries-2026-12-15/",
+     "snippet": "First time I’m seeing in international news. Still in election rally mode, still non binding…. But it’s serious… and a multibillion dollar deal \n\nhttps://www.reuters.com/business/energy/nigerias-tinubu-says-nnpc-chinese-partners-sign-deal-revive-state-oil-refineries-2026-12-15/",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Diego Milano",
+     "handle": "@diegobmilano"
+    },
+    {
+     "url": "https://x.com/mansa_balo/status/2133238911488934018",
+     "title": "@DanielRegha Daniel, I’m in my early 30s, and for as long as I can remember, successive Nigerian administrations have made grand promises ab",
+     "description": "@DanielRegha Daniel, I’m in my early 30s, and for as long as I can remember, successive Nigerian administrations have made grand promises about reviving these refineries, only to squander public funds without delivering sustainable results.\n\nNow, the first questions I would expect you to ask are: What exactly is the Chinese consortium bringing to the table compared to NNPC? How much capital is the Chinese firm committing to the project? What is the duration of the contractual agreement? These are the valid and pertinent questions I expect every honest Nigerians to be asking.\nThe reality is that Nigeria is contributing little beyond land and existing refinery infrastructure comprising moribund facilities, outdated technology and obsolete equipment. The Chinese consortium, on the other hand, is bringing financing, operational expertise, management capacity and a commitment to training and transfer of technology to Nigerians and the host communities.\n\nMeanwhile,this is not an entirely unfamiliar arrangement if we’re being honest, It is similar in arrangement to the structure of the NLNG partnership, an arrangement we have largely accepted as a viable model for attracting foreign investment and expertise.\nUnder the proposed arrangement, the Chinese consortium gets 51% equity, while NNPC retains 49%, with Nigeria contributing the land and existing refinery assets. I genuinely believe this a fair and commercially sensible and feasible deal, provided the contractual terms adequately protect Nigeria’s interests.\n\nThat said, I wouldn’t be quick to conclude that your position is politically motivated by hatred for PBAT. You have demonstrated remarkable objectivity in calling out injustices and unacceptable treatment, and I respect that.\nHowever, I would strongly encourage you to study the actual structure, obligations and terms of the contractual agreement before reaching a definitive conclusion. The real question is not simply who gets what percentage, but what each party is committing, the risks they are assuming, and the long term value Nigeria stands to gain.\n\nGod bless Nigeria and President Bola Ahmed Tinubu.",
+     "snippet": "@DanielRegha Daniel, I’m in my early 30s, and for as long as I can remember, successive Nigerian administrations have made grand promises about reviving these refineries, only to squander public funds without delivering sustainable results.\n\nNow, the first questions I would expect you to ask are: What exactly is the Chinese consortium bringing to the table compared to NNPC? How much capital is the Chinese firm committing to the project? What is the duration of the contractual agreement? These are the valid and pertinent questions I expect every honest Nigerians to be asking.\nThe reality is that Nigeria is contributing little beyond land and existing refinery infrastructure comprising moribund facilities, outdated technology and obsolete equipment. The Chinese consortium, on the other hand, is bringing financing, operational expertise, management capacity and a commitment to training and transfer of technology to Nigerians and the host communities.\n\nMeanwhile,this is not an entirely unfamiliar arrangement if we’re being honest, It is similar in arrangement to the structure of the NLNG partnership, an arrangement we have largely accepted as a viable model for attracting foreign investment and expertise.\nUnder the proposed arrangement, the Chinese consortium gets 51% equity, while NNPC retains 49%, with Nigeria contributing the land and existing refinery assets. I genuinely believe this a fair and commercially sensible and feasible deal, provided the contractual terms adequately protect Nigeria’s interests.\n\nThat said, I wouldn’t be quick to conclude that your position is politically motivated by hatred for PBAT. You have demonstrated remarkable objectivity in calling out injustices and unacceptable treatment, and I respect that.\nHowever, I would strongly encourage you to study the actual structure, obligations and terms of the contractual agreement before reaching a definitive conclusion. The real question is not simply who gets what percentage, but what each party is committing, the risks they are assuming, and the long term value Nigeria stands to gain.\n\nGod bless Nigeria and President Bola Ahmed Tinubu.",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "MANSA",
+     "handle": "@mansa_balo"
+    },
+    {
+     "url": "https://x.com/mudson6/status/2133257972159582227",
+     "title": "Atiku Abubakar has a habit of seeing tomorrow's challenges while others are still debating today's problems.",
+     "description": "Atiku Abubakar has a habit of seeing tomorrow's challenges while others are still debating today's problems.\n\nIn March 2021, he advocated the NLNG ownership model for Nigeria's refineries: 49% government ownership and 51% private-sector participation.\n\nYesterday, NNPC announced a 49:51 equity partnership with a Chinese consortium for the Warri and Port Harcourt refineries.\n\nFive years later, the country is moving towards a model Atiku had already advocated.\n\nPerhaps Nigeria should pay more attention to the ideas being put forward before circumstances force us to embrace them.",
+     "snippet": "Atiku Abubakar has a habit of seeing tomorrow's challenges while others are still debating today's problems.\n\nIn March 2021, he advocated the NLNG ownership model for Nigeria's refineries: 49% government ownership and 51% private-sector participation.\n\nYesterday, NNPC announced a 49:51 equity partnership with a Chinese consortium for the Warri and Port Harcourt refineries.\n\nFive years later, the country is moving towards a model Atiku had already advocated.\n\nPerhaps Nigeria should pay more attention to the ideas being put forward before circumstances force us to embrace them.",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Engr. A.A Mudi.",
+     "handle": "@mudson6"
+    }
+   ]
+  }
+ ]
+}
