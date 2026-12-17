@@ -1,6 +1,14 @@
 {
  "success": true,
- "results": [],
+ "results": [
+  {
+   "title": "FACT CHECK: Video of ASEAN protest misrepresented as ‘warm’ welcome for VP Sara",
+   "url": "https://www.rappler.com/newsbreak/fact-check/asean-protest-misrepresented-warm-welcome-sara-duterte/",
+   "content": "Landmarks that can be seen in the footage such as the red 'MMDA no contact apprehension in effect' signage, bridge, and green fence are consistent with the ones existing in a road on Liwasang Bonifacio, Manila where the protest took place",
+   "published_date": "Thu, 17 Dec 2026 15:41:13 +0800",
+   "score": 0.6
+  }
+ ],
  "engine": "rss",
  "_tag": "rss_rappler",
  "_query": "https://www.rappler.com/feed/",

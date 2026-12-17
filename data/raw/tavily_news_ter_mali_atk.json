@@ -2,6 +2,13 @@
  "success": true,
  "results": [
   {
+   "title": "On Our Radar",
+   "url": "https://www.crisisgroup.org/sco/global/our-radar",
+   "snippet": "Jamaat Nusrat al-Islam wal-Muslimin (JNIM), which killed 50 Malian soldiers in its latest attack on an army base last week. many as 50 people were killed",
+   "published": "Fri, 11 Dec 2026 08:00:00 GMT",
+   "source": "tavily"
+  },
+  {
    "title": "African Vibes Magazine on Instagram: \"For more than a decade, Mali has been fighting armed groups linked to al-Qaeda and the Islamic State…\"",
    "url": "https://www.instagram.com/p/DgxpYWDoNvt",
    "snippet": "For more than a decade, Mali has been fighting armed groups linked to al-Qaeda and the Islamic State. This year, coordinated attacks killed its defence minister, and an al-Qaeda-linked group cut off fuel to the capital, Bamako. The terrorist groups were well funded and armed, which suggested they had the resources and backing to be a serious threat to Mali's sovereignty. [...] To fight back and pr",
@@ -9,10 +16,24 @@
    "source": "tavily"
   },
   {
-   "title": "Militants kill 10 civilians, soldier in Pakistan after Barrick mine attack this ...",
-   "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/16/militants-kill-10-civilians-soldier-in-pakistan-after-barrick-mine-attack-this-month",
-   "snippet": "Al Qaeda-linked militants kill more than 100 Malian soldiers in attack this month, sources say. Redazione. Leggi anche. I centri per i rimpatri sono dannosi",
-   "published": "Wed, 16 Dec 2026 12:00:00 GMT",
+   "title": "Post",
+   "url": "https://x.com/AJEnglish/status/2133411871671894231",
+   "snippet": "Mali's army says it has rescued 18 Chinese nationals abducted from two mining sites in Yanfolila district, amid attacks by armed groups targeting Chinese",
+   "published": "",
+   "source": "tavily"
+  },
+  {
+   "title": "Malian armed forces rescue 18 Chinese hostages abducted from mines",
+   "url": "https://www.aljazeera.com/news/2026/12/16/malian-armed-forces-rescue-18-chinese-hostages-abducted-from-mines",
+   "snippet": "# Malian armed forces rescue 18 Chinese hostages abducted from mines\nGold panners break stones in Kidal, Mali [File: Baba Ahmed/AP Photo]\n\nImage 2\n\nBy Al Jazeera Staff\n\nPublished On 16 Dec 2026 16 Dec 2026\n\nMalian troops have freed 18 Chinese nationals abducted last week from mining sites in the Filamana area of the country’s Yanfolila district, the military has said. [...] \n## Recommended Stories",
+   "published": "Wed, 16 Dec 2026 23:52:44 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "Terror Deaths Drop in Burkina Faso, but Threat Remains High",
+   "url": "https://adf-magazine.com/2026/12/terror-deaths-drop-in-burkina-faso-but-threat-remains-high",
+   "snippet": "# Terror Deaths Drop in Burkina Faso, but Threat Remains High\nAs in Burkina Faso, where it has imposed a fuel blockade on Ouagadougou, the national capital, JNIM has banned all fuel imports from Côte d’Ivoire, Guinea, Mauritania and Senegal into Mali. The group has announced blockades on Malian towns and declared that any vehicles associated with Diarra Transport, one of Mali’s largest private tra",
+   "published": "Tue, 15 Dec 2026 17:53:58 GMT",
    "source": "tavily"
   },
   {
@@ -23,31 +44,17 @@
    "source": "tavily"
   },
   {
-   "title": "On Our Radar",
-   "url": "https://www.crisisgroup.org/sco/global/our-radar",
-   "snippet": "Bamako has been struggling to contain an insurgency linked to al-Qaeda, Jamaat Nusrat al-Islam wal-Muslimin (JNIM), which killed 50 Malian soldiers in its",
-   "published": "Fri, 11 Dec 2026 01:00:00 GMT",
-   "source": "tavily"
-  },
-  {
-   "title": "Malian armed forces rescue 18 Chinese hostages abducted from ...",
-   "url": "https://www.aljazeera.com/news/2026/12/16/malian-armed-forces-rescue-18-chinese-hostages-abducted-from-mines",
-   "snippet": "Malian troops have freed 18 Chinese nationals abducted last week from mining sites in the Filamana area of the country's Yanfolila district, the military",
-   "published": "Thu, 17 Dec 2026 00:00:00 GMT",
-   "source": "tavily"
-  },
-  {
-   "title": "The Sahel is locked in a war that neither the jihadists nor the military juntas can win",
-   "url": "https://english.elpais.com/international/2026-12-16/the-sahel-is-locked-in-a-war-that-neither-the-jihadists-nor-the-military-juntas-can-win.html",
-   "snippet": "Image 1: EL PAÍS\n\nInternational\n\nSUSCRÍBETEH HOLALOG IN\n\nInternational\n\nMexicoChinaLatest News\n\nSahel\n\n# The Sahel is locked in a war that neither the jihadists nor the military juntas can win\n\nMore and more experts are calling for negotiations with the more moderate factions of the armed groups, but the region’s governments are, for now, rejecting such talks\n\nImage 2\n\nSoldiers from Mali's Rapid I",
-   "published": "Wed, 16 Dec 2026 09:50:15 GMT",
-   "source": "tavily"
-  },
-  {
-   "title": "I was trapped in Niger for nine days after a military coup. One of the people who ...",
-   "url": "https://www.facebook.com/marianavanzeller/videos/i-was-trapped-in-niger-for-nine-days-after-a-military-coup-one-of-the-people-who/4178432955793605",
-   "snippet": "I was trapped in Niger for nine days after a military coup. One of the people who fought hardest to help us leave was a man I had met only once.",
+   "title": "Mali's army announced Wednesday that its special forces had freed 18 ...",
+   "url": "https://www.facebook.com/EyewitnessNews/posts/malis-army-announced-wednesday-that-its-special-forces-had-freed-18-chinese-nati/1759933599510399",
+   "snippet": "Mali's army announced Wednesday that its special forces had freed 18 Chinese nationals abducted from mining sites in the south of the country last week.",
    "published": "",
+   "source": "tavily"
+  },
+  {
+   "title": "Malian Army Rescues 18 Chinese Nationals Abducted from Mines",
+   "url": "https://english.ratopati.com/story/91213/army-rescues-18-chinese-nationals-kidnapped-in-mali",
+   "snippet": "Malian army rescues 18 Chinese nationals abducted from mining areas by armed groups. Rescued individuals are in good health. Weapons and vehicles recovered.",
+   "published": "Thu, 17 Dec 2026 02:00:00 GMT",
    "source": "tavily"
   },
   {

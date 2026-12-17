@@ -2,6 +2,55 @@
  "success": true,
  "results": [
   {
+   "title": "59 big minutes for Ukraine",
+   "url": "https://www.rapporteur.com/news/rapporteur-am-59-big-minutes-for-ukraine/",
+   "content": "Also, in Thursday's edition: rebranding rebates",
+   "published_date": "Thu, 17 Dec 2026 06:34:10 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "The Circular Economy Act must serve strategic autonomy [Promoted Content]",
+   "url": "https://www.rapporteur.com/opinion/the-circular-economy-act-must-serve-strategic-autonomy/",
+   "content": "With Europe’s circularity rate stalled at 12%, the proposed Circular Economy Act must deliver concrete industrial and environmental results. Citeo outlines how a harmonised, performance-based Extended Producer Responsibility framework can curb resource dependency from eco-design to recycling.",
+   "published_date": "Thu, 17 Dec 2026 06:00:45 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Von der Leyen’s Serbia visit tests hope of EU rapprochement",
+   "url": "https://www.rapporteur.com/news/von-der-leyens-serbia-visit-tests-hope-of-eu-rapprochement/",
+   "content": "The Student List remains ideologically divided, with no agreed position on EU membership",
+   "published_date": "Thu, 17 Dec 2026 03:00:54 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "UK’s bacon crisps could escape EU meat-naming ban",
+   "url": "https://www.rapporteur.com/news/uks-bacon-crisps-could-escape-eu-meat-naming-ban/",
+   "content": "The fate of a humble snack has become a matter of national sovereignty",
+   "published_date": "Thu, 17 Dec 2026 03:00:24 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Serbia blast prompts Romania to tighten defence plant security",
+   "url": "https://www.rapporteur.com/news/serbia-blast-prompts-romania-to-tighten-defence-plant-security/",
+   "content": "Bucharest is playing down concerns over its security of supply for explosives and propellant powders",
+   "published_date": "Thu, 17 Dec 2026 03:00:15 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Who is Bruno Gencarelli, the EU privacy supervisor-to-be?",
+   "url": "https://www.rapporteur.com/news/who-is-bruno-gencarelli-the-eu-privacy-supervisor-to-be/",
+   "content": "The Council and Parliament appear to have broken their long-running deadlock over the appointment of the next European Data Protection Supervisor",
+   "published_date": "Thu, 17 Dec 2026 03:00:12 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "German advisers urge crackdown on ‘sin industries’",
+   "url": "https://www.rapporteur.com/news/german-advisers-urge-crackdown-on-sin-industries/",
+   "content": "Alcohol consumption, smoking and unhealthy diets are driving up Germany's healthcare costs",
+   "published_date": "Thu, 17 Dec 2026 03:00:09 +0000",
+   "score": 0.6
+  },
+  {
    "title": "Costa promises EU budget deal ‘for sure’ in January",
    "url": "https://www.rapporteur.com/news/costa-promises-eu-budget-deal-for-sure-in-january/",
    "content": "European leaders will be back in Brussels for a crunch budget summit on 21 January 2027",
@@ -160,55 +209,6 @@
    "url": "https://www.rapporteur.com/news/new-euro-banknotes-trigger-french-culture-war/",
    "content": "French far-right leader sees ECB’s new banknotes as deliberately intent on erasing European history",
    "published_date": "Wed, 16 Dec 2026 11:13:20 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "EU Tech Commissioner slams ‘unilateral’ and ultimatum-like US chips bills",
-   "url": "https://www.rapporteur.com/news/eu-tech-commissioner-slams-unilateral-and-ultimatum-like-us-chips-bills/",
-   "content": "The semiconductor market should be an area of cooperation between allies, Virkkunen said",
-   "published_date": "Wed, 16 Dec 2026 11:04:59 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Stakes are high: Amazon urges EU to review current rules before adding new ones [Partner Content]",
-   "url": "https://www.rapporteur.com/news/stakes-are-high-amazon-urges-eu-to-review-current-rules-before-adding-new-ones/",
-   "content": "Amazon’s Vice President for European Stores, Mariangela Marseglia, backs the EU's consumer fairness goals, but says it should take an honest look at how existing digital laws are working, together with consumer groups and industry, before adding new ones.",
-   "published_date": "Wed, 16 Dec 2026 11:00:20 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "EU prosecutor targets Spanish Vox MEP",
-   "url": "https://www.rapporteur.com/news/eu-prosecutor-targets-spanish-vox-mep/",
-   "content": "Vox describes request for lifting of immunity as a 'final lash-out of persecution' by the departing Pedro Sánchez",
-   "published_date": "Wed, 16 Dec 2026 10:52:31 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "France, Italy resist EU call to limit Russian tourists",
-   "url": "https://www.rapporteur.com/news/france-italy-resist-eu-call-to-limit-russian-tourists/",
-   "content": "France and Italy are among the EU countries issuing the largest numbers of visas to Russian nationals",
-   "published_date": "Wed, 16 Dec 2026 10:51:46 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Bruno Gencarelli backed to become next EU privacy supervisor",
-   "url": "https://www.rapporteur.com/news/bruno-gencarelli-backed-to-become-next-eu-privacy-supervisor/",
-   "content": "The two institutions will now have to issue a joint decision to formally appoint him",
-   "published_date": "Wed, 16 Dec 2026 10:30:10 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Serafin: January is ‘last chance’ for EU budget deal",
-   "url": "https://www.rapporteur.com/news/serafin-january-is-last-chance-for-eu-budget-deal/",
-   "content": "EU's long-term budget battle postponed but time (really) is running out, says commissioner",
-   "published_date": "Wed, 16 Dec 2026 10:26:48 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Irish hospital waiting lists top one million, as embattled health minister fights on [Partner Content]",
-   "url": "https://www.rapporteur.com/news/irish-hospital-waiting-lists-top-one-million-as-embattled-health-minister-fights-on/",
-   "content": "New figures show 1,010,349 patients waiting at the end of November, as Jennifer Carroll MacNeill faces opposition attacks over her record days after surviving a parliamentary confidence vote",
-   "published_date": "Wed, 16 Dec 2026 09:39:04 +0000",
    "score": 0.6
   }
  ],
