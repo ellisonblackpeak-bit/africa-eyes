@@ -2,6 +2,34 @@
  "success": true,
  "results": [
   {
+   "title": "Zelenskyy has given up on Trump — and Ukraine’s allies are worried",
+   "url": "https://www.politico.eu/article/zelenskyy-has-given-up-on-trump-and-ukraine-allies-are-worried/",
+   "content": "European officials fear what comes next as relations between Kyiv and the White House hit a wall.",
+   "published_date": "Thu, 17 Dec 2026 21:00:00 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Mobile spyware used to target 2 POLITICO journalists",
+   "url": "https://www.politico.eu/article/mobile-spyware-used-to-target-2-politico-journalists/",
+   "content": "The tactics were likely used by a nondemocratic state or wealthy figure to target individuals with knowledge of European political decision-making, according to Belgian intelligence officials.",
+   "published_date": "Thu, 17 Dec 2026 19:45:00 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Burnham’s Lords plan draws warnings from peers and Buckingham Palace",
+   "url": "https://www.politico.eu/article/burnham-long-range-manifesto-britain-sparks-swift-fight-plan-abolish-house-lords/",
+   "content": "The U.K. prime minister’s long-range manifesto for Britain sparked a swift fight that drowned out his other proposals.",
+   "published_date": "Thu, 17 Dec 2026 18:24:10 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Politico vous aide à passer le dîner de Noël sans encombre",
+   "url": "https://www.politico.eu/podcast/playbook-paris-podcast/politico-vous-aide-a-passer-le-diner-de-noel-sans-encombre/",
+   "content": "La soirée du 24 décembre s’annonce vive dans maintes familles, sur fond de campagne présidentielle. Pour ne pas paraître déconnecté, pour avoir des arguments à faire valoir ou pour faire mine d’avoir tout suivi, nos spécialistes font un tour d’horizon des dix questions qui risquent d’électriser l’atmosphère. La candidature Lisnard est-elle une bulle sondagière ? […]",
+   "published_date": "Thu, 17 Dec 2026 17:40:25 +0000",
+   "score": 0.6
+  },
+  {
    "title": "European Space Agency dreams of sending Europeans into orbit on their own rockets",
    "url": "https://www.politico.eu/article/european-space-agency-esa-orbit-rockets/",
    "content": "The main problem remains developing launch capabilities, where Europe is largely dependent on the U.S.",
@@ -41,34 +69,6 @@
    "url": "https://www.politico.eu/article/eu-slaps-e1-9-billion-fine-on-tiktok-over-addictive-design/",
    "content": "The Commission has also ordered TikTok to disable infinite scrolling and default video autoplay.",
    "published_date": "Thu, 17 Dec 2026 11:00:57 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Security of supply challenges Europe’s energy transition",
-   "url": "https://www.politico.eu/sponsored-content/security-of-supply-challenges-europes-energy-transition/",
-   "content": "Europe's energy system is undergoing a transformation at a decisive moment. Naturgy advocates for an energy transition that advances decarbonization without compromising competitiveness or security of supply.",
-   "published_date": "Thu, 17 Dec 2026 10:24:36 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "What you need to know about Burnham’s 10-year plan",
-   "url": "https://www.politico.eu/article/what-you-need-know-about-uk-andy-burnhams-10-year-plan/",
-   "content": "From the abolition of the House of Lords to water ownership, the 40,000-word document is a blueprint for how the British prime minister wants to govern the country.",
-   "published_date": "Thu, 17 Dec 2026 10:07:52 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Zelenskyy signs defense pact with EU",
-   "url": "https://www.politico.eu/article/ukraine-volodymyr-zelenskyy-signs-defense-pact-eu/",
-   "content": "The pact's signature comes after Ukrainian leader was kept out of a G20 meeting in Miami.",
-   "published_date": "Thu, 17 Dec 2026 10:01:28 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Hype or hope? Burnham’s 10-year plan",
-   "url": "https://www.politico.eu/podcast/politics-at-sam-and-annes/hype-or-hope-burnhams-10-year-plan/",
-   "content": "Presented by Marsh",
-   "published_date": "Thu, 17 Dec 2026 08:15:12 +0000",
    "score": 0.6
   }
  ],

@@ -2,6 +2,13 @@
  "success": true,
  "results": [
   {
+   "title": "Israel-Syria security deal in high demand, but details still unclear",
+   "url": "https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898?maca=en-rss-en-world-4025-rdf",
+   "content": "This week's killing of UN peacekeepers by Israeli troops highlights the need for an Israel-Syria security deal. It is likely high on the agenda for Israel's new government, even though obstacles remain.",
+   "published_date": "",
+   "score": 0.6
+  },
+  {
    "title": "ECB raises interest rates again amid Iran war energy inflation",
    "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-world-4025-rdf",
    "content": "The European Central Bank has raised its benchmark interest rates for the eurozone for the third time in 2026. It cited the \"energy shock that started in March\" amid the outbreak of conflict between Iran and the US.",
@@ -18,7 +25,7 @@
   {
    "title": "India's energy security faces major test amid Middle East conflict",
    "url": "https://www.dw.com/en/india-s-energy-security-faces-major-test-amid-middle-east-conflict/a-80254853?maca=en-rss-en-world-4025-rdf",
-   "content": "India's dependence on imported energy has become a major foreign policy and economic challenge as the conflict in the Middle East disrupts oil and gas supplies.",
+   "content": "India's dependence on imported energy has become a major foreign policy and economic challenge, as the conflict in the Middle East disrupts oil and gas supplies.",
    "published_date": "",
    "score": 0.6
   },
@@ -68,20 +75,6 @@
    "title": "India-US trade deal: What's at stake for the Indian economy?",
    "url": "https://www.dw.com/en/india-us-trade-deal-what-s-at-stake-for-the-indian-economy/a-80240648?maca=en-rss-en-world-4025-rdf",
    "content": "India and the US have struck an interim trade deal after months of tariff tensions. Both countries say the agreement will benefit their economies, but some remain wary of its potential impact.",
-   "published_date": "",
-   "score": 0.6
-  },
-  {
-   "title": "Kenya: Anthrax-infected hippo meat kills 5, infects dozens",
-   "url": "https://www.dw.com/en/kenya-anthrax-infected-hippo-meat-kills-5-infects-dozens/a-80238714?maca=en-rss-en-world-4025-rdf",
-   "content": "At least five people have been killed and 23 hospitalized after eating contaminated meat from the carcass of a hippo found dead on a river bank. Officials in Kenya say the animal was infected with anthrax bacteria.",
-   "published_date": "",
-   "score": 0.6
-  },
-  {
-   "title": "Cocaine consumption on the rise in Europe, US, Australia",
-   "url": "https://www.dw.com/en/cocaine-consumption-on-the-rise-in-europe-us-australia/a-80231650?maca=en-rss-en-world-4025-rdf",
-   "content": "Never before has so much cocaine been produced, consumed and seized worldwide. Europe's major cities face rising trafficking and drug abuse on the streets. Policymakers are struggling to find solutions.",
    "published_date": "",
    "score": 0.6
   }

@@ -2,6 +2,27 @@
  "success": true,
  "results": [
   {
+   "title": "US population grows at slowest rate on record as immigration numbers turn negative",
+   "url": "https://www.euronews.com/2026/12/17/us-population-grows-at-slowest-rate-on-record-as-immigration-numbers-turn-negative",
+   "content": "The US Census Bureau also noted that 17 states and the District of Columbia lost population in 2026, up from just five states the previous year.",
+   "published_date": "Thu, 17 Dec 2026 22:18:53 +0100",
+   "score": 0.6
+  },
+  {
+   "title": "ICC unseals arrest warrants for Venezuelan officials over alleged crimes against humanity",
+   "url": "https://www.euronews.com/2026/12/17/icc-unseals-arrest-warrants-for-venezuelan-officials-over-alleged-crimes-against-humanity",
+   "content": "The two officials are accused of alleged crimes against humanity including torture, rape and political persecution.",
+   "published_date": "Thu, 17 Dec 2026 19:46:39 +0100",
+   "score": 0.6
+  },
+  {
+   "title": "Tanzania: Dar es Salaam neighbourhoods submerged as flood death toll reaches five",
+   "url": "https://www.euronews.com/video/2026/12/17/tanzania-dar-es-salaam-neighbourhoods-submerged-as-flood-death-toll-reaches-five",
+   "content": "Heavy rains have submerged residential neighbourhoods in Dar es Salaam, the country's largest city, leaving hundreds of people homeless and disrupting major transport routes. Authorities have confirmed fatalities but have yet to release a death toll.",
+   "published_date": "Thu, 17 Dec 2026 19:35:37 +0100",
+   "score": 0.6
+  },
+  {
    "title": "Latest news bulletin | December 17th, 2026 – Evening",
    "url": "https://www.euronews.com/video/2026/12/17/latest-news-bulletin-december-17th-2026-evening",
    "content": "Catch up with the most important stories from around Europe and beyond this December 17th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
@@ -121,9 +142,9 @@
    "score": 0.6
   },
   {
-   "title": "US House votes overwhelmingly to override Trump's Epstein bill veto",
+   "title": "US Congress overrides Trump veto to force release of more files on Jeffrey Epstein",
    "url": "https://www.euronews.com/2026/12/17/trump-vetoes-bill-forcing-release-of-more-epstein-files",
-   "content": "Republicans and Democrats united 415 to five against Trump, who used his presidential veto at the last minute Wednesday.",
+   "content": "Republicans and Democrats united in both houses of US Congress against Trump, who used his presidential veto at the last minute on Wednesday.",
    "published_date": "Thu, 17 Dec 2026 08:27:09 +0100",
    "score": 0.6
   },
@@ -188,27 +209,6 @@
    "url": "https://www.euronews.com/2026/12/16/cyclist-rides-160km-through-freezing-temperatures-in-kazakhstan-setting-a-record",
    "content": "Kazakh cyclist and television journalist Ernat Rakhmetolla has completed a 160-kilometre ride through the winter cold in Astana, taking almost 17 hours to reach the finish. His achievement has been recognised by Global Best of Records, which lists the ride as a winter cycling record.",
    "published_date": "Wed, 16 Dec 2026 16:02:15 +0100",
-   "score": 0.6
-  },
-  {
-   "title": "Indonesia: Four-year-old girl's unusual bond with a six-metre python",
-   "url": "https://www.euronews.com/video/2026/12/16/indonesia-four-year-old-girls-unusual-bond-with-a-six-metre-python",
-   "content": "A six-metre-long python weighing 100 kilograms has become an unlikely attraction for children in the village of Cipeundeuy, near Subang, in West Java. Among them is four-year-old Neng Ambar, whose father, Abdul Azis Albar, has raised the reptile, named Abo, since it hatched 12 years ago.",
-   "published_date": "Wed, 16 Dec 2026 14:54:46 +0100",
-   "score": 0.6
-  },
-  {
-   "title": "Empty shelves at Australia's Woolworths after cyberattack",
-   "url": "https://www.euronews.com/2026/12/16/empty-shelves-at-australias-woolworths-after-cyberattack",
-   "content": "Australian supermarket giant Woolworths is facing supply disruptions after a cyberattack forced it to shut down its online shopping service. A week later, the company is struggling to process fresh produce deliveries as it switches to manual systems, leaving some shelves empty.",
-   "published_date": "Wed, 16 Dec 2026 14:11:56 +0100",
-   "score": 0.6
-  },
-  {
-   "title": "Protests spread across Iranian universities over dormitory eviction orders",
-   "url": "https://www.euronews.com/2026/12/16/protests-spread-across-iranian-universities-over-dormitory-eviction-orders",
-   "content": "Students at Alzahra University in Tehran protested on Tuesday against an order to leave their halls, the latest in a wave of campus demonstrations. Officials cited an energy shortage and influenza. Some students have reported threats and tighter security.",
-   "published_date": "Wed, 16 Dec 2026 12:31:01 +0100",
    "score": 0.6
   }
  ],

@@ -2,59 +2,10 @@
  "success": true,
  "results": [
   {
-   "title": "South Korea's DSM Secures 24 Billion Won Equity Investment ...",
-   "url": "https://finance.biggo.com/news/3011afa5-08c3-4aa3-a47e-a678c800d184",
-   "snippet": "South Korea's DSM has secured a letter of commitment from its Chinese business partner Tsinghua Capital for an investment of 120 million yuan…",
-   "published": "Thu, 17 Dec 2026 01:00:00 GMT",
-   "source": "tavily"
-  },
-  {
-   "title": "Exclusive: Incheon ambassador eyes closer China-South Korea ties ...",
-   "url": "https://www.globaltimes.cn/page/202612/1376433.shtml",
-   "snippet": "For Chinese businesses and investors, Incheon could serve both as a gateway to the South Korean market and as a platform for expanding into global markets",
-   "published": "Thu, 17 Dec 2026 07:00:00 GMT",
-   "source": "tavily"
-  },
-  {
-   "title": "Looking into China: The 'indispensable' partner of South Korea's semiconductor industry",
-   "url": "https://www.youtube.com/watch?v=XZoNGuC7g1Y",
-   "snippet": "# Looking into China: The 'indispensable' partner of South Korea's semiconductor industry\nLee Seung-woo, head of research at Eugene Investment & Securities, and Kim Seo-gyun, vice president of the Korea-China Institute of Digital Economy, explain why China is indispensable to South Korea's chip industry. Lee sees China as a huge consumer market and a key partner in developing new products and tech",
-   "published": "Tue, 15 Dec 2026 00:00:00 GMT",
-   "source": "tavily"
-  },
-  {
-   "title": "Seoul and Shanghai to Expand Cooperation in Digital Economy, Finance, Science and Technology… Supporting Seoul-Based Companies’ Entry into Chinese Market - Seoul Metropolitan Government",
-   "url": "https://english.seoul.go.kr/seoul-and-shanghai-to-expand-cooperation-in-digital-economy-finance-science-and-technology-supporting-seoul-based-companies-entry-into-chinese-market",
-   "snippet": "Following the two cities’ MOU and roundtable meetings with Korean companies operating in Shanghai, the SMG plans to support consumer goods companies across K-beauty, fashion, and food in expanding their sales channels in China, and work to create more opportunities for technology cooperation in China and investment for advanced technology companies in biotechnology, AI, and robotics. [...] Meanwhi",
-   "published": "Wed, 16 Dec 2026 05:47:43 GMT",
-   "source": "tavily"
-  },
-  {
-   "title": "Clearstream supports China Merchants Bank on Korean Treasury Bond settlement - Securities Finance Times",
-   "url": "https://www.securitiesfinancetimes.com/securitieslendingnews/industryarticle.php?article_id=229229",
-   "snippet": "# Clearstream supports China Merchants Bank on Korean Treasury Bond settlement\n15 December 2026 China, South Korea\n\nGeneric business image for news article\n\nImage: REMIN\\_KHATUN/stock.adobe.com\n\nClearstream has supported China Merchants Bank (CMB) in settling a KRW-denominated Korean treasury bond (KTB) through its direct link to South Korea, making CMB the first onshore Chinese bank head office t",
-   "published": "Wed, 16 Dec 2026 00:00:00 GMT",
-   "source": "tavily"
-  },
-  {
-   "title": "Financial News (Korea) Written Interview with Navin Girishankar",
-   "url": "https://www.csis.org/analysis/financial-news-korea-written-interview-navin-girishankar",
-   "snippet": "# Financial News (Korea) Written Interview with Navin Girishankar\n#### Q9: U.S.-China Competition and Korea’s Strategy\n\n_How should South Korea respond to intensifying U.S.-China technology competition, tariffs, and export controls? What should Korea learn from U.S. and Chinese industrial policies, and what mistakes should it avoid?_\n\nSouth Korean policymakers seeking to chart a path amid rising U",
-   "published": "Wed, 16 Dec 2026 21:38:11 GMT",
-   "source": "tavily"
-  },
-  {
-   "title": "Directum on Facebook: \"Conversations and new opportunities! That's what Business Talks: South Korea looked like, an event o…\"",
-   "url": "https://www.facebook.com/DirectumTranslations/posts/conversations-and-new-opportunitiesthats-what-business-talks-south-korea-looked-/1830936869040714",
-   "snippet": "# Directum on Facebook: \"Conversations and new opportunities! That's what Business Talks: South Korea looked like, an event o…\"\n\nConversations and new opportunities!\n\nThat's what Business Talks: South Korea looked like, an event organized by Invest Monterrey where our Key Account Manager, Eduardo Cardona, connected with representatives of the Korean business community and local suppliers to exchan",
-   "published": "Thu, 10 Dec 2026 17:13:27 GMT",
-   "source": "tavily"
-  },
-  {
-   "title": "China jails South Korean chip engineer for 8 years on espionage ...",
-   "url": "https://www.asahi.com/ajw/articles/17140227",
-   "snippet": "The South Korean engineer, identified only by his surname Nam, was detained in late 2023, one ‌of the first foreign nationals known to ⁠have been held in China",
-   "published": "Thu, 17 Dec 2026 03:00:00 GMT",
+   "title": "https://www.sec.gov/cgi-bin/browse-edgar?action=ge...",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002122930",
+   "snippet": "No information is available for this page.",
+   "published": "",
    "source": "tavily"
   }
  ],
