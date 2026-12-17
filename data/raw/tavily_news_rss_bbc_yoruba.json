@@ -2,10 +2,31 @@
  "success": true,
  "results": [
   {
+   "title": "Wo ohun tí Sunday Igboho sọ lẹ́yìn tí ilé ẹjọ́ fòfin de Iru Ekun",
+   "url": "https://www.bbc.com/yoruba/articles/cwd011l8zpkko?at_medium=RSS&at_campaign=rss",
+   "content": "Yatọ si Makinde, ọpọ araalu naa lo n sọ pe ko tọ ki enikan ṣoṣo ni irufẹ agbara ti Igboho ni pẹlu idasilẹ ikọ alaabo ọhun.",
+   "published_date": "Thu, 17 Dec 2026 12:32:37 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Kò ṣe é má gbọ̀ ọ́",
+   "url": "https://www.bbc.com/yoruba/articles/c87e81lzqqvo?at_medium=RSS&at_campaign=rss",
+   "content": "Àkójọpọ̀ ìròyìn káàkiri àgbáyé tí kò ṣe è má gbọ̀ ọ́",
+   "published_date": "Thu, 17 Dec 2026 11:48:02 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Pa Fasoranti jẹ́ àwòkọ́se fún gbogbo ẹni tó fẹ́ kú pẹ̀lú orúkọ rere",
+   "url": "https://www.bbc.com/yoruba/articles/crjeq5p987dpo?at_medium=RSS&at_campaign=rss",
+   "content": "Ile rẹ to wa niluu Akure, nipinlẹ Ondo ni eto isin aṣalẹ onigbagbọ naa yoo ti waye.",
+   "published_date": "Thu, 17 Dec 2026 09:02:15 GMT",
+   "score": 0.6
+  },
+  {
    "title": "Bó ṣe ń lọ: Ẹ̀mí kan máa ń bá mi sọ̀rọ̀, tọ́ mi sọ́nà lójú oorun- Hakeem Effect",
    "url": "https://www.bbc.com/yoruba/articles/c623jjlky40xo?at_medium=RSS&at_campaign=rss",
    "content": "Hakeem Effect to kopa nibi eto BBC News Yoruba, Bo ṣe n lọ ṣalaye lori bi irinajo rẹ ṣe bẹrẹ lati igba ewe titi to fi de ibi to de lonii.",
-   "published_date": "Thu, 17 Dec 2026 07:05:37 GMT",
+   "published_date": "Thu, 17 Dec 2026 15:05:51 GMT",
    "score": 0.6
   },
   {
@@ -13,20 +34,6 @@
    "url": "https://www.bbc.com/yoruba/articles/c804w0yylqn6o?at_medium=RSS&at_campaign=rss",
    "content": "A gbọ pe ko pẹ ti gomina Ademole Adeleke ṣe ifilọlẹ ẹgbẹ Park Management System (PMS) lati maa ṣakoso awọn ibudokọ naa dipo ẹgbẹ NURTW ti rogbodiyan naa bẹrẹ.",
    "published_date": "Thu, 17 Dec 2026 07:20:37 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Ètò ìsìnkú Pa Rueben Fasoranti tẹ̀síwájú lónìí pẹ̀lú ìsìn àṣálẹ́ onígbàgbọ́ ní Akure",
-   "url": "https://www.bbc.com/yoruba/articles/crjeq5p987dpo?at_medium=RSS&at_campaign=rss",
-   "content": "Ile rẹ to wa niluu Akure, nipinlẹ Ondo ni eto isin aṣalẹ onigbagbọ naa yoo ti waye.",
-   "published_date": "Thu, 17 Dec 2026 07:07:34 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Kò ṣe é má gbọ̀ ọ́",
-   "url": "https://www.bbc.com/yoruba/articles/c87e81lzqqvo?at_medium=RSS&at_campaign=rss",
-   "content": "Àkójọpọ̀ ìròyìn káàkiri àgbáyé tí kò ṣe è má gbọ̀ ọ́",
-   "published_date": "Wed, 16 Dec 2026 13:15:23 GMT",
    "score": 0.6
   },
   {
@@ -202,13 +209,6 @@
    "url": "https://www.bbc.com/yoruba/articles/cw0k6y5yxv0do?at_medium=RSS&at_campaign=rss",
    "content": "Agbẹnusọ ọlọpaa fikun ọrọ rẹ pe iṣẹ si n lọ lati fọwọ ofin mawọn janduku ajinigbe naa.",
    "published_date": "Sat, 12 Dec 2026 07:05:43 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Wo àwọn ìpínlẹ̀ tí kùrukùru yóò ti pọ̀ ní Naijiria lásìkò ọyẹ́ yìí àti bí o ṣe lé dáàbò bo ara rẹ",
-   "url": "https://www.bbc.com/yoruba/articles/cmqlq1q476y5o?at_medium=RSS&at_campaign=rss",
-   "content": "Lapa guusu Naijiria, ajọ NiMet ni kurukuru yoo wa lawọn ipinlẹ to sun mọ omi, nigba ti eruku diẹ yoo wa lawọn ipinlẹ ti ko sun mọ omi.",
-   "published_date": "Fri, 11 Dec 2026 14:46:11 GMT",
    "score": 0.6
   }
  ],

@@ -16,27 +16,6 @@
    "score": 0.6
   },
   {
-   "title": "Copenhagen Atomics, IAEA agree molten salt reactor cooperation",
-   "url": "https://www.world-nuclear-news.org/articles/copenhagen-atomics-iaea-agree-molten-salt-reactor-cooperation",
-   "content": "The International Atomic Energy Agency and Copenhagen Atomics have signed an agreement to strengthen cooperation on molten salt reactor technology.",
-   "published_date": "Thu, 03 Dec 2026 09:01:21 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "UK endorses X-energy/Centrica 12-unit HTGR project",
-   "url": "https://www.world-nuclear-news.org/articles/uk-endorses-x-energy-centrica-12-unit-htgr-project",
-   "content": "A project proposed by utility Centrica and reactor developer X-energy for up to 12 Xe-100 high-temperature gas-cooled reactors at a site in Hartlepool has become the first to be accepted into the UK government's Advanced Nuclear Pipeline scheme.",
-   "published_date": "Thu, 03 Dec 2026 14:44:06 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Second San'ao unit achieves first criticality",
-   "url": "https://www.world-nuclear-news.org/articles/second-sanao-unit-achieves-first-criticality",
-   "content": "The second unit at the San'ao nuclear power plant in China's Zhejiang province achieved first criticality - a self-sustaining nuclear chain reaction - at 13:35 on 2 December, China General Nuclear has announced.",
-   "published_date": "Thu, 03 Dec 2026 15:41:16 GMT",
-   "score": 0.6
-  },
-  {
    "title": "Korea signs first international export of NTD technology",
    "url": "https://www.world-nuclear-news.org/articles/korea-signs-first-international-export-of-ntd-technology",
    "content": "The Jordan Atomic Energy Commission, the Korea Atomic Energy Research Institute, and FNC Technology Company have signed a contract for the design, supply, installation, and commissioning of a neutron transmutation doping facility at the Jordan Research and Training Reactor, a 5 MWt multipurpose research reactor.",
@@ -170,6 +149,27 @@
    "score": 0.6
   },
   {
+   "title": "Lead melting begins at Newcleo's non-nuclear reactor demonstrator",
+   "url": "https://www.world-nuclear-news.org/articles/lead-melting-begins-at-newcleos-non-nuclear-reactor-demonstrator",
+   "content": "Newcleo has completed the assembly of the primary system of its non-nuclear reactor demonstrator, and has begun melting the lead that will act as coolant in the system.",
+   "published_date": "Thu, 17 Dec 2026 12:21:09 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Uzbekistan holds SMR talks with Holtec and NuScale",
+   "url": "https://www.world-nuclear-news.org/articles/uzbekistan-holds-smr-talks-with-holtec-and-nuscale",
+   "content": "The Atomic Energy Agency of Uzbekistan held talks with US small modular reactor developers Holtec and NuScale and signed agreements to jointly study the potential of future deployments.",
+   "published_date": "Thu, 17 Dec 2026 13:20:28 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "First criticality for Kaleidos microreactor",
+   "url": "https://www.world-nuclear-news.org/articles/first-criticality-for-kaleidos-microreactor",
+   "content": "Radiant's microreactor has become the sixth US Department of Energy-authorised advanced reactor to achieve criticality and is the first reactor to do so at the new DOME test bed.",
+   "published_date": "Thu, 17 Dec 2026 14:13:42 GMT",
+   "score": 0.6
+  },
+  {
    "title": "Zaporizhzhia's external power supply restored",
    "url": "https://www.world-nuclear-news.org/articles/zaporizhzhias-external-power-supply-restored",
    "content": "External power has been restored to Zaporizhzhia Nuclear Power Plant, ending eleven days of relying on backup diesel generators. A localised ceasefire allowed the repair work to take place.",
@@ -181,6 +181,13 @@
    "url": "https://www.world-nuclear-news.org/articles/tesser-maritime-technology-placed-under-civil-nuclear-export-rules",
    "content": "US nuclear technology company Tesser Atomics has welcomed the US Department of State's determination that its Triton reactor, balance of plant systems and equipment, and associated technology are not subject to military export control rules, opening the way for international cooperation.",
    "published_date": "Tue, 08 Dec 2026 13:34:13 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Blykalla applies for pre-licensing assessment of SMR",
+   "url": "https://www.world-nuclear-news.org/articles/blykalla-applies-for-pre-licensing-assessment-of-smr",
+   "content": "Swedish lead-cooled small modular reactor technology developer Blykalla has become the first company to apply to the Swedish Radiation Safety Authority for a preliminary decision for a new nuclear power reactor design.",
+   "published_date": "Thu, 17 Dec 2026 13:56:40 GMT",
    "score": 0.6
   },
   {
@@ -202,13 +209,6 @@
    "url": "https://www.world-nuclear-news.org/articles/texas-announces-recipients-of-usd345-million-nuclear-funding",
    "content": "Blue Energy's gas-to-nuclear project, Dow Chemical's Long Mott Generating Station and Fermi America's Project Matador Advanced Energy and Intelligence Campus have been allocated up to USD276 million of some USD345 million of grants in the first round of awards from the Texas Advanced Nuclear Development Fund.",
    "published_date": "Mon, 14 Dec 2026 13:20:02 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Nuclear agreement still pending as Belgian government collapses",
-   "url": "https://www.world-nuclear-news.org/articles/nuclear-agreement-still-pending-as-belgian-government-collapses",
-   "content": "Discussions on the potential state acquisition of Belgium's seven nuclear power reactors have been put on hold following the resignation of Prime Minister Bart De Wever.",
-   "published_date": "Mon, 14 Dec 2026 15:37:35 GMT",
    "score": 0.6
   }
  ],
