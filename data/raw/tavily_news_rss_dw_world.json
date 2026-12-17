@@ -2,6 +2,13 @@
  "success": true,
  "results": [
   {
+   "title": "Ukraine wants to boost mobilization despite war fatigue",
+   "url": "https://www.dw.com/en/ukraine-wants-to-boost-mobilization-despite-war-fatigue/a-80245135?maca=en-rss-en-world-4025-rdf",
+   "content": "So far, many Ukrainians with jobs were able to able to obtain military deferments but the government is now tightening the criteria. Tens of thousands of men are likely to be affected.",
+   "published_date": "",
+   "score": 0.6
+  },
+  {
    "title": "Could US President Trump push for military intervention in Cuba?",
    "url": "https://www.dw.com/en/could-us-president-trump-push-for-military-intervention-in-cuba/a-80242821?maca=en-rss-en-world-4025-rdf",
    "content": "The US has allegedly put pressure on Cuban leaders to go into exile or face military action. Is the president hoping for a repeat of what happened in Venezuela?",
@@ -75,13 +82,6 @@
    "title": "Can the US stop Nvidia's AI chips reaching China?",
    "url": "https://www.dw.com/en/can-the-us-stop-nvidia-s-ai-chips-reaching-china/a-80187471?maca=en-rss-en-world-4025-rdf",
    "content": "How do Nvidia's advanced AI chips reach China despite US export controls? DW examines supply chain weaknesses, chip smuggling and Washington's efforts to restrict remote access.",
-   "published_date": "",
-   "score": 0.6
-  },
-  {
-   "title": "Brazil: Indigenous Amazonian leader Raoni Metuktire dies",
-   "url": "https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-world-4025-rdf",
-   "content": "The Amazonian leader resisted deforestation and encroachment on Indigenous lands, violently at times. Environmentalists, filmmakers and pop stars like Sting were drawn to his cause. He was thought to be 94 years old.",
    "published_date": "",
    "score": 0.6
   }

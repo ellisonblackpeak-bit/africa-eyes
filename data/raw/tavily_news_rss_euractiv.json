@@ -2,6 +2,41 @@
  "success": true,
  "results": [
   {
+   "title": "Costa promises EU budget deal ‘for sure’ in January",
+   "url": "https://www.rapporteur.com/news/costa-promises-eu-budget-deal-for-sure-in-january/",
+   "content": "European leaders will be back in Brussels for a crunch budget summit on 21 January 2027",
+   "published_date": "Thu, 17 Dec 2026 00:14:45 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Ukraine clears landmark EU membership hurdle",
+   "url": "https://www.rapporteur.com/news/ukraine-clears-landmark-eu-membership-hurdle/",
+   "content": "Moldova is now expected to make faster progress than Ukraine",
+   "published_date": "Wed, 16 Dec 2026 22:42:30 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "French court hands Le Pen campaign dilemma",
+   "url": "https://www.rapporteur.com/news/french-court-hands-le-pen-campaign-dilemma/",
+   "content": "To run or not to run with a conviction, that is now the far-right leader’s question",
+   "published_date": "Wed, 16 Dec 2026 21:22:02 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Croatia stands alone in blocking Montenegro’s EU bid",
+   "url": "https://www.rapporteur.com/news/croatia-stands-alone-in-blocking-montenegros-eu-bid/",
+   "content": "Four of six remaining 'chapters' of negotiations cannot close because of Zagreb",
+   "published_date": "Wed, 16 Dec 2026 21:00:33 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Ireland has another stab at deal on ‘Made in Europe’ and car CO2 standards",
+   "url": "https://www.rapporteur.com/news/ireland-has-another-stab-at-deal-on-made-in-europe-and-car-co2-standards/",
+   "content": "Paris, Berlin, and Rome get boxes ticked as outgoing EU Council presidency looks to close key industrial policy files",
+   "published_date": "Wed, 16 Dec 2026 18:24:37 +0000",
+   "score": 0.6
+  },
+  {
    "title": "A meatless EU summit",
    "url": "https://www.rapporteur.com/news/a-meatless-eu-summit/",
    "content": "Also, in tonight’s edition: French banknotes culture war, EPPO goes after Vox, and budget’s last chance",
@@ -174,41 +209,6 @@
    "url": "https://www.rapporteur.com/news/irish-hospital-waiting-lists-top-one-million-as-embattled-health-minister-fights-on/",
    "content": "New figures show 1,010,349 patients waiting at the end of November, as Jennifer Carroll MacNeill faces opposition attacks over her record days after surviving a parliamentary confidence vote",
    "published_date": "Wed, 16 Dec 2026 09:39:04 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "European Defence Week 2026 [Partner Content]",
-   "url": "https://www.rapporteur.com/video/european-defence-week-2026/",
-   "content": "The European Defence Week is: • A flagship European platform showcasing the pan European defence and dual use innovation ecosystem. • A strategic meeting point connecting startups, investors, corporates, institutions, and military representatives to strengthen Europe’s sovereignty and strategic capabilities. See you next year at the European Defence Week 2027 !",
-   "published_date": "Wed, 16 Dec 2026 09:00:34 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "THE HACK: Tense vote on EU watchdog role",
-   "url": "https://www.rapporteur.com/news/the-hack-tense-vote-on-eu-watchdog-role/",
-   "content": "In today's edition: workplace AI, Kids Act, European spaceflight",
-   "published_date": "Wed, 16 Dec 2026 08:47:05 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "FIREPOWER: ‘Mixed’ marks for EU defence spending",
-   "url": "https://www.rapporteur.com/news/firepower-mixed-marks-for-eu-defence-spending/",
-   "content": "In today's edition: missile shield, next-gen fighters, Patriot deal",
-   "published_date": "Wed, 16 Dec 2026 08:43:14 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "VOLTAGE: Combustion cars keep rolling",
-   "url": "https://www.rapporteur.com/news/voltage-combustion-cars-keep-rolling/",
-   "content": "In today's edition: ETS reform, recycling, gas shortage",
-   "published_date": "Wed, 16 Dec 2026 08:38:46 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "FIRST AID: Lithuania’s incoming health battles",
-   "url": "https://www.rapporteur.com/news/first-aid-lithuanias-incoming-health-battles/",
-   "content": "In today's edition: EMA, rare diseases, medical devices",
-   "published_date": "Wed, 16 Dec 2026 08:34:05 +0000",
    "score": 0.6
   }
  ],

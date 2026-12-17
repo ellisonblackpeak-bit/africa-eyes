@@ -2,6 +2,27 @@
  "success": true,
  "results": [
   {
+   "title": "UK: Banksy confirms new mural on the side of a shop in Wales",
+   "url": "https://www.euronews.com/video/2026/12/16/uk-banksy-confirms-new-mural-on-the-side-of-a-shop-in-wales",
+   "content": "A smiling yellow hot air balloon crashing into electricity pylons is the subject of Banksy's latest artwork. The mural, entitled 'The Office Party', appeared overnight on the side of a shop in the Welsh city of Newport, Wales.",
+   "published_date": "Wed, 16 Dec 2026 22:31:15 +0100",
+   "score": 0.6
+  },
+  {
+   "title": "Serbia: Rescuers comb through shattered homes after deadly factory blasts",
+   "url": "https://www.euronews.com/video/2026/12/16/serbia-rescuers-comb-through-shattered-homes-after-deadly-factory-blasts",
+   "content": "Rescuers continue to search devastated homes in Serbia following factory explosions that killed at least 14 people. With winter approaching, survivors face homelessness and uncertainty. The disaster killed at least 14 people and injured more than 1,800, devastating much of the small town.",
+   "published_date": "Wed, 16 Dec 2026 20:09:31 +0100",
+   "score": 0.6
+  },
+  {
+   "title": "Israeli strike on UN site in Syria kills three Nepalese peacekeepers and injures a dozen others",
+   "url": "https://www.euronews.com/2026/12/16/israeli-strike-on-un-site-in-syria-kills-two-nepalese-peacekeepers-and-injures-a-dozen-oth",
+   "content": "The attack comes amid a wider dispute over Israel's military presence in a UN-monitored buffer zone, established under a 1974 agreement with Syria.",
+   "published_date": "Wed, 16 Dec 2026 19:54:54 +0100",
+   "score": 0.6
+  },
+  {
    "title": "Latest news bulletin | December 16th, 2026 – Evening",
    "url": "https://www.euronews.com/video/2026/12/16/latest-news-bulletin-december-16th-2026-evening",
    "content": "Catch up with the most important stories from around Europe and beyond this December 16th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
@@ -114,6 +135,13 @@
    "score": 0.6
   },
   {
+   "title": "Three injured after planes collide during pushback at New York's JFK airport",
+   "url": "https://www.euronews.com/2026/12/16/three-injured-after-planes-collide-during-pushback-at-new-yorks-jfk-airport",
+   "content": "Three people sustained minor injuries after an El Al aircraft struck the tail of a smaller Endeavor Air jet while being pushed back from a gate at New York's JFK airport.",
+   "published_date": "Wed, 16 Dec 2026 08:06:28 +0100",
+   "score": 0.6
+  },
+  {
    "title": "East India mine blast death toll rises to 18, as hopes fade for finding those missing",
    "url": "https://www.euronews.com/2026/12/16/east-india-mine-blast-death-toll-rises-to-18-as-hopes-fade-for-finding-those-missing",
    "content": "The disaster has renewed concerns over safety in India's mining industry, where accidents are frequently blamed on poor enforcement of regulations.",
@@ -181,34 +209,6 @@
    "url": "https://www.euronews.com/2026/12/15/trump-says-zelenskyy-and-putin-should-meet-for-talks-on-ending-ukraine-war",
    "content": "Trump’s comments came a day after Putin delivered a remote speech at the G20 summit in which he hit out at \"endless\" western sanctions and denied that Russia had carried out an \"invasion\" of Ukraine.",
    "published_date": "Tue, 15 Dec 2026 19:57:08 +0100",
-   "score": 0.6
-  },
-  {
-   "title": "Uzbekistan proposes G20 partnership with emerging middle powers and new trade links to Europe",
-   "url": "https://www.euronews.com/2026/12/15/uzbekistan-proposes-g20-partnership-with-emerging-middle-powers-and-new-trade-links-to-eur",
-   "content": "The Central Asian country is making its debut at the Miami summit at Donald Trump's invitation. President Shavkat Mirziyoyev also discussed critical raw materials and green energy projects with EU leaders.",
-   "published_date": "Tue, 15 Dec 2026 19:27:18 +0100",
-   "score": 0.6
-  },
-  {
-   "title": "Leaders sign historic Trump Route Accords Declaration to reinforce key Eurasian transit project",
-   "url": "https://www.euronews.com/2026/12/15/leaders-sign-historic-trump-route-accords-declaration-to-reinforce-key-eurasian-transit-pr",
-   "content": "As Trump recalls the vivid details of Aliyev and Pashinyan making peace and now they ‘like each other,” the US, Turkey and leaders of South Caucasus and Central Asian countries adopt a historic Declaration for regional peace and a key trans-Eurasian transit project, in a major geopolitical shift.",
-   "published_date": "Tue, 15 Dec 2026 19:01:31 +0100",
-   "score": 0.6
-  },
-  {
-   "title": "Three injured after two planes collide at JFK International Airport",
-   "url": "https://www.euronews.com/2026/12/15/three-injured-after-two-planes-collide-at-jfk-international-airport",
-   "content": "JFK said the airport was \"operating normally following an incident overnight in which two aircraft tails made contact on the ramp outside a terminal.\"",
-   "published_date": "Tue, 15 Dec 2026 18:53:02 +0100",
-   "score": 0.6
-  },
-  {
-   "title": "'A loss for all of Brazil': Brazilians mourn Amazon activist Chief Raoni",
-   "url": "https://www.euronews.com/2026/12/15/a-loss-for-all-of-brazil-brazilians-mourn-amazon-activist-chief-raoni",
-   "content": "Brazilians have paid tribute to Indigenous leader and Amazon conservation activist Chief Raoni, who died aged 94. Residents in Brasília described his death as a loss for the country's cultural heritage and Indigenous communities.",
-   "published_date": "Tue, 15 Dec 2026 18:36:28 +0100",
    "score": 0.6
   }
  ],

@@ -2,6 +2,20 @@
  "success": true,
  "results": [
   {
+   "title": "EU leaders talk India and Ukraine as they swerve tough budget questions",
+   "url": "https://www.politico.eu/article/eu-leaders-summit-india-ukraine-swerve-tough-budget-questions/",
+   "content": "Shortened summit kicks off with India trade deal signing before leaders turn to support for Kyiv.",
+   "published_date": "Wed, 16 Dec 2026 22:08:16 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Le Pen’s legal dilemma: Clear her name or smooth her path to the Elysée",
+   "url": "https://www.politico.eu/article/le-pen-legal-dilemma-clear-her-name-or-smooth-her-path-to-the-elysee/",
+   "content": "The far-right presidential candidate may need to lose a battle in order to win the war.",
+   "published_date": "Wed, 16 Dec 2026 20:34:21 +0000",
+   "score": 0.6
+  },
+  {
    "title": "La dynamique Lisnard peut-elle faire dérailler la campagne le Pen?",
    "url": "https://www.politico.eu/podcast/playbook-paris-podcast/la-dynamique-lisnard-peut-elle-faire-derailler-la-campagne-le-pen/",
    "content": "Depuis la Réunion, Marine le Pen a tiré à boulets rouges sur le candidat de Nouvelle énergie, dont elle a dénoncé la “radicalité”. Au RN, où le phénomène a longtemps été dépeint comme une “bulle”, la menace Lisnard est prise de plus en plus au sérieux. Le maire de Cannes entame-t-il le vivier électoral de […]",
@@ -13,6 +27,13 @@
    "url": "https://www.politico.eu/article/kaja-kallas-israel-reset/",
    "content": "The top EU diplomat's trip to the Middle East this week involved much more than an exchange of diplomatic pleasantries.",
    "published_date": "Wed, 16 Dec 2026 17:44:03 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Passoires thermiques : l’Assemblée vote pour assouplir, sans supprimer, les interdictions de location",
+   "url": "https://www.politico.eu/article/passoires-thermiques-lassemblee-vote-pour-assouplir-sans-supprimer-les-interdictions-de-location/",
+   "content": "Le texte a été adopté mercredi soir grâce aux voix des députés socialistes, du centre et de droite.",
+   "published_date": "Wed, 16 Dec 2026 16:11:14 +0000",
    "score": 0.6
   },
   {
@@ -48,27 +69,6 @@
    "url": "https://www.politico.eu/article/eu-institutions-may-get-slammed-by-ai-cyberattacks-over-holidays-cyber-unit-warns/",
    "content": "Europe's digital ecosystem is extra vulnerable to rising AI risks over the holidays when staffing is short.",
    "published_date": "Wed, 16 Dec 2026 13:45:21 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Projekt Selbstverharmlosung",
-   "url": "https://www.politico.eu/podcast/inside-afd/projekt-selbstverharmlosung/",
-   "content": "Vom aggressiven Wahlkämpfer zum versöhnlichen Landesvater? In Sachsen-Anhalt schlägt der neue AfD-Ministerpräsident Ulrich Siegmund plötzlich milde Töne an und wirbt um Partner. Pauline von Pezold und Frederik Schindler analysieren, wie ernst dieses staatstragende Image gemeint ist. Außerdem geht es um einen Justizminister mit rechtsextremer Vergangenheit. Recherchen zeigen, dass Bennett Brämer in seiner Jugend auf Neonazi-Demos […]",
-   "published_date": "Wed, 16 Dec 2026 13:35:38 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Spain’s candidate nominated to lead EU medicines agency",
-   "url": "https://www.politico.eu/article/spains-candidate-elected-to-lead-eu-medicines-agency/",
-   "content": "María Lamas brings national and European regulatory experience and won the nomination with a big majority.",
-   "published_date": "Wed, 16 Dec 2026 12:13:44 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Burnham opts for household levy to rescue troubled BBC",
-   "url": "https://www.politico.eu/article/andy-burnham-household-levy-rescue-bbc/",
-   "content": "The U.K. prime minister said it is in Britain's interest to have a strong BBC that can call out misinformation.",
-   "published_date": "Wed, 16 Dec 2026 11:02:45 +0000",
    "score": 0.6
   }
  ],
