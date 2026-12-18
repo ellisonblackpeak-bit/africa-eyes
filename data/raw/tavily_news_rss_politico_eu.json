@@ -2,6 +2,34 @@
  "success": true,
  "results": [
   {
+   "title": "France passes 2027 budget, but specter of financial crisis remains",
+   "url": "https://www.politico.eu/article/france-passes-2027-budget-but-specter-of-financial-crisis-remains/",
+   "content": "France's fiscal woes will get a reprieve, but only until the presidential election.",
+   "published_date": "Fri, 18 Dec 2026 20:29:27 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "EU lawmakers call on Commission to act after spyware targets 2 POLITICO journalists",
+   "url": "https://www.politico.eu/article/lawmakers-european-commission-spyware-politico-journalists/",
+   "content": "MEPs condemned the use of intrusive surveillance tools against journalists as an attack on press freedom.",
+   "published_date": "Fri, 18 Dec 2026 17:39:54 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Diplomats pour doubt on Andy Burnham’s ‘new options’ for EU relationship",
+   "url": "https://www.politico.eu/article/diplomats-doubt-andy-burnham-new-option-eu-relationship/",
+   "content": "The concept of a radically different approach is proving hard to pin down.",
+   "published_date": "Fri, 18 Dec 2026 16:22:31 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Mauritius pushes for Chagos Islands deal early in new year",
+   "url": "https://www.politico.eu/article/mauritius-push-chagos-islands-deal-2027/",
+   "content": "Talks between Washington, London and Mauritius have been stalling over the status of the islands which host the U.K.-U.S. military base Diego Garcia.",
+   "published_date": "Fri, 18 Dec 2026 15:35:12 +0000",
+   "score": 0.6
+  },
+  {
    "title": "German states approve step toward possible ban of far-right AfD",
    "url": "https://www.politico.eu/article/german-states-approve-step-toward-a-possible-ban-of-far-right-afd-intensifying-long-running-debate/",
    "content": "The move has been hotly debated, and even some of the Alternative for Germany’s opponents fear efforts to ban the far-right party could backfire.",
@@ -41,34 +69,6 @@
    "url": "https://www.politico.eu/podcast/westminster-insider/2027-the-year-ahead-in-45-minutes/",
    "content": "With Andy Burnham’s 10-year plan safely delivered and MPs getting ready for Christmas, Westminster Insider host Patrick Baker looks ahead to the political battles, big elections and potential breakthroughs in store for 2027. POLITICO’s Dan Bloom picks through Burnham’s Plan for Britain, including his controversial proposals to scrap the House of Lords, and explores how […]",
    "published_date": "Fri, 18 Dec 2026 03:01:00 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Poland’s former prime minister: How to save the EU from itself",
-   "url": "https://www.politico.eu/article/poland-former-prime-minister-jaroslaw-kaczynski-how-to-save-the-eu-from-itself/",
-   "content": "Rescuing the EU's future requires stepping back from relentless centralization and returning to a union of sovereign countries.",
-   "published_date": "Fri, 18 Dec 2026 03:00:00 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Naked MEPs and Italian cocktails: What really should be on the new euro banknotes",
-   "url": "https://www.politico.eu/article/naked-meps-and-italian-cocktails-what-really-should-be-on-the-new-euro-banknotes/",
-   "content": "The ECB is putting birds and buildings on its notes. People are unhappy, but should they be?",
-   "published_date": "Fri, 18 Dec 2026 03:00:00 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Zelenskyy has given up on Trump — and Ukraine’s allies are worried",
-   "url": "https://www.politico.eu/article/zelenskyy-has-given-up-on-trump-and-ukraine-allies-are-worried/",
-   "content": "European officials fear what comes next as relations between Kyiv and the White House hit a wall.",
-   "published_date": "Thu, 17 Dec 2026 21:00:00 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Mobile spyware used to target 2 POLITICO journalists",
-   "url": "https://www.politico.eu/article/mobile-spyware-used-to-target-2-politico-journalists/",
-   "content": "The tactics were likely used by a nondemocratic state or wealthy figure to target individuals with knowledge of European political decision-making, according to Belgian intelligence officials.",
-   "published_date": "Thu, 17 Dec 2026 19:45:00 +0000",
    "score": 0.6
   }
  ],

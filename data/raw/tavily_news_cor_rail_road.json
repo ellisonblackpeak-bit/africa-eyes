@@ -2,17 +2,10 @@
  "success": true,
  "results": [
   {
-   "title": "Lagos Red Line adds three 2,000-passenger trains",
-   "url": "https://www.railway.supply/lagos-red-line-adds-three-eight-car-2000-passenger-trains",
-   "snippet": "# Lagos Red Line adds three eight-car, 2,000-passenger trains\nNIGERIA: Lagos State Governor Babajide Sanwo-Olu has commissioned three new eight-car trains, 24 coaches in all, for the Lagos Rail Mass Transit Red Line between Oyingbo and Agbado.\n\nLagos Governor Babajide Sanwo-Olu walks on a red carpet between two Lagos Red Line trains at Platform 2 [...] Sanwo-Olu announced the step on December 10 i",
-   "published": "Fri, 11 Dec 2026 15:55:14 GMT",
-   "source": "tavily"
-  },
-  {
-   "title": "Nigerian Government Postpones Kaduna–Kano, Kano–Maradi Rail Commissioning",
+   "title": "Nigerian Government Postpones Kaduna–Kano, Kano–Maradi Rail Commissioning - Voice of Nigeria",
    "url": "https://von.gov.ng/nigerian-government-postpones-kaduna-kano-kano-maradi-rail-commissioning",
-   "snippet": "Nigerian Government Postpones Kaduna–Kano, Kano–Maradi Rail Commissioning",
-   "published": "Fri, 18 Dec 2026 10:00:00 GMT",
+   "snippet": "Rolling Stock, Rail Connectivity Remain Priorities\n\nThe Permanent Secretary disclosed that President Tinubu had approved the contract and authorised the immediate acquisition and installation of the rolling stock required to commence railway operations.\n\nHe identified the completion of the remaining kilometres linking the Kaduna–Kano Railway to the existing Abuja–Kaduna Railway corridor at Rigasa ",
+   "published": "Fri, 18 Dec 2026 10:54:00 GMT",
    "source": "tavily"
   },
   {
@@ -23,17 +16,24 @@
    "source": "tavily"
   },
   {
-   "title": "\"Nigeria is working,\" Funke Akindele hails railway service experience",
-   "url": "https://pmnewsnigeria.com/2026/12/18/nigeria-is-working-funke-akindele-hails-railway-service-experience",
-   "snippet": "\"Nigeria is working,\" Funke Akindele hails railway service experience",
-   "published": "Fri, 18 Dec 2026 09:00:00 GMT",
+   "title": "FG Postpones Inauguration of Kaduna-Kano-Maradi Railway Projects To Ensure Operational Readiness",
+   "url": "https://www.thisdaylive.com/2026/12/18/fg-postpones-inauguration-of-kaduna-kano-maradi-railway-projects-to-ensure-operational-readiness",
+   "snippet": "FG Postpones Inauguration of Kaduna-Kano-Maradi Railway Projects To Ensure Operational Readiness",
+   "published": "Fri, 18 Dec 2026 14:00:00 GMT",
    "source": "tavily"
   },
   {
    "title": "2027: Group hails Tinubu’s northern projects, pledges APC mobilisation",
    "url": "https://thesun.ng/2027-group-hails-tinubus-northern-projects-pledges-apc-mobilisation",
    "snippet": "2027: Group hails Tinubu’s northern projects, pledges APC mobilisation",
-   "published": "Sat, 12 Dec 2026 14:00:00 GMT",
+   "published": "Sat, 12 Dec 2026 21:00:00 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "Pennsylvania Awards $44MM for 27 Rail Infrastructure Projects - Railway Age",
+   "url": "https://www.railwayage.com/freight/short-lines-regionals/pennsylvania-awards-44mm-for-27-rail-infrastructure-projects",
+   "snippet": "The Pennsylvania Department of Transportation (PennDOT) is investing $44 million in 27 rail freight improvement projects statewide, supporting an estimated 220 jobs and upgrading freight infrastructure. [...] Pennsylvania has 65 operating railroads, more than any other state, and approximately 5,600 miles of existing freight rail lines. PennDOT said it continues to work with private rail operators",
+   "published": "Thu, 17 Dec 2026 14:17:38 GMT",
    "source": "tavily"
   },
   {
@@ -41,13 +41,6 @@
    "url": "https://www.railwayage.com/cs/cbtc-project-advances-in-new-york",
    "snippet": "This project, it said, will upgrade the signal system that controls the interlocking to CBTC and rebuild key sections of the junction itself to allow the interlocking to be managed more smoothly to avoid delays. MTA said it is taking advantage of the 6 Av CBTC project to update this interlocking. [...] In coordination with the installation of modern signals, the project will also install infrastru",
    "published": "Thu, 17 Dec 2026 16:04:15 GMT",
-   "source": "tavily"
-  },
-  {
-   "title": "Malaysia China-backed Railway Begins Operations Today - The China-Global South Project",
-   "url": "https://chinaglobalsouth.com/2026/12/12/malaysia-china-backed-east-coast-rail-link-opens",
-   "snippet": "Key Takeaways\n- Malaysia’s $18 billion, China-backed East Coast Rail Link began operations after being canceled in 2018 and revived the following year.\n- The 665-kilometer railway links Port Klang and Kota Bharu; initial services cut travel between Gombak and Kota Bharu to about four hours.\n- Malaysia and China say the rail link could boost regional ties and economic opportunities, with a possible",
-   "published": "Sat, 12 Dec 2026 08:00:00 GMT",
    "source": "tavily"
   },
   {
@@ -61,7 +54,14 @@
    "title": "FG Cuts Train Fares by 50% for Christmas and New Year Travel",
    "url": "https://www.nigeriahousingmarket.com/news/fg-cuts-train-fares-50-percent-christmas-new-year-2026",
    "snippet": "FG Cuts Train Fares by 50% for Christmas and New Year Travel",
-   "published": "Mon, 14 Dec 2026 14:00:00 GMT",
+   "published": "Mon, 14 Dec 2026 21:00:00 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "Funke Akindele gives fans glimpse into making of new film The Four",
+   "url": "https://www.legit.ng/entertainment/celebrities/1747438-funke-akindele-shares-scenes-video-film-four",
+   "snippet": "Funke Akindele gives fans glimpse into making of new film The Four",
+   "published": "Fri, 18 Dec 2026 11:00:00 GMT",
    "source": "tavily"
   }
  ],

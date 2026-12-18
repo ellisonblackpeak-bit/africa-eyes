@@ -2,6 +2,13 @@
  "success": true,
  "results": [
   {
+   "title": "West Africa Tries Cooperation Without Reunification",
+   "url": "https://www.modernghana.com/news/1554663/west-africa-tries-cooperation-without-reunificatio.html",
+   "snippet": "In north-east Nigeria and around Lake Chad, the Islamic State West Africa Province, or ISWAP, has eclipsed Boko Haram as the dominant jihadist force. ISWAP has built local support by filling gaps in governance and service delivery, and it overran at least 16 military bases in Nigeria in the first half of 2025. [...] A criminal economy that is already armed, mobile and rich gives jihadists recruits",
+   "published": "Thu, 17 Dec 2026 23:37:00 GMT",
+   "source": "tavily"
+  },
+  {
    "title": "In Nigeria, Muslims and Christians are being killed en masse | NewsCord",
    "url": "https://newscord.org/editorials/nigeria-muslims-and-christians-killed",
    "snippet": "So, who are the people responsible for these deaths? Boko Haram and its offshoot ISWAP, who attack mosques, churches and villages; criminal gangs in the north-west, who raid villages for ransom and cattle; and in the Middle Belt, farmers and herders fighting over land.\n\nIt isn't a story of one faith against another. The reality is that, between them, these groups are killing Muslims and Christians",
@@ -16,17 +23,24 @@
    "source": "tavily"
   },
   {
-   "title": "Suspected jihadists kill five Nigerian customs, police officers: militias | Macau Business",
-   "url": "https://macaubusiness.com/suspected-jihadists-kill-five-nigerian-customs-police-officers-militias",
-   "snippet": "Logo\n\n# Suspected jihadists kill five Nigerian customs, police officers: militias\n\nByAFP\n\nPresumed jihadists affiliated to the Islamic State group killed four Nigerian customs officers and a policeman in two coordinated attacks in Yobe state, anti-jihadist militia fighters said on Friday.\n\nPolice confirmed attacks on a police station and a customs checkpoint and the death of four customs workers. ",
-   "published": "Fri, 11 Dec 2026 17:40:00 GMT",
-   "source": "tavily"
-  },
-  {
    "title": "Nigeria Ranks As World's Second Deadliest Country As Jihadist Violence, Banditry Persist - Report - allAfrica.com",
    "url": "https://allafrica.com/stories/202612140431.html",
    "snippet": "In the North-east, Jama'atu Ahlis Sunna Lidda'awati wal-Jihad, popularly known as Boko Haram, and its rival faction, the Islamic State West Africa Province (ISWAP), continue to wage an insurgency against the Nigerian state.\n\nThe insurgency, now in its 17th year, has spread to parts of the North-central and North-west, where Boko Haram factions have staged attacks or announced their presence. [...]",
    "published": "Mon, 14 Dec 2026 12:25:25 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "Nigeria Sees Over 15,400 Conflict Deaths in a Year, Trailing Only Ukraine, Monitor Says – Medafrica Times",
+   "url": "https://medafricatimes.com/47518-nigeria-sees-over-15400-conflict-deaths-in-a-year-trailing-only-ukraine-monitor-says.html",
+   "snippet": "More than 15,400 people were killed in conflict-related violence in Nigeria over the 12 months through November, according to data released Monday by the global conflict monitor Armed Conflict Location and Event Data (ACLED). [...] In the northeast, militants from Boko Haram and the Islamic State West Africa Province (ISWAP) continue to wage a long-running insurgency. Meanwhile, armed criminal gan",
+   "published": "Wed, 16 Dec 2026 21:00:00 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "Fourteen Christians killed in new attack on Adamawa State, Nigeria | Barnabas Aid",
+   "url": "https://www.barnabasaid.org/gb/news/fourteen-christians-killed-in-new-attack-on-adamawa-state-nigeria",
+   "snippet": "At least 14 Christians were killed and a church was burned to the ground by Islamist militants who invaded a village in Nigeria’s northeastern state of Adamawa.\n\nAround 50 homes were also razed in the assault on Mbalwaha community in Hong Local Government Area (LGA) that was carried out by suspected members of Islamic State West Africa Province (ISWAP) on 8 December. [...] It happened three days a",
+   "published": "Tue, 15 Dec 2026 21:00:00 GMT",
    "source": "tavily"
   },
   {
@@ -55,20 +69,6 @@
    "url": "https://www.instagram.com/reel/DhAVa3_kq2c",
    "snippet": "# Trust TV on Instagram: \"Nigeria Battles Insurgency, Banditry As Conflict Deaths Exceed 15,000 #trusttvnews\"\nNigeria Battles Insurgency, Banditry As Conflict Deaths Exceed 15,000\n\n#trusttvnews\n\n[Image: Video by Trust TV on December 16, 2026. May be an image of military uniform and text.]\n- Author: @trusttv_news (Trust TV)\n- Posted: 2026-12-16T09:59:02+00:00\n- Type: clips\n- Audio: trusttv_news\n- H",
    "published": "Wed, 16 Dec 2026 09:59:02 GMT",
-   "source": "tavily"
-  },
-  {
-   "title": "Nigeria Sees Over 15,400 Conflict Deaths in a Year, Trailing Only Ukraine, Monitor Says",
-   "url": "https://medafricatimes.com/47518-nigeria-sees-over-15400-conflict-deaths-in-a-year-trailing-only-ukraine-monitor-says.html",
-   "snippet": "Nigeria Sees Over 15,400 Conflict Deaths in a Year, Trailing Only Ukraine, Monitor Says",
-   "published": "Wed, 16 Dec 2026 14:00:00 GMT",
-   "source": "tavily"
-  },
-  {
-   "title": "Fourteen Christians Killed in New Attack on Adamawa State, Nigeria",
-   "url": "https://www.barnabasaid.org/gb/news/fourteen-christians-killed-in-new-attack-on-adamawa-state-nigeria",
-   "snippet": "Fourteen Christians Killed in New Attack on Adamawa State, Nigeria",
-   "published": "Tue, 15 Dec 2026 14:00:00 GMT",
    "source": "tavily"
   }
  ],

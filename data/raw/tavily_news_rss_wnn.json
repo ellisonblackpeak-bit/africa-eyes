@@ -2,24 +2,10 @@
  "success": true,
  "results": [
   {
-   "title": "Canada sets new net-zero agenda",
-   "url": "https://www.world-nuclear-news.org/articles/canada-sets-new-net-zero-agenda",
-   "content": "Prime Minister Mark Carney said Canada will not meet its 2030 emissions targets and must take a new, positive approach to climate action to build a competitive, net-zero economy by 2050.",
-   "published_date": "Fri, 04 Dec 2026 15:11:44 GMT",
-   "score": 0.6
-  },
-  {
    "title": "Equilibrion to lead UK study on nuclear-derived marine fuels",
    "url": "https://www.world-nuclear-news.org/articles/equilibrion-to-lead-uk-study-on-nuclear-derived-marine-fuels",
    "content": "Technical and strategic nuclear consultancy Equilibrion has been selected to lead a UK government-funded feasibility study examining how advanced nuclear energy could support the production of lower-emission marine fuels at or near UK ports.",
    "published_date": "Tue, 15 Dec 2026 14:34:07 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Korea signs first international export of NTD technology",
-   "url": "https://www.world-nuclear-news.org/articles/korea-signs-first-international-export-of-ntd-technology",
-   "content": "The Jordan Atomic Energy Commission, the Korea Atomic Energy Research Institute, and FNC Technology Company have signed a contract for the design, supply, installation, and commissioning of a neutron transmutation doping facility at the Jordan Research and Training Reactor, a 5 MWt multipurpose research reactor.",
-   "published_date": "Fri, 04 Dec 2026 15:12:28 GMT",
    "score": 0.6
   },
   {
@@ -205,10 +191,24 @@
    "score": 0.6
   },
   {
+   "title": "Taipower applies to restart second nuclear power plant",
+   "url": "https://www.world-nuclear-news.org/articles/taipower-applies-to-restart-second-nuclear-power-plant",
+   "content": "Taiwan Power Company has applied to the Nuclear Safety Commission for the renewal of the operating licence of the Kuosheng nuclear power plant, together with a plan for the restart of the two units, which were taken offline in July 2021 and March 2023, respectively.",
+   "published_date": "Fri, 18 Dec 2026 15:23:36 GMT",
+   "score": 0.6
+  },
+  {
    "title": "France set to expand new nuclear programme",
    "url": "https://www.world-nuclear-news.org/articles/france-launches-second-phase-of-epr2-programme",
    "content": "With a final investment decision on the construction of the first six EPR2 reactors due by the end of this year, France's Nuclear Policy Council has called for the construction of an additional eight EPR2s - and is considering further units beyond those.",
    "published_date": "Tue, 08 Dec 2026 14:27:23 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Study highlights economic benefits of new nuclear in Finland",
+   "url": "https://www.world-nuclear-news.org/articles/study-highlights-economic-benefits-of-new-nuclear-in-finland",
+   "content": "New nuclear power in Finland is likely to require support and risk-sharing mechanisms with the state, but its economic benefits could extend well beyond the costs of support, according to a study by AFRY Management Consulting Oy on behalf of Finnish utility Fortum.",
+   "published_date": "Thu, 10 Dec 2026 13:48:27 GMT",
    "score": 0.6
   }
  ],

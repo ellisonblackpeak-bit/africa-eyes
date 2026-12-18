@@ -2,6 +2,20 @@
  "success": true,
  "results": [
   {
+   "title": "'Dole ne a kawo ƙarshen yaƙin Iran kafin sabuwar shekara'",
+   "url": "https://www.bbc.co.uk/hausa/live/cw62ppmd0zl3t?at_medium=RSS&at_campaign=rss",
+   "content": "Wannan shafi ne da ke kawo muku labaran abubuwan da ke faruwa a Najeriya da sauran sassan duniya, 18/12/2026",
+   "published_date": "",
+   "score": 0.6
+  },
+  {
+   "title": "Yadda Ukraine ta lalata babbar gadar shiga Rasha daga Crimea",
+   "url": "https://www.bbc.com/hausa/articles/cm3wgwqe2d20o?at_medium=RSS&at_campaign=rss",
+   "content": "Ma'aikatar sufuri ta Rasha ta ce an dakatar da zirga-zirgar jiragen ƙasa na ɗan lokaci, amma ba a san adadin ɓarnar da harin ya yi ba.",
+   "published_date": "Fri, 18 Dec 2026 18:28:43 GMT",
+   "score": 0.6
+  },
+  {
    "title": "Abu biyar da ke janyo rikici a wuraren yaƙin neman zaɓe",
    "url": "https://www.bbc.com/hausa/articles/cmgreee0l98do?at_medium=RSS&at_campaign=rss",
    "content": "Yayin da Najeriya ake tunkarar babban zaɓen 2027, ana ci gaba da nuna damuwa kan yadda rikice-rikicen siyasa ke ƙara zama barazana ga zaman lafiya, musamman a wuraren gangamin yaƙin neman zaɓe na jam'iyyun siyasa.",
@@ -9,10 +23,10 @@
    "score": 0.6
   },
   {
-   "title": "Tinubu ya fasa zuwa Kano a yau Juma'a",
-   "url": "https://www.bbc.co.uk/hausa/live/cw62ppmd0zl3t?at_medium=RSS&at_campaign=rss",
-   "content": "Wannan shafi ne da ke kawo muku labaran abubuwan da ke faruwa a Najeriya da sauran sassan duniya, 18/12/2026",
-   "published_date": "",
+   "title": "Yadda ƴan Republican suka juya wa Trump baya ba zato ba tsammani",
+   "url": "https://www.bbc.com/hausa/articles/cm1ewep4j9n7o?at_medium=RSS&at_campaign=rss",
+   "content": "Kusan shekaru biyu kenan, 'yan jam'iyyar Republican a Majalisar Wakilai da Majalisar Dattawa suka shafe lokaci suna ƙoƙarin ciyar da manufofin Trump gaba, ciki har da rage haraji, ƙara kuɗaɗen gudanar da harkokin shige da fice, da kuma amincewa da waɗanda ya naɗa a gwamnati da bangaren shari'a.",
+   "published_date": "Fri, 18 Dec 2026 15:06:34 GMT",
    "score": 0.6
   },
   {
@@ -20,13 +34,6 @@
    "url": "https://www.bbc.com/hausa/articles/cjg469194e6ro?at_medium=RSS&at_campaign=rss",
    "content": "Tun daga Alex Ekwueme a Jamhuriya ta Biyu, zuwa Atiku Abubakar, Goodluck Jonathan, Namadi Sambo, Yemi Osinbajo da Kashim Shettima a Jamhuriya ta Huɗu, fitattun mutane daban-daban da suka riƙe wannan muƙami, kuma sun taka rawa daban-daban a siyasar ƙasar.",
    "published_date": "Fri, 18 Dec 2026 04:01:10 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Man Utd na zawarcin Simakan, Arsenal ta janye daga cinikin Nusa",
-   "url": "https://www.bbc.com/hausa/articles/ckregg0pp5rro?at_medium=RSS&at_campaign=rss",
-   "content": "Manchester United na zawarcin ɗanwasan baya Mohamed Simakan, kuma da alama za ta janye daga neman Jean-Philippe Mateta, yayin da Juventus ta ƙara ƙaimi kan Mateta, ita kuwa AC Milan ke bibiyar Mateo Kovacic.",
-   "published_date": "Fri, 18 Dec 2026 04:01:41 GMT",
    "score": 0.6
   },
   {
@@ -44,24 +51,17 @@
    "score": 0.6
   },
   {
-   "title": "Netanyahu ya yi kiran zanga-zanga don kifar da gwamnatin Eisenkot",
-   "url": "https://www.bbc.co.uk/hausa/live/cwjd77x435zlt?at_medium=RSS&at_campaign=rss",
-   "content": "Wannan shafi ne da ke kawo muku labaran abubuwan da ke faruwa a Najeriya da sauran sassan duniya, Alhamis 17/12/2026",
-   "published_date": "",
-   "score": 0.6
-  },
-  {
-   "title": "Me janyo bututun iskar gas na AKK ke nufi ga arewa, kuma ta yaya zai amfani talaka?",
-   "url": "https://www.bbc.com/hausa/articles/c6vg228gpzg5o?at_medium=RSS&at_campaign=rss",
-   "content": "Wannan ci gaba na zuwa ne a daidai lokacin da jama'a da masana'antu ke fama da tsadar makamashi, musamman man fetur da dizel.",
-   "published_date": "Thu, 17 Dec 2026 13:10:57 GMT",
-   "score": 0.6
-  },
-  {
    "title": "Me ya sa Najeriya ta sayar da kashi 51 na matatun mai na Warri da Fatakwal?",
    "url": "https://www.bbc.com/hausa/articles/cq3dgg4nv591o?at_medium=RSS&at_campaign=rss",
    "content": "Kamfanin Mai na NNPCL ya ƙulla yarjejeniyar haɗin gwiwa tsakaninsa da kamfanonin Chaina bayan gwamnatin Najeriya ta shafe shekaru ta na kashe kuɗaɗe wajen ganin ta farfaɗo da matatun mai musamman na Fatakwal da Warri don su ci gaba da aiki yadda ya kamata.",
    "published_date": "Thu, 17 Dec 2026 16:15:35 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Netanyahu ya yi kiran zanga-zanga don kifar da gwamnatin Eisenkot",
+   "url": "https://www.bbc.co.uk/hausa/live/cwjd77x435zlt?at_medium=RSS&at_campaign=rss",
+   "content": "Wannan shafi ne da ke kawo muku labaran abubuwan da ke faruwa a Najeriya da sauran sassan duniya, Alhamis 17/12/2026",
+   "published_date": "",
    "score": 0.6
   },
   {
@@ -76,6 +76,13 @@
    "url": "https://www.bbc.co.uk/hausa/live/cm20qvnplpd9t?at_medium=RSS&at_campaign=rss",
    "content": "Wannan shafi ne da ke kawo muku labaran wasanni daga faɗin duniya na ranakun 15 zuwa 20 ga watan Disamban 2026.",
    "published_date": "",
+   "score": 0.6
+  },
+  {
+   "title": "Man Utd na zawarcin Simakan, Arsenal ta janye daga cinikin Nusa",
+   "url": "https://www.bbc.com/hausa/articles/ckregg0pp5rro?at_medium=RSS&at_campaign=rss",
+   "content": "Manchester United na zawarcin ɗanwasan baya Mohamed Simakan, kuma da alama za ta janye daga neman Jean-Philippe Mateta, yayin da Juventus ta ƙara ƙaimi kan Mateta, ita kuwa AC Milan ke bibiyar Mateo Kovacic.",
+   "published_date": "Fri, 18 Dec 2026 04:01:41 GMT",
    "score": 0.6
   },
   {
@@ -104,6 +111,13 @@
    "url": "https://www.bbc.com/hausa/articles/c933gkxmzm83o?at_medium=RSS&at_campaign=rss",
    "content": "Ɗan wasan Galatasaray da Najeriya, Victor Osimhen,na son komawa Manchester United,Arsenal ta fuskanci cikas kan Nusa saboda PSG.",
    "published_date": "Tue, 15 Dec 2026 03:58:29 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Me janyo bututun iskar gas na AKK ke nufi ga arewa, kuma ta yaya zai amfani talaka?",
+   "url": "https://www.bbc.com/hausa/articles/c6vg228gpzg5o?at_medium=RSS&at_campaign=rss",
+   "content": "Wannan ci gaba na zuwa ne a daidai lokacin da jama'a da masana'antu ke fama da tsadar makamashi, musamman man fetur da dizel.",
+   "published_date": "Thu, 17 Dec 2026 13:10:57 GMT",
    "score": 0.6
   },
   {
@@ -195,20 +209,6 @@
    "url": "https://www.bbc.com/hausa/articles/cvn0d64dn9ppo?at_medium=RSS&at_campaign=rss",
    "content": "Peter Obi ya tsaya takarar shugaban ƙasa da raunin motsi da kuma ƙasar da ke cikin matsin tattalin arziki.",
    "published_date": "Tue, 15 Dec 2026 18:06:50 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Abu huɗu da Tinubu ya faɗa wa Trump a taron G20",
-   "url": "https://www.bbc.com/hausa/articles/cmpw4g24qvv9o?at_medium=RSS&at_campaign=rss",
-   "content": "Wannan ne kuma karo na huɗu da Najeriya take halartar taron tsakanin 2023 zuwa 2026.",
-   "published_date": "Tue, 15 Dec 2026 12:49:56 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Me dokar Najeriya ta ce kan karɓar gudunmawar maƙudan kuɗin zaɓe?",
-   "url": "https://www.bbc.com/hausa/articles/cw5y1ljdq88lo?at_medium=RSS&at_campaign=rss",
-   "content": "Yayin wani biki da gwamnatin Kano ta shirya don tara gudunmawar kuɗaɗen yaƙin neman zaɓe a ƙarshen mako, abokai da makusantan ɗan majalisa Abubakar Kabir Bichi su ne suka fi bayar da gudunmawa mafi tsoka har naira biliyan biyu, yayin da Dangote da shugaban kamfanin BUA da Abdussamad Rabiu, suka bayar da naira biliyan ɗaya kowannensu.",
-   "published_date": "Tue, 15 Dec 2026 03:56:54 GMT",
    "score": 0.6
   }
  ],
