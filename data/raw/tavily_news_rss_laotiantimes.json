@@ -1,21 +1,6 @@
 {
  "success": true,
- "results": [
-  {
-   "title": "Laos Verifies Land for 450 MW Wind Power Project in Khammouane",
-   "url": "https://laotiantimes.com/2026/12/17/laos-verifies-land-for-450-mw-wind-power-project-in-khammouane/",
-   "content": "Authorities in Khammouane are assessing land for a proposed 450-MW wind farm in Khounkham District. The planned site would cover approximately 141 hectares near nine villages and falling within three National Protection Forests, state media reported on 17 December. Lao company Phongsapthavy Sole Co., Ltd. is the proposed project developer. The area is mountainous, with […]",
-   "published_date": "Thu, 17 Dec 2026 07:20:37 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "US Sanctions Companies in Laos, Cambodia Over Scam Operations, Forced Labor",
-   "url": "https://laotiantimes.com/2026/12/17/us-sanctions-companies-in-laos-cambodia-over-scam-operations-forced-labor/",
-   "content": "The United States has imposed sanctions on six companies in Laos and Cambodia that it links to online scam operations, the US Treasury Department said on its website. Washington announced the sanctions on 15 December. It says these scams also involve human trafficking and the forced labor of victims in online fraud schemes. The targets […]",
-   "published_date": "Thu, 17 Dec 2026 04:21:57 +0000",
-   "score": 0.6
-  }
- ],
+ "results": [],
  "engine": "rss",
  "_tag": "rss_laotiantimes",
  "_query": "https://laotiantimes.com/feed/",
