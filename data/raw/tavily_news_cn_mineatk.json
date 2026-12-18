@@ -2,6 +2,20 @@
  "success": true,
  "results": [
   {
+   "title": "Malian army says it rescued 18 Chinese mining workers abducted by armed group",
+   "url": "https://abcnews.com/International/wireStory/malian-army-rescued-18-chinese-mining-workers-abducted-139018080",
+   "snippet": "# Malian army says it rescued 18 Chinese mining workers abducted by armed group\nBAMAKO, Mali -- BAMAKO, Mali (AP) — Mali's military said Thursday it had rescued 18 Chinese mining workers unharmed after they were abducted by an armed group in the country's south.\n\nMilitary spokesperson Senior Col. Bakary Bocar Maïga told The Associated Press that troops freed the workers Sunday, two days after they",
+   "published": "Thu, 17 Dec 2026 19:52:31 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "Mali releases 18 Chinese citizens abducted from mines",
+   "url": "https://ukrmedia.news/en/world/mali-military-rescues-18-chinese-hostages",
+   "snippet": "The Malian Armed Forces rescued 18 Chinese nationals who had been abducted by militants from mining sites in the south of the country. The military command announced the successful conclusion of the special operation on December 16. According to the army, all of the rescued individuals are in good health.\n\nKey takeaways: [...] \n# Why mining sites with foreigners face frequent attacks in Mali\nMinin",
+   "published": "Thu, 17 Dec 2026 08:29:58 GMT",
+   "source": "tavily"
+  },
+  {
    "title": "Malian armed forces rescue 18 Chinese hostages abducted from mines | Tuareg News | Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/16/malian-armed-forces-rescue-18-chinese-hostages-abducted-from-mines",
    "snippet": "# Malian armed forces rescue 18 Chinese hostages abducted from mines\nBamako says Chinese nationals working on mines in the country are being targeted by outlaw groups.\n\nFILE - Gold panners break stones in Kidal, Mali, on Jan. 23, 2020. (AP Photo/Baba Ahmed, File)\n\nMalian troops have freed 18 Chinese nationals abducted last week from mining sites in the Filamana area of the country’s Yanfolila dist",
@@ -13,20 +27,6 @@
    "url": "https://www.firstpost.com/explainers/balochistan-is-the-word-of-the-week-how-a-mine-attack-has-put-spotlight-mineral-treasure-of-pakistan-14065467.html",
    "snippet": "# Balochistan is the Word of the Week. How a mine attack has put spotlight mineral treasure of Pakistan\n## Attack on Balochistan’s Reko Diq copper-gold mine\nOn December 4, armed fighters belonging to the Balochistan Liberation Front, a separatist militant group demanding for an independent Balochistan, attacked the Reko Diq copper-gold project, located in Balochistan’s Chagai district.\n\nAccording ",
    "published": "Sun, 13 Dec 2026 08:11:26 GMT",
-   "source": "tavily"
-  },
-  {
-   "title": "Malian army says it rescued 18 Chinese mining workers abducted by armed group",
-   "url": "https://apnews.com/article/mali-chinese-hostages-armed-group-violence-0f057efa1ad9cc556b13ec84d82989c6",
-   "snippet": "Malian army says it rescued 18 Chinese mining workers abducted by armed group",
-   "published": "Thu, 17 Dec 2026 19:00:00 GMT",
-   "source": "tavily"
-  },
-  {
-   "title": "China's coal output recovers in November, but first annual drop in a decade looms - MINING.COM",
-   "url": "https://www.mining.com/web/chinas-coal-output-recovers-in-november-but-first-annual-drop-in-a-decade-looms",
-   "snippet": "# China’s coal output recovers in November, but first annual drop in a decade looms\nStock image.\n\nChina’s coal production recovered to a six-month high in November, data from the statistics bureau showed on Tuesday, although operations remained affected by stricter safety oversight after a deadly accident in May.\n\nOutput continued to lag year-earlier levels, and full-year production is on track to",
-   "published": "Wed, 16 Dec 2026 00:00:00 GMT",
    "source": "tavily"
   },
   {
@@ -54,7 +54,7 @@
    "title": "In a desert halfway across the world, Trump’s dream of escaping China’s stranglehold on critical minerals just took a hit",
    "url": "https://www.cnn.com/2026/12/15/asia/reko-diq-pakistan-mine-trump-project-intl-hnk",
    "snippet": "In a desert halfway across the world, Trump’s dream of escaping China’s stranglehold on critical minerals just took a hit",
-   "published": "Tue, 15 Dec 2026 07:00:00 GMT",
+   "published": "Tue, 15 Dec 2026 14:00:00 GMT",
    "source": "tavily"
   }
  ],

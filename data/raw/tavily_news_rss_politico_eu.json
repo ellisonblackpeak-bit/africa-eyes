@@ -2,6 +2,27 @@
  "success": true,
  "results": [
   {
+   "title": "German states approve step toward possible ban of far-right AfD",
+   "url": "https://www.politico.eu/article/german-states-approve-step-toward-a-possible-ban-of-far-right-afd-intensifying-long-running-debate/",
+   "content": "The move has been hotly debated, and even some of the Alternative for Germany’s opponents fear efforts to ban the far-right party could backfire.",
+   "published_date": "Fri, 18 Dec 2026 12:25:32 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Ukraine strikes Crimean Bridge again, Russian authorities say",
+   "url": "https://www.politico.eu/article/ukraine-strikes-crimean-bridge-again-halting-traffic/",
+   "content": "The attack comes a month after a Ukrainian strike brought down a section of the bridge.",
+   "published_date": "Fri, 18 Dec 2026 08:50:33 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "EU’s palm oil suppliers face human rights and deforestation complaints as new rules loom",
+   "url": "https://www.politico.eu/article/eu-palm-oil-human-rights-deforestation-complaints-new-rules/",
+   "content": "Companies can no longer turn a blind eye to abuses in palm oil supply chains under EU law, but many are still buying from risky producers.",
+   "published_date": "Fri, 18 Dec 2026 05:00:00 +0000",
+   "score": 0.6
+  },
+  {
    "title": "Bundesrat vs. AfD – Kommt jetzt das Verbotsverfahren?",
    "url": "https://www.politico.eu/podcast/berlin-playbook-podcast/bundesrat-vs-afd-kommt-jetzt-das-verbotsverfahren/",
    "content": "Die letzte Bundesratssitzung des Jahres birgt Zündstoff: Eine länderübergreifende Arbeitsgruppe soll ein AfD-Verbotsverfahren prüfen, während mit Ulrich Siegmund ausgerechnet jetzt erstmals ein AfD-Vertreter im Plenum Platz nimmt. Rasmus Buchsteiner analysiert die Konstellation und zeigt, warum das Thema tiefe Gräben aufreißt. Vom lauten Befürworter Boris Pistorius (SPD) bis hin zur gespaltenen CDU um Friedrich Merz. Als […]",
@@ -48,27 +69,6 @@
    "url": "https://www.politico.eu/article/mobile-spyware-used-to-target-2-politico-journalists/",
    "content": "The tactics were likely used by a nondemocratic state or wealthy figure to target individuals with knowledge of European political decision-making, according to Belgian intelligence officials.",
    "published_date": "Thu, 17 Dec 2026 19:45:00 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Burnham’s Lords plan draws warnings from peers and Buckingham Palace",
-   "url": "https://www.politico.eu/article/burnham-long-range-manifesto-britain-sparks-swift-fight-plan-abolish-house-lords/",
-   "content": "The U.K. prime minister’s long-range manifesto for Britain sparked a swift fight that drowned out his other proposals.",
-   "published_date": "Thu, 17 Dec 2026 18:24:10 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Burnham needs the BoE to help Britons through a tough winter",
-   "url": "https://www.politico.eu/article/burnham-bank-of-england-uk-economy-plan-andrew-bailey/",
-   "content": "Burnham pitches his long-term vision for the U.K. economy. He'll need the Bank of England's help to avoid pain in the short term.",
-   "published_date": "Thu, 17 Dec 2026 18:01:32 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Politico vous aide à passer le dîner de Noël sans encombre",
-   "url": "https://www.politico.eu/podcast/playbook-paris-podcast/politico-vous-aide-a-passer-le-diner-de-noel-sans-encombre/",
-   "content": "La soirée du 24 décembre s’annonce vive dans maintes familles, sur fond de campagne présidentielle. Pour ne pas paraître déconnecté, pour avoir des arguments à faire valoir ou pour faire mine d’avoir tout suivi, nos spécialistes font un tour d’horizon des dix questions qui risquent d’électriser l’atmosphère. La candidature Lisnard est-elle une bulle sondagière ? […]",
-   "published_date": "Thu, 17 Dec 2026 17:40:25 +0000",
    "score": 0.6
   }
  ],
