@@ -1,1 +1,32 @@
-[]
+[
+ {
+  "key": "9cec89b7e000bd41",
+  "group": "news",
+  "field": "body",
+  "en": "North Korean leader Kim Jong-un has presided over a key ruling party meeting in Pyongyang to set the direction of the country's state and party affairs for next year, state media reported Saturday. The third enlarged plenary meeting of the ninth central committee of the Workers' Party of Korea was convened Friday, with senior party, government and military officials in attendance, according to the Korean Central News Agency (KCNA). \"The enlarged plenary meeting will discuss and confirm the orientation of the party and state work in 2027 after examining the report on the implementation of the party and state policies in 2026,\" the report said. Other agenda items included measures to ensure the \"stable and solid development\" of the party through a stronger system of discipline, as well as steps to improve the protection of people with disabilities, strengthen the functions and role of law enforcement agencies and discuss the state budget for 2027, it added. The meeting approved the proposed agenda and began discussions, the report said, without providing further details"
+ },
+ {
+  "key": "08d54ad655190b27",
+  "group": "news",
+  "field": "summary",
+  "en": "North Korean leader Kim Jong-un has presided over a key ruling party meeting in Pyongyang to set the direction of the country's state and party affairs for next year, state media reported Saturday. The third enlarged plenary meeting of the ninth central committee of the Workers' Party of Korea was convened Friday, with senior party, government and military officials in attendance, according to the Korean Central News Agency (KCNA)."
+ },
+ {
+  "key": "b6b154fd92d48918",
+  "group": "news",
+  "field": "summary",
+  "en": "Vice President Kashim Shettima has arrived in Kano State ahead of President Bola Tinubu’s scheduled visit to the state on Saturday. Shettima’s arrival on Friday night signals the commencement of activities ahead of the President’s visit, which is expected to feature a presidential campaign rally and the commissioning of key infrastructure projects executed by […]"
+ },
+ {
+  "key": "43555f20550352ae",
+  "group": "news",
+  "field": "title",
+  "en": "N. Korean leader presides over key party meeting to set 2027 policy direction: state media"
+ },
+ {
+  "key": "70c64bce127a5055",
+  "group": "news",
+  "field": "title",
+  "en": "JUST IN: Shettima Arrives Kano Ahead Of Tinubu’s Visit"
+ }
+]

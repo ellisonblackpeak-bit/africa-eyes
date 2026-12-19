@@ -2,6 +2,20 @@
  "success": true,
  "results": [
   {
+   "title": "Centre proposes increase in slots for new airlines at busy airports",
+   "url": "https://www.hindustantimes.com/india-news/centre-proposes-increase-in-slots-for-new-airlines-at-busy-airports-101797642940238.html",
+   "content": "The proposal comes amid reports that the Adani group is exploring a move into India’s airline sector.",
+   "published_date": "Sat, 19 Dec 2026 06:47:29 +0530",
+   "score": 0.6
+  },
+  {
+   "title": "Weather Bee: It's finally winter, but mostly for northern India",
+   "url": "https://www.hindustantimes.com/india-news/weather-bee-its-finally-winter-but-mostly-for-northern-india-101797614800902.html",
+   "content": "India’s average minimum temp was 1.2°C above normal in Dec so far, but a recent cold spell has pushed both maximum, minimum temperatures below normal in north",
+   "published_date": "Sat, 19 Dec 2026 06:15:41 +0530",
+   "score": 0.6
+  },
+  {
    "title": "36-hour India-Mauritius joint operation on the Indian Ocean ends with ₹1,050 crore drug bust",
    "url": "https://www.hindustantimes.com/india-news/36hour-india-mauritius-joint-operation-on-the-indian-ocean-ends-with-1-050-crore-drug-bust-101797621601871.html",
    "content": "A joint operation by the Indian Navy and Mauritius National Coast Guard intercepted a vessel carrying 360 kg of suspected crystal meth.",
@@ -18,7 +32,7 @@
   {
    "title": "Canada to invest $250 billion in India over 15 years under trade pact, says Piyush Goyal",
    "url": "https://www.hindustantimes.com/india-news/canada-to-invest-250-billion-in-india-over-15-years-under-trade-pact-says-piyush-goyal-101797611308724.html",
-   "content": "Commerce minister Piyush Goyal said the investment commitment is part of the India-Canada trade agreement, with funds expected to flow into infrastructure and manufacturing.",
+   "content": "Piyush Goyal said the investment commitment is part of the India-Canada trade agreement, with funds expected to flow into infrastructure and manufacturing.",
    "published_date": "Fri, 18 Dec 2026 21:58:28 +0530",
    "score": 0.6
   },
@@ -195,20 +209,6 @@
    "url": "https://www.hindustantimes.com/india-news/delhi-police-bust-gang-that-used-ai-manipulated-selfies-videos-to-secure-digital-loans-101797562936415.html",
    "content": "Police said three arrests were made after a non-banking financial company reported fraudulent digital personal loans",
    "published_date": "Fri, 18 Dec 2026 08:33:00 +0530",
-   "score": 0.6
-  },
-  {
-   "title": "EU welcomes India’s Black Sea ceasefire push, urges New Delhi to press Russia to end Ukraine war",
-   "url": "https://www.hindustantimes.com/india-news/eu-welcomes-india-s-black-sea-ceasefire-push-urges-new-delhi-to-press-russia-to-end-ukraine-war-101797561801550.html",
-   "content": "India's three-part proposal calls for halting attacks on energy infrastructure, keeping grain and energy shipments moving through the Black Sea.",
-   "published_date": "Fri, 18 Dec 2026 08:23:47 +0530",
-   "score": 0.6
-  },
-  {
-   "title": "PM Modi reviews Asansol coal mine rescue situation on landing in Delhi after 4-nation visit: 'Retrieve bodies with dignity'",
-   "url": "https://www.hindustantimes.com/india-news/pm-modi-reviews-asansol-coal-mine-rescue-situation-on-landing-in-delhi-after-4-country-visit-101797561670182.html",
-   "content": "Home minister Amit Shah, top officials of the Prime Minister's Office (PMO), the home secretary, and NDRF officials were present in the meeting.",
-   "published_date": "Fri, 18 Dec 2026 08:13:02 +0530",
    "score": 0.6
   }
  ],
