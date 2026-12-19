@@ -2,6 +2,55 @@
  "success": true,
  "results": [
   {
+   "title": "Microsoft offers ₹74.2 lakh as highest package at IIM Mumbai, average stands at ₹33 lakh",
+   "url": "https://www.hindustantimes.com/india-news/microsoft-offers-rs-74-2-lakh-as-highest-package-at-iim-mumbai-average-stands-at-rs-33-lakh-101797658801546.html",
+   "content": "The highest package is higher than last year's ₹71.4 lakh per annum, recorded for the 2024-26 MBA batch.",
+   "published_date": "Sat, 19 Dec 2026 11:28:51 +0530",
+   "score": 0.6
+  },
+  {
+   "title": "Ramlila Maidan protests: One-day limit, 10-day notice, 10am-5pm window under new Delhi Police SOP",
+   "url": "https://www.hindustantimes.com/india-news/ramlila-maidan-protests-one-day-limit-10-day-notice-10am-5pm-window-under-new-delhi-police-sop-101797657071350.html",
+   "content": "The SOP comes amid a broader exercise to identify alternative venues for demonstrations in the national capital.",
+   "published_date": "Sat, 19 Dec 2026 10:58:39 +0530",
+   "score": 0.6
+  },
+  {
+   "title": "Delhi water supply to be hit for 3 days from today; Mayur Vihar, Palam among affected areas",
+   "url": "https://www.hindustantimes.com/india-news/delhi-water-supply-to-be-hit-for-3-days-from-today-mayur-vihar-palam-among-affected-areas-101797653596498.html",
+   "content": "Delhi Jal Board said water supply will be hit on December 19, 21 and 22 due to annual flushing of underground reservoirs and booster pumping stations in Delhi.",
+   "published_date": "Sat, 19 Dec 2026 10:36:20 +0530",
+   "score": 0.6
+  },
+  {
+   "title": "Delhi court likely to pass order on plea seeking criminal action against Sonia Gandhi over alleged electoral roll fraud",
+   "url": "https://www.hindustantimes.com/india-news/delhi-court-likely-to-pass-order-on-plea-seeking-criminal-action-against-sonia-gandhi-over-alleged-electoral-roll-fraud-101797649000505.html",
+   "content": "The complaint alleges that Sonia Gandhi's name was first included in the electoral rolls in 1980, deleted in 1982 and subsequently restored in 1983.",
+   "published_date": "Sat, 19 Dec 2026 08:37:21 +0530",
+   "score": 0.6
+  },
+  {
+   "title": "Scientifically Speaking: Does air pollution make antibiotic resistance worse?",
+   "url": "https://www.hindustantimes.com/india-news/scientifically-speaking-does-air-pollution-make-antibiotic-resistance-worse-101797649178790.html",
+   "content": "Air pollution may be fuelling antibiotic resistance, with research linking higher PM2.5 levels to a rise in drug-resistant bacteria in India.",
+   "published_date": "Sat, 19 Dec 2026 08:30:00 +0530",
+   "score": 0.6
+  },
+  {
+   "title": "Delhi court grants Chaitanyananda bail in sexual harassment case, bars him from campus",
+   "url": "https://www.hindustantimes.com/india-news/delhi-court-grants-chaitanyananda-bail-in-sexual-harassment-case-bars-him-from-campus-101797648758650.html",
+   "content": "Chaitanyananda had been in custody since September 2025 in a case involving allegations of sexual harassment of female students at a Vasant Kunj institute.",
+   "published_date": "Sat, 19 Dec 2026 08:23:00 +0530",
+   "score": 0.6
+  },
+  {
+   "title": "5 minor Delhi girls run away over love for K-pop; found in Madhya Pradesh",
+   "url": "https://www.hindustantimes.com/india-news/5-minor-delhi-girls-run-away-over-love-for-kpop-retrieved-from-madhya-pradesh-101797645849960.html",
+   "content": "As big fans of a K-pop group, the girls, aged between 12 and 15, had been trying to reach Mumbai, where they wanted to earn money to fund a trip to South Korea.",
+   "published_date": "Sat, 19 Dec 2026 07:42:28 +0530",
+   "score": 0.6
+  },
+  {
    "title": "Centre proposes increase in slots for new airlines at busy airports",
    "url": "https://www.hindustantimes.com/india-news/centre-proposes-increase-in-slots-for-new-airlines-at-busy-airports-101797642940238.html",
    "content": "The proposal comes amid reports that the Adani group is exploring a move into India’s airline sector.",
@@ -23,9 +72,9 @@
    "score": 0.6
   },
   {
-   "title": "Delhi traffic police issues advisory for December 19, 20 as BJP national executive meet set to be held at GGSIPU",
+   "title": "Traffic curbs in Delhi from today ahead of BJP national executive meeting, PM Modi's visit",
    "url": "https://www.hindustantimes.com/india-news/delhi-traffic-police-issues-advisory-for-december-19-20-as-bjp-national-executive-meet-set-to-be-held-at-ggsipu-101797606909553.html",
-   "content": "Traffic movement will be regulated, restricted, or diverted depending on the prevailing situation to ensure smooth vehicular movement =.",
+   "content": "The meeting, scheduled for December 19 and 20, is being held at Guru Gobind Singh Indraprastha University.",
    "published_date": "Fri, 18 Dec 2026 22:43:35 +0530",
    "score": 0.6
   },
@@ -160,55 +209,6 @@
    "url": "https://www.hindustantimes.com/india-news/india-all-out-to-nab-every-fugitive-amit-shah-after-deportation-of-jahnvi-malik-kunal-mahajan-in-rohtak-dhaba-shootout-101797580187112.html",
    "content": "Two fugitives linked to Haryana gang wars, Jahnvi Malik and Kunal Mahajan, have been deported from Azerbaijan.",
    "published_date": "Fri, 18 Dec 2026 13:25:15 +0530",
-   "score": 0.6
-  },
-  {
-   "title": "World Hindu Congress begins in Mumbai, RSS chief Mohan Bhagwat, Amit Shah among top attendees",
-   "url": "https://www.hindustantimes.com/india-news/world-hindu-congress-begins-in-mumbai-rss-chief-mohan-bhagwat-amit-shah-among-top-attendees-101797576898125.html",
-   "content": "Maharashtra CM Devendra Fadnavis, Assam CM Himanta Biswa Sarma, Madhya Pradesh CM Mohan Yadav and Bihar C Samrat Choudhary will also attend the event in Mumbai",
-   "published_date": "Fri, 18 Dec 2026 12:45:41 +0530",
-   "score": 0.6
-  },
-  {
-   "title": "Additional solicitor general KM Nataraj recommended for Supreme Court, in line to become CJI in 2033",
-   "url": "https://www.hindustantimes.com/india-news/collegium-recommends-asg-km-nataraj-for-supreme-court-in-line-to-be-chief-justice-in-2033-101797577279899.html",
-   "content": "Nataraj would also enter the succession line for Chief Justice of India, with a possible tenure beginning in November 2033.",
-   "published_date": "Fri, 18 Dec 2026 12:31:19 +0530",
-   "score": 0.6
-  },
-  {
-   "title": "Mumbai court declares Mehul Choksi ‘fugitive economic offender’ in Punjab National Bank fraud case",
-   "url": "https://www.hindustantimes.com/india-news/mumbai-court-declares-mehul-choksi-as-fugitive-economic-offender-in-punjab-national-bank-fraud-case-101797575263782.html",
-   "content": "ED argued that Choksi fled India in January 2018 under suspicious circumstances and did not join the probe despite repeated summons.",
-   "published_date": "Fri, 18 Dec 2026 12:00:40 +0530",
-   "score": 0.6
-  },
-  {
-   "title": "Rohtak shooting suspect Jahnvi Malik brought back to India after being held in Baku",
-   "url": "https://www.hindustantimes.com/india-news/rohtak-shooting-suspect-jahnvi-malik-brought-back-to-india-after-being-held-in-baku-101797565041580.html",
-   "content": "Jahnvi Malik arrived in India at around 3 am. The latest deportation takes the total number of such operations involving Indian agencies to 52 this year.",
-   "published_date": "Fri, 18 Dec 2026 09:10:21 +0530",
-   "score": 0.6
-  },
-  {
-   "title": "Bengal coal mine blast highlights: Oxygen cylinders reach site; DM says rescue ops ‘running 24/7’",
-   "url": "https://www.hindustantimes.com/india-news/asansol-coal-mine-blast-live-updates-death-toll-rescue-operation-west-bengal-cm-suvendu-adhikari-chinakuri-news-today-101797561110531.html",
-   "content": "Bengal coal mine blast highlights: Prime Minister Narendra Modi chaired a meeting to review the rescue operation at the Asansol coal mine after returning to Delhi from his four-nation visit on Friday morning.",
-   "published_date": "Fri, 18 Dec 2026 08:47:46 +0530",
-   "score": 0.6
-  },
-  {
-   "title": "Over 400 tribal women entrepreneurs to showcase indigenous products, explore global markets at Delhi's Bharat Mandapam",
-   "url": "https://www.hindustantimes.com/india-news/over-400-tribal-women-entrepreneurs-to-showcase-indigenous-products-explore-global-markets-at-delhis-bharat-mandapam-101797560889913.html",
-   "content": "The ministry of tribal affairs will organise the Rani Durgavati Mahila Sammelan on December 18 as part of the three-day IWTF 2026.",
-   "published_date": "Fri, 18 Dec 2026 08:46:27 +0530",
-   "score": 0.6
-  },
-  {
-   "title": "Delhi Police bust gang that used AI-manipulated selfies, videos to secure digital loans",
-   "url": "https://www.hindustantimes.com/india-news/delhi-police-bust-gang-that-used-ai-manipulated-selfies-videos-to-secure-digital-loans-101797562936415.html",
-   "content": "Police said three arrests were made after a non-banking financial company reported fraudulent digital personal loans",
-   "published_date": "Fri, 18 Dec 2026 08:33:00 +0530",
    "score": 0.6
   }
  ],

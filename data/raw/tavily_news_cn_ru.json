@@ -37,13 +37,6 @@
    "source": "tavily"
   },
   {
-   "title": "Congress Passes 15-Year Ban on Chinese Vehicles - Manufacturing.net",
-   "url": "https://www.manufacturing.net/automotive/news/22980378/congress-bans-chinese-vehicles-for-15-years",
-   "snippet": "Chinese automakers have been particularly successful in the electric vehicle market. WASHINGTON (AP) — Congress gave final approval Thursday to a bill that would ban Chinese vehicles from the United States for at least 15 years, a major victory for American automakers and labor unions that proponents say would also bolster national security. The bill would ban the import, manufacture and sale of v",
-   "published": "Fri, 18 Dec 2026 16:14:39 GMT",
-   "source": "tavily"
-  },
-  {
    "title": "EU Adds Tankers, Ports, and Services to Russian Sanctions - The Maritime Executive",
    "url": "https://maritime-executive.com/article/eu-adds-tankers-ports-and-services-to-russian-sanctions",
    "snippet": "# EU Adds Tankers, Ports, and Services to Russian Sanctions. The European Commission marked the adoption of the 22nd package of sanctions against Russia over the war in Ukraine, noting there “can be no return to ‘business as usual’” while the war continues. The effort expands the listing of tankers, adds ports and refineries, and blocks maritime services while also targeting financial services, cr",
@@ -83,6 +76,13 @@
    "url": "https://www.independent.co.uk/news/world/europe/putin-ukraine-crimea-bridge-strike-b3105500.html",
    "snippet": "The strike is the latest in a series targeting the flagship Russian bridge the country to Crimea. Ukraine ​has attacked a crucial bridge between Russia and Crimea as the countries trade strikes ahead of a series of Christmas ceasefires. Kyiv has frequently taken aim at Moscow's logistics by targeting the bridge, which Russia uses to supply the battlefields of southern and eastern Ukraine and Crime",
    "published": "Fri, 18 Dec 2026 21:15:08 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change - CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
+   "snippet": "The Trump administration wrapped up the G20 summit with a statement that prioritizes economic growth, energy security and innovation — but fails to mention climate change or the Russia-Ukraine war. The omission of the Ukraine war from the \"Doral Declaration\" marks the first time a G20 communique after its summit has failed to explicitly mention the conflict since Russia launched its full-scale inv",
+   "published": "Wed, 16 Dec 2026 10:08:15 GMT",
    "source": "tavily"
   }
  ],
