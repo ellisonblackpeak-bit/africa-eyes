@@ -2,6 +2,34 @@
  "success": true,
  "results": [
   {
+   "title": "Trump threatens to withdraw US troops from South Korea over trade and defence costs",
+   "url": "https://www.euronews.com/2026/12/19/trump-threatens-to-withdraw-us-troops-from-south-korea-over-trade-and-defence-costs",
+   "content": "South Korean officials played down the possibility of an imminent withdrawal after the US and South Korean presidents agreed to continue talks on trade and security, including nuclear-powered submarines.",
+   "published_date": "Sat, 19 Dec 2026 12:00:30 +0100",
+   "score": 0.6
+  },
+  {
+   "title": "Latest news bulletin | December 19th, 2026 – Midday",
+   "url": "https://www.euronews.com/video/2026/12/19/latest-news-bulletin-december-19th-2026-midday",
+   "content": "Catch up with the most important stories from around Europe and beyond this December 19th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+   "published_date": "Sat, 19 Dec 2026 12:00:15 +0100",
+   "score": 0.6
+  },
+  {
+   "title": "Trump administration advances nearly $7 billion in arms sales to Israel",
+   "url": "https://www.euronews.com/2026/12/19/trump-administration-advances-nearly-7-billion-in-arms-sales-to-israel",
+   "content": "US Senator Jeanne Shaheen, a Democrat from New Hampshire, has condemned the sales, saying that despite being optimistic for Israel's new leadership, she was concerned the delivery of \"tens of thousands of pounds of offensive bombs is premature.\"",
+   "published_date": "Sat, 19 Dec 2026 11:22:41 +0100",
+   "score": 0.6
+  },
+  {
+   "title": "Trump to meet North Korean leader Kim Jong-un 'sometime next year'",
+   "url": "https://www.euronews.com/2026/12/19/trump-to-meet-north-korean-leader-kim-jong-un-sometime-next-year",
+   "content": "Trump had predicted a meeting with Kim several times in 2026, but none have occurred. Their last face-to-face encounter came in 2019, during Trump's first term in the White House.",
+   "published_date": "Sat, 19 Dec 2026 09:00:36 +0100",
+   "score": 0.6
+  },
+  {
    "title": "Luigi Mangione sentenced to 35 years in prison over killing of US healthcare executive",
    "url": "https://www.euronews.com/2026/12/19/luigi-mangione-sentenced-to-35-years-in-prison-over-killing-of-us-healthcare-executive",
    "content": "On 4 December 2024, surveillance footage captured a masked gunman approaching UnitedHealthcare CEO Brian Thompson from behind in Midtown Manhattan and firing multiple times before fleeing the scene. Police arrested Mangione five days later in Pennsylvania.",
@@ -181,34 +209,6 @@
    "url": "https://www.euronews.com/2026/12/17/icc-unseals-arrest-warrants-for-venezuelan-officials-over-alleged-crimes-against-humanity",
    "content": "The two officials are accused of alleged crimes against humanity including torture, rape and political persecution.",
    "published_date": "Thu, 17 Dec 2026 19:46:39 +0100",
-   "score": 0.6
-  },
-  {
-   "title": "Tanzania: Dar es Salaam neighbourhoods submerged as flood death toll reaches five",
-   "url": "https://www.euronews.com/video/2026/12/17/tanzania-dar-es-salaam-neighbourhoods-submerged-as-flood-death-toll-reaches-five",
-   "content": "Heavy rains have submerged residential neighbourhoods in Dar es Salaam, the country's largest city, leaving hundreds of people homeless and disrupting major transport routes. Authorities have confirmed fatalities but have yet to release a death toll.",
-   "published_date": "Thu, 17 Dec 2026 19:35:37 +0100",
-   "score": 0.6
-  },
-  {
-   "title": "Latest news bulletin | December 17th, 2026 – Evening",
-   "url": "https://www.euronews.com/video/2026/12/17/latest-news-bulletin-december-17th-2026-evening",
-   "content": "Catch up with the most important stories from around Europe and beyond this December 17th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-   "published_date": "Thu, 17 Dec 2026 18:00:26 +0100",
-   "score": 0.6
-  },
-  {
-   "title": "US commerce chief Lutnick says Alice Huang will be indicted 'very soon'",
-   "url": "https://www.euronews.com/2026/12/17/us-commerce-chief-lutnick-says-alice-huang-will-be-indicted-very-soon",
-   "content": "Lutnick, a close ally of US President Donald Trump, opened his remarks to the Senate Banking Committee with a fiery defence, saying “national security is personal for me.”",
-   "published_date": "Thu, 17 Dec 2026 17:32:18 +0100",
-   "score": 0.6
-  },
-  {
-   "title": "Gaza: Displaced families struggle to keep their belongings dry",
-   "url": "https://www.euronews.com/video/2026/12/17/gaza-displaced-families-struggle-to-keep-their-belongings-dry",
-   "content": "Heavy rains continued to flood displacement camps on Thursday 17 December 2026, leaving families struggling to salvage their belongings. Damaged sanitation infrastructure is raising fears of infectious diseases.",
-   "published_date": "Thu, 17 Dec 2026 17:27:39 +0100",
    "score": 0.6
   }
  ],

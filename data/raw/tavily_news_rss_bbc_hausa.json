@@ -2,17 +2,24 @@
  "success": true,
  "results": [
   {
+   "title": "Tinubu ya fasa zuwa Kano saboda 'rashin kyawun yanayi'",
+   "url": "https://www.bbc.co.uk/hausa/live/cq20x0ed6rk2t?at_medium=RSS&at_campaign=rss",
+   "content": "Wannan shafi ne da ke kawo muku labaran abubuwan da ke faruwa a Najeriya da sauran sassan duniya, 19/12/2026",
+   "published_date": "",
+   "score": 0.6
+  },
+  {
+   "title": "Abu 5 game da tsohon Firaministan Isra'ila Benjamin Netanyahu",
+   "url": "https://www.bbc.com/hausa/articles/cq39gelkknemo?at_medium=RSS&at_campaign=rss",
+   "content": "A tsawon tarihin siyasarsa, Benjamin Netanyahu ya lashe zaɓe da dama, ya tsallake rikice-rikicen siyasa, tare da tsallake hasashen da ake yi na cewa siyasarsa ta zo ƙarshe.",
+   "published_date": "Sat, 19 Dec 2026 11:50:43 GMT",
+   "score": 0.6
+  },
+  {
    "title": "Dalilai 5 da suka sa Kano ke da muhimmanci ga Tinubu a 2027",
    "url": "https://www.bbc.com/hausa/articles/c6x2w28ydgj0o?at_medium=RSS&at_campaign=rss",
    "content": "Kano na daga cikin jihohin da ke da yawan masu zaɓe da kuma tasirin siyasa a arewacin Najeriya, kuma ta kasance ɗaya daga cikin manyan jihohin fafatawa a dukkan zaɓen shugaban ƙasar.",
    "published_date": "Sat, 19 Dec 2026 04:00:46 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Chiesa na son barin Liverpool, Real Madrid na bibiyar Gabriel",
-   "url": "https://www.bbc.com/hausa/articles/c6j9m921nn1yo?at_medium=RSS&at_campaign=rss",
-   "content": "Federico Chiesa na son komawa taka leda a gasar Serie A, Real Madrid na fatan kammala cinikin JJ Gabriel, yayin da ƙungiyoyin Turai uku ke zawarcin Bruno Fernandes.",
-   "published_date": "Sat, 19 Dec 2026 04:01:50 GMT",
    "score": 0.6
   },
   {
@@ -58,13 +65,6 @@
    "score": 0.6
   },
   {
-   "title": "Manyan ƴan takarar mataimakin shugaban Najeriya biyar a 2027",
-   "url": "https://www.bbc.com/hausa/articles/cjg469194e6ro?at_medium=RSS&at_campaign=rss",
-   "content": "Tun daga Alex Ekwueme a Jamhuriya ta Biyu, zuwa Atiku Abubakar, Goodluck Jonathan, Namadi Sambo, Yemi Osinbajo da Kashim Shettima a Jamhuriya ta Huɗu, fitattun mutane daban-daban da suka riƙe wannan muƙami, kuma sun taka rawa daban-daban a siyasar ƙasar.",
-   "published_date": "Fri, 18 Dec 2026 04:01:10 GMT",
-   "score": 0.6
-  },
-  {
    "title": "Sauke manhaja",
    "url": "https://www.bbc.com/hausa/articles/c68xkyvg0n81o?at_medium=RSS&at_campaign=rss",
    "content": "Mahnajar BBC World News za ta ba ku damar samun labaran duniya da na cikin gida da ɗumi-ɗumi.",
@@ -76,6 +76,13 @@
    "url": "https://www.bbc.co.uk/hausa/live/cm20qvnplpd9t?at_medium=RSS&at_campaign=rss",
    "content": "Wannan shafi ne da ke kawo muku labaran wasanni daga faɗin duniya na ranakun 15 zuwa 20 ga watan Disamban 2026.",
    "published_date": "",
+   "score": 0.6
+  },
+  {
+   "title": "Chiesa na son barin Liverpool, Real Madrid na bibiyar Gabriel",
+   "url": "https://www.bbc.com/hausa/articles/c6j9m921nn1yo?at_medium=RSS&at_campaign=rss",
+   "content": "Federico Chiesa na son komawa taka leda a gasar Serie A, Real Madrid na fatan kammala cinikin JJ Gabriel, yayin da ƙungiyoyin Turai uku ke zawarcin Bruno Fernandes.",
+   "published_date": "Sat, 19 Dec 2026 04:01:50 GMT",
    "score": 0.6
   },
   {
@@ -107,10 +114,10 @@
    "score": 0.6
   },
   {
-   "title": "Osimhen na son komawa Man U, Arsenal da PSG na Zawarcin Nusa",
-   "url": "https://www.bbc.com/hausa/articles/c933gkxmzm83o?at_medium=RSS&at_campaign=rss",
-   "content": "Ɗan wasan Galatasaray da Najeriya, Victor Osimhen,na son komawa Manchester United,Arsenal ta fuskanci cikas kan Nusa saboda PSG.",
-   "published_date": "Tue, 15 Dec 2026 03:58:29 GMT",
+   "title": "Manyan ƴan takarar mataimakin shugaban Najeriya biyar a 2027",
+   "url": "https://www.bbc.com/hausa/articles/cjg469194e6ro?at_medium=RSS&at_campaign=rss",
+   "content": "Tun daga Alex Ekwueme a Jamhuriya ta Biyu, zuwa Atiku Abubakar, Goodluck Jonathan, Namadi Sambo, Yemi Osinbajo da Kashim Shettima a Jamhuriya ta Huɗu, fitattun mutane daban-daban da suka riƙe wannan muƙami, kuma sun taka rawa daban-daban a siyasar ƙasar.",
+   "published_date": "Fri, 18 Dec 2026 04:01:10 GMT",
    "score": 0.6
   },
   {
@@ -202,13 +209,6 @@
    "url": "https://www.bbc.com/hausa/articles/cqkgmj5jek1ko?at_medium=RSS&at_campaign=rss",
    "content": "An yi kashi na farko na musayar a Belarus ranar Talata, bayan an amince da musayar a lokacin tattaunawa a Abu Dhabi a watan da ya gabata.",
    "published_date": "Wed, 16 Dec 2026 03:56:37 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Wace riba Tinubu ya samo wa Najeriya daga tafiye-tafiyensa zuwa ƙasashen waje?",
-   "url": "https://www.bbc.com/hausa/articles/c615ejlqpgeno?at_medium=RSS&at_campaign=rss",
-   "content": "Tun bayan hawansa kan mulki a watan Mayun 2023, Shugaban Najeriya Bola Ahmed Tinubu ya kai ziyara ƙasashe da dama, inda ya gana da shugabannin ƙasashe, manyan 'yan kasuwa da masu zuba jari, da nufin ƙarfafa dangantakar Najeriya da sauran ƙasashe da kuma jawo hannun jarin waje.",
-   "published_date": "Wed, 16 Dec 2026 03:57:06 GMT",
    "score": 0.6
   }
  ],

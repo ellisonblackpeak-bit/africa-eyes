@@ -2,16 +2,156 @@
  "success": true,
  "results": [
   {
-   "title": "Live: France deploys 70,000 police officers amid fears of repeat of October 17 unrest",
+   "title": "War in Gaza: Displaced families face flooding and risk of disease",
+   "url": "https://www.france24.com/en/displaced-families-face-flooding-and-risk-of-disease-in-gaza",
+   "content": "For several weeks, heavy rainfall has caused flooding across the Gaza Strip, where the humanitarian situation is already critical. More than one million Palestinians are currently living in tents, leaving them particularly vulnerable to the harsh weather conditions and their impact on infrastructure and health.",
+   "published_date": "Sat, 19 Dec 2026 14:03:30 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+   "url": "https://www.france24.com/en/video/20261219-luigi-mangione-sentenced-to-35-years-in-prison-for-killing-health-insurance-ceo",
+   "content": "Luigi Mangione was sentenced to more than 35 years in prison Friday for stalking and killing UnitedHealthcare CEO Brian Thompson, whose shooting rattled corporate America and tapped into the public’s anger over the U.S. health insurance industry.",
+   "published_date": "Sat, 19 Dec 2026 13:52:17 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Fresh nationwide protests in France, thousands of police officers deployed",
+   "url": "https://www.france24.com/en/fresh-nationwide-protests-in-france-thousands-of-police-officers-deployed",
+   "content": "Carys Garland is live from Paris.",
+   "published_date": "Sat, 19 Dec 2026 13:47:07 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "EU chief condemns 'Russian drone attacks' on commercial vessels in Romanian waters",
+   "url": "https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters",
+   "content": "EU's chief Antonio Costa on Saturday condemned drone attacks against three merchant ships in the Black Sea, off the coast of Romania. Russia was “⁠without a doubt⁠” behind the drone strikes which were carried out on Friday, Romanian President Nicusor Dan said earlier.",
+   "published_date": "Sat, 19 Dec 2026 13:42:54 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "The beloved Intermarché Christmas advert featuring the vegetarian wolf is back",
+   "url": "https://www.france24.com/en/video/20261219-the-beloved-intermarch%C3%A9-christmas-advert-featuring-the-vegetarian-wolf-is-back",
+   "content": "Intermarché’s beloved vegetarian wolf returns in a heartwarming Christmas advert.",
+   "published_date": "Sat, 19 Dec 2026 11:47:12 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "French protests: 70,000 officers deployed amid fears of violence",
+   "url": "https://www.france24.com/en/french-protests-70-000-officers-deployed-amid-fears-of-violence",
+   "content": "Carys Garland is live from Paris.",
+   "published_date": "Sat, 19 Dec 2026 11:44:13 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "French parliament passes 2027 budget as no-confidence measures fail",
+   "url": "https://www.france24.com/en/french-parliament-passes-2027-budget-as-no-confidence-measures-fail",
+   "content": "France's parliament late Friday completed passage of the 2027 state budget, after four no-confidence motions from the far left failed to garner enough support. The minority government had used a special provision in the constitution to force through the budget without a vote, triggering the no-confidence measures.",
+   "published_date": "Sat, 19 Dec 2026 11:42:40 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Foreign fighters in the Russia-Ukraine war: Colombian soldiers train in Ukraine",
+   "url": "https://www.france24.com/en/foreign-fighters-in-the-russia-ukraine-war-colombian-soldiers-train-in-ukraine",
+   "content": "Many Colombian soldiers are now fighting in Ukraine, lured by the comparatively high salaries, but also by a sense of adventure and of helping a good cause.",
+   "published_date": "Sat, 19 Dec 2026 11:10:31 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "War in Ukraine: Misleading jobs lure Southeast Asians to Russia's front lines",
+   "url": "https://www.france24.com/en/war-in-ukraine-misleading-jobs-lure-southeast-asians-to-russia-s-front-lines",
+   "content": "At a recruitment session for the Russian military, Filipino security guard Juan was promised a good salary and safety in exchange for \"general work\" digging trenches, repairing bunkers and possibly taking care of a cat.",
+   "published_date": "Sat, 19 Dec 2026 11:04:31 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "United Nations Security Council backs phased UNIFIL exit from Lebanon",
+   "url": "https://www.france24.com/en/un-security-council-backs-phased-unifil-exit-from-lebanon",
+   "content": "The UN Security Council adopted a resolution setting out how UNIFIL peacekeepers will withdraw from Lebanon during 2027 after nearly five decades, with the 15-member body voting on ​Friday in ‌favor of terms proposed by France after negotiations with the US and others.",
+   "published_date": "Sat, 19 Dec 2026 10:54:23 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Luigi Mangione sentenced to 35 years for the killing of Brian Thompson",
+   "url": "https://www.france24.com/en/luigi-mangione-sentenced-to-35-years-for-the-killing-of-brian-thompson",
+   "content": "Our correspondent Pamela Falk is live from New York City.",
+   "published_date": "Sat, 19 Dec 2026 10:48:27 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Thousands gather as Christmas tree lights up in Byblos Lebanon",
+   "url": "https://www.france24.com/en/thousands-gather-as-christmas-tree-lights-up-in-byblos-lebanon",
+   "content": "Thousands of people gathered around a Christmas tree in the coastal Lebanese city of Byblos for a one-of-a-kind tree-lighting ceremony.",
+   "published_date": "Sat, 19 Dec 2026 10:40:42 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Japan overhauls defence strategy citing 'strong sense of crisis'",
+   "url": "https://www.france24.com/en/japan-overhauls-defence-strategy-citing-strong-sense-of-crisis",
+   "content": "Japan overhauled its national security strategy and approved sharp increases to the defence budget on Friday due to a \"strong sense of crisis\", the government announced.",
+   "published_date": "Sat, 19 Dec 2026 10:34:01 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "French cities ramp up as students urge better school conditions",
+   "url": "https://www.france24.com/en/french-cities-ramp-up-as-students-urge-better-school-conditions",
+   "content": "Alice de Brito, UNEF Vice President, is our guest.",
+   "published_date": "Sat, 19 Dec 2026 10:28:38 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "France faces a new day of protests amid Christmas shopping rush",
+   "url": "https://www.france24.com/en/france-faces-a-new-day-of-protests-amid-christmas-shopping-rush",
+   "content": "France is deploying heavy security Saturday to police a new day of protests, fearing a repeat on the last weekend of Christmas shopping of the riots and looting that rocked the country two months ago.",
+   "published_date": "Sat, 19 Dec 2026 10:18:49 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "US soldier who helped capture Maduro convicted for betting on ex-Venezuelan leader’s ouster",
+   "url": "https://www.france24.com/en/americas/20261219-us-soldier-who-helped-capture-maduro-convicted-for-betting-on-ex-venezuelan-leader-s-ouster",
+   "content": "An American soldier who helped capture Venezuela’s ex-leader Nicolas Maduro and made online bets on his ouster, has been convicted of wire fraud. The US Special Forces soldier placed more than $30,000 in 13 bets on Polymarket just days before Maduro’s seizure. His sentence is expected to be announced in June.",
+   "published_date": "Sat, 19 Dec 2026 09:56:18 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "'Yes, we Cannes': French right finds a new free market star",
+   "url": "https://www.france24.com/en/live-news/20261219-yes-we-cannes-french-right-finds-a-new-free-market-star",
+   "content": "French right-winger David Lisnard, who pushes for free markets and social conservatism, has caused a stir by surging into third place in the country's presidential election race.",
+   "published_date": "Sat, 19 Dec 2026 09:43:36 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "France pull off stunning upset by eliminating Norway in the Euro semi-finals",
+   "url": "https://www.france24.com/en/tv-shows/sports/20261219-france-pull-off-stunning-upset-by-eliminating-norway-in-the-euro-semi-finals",
+   "content": "France are through to the final! The French women's handball team pulled off a major upset by eliminating the reigning Olympic, World and European champions in the semi-finals of the European Championship. The French secured victory after extra time and will face Germany in Sunday's final.",
+   "published_date": "Sat, 19 Dec 2026 09:43:00 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "'You have to keep dancing': In Ukraine, raving in the face of war",
+   "url": "https://www.france24.com/en/europe/20261219-ukraine-raves-techno-music-coping-war",
+   "content": "In many cities across Ukraine – including Kyiv and Kharkiv – techno parties are still attracting full houses despite Russian bombings, constant air raid alerts and a curfew that has forced the scene into the daylight. Soldiers on leave and civilians are using the dance floor to try to forget the war that seems to be dragging ​on forever, even if it is only for a few hours.",
+   "published_date": "Sat, 19 Dec 2026 08:33:13 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "'Music can bring joy to the struggle': The Paris orchestra powering France’s student protests",
+   "url": "https://www.france24.com/en/france/20261219-music-can-bring-joy-to-the-struggle-the-paris-orchestra-powering-france-s-student-protests",
+   "content": "Tens of thousands of protesters joining the weekly demonstrations in France in recent months have been spurred on by an unlikely soundtrack: classical musicians have rallied – with instruments in tow – to amplify the discontent over poor school conditions and the cost of living.",
+   "published_date": "Sat, 19 Dec 2026 08:32:07 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Live: Police checks target French protest hotspots, gathering dispersed at Montmartre",
    "url": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students",
-   "content": "France on Saturday braced for a fresh wave of protests, with 70,000 police officers set to be deployed across the country amid fears of a repeat of the violence that marred demonstrations on October 17. Follow our liveblog for all the latest developments on the protests in France.",
+   "content": "Some 70,000 police officers deployed across France on Saturday for a new round of protests amid fears of unrest that could rival that seen on October 17, the most violent single day since demonstrations began in September. Police in Paris said they had carried out more than 4,000 identity checks targeting young people at protest hotspots and had dispersed a spontaneous demonstration in Montmartre. Follow our liveblog for all the latest developments.",
    "published_date": "Sat, 19 Dec 2026 07:29:50 GMT",
    "score": 0.6
   },
   {
    "title": "Several dead and many missing after floods in Ecuador",
    "url": "https://www.france24.com/en/americas/20261219-several-people-dead-and-many-missing-after-floods-in-ecuador",
-   "content": "At least 11 people have died and about a dozen more are missing after severe floods in western Ecuador, rescue workers said. The intense downpour over Ecuador last week prompted the country’s president to declare national state of emergency.",
+   "content": "At least 11 people have died and about a dozen more are missing after severe floods in western Ecuador, rescue workers said. The intense downpour over Ecuador last week prompted the country’s president to declare a national state of emergency.",
    "published_date": "Sat, 19 Dec 2026 05:58:46 GMT",
    "score": 0.6
   },
@@ -27,146 +167,6 @@
    "url": "https://www.france24.com/en/americas/20261218-luigi-mangione-sentenced-35-years-in-prison-over-healthcare-ceo-killing",
    "content": "A US court on Friday sentenced Luigi Mangione to 35 years of prison over the 2024 killing of UnitedHealthcare CEO Brian Thompson.",
    "published_date": "Fri, 18 Dec 2026 21:37:37 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "The World This Year. 2026 Wrapped. 2027 Foretold.",
-   "url": "https://www.france24.com/en/tv-shows/the-world-this-week/20261218-the-world-this-year-2026-wrapped-2027-foretold",
-   "content": "Gavin Lee presents the end of year Season Finale of The World This Week. 2026: Through the Looking Glass, and asks the panel of journalistic ‘fates’ for predictions in 2027.",
-   "published_date": "Fri, 18 Dec 2026 21:27:08 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "French government passes 2027 budget after surviving all no-confidence votes",
-   "url": "https://www.france24.com/en/france/20261218-french-government-passes-2027-budget-after-surviving-all-no-confidence-votes",
-   "content": "French Prime Minister Sébastien Lecornu's government survived four final no-confidence motions on Friday, clearing the way for the adoption of the 2027 budget.",
-   "published_date": "Fri, 18 Dec 2026 20:50:07 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Historic Paris department store BHV Marais enters liquidation process after failed talks",
-   "url": "https://www.france24.com/en/france/20261218-historic-paris-department-store-bhv-marais-enters-liquidation-process-after-failed-talks",
-   "content": "Famed Paris department store BHV Marais is facing liquidation after talks over its future with investment fund Brookfield collapsed, its CEO said on Friday. The store is expected to remain open until January.",
-   "published_date": "Fri, 18 Dec 2026 20:40:53 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "The human cost of India’s growing coal industry",
-   "url": "https://www.france24.com/en/asia-pacific/20261218-the-human-cost-of-india-s-growing-coal-industry",
-   "content": "A tragedy at a mine that has so far led to the deaths of at least of 42 people shows how the cracks in India’s growing coal sector exploit the most vulnerable and turn a blind eye to the safety of miners.",
-   "published_date": "Fri, 18 Dec 2026 19:27:44 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Southeast Asians 'tricked' into fighting for Russia in Ukraine",
-   "url": "https://www.france24.com/en/tv-shows/access-asia/20261218-southeast-asians-tricked-into-fighting-for-russia-in-ukraine",
-   "content": "Hundreds of men from Southeast Asia are now serving in the Russian army, and families across the region are urging their governments to bring them home. Many say they were lured with false promises of safe jobs. One recruit, a Filipino security guard, identified only as Juan, says he was promised a good salary for \"general work\" such as digging trenches and repairing bunkers. He is now in a training camp in occupied Ukraine and has been told he will soon be sent to the front.",
-   "published_date": "Fri, 18 Dec 2026 16:10:16 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Haiti: Gangs under pressure, residents still at their mercy",
-   "url": "https://www.france24.com/en/tv-shows/the-observers/20261218-haiti-gangs-pressure-residents-mercy",
-   "content": "Since November, joint military operations led by Haitian and Salvadoran forces have put gangs under pressure, forcing them to flee some areas of Port-au-Prince, Haiti's capital. Meanwhile, as an operation unfolds in Carrefour, a commune in the capital's metropolitan area, residents remain at the mercy of gangs, facing violence, threats and demands for payment to leave the area.",
-   "published_date": "Fri, 18 Dec 2026 16:09:43 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Japan overhauls defence strategy citing 'strong sense of crisis'",
-   "url": "https://www.france24.com/en/video/20261218-japan-overhauls-defence-strategy-citing-strong-sense-of-crisis",
-   "content": "Japan overhauled its national security strategy and approved sharp increases to the defence budget on Friday due to a \"strong sense of crisis\", the government announced. Prime Minister Sanae Takaichi, seen as a China hawk, has made national defence a priority of her conservative agenda. FRANCE 24's James Simms reports from Tokyo, Japan.",
-   "published_date": "Fri, 18 Dec 2026 15:55:31 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Water crisis in Namibia: Dwindling dams and El Nino push toward stricter rationing",
-   "url": "https://www.france24.com/en/video/20261218-water-crisis-in-namibia-dwindling-dams-and-el-nino-push-toward-stricter-rationing",
-   "content": "In Namibia's capital, Windhoek, the region's three main dams are reportedly holding just 40% of their combined capacity. The El Niño phenomenon could make matters even worse. Authorities are preparing to tighten water restrictions. Regularly hit by drought, Namibia has developed several strategies to cope with water scarcity, as FRANCE 24’s team on the ground reports.",
-   "published_date": "Fri, 18 Dec 2026 15:50:58 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "US Congress overrides Trump's Epstein veto in humiliating rebuke",
-   "url": "https://www.france24.com/en/video/20261218-us-congress-overrides-trump-s-epstein-veto-in-humiliating-rebuke",
-   "content": "US lawmakers voted overwhelmingly Thursday to override Donald Trump's veto of a bill to force the release of more files on Jeffrey Epstein, with Republicans joining Democrats to hand a stunning rebuke to the weakened president. Trump, whose second presidency has been dogged by the scandal over the late sex offender, had vetoed the Epstein Files Transparency Act II minutes before it was set to pass into law at midnight, saying it was \"UNCONSTITUTIONAL.\"",
-   "published_date": "Fri, 18 Dec 2026 15:48:57 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "15 women and children drown as migrant boat hits rocks off Lampedusa",
-   "url": "https://www.france24.com/en/video/20261218-15-women-and-children-drown-as-migrant-boat-hits-rocks-off-lampedusa",
-   "content": "At least 15 women and children drowned on Friday after their rubber dinghy hit rocks as they tried to reach Italy's Lampedusa island in the dark. The boat capsized \"just metres from safety\" as the world marks International Migrants Day, said the Save the Children charity. Thirty-two people were rescued. FRANCE 24's Seema Gupta reports from Rome, Italy.",
-   "published_date": "Fri, 18 Dec 2026 15:45:57 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Epstein files: Trump says he has ‘nothing to hide’ as Congress overrides veto",
-   "url": "https://www.france24.com/en/epstein-files-trump-says-he-has-nothing-to-hide-as-congress-overrides-veto",
-   "content": "US President Donald Trump says he has \"nothing to hide\" after Congress stunningly overturned his veto on a bill to force the release of files on late sex offender Jeffrey Epstein.",
-   "published_date": "Fri, 18 Dec 2026 15:42:49 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "G7 urges 'de-escalation' after reported troop build-up on Ethiopia-Sudan border",
-   "url": "https://www.france24.com/en/video/20261218-g7-urges-de-escalation-after-reported-troop-build-up-on-ethiopia-sudan-border",
-   "content": "The G7 nations, the European Union and Sweden expressed concern Wednesday over reports of a build-up of \"fighters, military equipment, and weaponry along the Ethiopia-Sudan border\", urging de-escalation. Ethiopia shares a nearly 750-kilometre northwestern border with Sudan, which has repeatedly accused Addis Ababa of helping the paramilitary Rapid Support Forces mount attacks against the Sudan government across the porous frontier. Ethiopia has denied the claims.",
-   "published_date": "Fri, 18 Dec 2026 15:42:44 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "The news stories we loved in 2026",
-   "url": "https://www.france24.com/en/tv-shows/scoop/20261218-the-news-stories-we-loved-in-2026",
-   "content": "For the final edition of Scoop for 2026, we asked FRANCE 24 staff to pick the funniest or most heartwarming headlines and articles of the year. Then we asked them to choose a rabbit hole: serious or light-hearted, what topic did they cover that became an endless source of material and curiosity? Our guests are technology editor Peter O'Brien, music editor and The 51% producer Jennifer Ben Brahim, and press reviewer Emily Boyle.",
-   "published_date": "Fri, 18 Dec 2026 15:42:00 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Congress overrides Trump's veto of the Epstein bill - what happens now?",
-   "url": "https://www.france24.com/en/americas/20261218-congress-overrides-trump-s-veto-of-the-epstein-bill-what-happens-now",
-   "content": "US lawmakers on Thursday overrode President Donald Trump’s veto of a bill seeking the release of more records relating to disgraced financier Jeffrey Epstein in an overwhelming rebuke of the White House. The administration is now considering a legal challenge to the law.",
-   "published_date": "Fri, 18 Dec 2026 15:00:51 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "'We need a shield for our operations in the EU': International Criminal Court judge Guillou",
-   "url": "https://www.france24.com/en/tv-shows/talking-europe/20261218-we-need-a-shield-for-our-operations-in-the-eu-international-criminal-court-judge-guillou",
-   "content": "This year's Sakharov Prize, the EU's top human rights accolade, was awarded to the International Criminal Court and its officials. With their decision to honour the court, members of the European Parliament sent a clear message to the Trump administration: the EU stands by the ICC's mission, and applauds the court's rejection of bullying and sanctions ordered by the White House. We spoke to one of the ICC's judges, Nicolas Guillou, who was in Strasbourg to receive the prize, and talked about how the both the ICC and the EU can become less vulnerable to US pressure in the future.",
-   "published_date": "Fri, 18 Dec 2026 14:54:18 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Click smart, stay safe! How the EU is protecting consumers",
-   "url": "https://www.france24.com/en/tv-shows/talking-europe/20261218-click-smart-stay-safe-how-the-eu-is-protecting-consumers",
-   "content": "The holiday season is upon us, and many of us are scrambling to satisfy weird and wonderful gift requests for our loved ones. It is a time to be especially vigilant about scams. Indeed, online fraud schemes represent the fastest-growing area of organised crime, according to Europol.",
-   "published_date": "Fri, 18 Dec 2026 14:19:57 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "\"Music heals, explosions kill\": Raving in a warzone",
-   "url": "https://www.france24.com/en/video/20261218-music-heals-explosions-kill-raving-in-a-warzone",
-   "content": "In Ukraine, despite the war, techno parties still go on. On the dance floor, civilians and soldiers dance to stay alive, in a country where every night could be their last. FRANCE 24's Mélina Huet and Assiya Hamza met with these young people for whom techno is a way to stay strong",
-   "published_date": "Fri, 18 Dec 2026 14:16:54 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "'Shared success': Ukraine, Moldova reach milestone in EU accession bids",
-   "url": "https://www.france24.com/en/europe/20261218-shared-success-ukraine-moldova-reach-milestone-in-eu-accession-bids",
-   "content": "The European Union opened the remaining areas of accession negotiations with Ukraine and Moldova, marking progress in their bids to join the bloc. The move brings Kyiv closer to its goal despite delays linked to Hungary and wartime challenges.",
-   "published_date": "Fri, 18 Dec 2026 13:58:32 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "UN races to replace Guterres as deadline to appoint new leader looms",
-   "url": "https://www.france24.com/en/americas/20261218-un-races-to-replace-guterres-as-deadline-to-appoint-new-leader-looms",
-   "content": "The deadline to replace Antonio Guterres as head of the United Nations is fast approaching. But council members are yet to appoint one of seven candidates in the running. Unless they find a replacement by December 31, the UN could start the new year without a leader.",
-   "published_date": "Fri, 18 Dec 2026 13:31:18 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "FRANCE 24 speaks to Prajakta Koli on the end of 'Emily in Paris'",
-   "url": "https://www.france24.com/en/video/20261218-france-24-speaks-to-prajakta-koli-on-the-end-of-emily-in-paris",
-   "content": "Ahead of the release of the final season of \"Emily in Paris\", actress, YouTuber and writer Prajakta Koli represented India in a farewell fashion show for the series. FRANCE 24 spoke to Koli about the experience and her thoughts on the show's end.",
-   "published_date": "Fri, 18 Dec 2026 13:29:37 GMT",
    "score": 0.6
   }
  ],

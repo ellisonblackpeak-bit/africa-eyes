@@ -2,10 +2,10 @@
  "success": true,
  "results": [
   {
-   "title": "Russian-Linked Military Base Attacked in Mali's Gao",
-   "url": "https://hornobserver.com/articles/3831/Russian-Linked-Military-Base-Attacked-in-Malis-Gao",
-   "snippet": "Jama'at Nusrat al-Islam wal-Muslimin (JNIM), an al-Qaeda-linked militant group, claimed responsibility Thursday for an attack on a military airbase in Gao,",
-   "published": "Fri, 18 Dec 2026 07:00:00 GMT",
+   "title": "#FMTWorld The military governments of Burkina Faso, Mali ...",
+   "url": "https://www.facebook.com/freemalaysiatoday/posts/fmtworld-the-military-governments-of-burkina-faso-mali-and-niger-have-been-strug/1618361796989404",
+   "snippet": "The Al-Qaeda-affiliated Group for the Support of Islam and Muslims (JNIM) claimed responsibility for the attack on the same day. Junta's opaque response and",
+   "published": "",
    "source": "tavily"
   },
   {
@@ -13,6 +13,20 @@
    "url": "https://adf-magazine.com/2026/12/terror-deaths-drop-in-burkina-faso-but-threat-remains-high",
    "snippet": "# Terror Deaths Drop in Burkina Faso, but Threat Remains High\nAnother reason for the declining death rates is that JNIM increasingly has focused on Mali, where it has gained control over territory in the northern and central regions, Kargin told AFP. In Mali, the group has formed an alliance with the Azawad Liberation Front (FLA), a Tuareg-led separatist movement. [...] As in Burkina Faso, where i",
    "published": "Tue, 15 Dec 2026 17:53:58 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "Jihadism in the Sahel - Danish Institute for International Studies",
+   "url": "https://research.diis.dk/files/32000096/Jihadism-in-the-Sahel_DIIS_Book_34_.pdf",
+   "snippet": "In September 2025 Jama'at Nusrat al-Islam wa-l Muslimeen (JNIM) effectively laid siege to the Malian capital Bamako by attacking fuel tankers and ambushing",
+   "published": "Sat, 19 Dec 2026 00:00:00 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "Russian-Linked Military Base Attacked in Mali's Gao",
+   "url": "https://hornobserver.com/articles/3831/Russian-Linked-Military-Base-Attacked-in-Malis-Gao",
+   "snippet": "Gao, Mali (Horn Observer + Diplomat.so) – Jama'at Nusrat al-Islam wal-Muslimin (JNIM), an al-Qaeda-linked militant group, claimed responsibility Thursday",
+   "published": "Fri, 18 Dec 2026 13:00:00 GMT",
    "source": "tavily"
   }
  ],
