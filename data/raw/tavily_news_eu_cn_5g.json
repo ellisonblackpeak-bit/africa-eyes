@@ -2,6 +2,20 @@
  "success": true,
  "results": [
   {
+   "title": "EU In Panic: Germany Kicks Out Huawei on December 31 — China's Warning Has Europe Split",
+   "url": "https://www.youtube.com/watch?v=PQCVoUbb9qQ",
+   "snippet": "# EU In Panic: Germany Kicks Out Huawei on December 31 — China's Warning Has Europe Split\nGermany's December 31 deadline marks a major turning point in Europe's battle over Chinese technology. Deutsche Telekom, Vodafone, and Telefónica must remove critical Huawei and ZTE components from their 5G network cores. But this is not a complete ban, and Europe's wider strategy remains deeply divided. [...",
+   "published": "Sun, 13 Dec 2026 00:00:00 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "Deutsche Telekom to carry on with Huawei in 5G upgrade",
+   "url": "https://www.lightreading.com/5g/deutsche-telekom-to-carry-on-with-huawei-in-5g-upgrade",
+   "snippet": "# AT&T brings Nokia back in cozy open RAN with Ericsson\nTimotheus Höttges, the boss of Deutsche Telekom, behaves as if he will never be forced to replace Huawei, the controversial Chinese vendor used heavily in his German 5G network. The year began with a proposal by the European Union (EU) to make its \"5G toolbox\" mandatory, requiring operators to remove so-called \"high-risk vendors\" or face pena",
+   "published": "Fri, 18 Dec 2026 09:59:26 GMT",
+   "source": "tavily"
+  },
+  {
    "title": "Upper 6 GHz Band: How Europe Splits It Between Wi-Fi and 6G",
    "url": "https://www.technology.org/2026/12/14/upper-6-ghz-band-wifi-vs-mobile-europe-uk",
    "snippet": "# How the band is being split\n| Region | Lower 6 GHz (Wi-Fi) | Upper 6 GHz decision | Mobile timing | Status |\n|---|---|---|---|---|\n| United States | 5925-6425 MHz unlicensed | Entire 6425-7125 MHz unlicensed, giving Wi-Fi the full 1200 MHz | None in the band | In force |\n| United Kingdom | 5925-6425 MHz licence-exempt | 160 MHz Wi-Fi priority; 540 MHz mobile priority, shared with Wi-Fi where mob",
@@ -13,6 +27,13 @@
    "url": "https://tavily.com/knowledge/company/HJhEDlCVdmjm",
    "snippet": "# Huawei\nwww.huawei.com\nLegal name: Huawei Technologies Co. Ltd\nIndustry: Telecommunications\nHeadquarters: Shenzhen, Guangdong, China\nLinkedIn: www.linkedin.com/company/huawei · 5,513,931 followers [...] Description: Huawei is a leading global provider of information and communications technology (ICT) infrastructure and smart devices. With integrated solutions across four key domains – telecom ne",
    "published": "",
+   "source": "tavily"
+  },
+  {
+   "title": "EU Russia Crypto Sanctions: Reported Package Measures | NeoTeo",
+   "url": "https://www.neoteo.com/en/eus-russia-package-reportedly-includes-a-ban-on-transactions-with-crypto-platforms-in-kyrgyzstan",
+   "snippet": "# Why Kyrgyzstan’s crypto platforms were included\nReuters cited a senior EU official who characterized Kyrgyzstan as a hub for sanctions circumvention. The reported transaction ban was one part of the broader package against Russia (Reuters report). [...] \n\n# Other reported crypto and payment measures\nReuters’ factbox also described measures targeting crypto firms, payment providers and financial ",
+   "published": "Mon, 14 Dec 2026 22:05:43 GMT",
    "source": "tavily"
   }
  ],
