@@ -2,6 +2,13 @@
  "success": true,
  "results": [
   {
+   "title": "At Least 9 Injured in Fire at Moscow Restaurant During Christmas Brunch",
+   "url": "https://www.themoscowtimes.com/2026/12/19/at-least-9-injured-in-fire-at-moscow-restaurant-during-christmas-brunch-a812576",
+   "content": "The fire at the Butler restaurant near Patriarch’s Ponds reportedly started when a children’s entertainer performed a magic trick that went wrong.",
+   "published_date": "Sat, 19 Dec 2026 16:07:27 GMT",
+   "score": 0.6
+  },
+  {
    "title": "7 Russian Soldiers Killed in Fire at Volgograd Military Hospital",
    "url": "https://www.themoscowtimes.com/2026/12/19/7-russian-soldiers-killed-in-fire-at-volgograd-military-hospital-a812575",
    "content": "The facility is part of the Defense Ministry’s 413th Military Hospital, which has served as one of Russia’s key treatment and rehabilitation centers for wounded and ill soldiers since the full-scale invasion of Ukraine.",
@@ -202,13 +209,6 @@
    "url": "https://www.themoscowtimes.com/2026/12/15/european-spy-agencies-carry-out-covert-cyberattacks-against-russia-de-volkskrant-a812535",
    "content": "The network, codenamed Legoland, targets infrastructure Russia uses in its war against Ukraine.",
    "published_date": "Tue, 15 Dec 2026 17:31:47 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Putin Says He Wrote a Line of Russia’s National Anthem",
-   "url": "https://www.themoscowtimes.com/2026/12/15/putin-says-he-wrote-a-line-of-russias-national-anthem-a812534",
-   "content": "The revelation comes days after he stumbled while trying to recite the anthem’s chorus during his annual televised question-and-answer session.",
-   "published_date": "Tue, 15 Dec 2026 17:03:26 GMT",
    "score": 0.6
   }
  ],

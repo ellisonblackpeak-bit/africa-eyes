@@ -2,6 +2,13 @@
  "success": true,
  "results": [
   {
+   "title": "Latest news bulletin | December 19th, 2026 – Evening",
+   "url": "https://www.euronews.com/video/2026/12/19/latest-news-bulletin-december-19th-2026-evening",
+   "content": "Catch up with the most important stories from around Europe and beyond this December 19th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+   "published_date": "Sat, 19 Dec 2026 18:00:26 +0100",
+   "score": 0.6
+  },
+  {
    "title": "Trump threatens to withdraw US troops from South Korea over trade and defence costs",
    "url": "https://www.euronews.com/2026/12/19/trump-threatens-to-withdraw-us-troops-from-south-korea-over-trade-and-defence-costs",
    "content": "South Korean officials played down the possibility of an imminent withdrawal after the US and South Korean presidents agreed to continue talks on trade and security, including nuclear-powered submarines.",
@@ -62,6 +69,13 @@
    "url": "https://www.euronews.com/video/2026/12/18/russian-strike-destroys-historic-cossack-church-in-ukraines-zaporizhzhia",
    "content": "A historic Cossack-style church on Khortytsia Island in Zaporizhzhia was destroyed by fire after a Russian strike, according to Ukraine's emergency services.",
    "published_date": "Fri, 18 Dec 2026 16:30:49 +0100",
+   "score": 0.6
+  },
+  {
+   "title": "Qatar celebrates National Day with military parade and flying soldiers",
+   "url": "https://www.euronews.com/2026/12/18/qatar-celebrates-national-day-with-military-parade-and-flying-soldiers",
+   "content": "Qatar is marking its National Day on Friday, 18 December, with a military parade in Doha and cultural festivities across the country.",
+   "published_date": "Fri, 18 Dec 2026 16:10:22 +0100",
    "score": 0.6
   },
   {
@@ -195,20 +209,6 @@
    "url": "https://www.euronews.com/2026/12/18/us-congress-almost-unanimously-overrides-trumps-presidential-veto-to-block-release-of-rema",
    "content": "Democrats hailed the almost unanimous vote to override Trump’s presidential veto in both Congressional chambers as a major victory. Top house Democrat Hakeem Jeffries celebrated the moment as the triumph of the American people.",
    "published_date": "Fri, 18 Dec 2026 05:51:53 +0100",
-   "score": 0.6
-  },
-  {
-   "title": "US population grows at slowest rate on record as immigration numbers turn negative",
-   "url": "https://www.euronews.com/2026/12/17/us-population-grows-at-slowest-rate-on-record-as-immigration-numbers-turn-negative",
-   "content": "The US Census Bureau also noted that 17 states and the District of Columbia lost population in 2026, up from just five states the previous year.",
-   "published_date": "Thu, 17 Dec 2026 22:18:53 +0100",
-   "score": 0.6
-  },
-  {
-   "title": "ICC unseals arrest warrants for Venezuelan officials over alleged crimes against humanity",
-   "url": "https://www.euronews.com/2026/12/17/icc-unseals-arrest-warrants-for-venezuelan-officials-over-alleged-crimes-against-humanity",
-   "content": "The two officials are accused of alleged crimes against humanity including torture, rape and political persecution.",
-   "published_date": "Thu, 17 Dec 2026 19:46:39 +0100",
    "score": 0.6
   }
  ],

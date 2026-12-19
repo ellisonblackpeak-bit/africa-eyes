@@ -2,17 +2,38 @@
  "success": true,
  "results": [
   {
+   "title": "US moves to deport more than 4,400 Somali refugees",
+   "url": "http://www.africanews.com/2026/12/19/us-moves-to-deport-more-than-4400-somali-refugees/",
+   "content": "The move allows the Department of Homeland Security to begin removal proceedings. It does not mean all those affected have already received deportation orders.",
+   "published_date": "Sat, 19 Dec 2026 14:30:00 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "IMF unlocks 755 million dollars for DR Congo amid Ebola outbreak",
+   "url": "http://www.africanews.com/2026/12/19/imf-unlocks-755-million-dollars-for-dr-congo-amid-ebola-outbreak/",
+   "content": "The Fund has urged the Congolese government to control public spending and increase domestic revenue as pressure on public finances grows.",
+   "published_date": "Sat, 19 Dec 2026 14:25:39 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Guterres urges continued UN reforms as his tenure nears its end",
+   "url": "http://www.africanews.com/2026/12/19/guterres-urges-continued-un-reforms-as-his-tenure-nears-its-end/",
+   "content": "He acknowledged that the overhaul had brought major changes for UN staff, but said the organisation must continue adapting to remain relevant.",
+   "published_date": "Sat, 19 Dec 2026 14:28:58 +0000",
+   "score": 0.6
+  },
+  {
    "title": "Cameroon’s Constitutional Council invalidates Maurice Kamto’s candidacy",
    "url": "http://www.africanews.com/2026/12/19/cameroons-constitutional-council-invalidates-maurice-kamtos-candidacy/",
    "content": "Kamto’s lawyer, Hypolite Meli, has challenged the ruling, accusing the Council of introducing questionable criteria and exceeding its legal mandate.",
-   "published_date": "Sat, 19 Dec 2026 12:32:37 +0000",
+   "published_date": "Sat, 19 Dec 2026 15:22:39 +0000",
    "score": 0.6
   },
   {
    "title": "Haiti violence drives thousands from their homes as school becomes emergency shelter",
    "url": "http://www.africanews.com/2026/12/19/haiti-violence-drives-thousands-from-their-homes-as-school-becomes-emergency-shelter/",
    "content": "The UN also reported that nearly 300 people were killed over a nine-day period during anti-gang operations in Carrefour, where fighting continues.",
-   "published_date": "Sat, 19 Dec 2026 11:23:51 +0000",
+   "published_date": "Sat, 19 Dec 2026 15:23:43 +0000",
    "score": 0.6
   },
   {
@@ -188,27 +209,6 @@
    "url": "http://www.africanews.com/2026/12/18/heavy-rains-kill-people-in-tanzanias-largest-city-and-force-highway-closure/",
    "content": "Heavy rains killed people and damaged property in Tanzania’s largest city, Dar es Salaam, authorities said Wednesday, a day after floodwaters forced the temporary closure of a highway linking the city to Morogoro",
    "published_date": "Fri, 18 Dec 2026 06:47:12 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "EU hits TikTok with record €1.9 billion fine over 'addictive design'",
-   "url": "http://www.africanews.com/2026/12/17/eu-hits-tiktok-with-record-19-billion-fine-over-addictive-design/",
-   "content": "Brussels has hit Chinese social media giant TikTok with a record 1.9 billion euro fine over what it called it’s “addictive design.”",
-   "published_date": "Thu, 17 Dec 2026 20:48:44 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Gunmen in southern Ethiopia abduct 22 women for ransom",
-   "url": "http://www.africanews.com/2026/12/17/gunmen-in-southern-ethiopia-abduct-22-women-for-ransom/",
-   "content": "Armed gunmen abducted 22 women in southern Ethiopia this week, demanding ransoms for their release.",
-   "published_date": "Thu, 17 Dec 2026 20:00:34 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Tanzania: Dar es Salaam neighbourhoods submerged as flood death toll reaches five",
-   "url": "http://www.africanews.com/2026/12/17/tanzania-dar-es-salaam-neighbourhoods-submerged-as-flood-death-toll-reaches-five/",
-   "content": "Heavy rains have submerged residential neighbourhoods in Dar es Salaam, the country's largest city, leaving hundreds of people homeless and disrupting major transport routes. Authorities have confirmed fatalities but have yet to release a death toll.",
-   "published_date": "Thu, 17 Dec 2026 18:36:17 +0000",
    "score": 0.6
   }
  ],
