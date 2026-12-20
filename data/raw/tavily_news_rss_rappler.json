@@ -1,0 +1,33 @@
+{
+ "success": true,
+ "results": [
+  {
+   "title": "The Philippines’ journey to the Oscars, then and now",
+   "url": "https://www.rappler.com/people/human-interest/philippines-oscars-journey-fiipinana-agapito-2027/",
+   "content": "The Philippines advances to the Oscars shortlist for the very first time in 70 years with 'Filipiñana' and 'Agapito.' But the path it took to get there hadn't been easy.",
+   "published_date": "Sat, 19 Dec 2026 16:15:00 +0800",
+   "score": 0.6
+  },
+  {
+   "title": "UP’s Tanghal Tertulia recognized in 39th Aliw Awards",
+   "url": "https://www.rappler.com/bulletin-board/contests-awards/university-philippines-tanghal-tertulia-recognized-aliw-2026/",
+   "content": "The University of the Philippines' annual cultural showcase earns another distinction, affirming the value of free, university-led live performances",
+   "published_date": "Sat, 19 Dec 2026 14:19:59 +0800",
+   "score": 0.6
+  },
+  {
+   "title": "National Artist for Music Fides Cuyugan-Asensio dies at 97",
+   "url": "https://www.rappler.com/people/obituary/national-artist-fides-cuyugan-asensio-dies/",
+   "content": "Known as the 'grand dame of the Philippine stage,' Asensio was the first Filipino to have been accepted into the Curtis Institute of Music as a coloratura soprano",
+   "published_date": "Sat, 19 Dec 2026 13:40:27 +0800",
+   "score": 0.6
+  }
+ ],
+ "engine": "rss",
+ "_tag": "rss_rappler",
+ "_query": "https://www.rappler.com/feed/",
+ "_domains": [
+  "rappler.com"
+ ],
+ "_days": 3
+}

@@ -1,6 +1,14 @@
 {
  "success": true,
- "results": [],
+ "results": [
+  {
+   "title": "TikToker cao 1,48m đăng quang The Face Vietnam 2026",
+   "url": "https://tuoitre.vn/tiktoker-cao-148m-dang-quang-the-face-vietnam-2026-100261220071442749.htm",
+   "content": "Thư Thor, TikToker cao 1,48m, từng gây tranh luận khi tham gia The Face Vietnam 2026 vì chiều cao khiêm tốn, đã vượt qua các đối thủ, đồng đăng quang cùng Phạm Bùi Hương Nguyên.",
+   "published_date": "12/20/2026 7:27:00 AM",
+   "score": 0.6
+  }
+ ],
  "engine": "rss",
  "_tag": "rss_tuoitre",
  "_query": "https://tuoitre.vn/rss/tin-moi-nhat.rss",
