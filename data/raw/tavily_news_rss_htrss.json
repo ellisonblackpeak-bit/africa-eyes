@@ -2,6 +2,41 @@
  "success": true,
  "results": [
   {
+   "title": "Man assaulted during quarrel at cafe in south Delhi's Lado Sarai; case registered",
+   "url": "https://www.hindustantimes.com/india-news/man-assaulted-during-quarrel-at-cafe-in-south-delhis-lado-sarai-case-registered-101797788961677.html",
+   "content": "Police have registered an FIR under relevant sections and initiated further investigation.",
+   "published_date": "Sun, 20 Dec 2026 23:22:46 +0530",
+   "score": 0.6
+  },
+  {
+   "title": "Lockheed eyes C-130J production in India as IAF launches ₹1 lakh crore aircraft hunt",
+   "url": "https://www.hindustantimes.com/india-news/lockheed-eyes-c-130j-production-in-india-as-iaf-launches-rs-1-lakh-crore-aircraft-hunt-101797775526235.html",
+   "content": "The contest sets up a straight fight between Lockheed Martin’s C-130J and the Brazilian-made Embraer C-390 Millennium.",
+   "published_date": "Sun, 20 Dec 2026 22:03:30 +0530",
+   "score": 0.6
+  },
+  {
+   "title": "'Returned home after unlocking markets worth ₹1,500 lakh crore': PM Modi on three trade agreements",
+   "url": "https://www.hindustantimes.com/india-news/returned-home-after-unlocking-markets-worth-rs-1-500-lakh-crore-pm-modi-on-three-trade-agreements-101797781214540.html",
+   "content": "PM Modi hailed the trade pacts as \"agreements of opportunity\", saying that they reflected a renewed sense of global confidence in India.",
+   "published_date": "Sun, 20 Dec 2026 21:26:39 +0530",
+   "score": 0.6
+  },
+  {
+   "title": "‘World never lacked faith in India, Congress misdeeds pushed nation among fragile economies’: PM Modi",
+   "url": "https://www.hindustantimes.com/india-news/world-never-lacked-faith-in-india-congress-misdeeds-pushed-nation-among-fragile-economies-pm-modi-101797778539232.html",
+   "content": "Modi also accused Congress of stifling India's potential for decades, saying the country was now emerging from that shadow through sustained hard work.",
+   "published_date": "Sun, 20 Dec 2026 20:39:50 +0530",
+   "score": 0.6
+  },
+  {
+   "title": "'Half of world’s economy open for India’: PM Modi hails trade deals at BJP national executive meet",
+   "url": "https://www.hindustantimes.com/india-news/pm-modi-hails-trade-deals-at-bjp-national-executive-meet-world-economy-women-quota-latest-news-101797776414118.html",
+   "content": "PM Modi said the trade deals with Canada, the United States and the EU had opened half of the global economy for India, providing unlimited opportunities.",
+   "published_date": "Sun, 20 Dec 2026 20:15:34 +0530",
+   "score": 0.6
+  },
+  {
    "title": "‘Spirit of service is laudatory’: PM Modi greets SSB personnel on Raising Day; hails courage in 'challenging' conditions",
    "url": "https://www.hindustantimes.com/india-news/spirit-of-service-is-laudatory-pm-modi-greets-ssb-personnel-on-raising-day-hails-courage-in-challenging-conditions-101797775090019.html",
    "content": "In a post on X, PM Modi stated that the nation takes immense pride in how SSB personnel protect India's frontiers.",
@@ -9,7 +44,7 @@
    "score": 0.6
   },
   {
-   "title": "Air India staff, vendors used fake emergencies, false maintenance records to carry out ₹2.5 crore heist",
+   "title": "Fake emergencies, falsified records: How Air India aircraft parts worth ₹2.5 cr were stolen from warehouses, stores",
    "url": "https://www.hindustantimes.com/india-news/air-india-staff-vendors-used-fake-emergencies-false-maintenance-records-to-carry-out-2-5-crore-heist-101797770967552.html",
    "content": "The theft, involving Air India employees, contractual staff, and representatives of two external vendors, came to light during an internal inquiry.",
    "published_date": "Sun, 20 Dec 2026 19:04:19 +0530",
@@ -160,20 +195,6 @@
    "url": "https://www.hindustantimes.com/india-news/delhi-police-files-fir-against-sonia-gandhi-hours-after-court-order-over-alleged-voter-list-inclusion-before-citizenship-101797685423956.html",
    "content": "Delhi Police files FIR against Sonia Gandhi hours after court order over alleged voter list inclusion before citizenship",
    "published_date": "Sat, 19 Dec 2026 18:36:30 +0530",
-   "score": 0.6
-  },
-  {
-   "title": "Umar Khalid gets 4-day interim bail to attend to his ailing mother",
-   "url": "https://www.hindustantimes.com/india-news/2020-delhi-riots-case-umar-khalid-gets-4-day-interim-bail-to-attend-to-his-ailing-mother-101797672436579.html",
-   "content": "The plea was moved by Khalid, who submitted that his mother is scheduled to undergo a heart procedure at a private hospital in Delhi on December 23.",
-   "published_date": "Sat, 19 Dec 2026 15:01:59 +0530",
-   "score": 0.6
-  },
-  {
-   "title": "Delhi lawyers protest new traffic challan mechanism near Karkardooma court",
-   "url": "https://www.hindustantimes.com/india-news/delhi-lawyers-protest-new-traffic-challan-mechanism-near-karkardooma-court-101797671683636.html",
-   "content": "The Bar associations of all the district courts in Delhi participated in the protest amid heavy police deployment near the Karkardooma court complex.",
-   "published_date": "Sat, 19 Dec 2026 14:55:12 +0530",
    "score": 0.6
   }
  ],

@@ -2,6 +2,20 @@
  "success": true,
  "results": [
   {
+   "title": "ADC ta yi watsi da buƙatar ƴansanda na janye taron 'kamfe' a Kaduna",
+   "url": "https://www.bbc.co.uk/hausa/live/c68j4jj8yl94t?at_medium=RSS&at_campaign=rss",
+   "content": "Wannan shafi ne da ke kawo muku labaran abubuwan da ke faruwa a Najeriya da sauran sassan duniya, 20/12/2026",
+   "published_date": "",
+   "score": 0.6
+  },
+  {
+   "title": "Har yanzu ina jimamin mutuwarsa – Matar da ta tsira daga mummunan faɗan ƙabilanci a Najeriya",
+   "url": "https://www.bbc.com/hausa/articles/cm0449n0k134o?at_medium=RSS&at_campaign=rss",
+   "content": "Yayin da ta jiyo ƙarar harbe-harbe a kusa sai ta tsere tare da mahaifiyarta da sauran ƴan uwanta ta bar kayanta. Sun yi doguwar tafiyar tsawon mintuna 30 kafin su sami mafaka kusa da wani kogi.",
+   "published_date": "Sun, 20 Dec 2026 16:37:21 GMT",
+   "score": 0.6
+  },
+  {
    "title": "Me ya sa jirgin Tinubu ya kasa zuwa Kano alhali wasu jirage sun sauka?",
    "url": "https://www.bbc.com/hausa/articles/c39w9wxk2vyyo?at_medium=RSS&at_campaign=rss",
    "content": "Bayanan da aka tattara daga manhajar Flightradar24, wadda ke nuna zirga-zirgar jiragen sama, sun nuna motsin wasu jirage a lokacin da aka sanar da soke tafiyar Tinubu.",
@@ -9,14 +23,7 @@
    "score": 0.6
   },
   {
-   "title": "'Iran ta ƙara tsananta hare-hare kan jiragen ruwa a mashigar Hormuz'",
-   "url": "https://www.bbc.co.uk/hausa/live/c68j4jj8yl94t?at_medium=RSS&at_campaign=rss",
-   "content": "Wannan shafi ne da ke kawo muku labaran abubuwan da ke faruwa a Najeriya da sauran sassan duniya, 20/12/2026",
-   "published_date": "",
-   "score": 0.6
-  },
-  {
-   "title": "Monalisa: Yadda Facebook ya taimaka min wajen samun miji",
+   "title": "Yadda soyayyar Facebook ta kai mu ga yin aure",
    "url": "https://www.bbc.com/hausa/articles/ckvg2dy6zjd6o?at_medium=RSS&at_campaign=rss",
    "content": "Ma'auratan sun fara ganin juna ne a wani gidan abinci bayan Godfrey ya aika mata da saƙon neman ƙulla abota daga nan suka fara son juna, sun ci gaba da aiki tare inda Monalisa ta ke gabatar da dandalin tattaunawa yayin da mijinta ke tsara shirye shirye.",
    "published_date": "Sun, 20 Dec 2026 13:29:22 GMT",
@@ -58,13 +65,6 @@
    "score": 0.6
   },
   {
-   "title": "Manyan batutuwan da suka fi ɗaukar hankali a taron G20",
-   "url": "https://www.bbc.com/hausa/articles/cm36g614l1ego?at_medium=RSS&at_campaign=rss",
-   "content": "BBC inakuletea masuala makuu yaliyojitokeza katika mkutano wa mwaka huu wa G20.",
-   "published_date": "Sat, 19 Dec 2026 04:02:56 GMT",
-   "score": 0.6
-  },
-  {
    "title": "Sauke manhaja",
    "url": "https://www.bbc.com/hausa/articles/c68xkyvg0n81o?at_medium=RSS&at_campaign=rss",
    "content": "Mahnajar BBC World News za ta ba ku damar samun labaran duniya da na cikin gida da ɗumi-ɗumi.",
@@ -72,17 +72,17 @@
    "score": 0.6
   },
   {
+   "title": "Man Utd za ta yi Kirsimeti a matsayi na 20 a Premier, Arsenal ta 1",
+   "url": "https://www.bbc.co.uk/hausa/live/cm20qvnplpd9t?at_medium=RSS&at_campaign=rss",
+   "content": "Wannan shafi ne da ke kawo muku labaran wasanni daga faɗin duniya na ranakun 15 zuwa 20 ga watan Disamban 2026.",
+   "published_date": "",
+   "score": 0.6
+  },
+  {
    "title": "Ƙungiyoyin Firimiya na rubibin Watkins, Lukaku zai koma Valencia",
    "url": "https://www.bbc.com/hausa/articles/credqd7v0glyo?at_medium=RSS&at_campaign=rss",
    "content": "Ƙila Ollie Watkins ya samu damar komawa taka leda a gasar Firimiya, Manchester United na nazari kan ɗanwasan baya na gefen dama da za ta ɗauko, yayin da Dominik Szoboszlai zai yanke hukunci kan cigaba da zama a Liverpool.",
    "published_date": "Sun, 20 Dec 2026 03:59:15 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Arsenal ta fi kowace ƙungiya fama da raunin 'yan wasa a manyan lig-lig biyar na Turai",
-   "url": "https://www.bbc.co.uk/hausa/live/cm20qvnplpd9t?at_medium=RSS&at_campaign=rss",
-   "content": "Wannan shafi ne da ke kawo muku labaran wasanni daga faɗin duniya na ranakun 15 zuwa 20 ga watan Disamban 2026.",
-   "published_date": "",
    "score": 0.6
   },
   {
@@ -107,10 +107,10 @@
    "score": 0.6
   },
   {
-   "title": "Liverpool na harin Willock, RB Leipzig ta sanar da Arsenal farashin Nusa.",
-   "url": "https://www.bbc.com/hausa/articles/cwm2j64rmmj6o?at_medium=RSS&at_campaign=rss",
-   "content": "Watakil Liverpool ta dauko ɗan wasan Newcastle Joe Willock, ba tare da biyan kuɗin sayensa ba, ita kuwa RB Leipzig ta buƙaci Arsenal ta bayar da fam miliyan 108 kan Antonio Nusa.",
-   "published_date": "Wed, 16 Dec 2026 03:56:23 GMT",
+   "title": "Manyan batutuwan da suka fi ɗaukar hankali a taron G20",
+   "url": "https://www.bbc.com/hausa/articles/cm36g614l1ego?at_medium=RSS&at_campaign=rss",
+   "content": "BBC inakuletea masuala makuu yaliyojitokeza katika mkutano wa mwaka huu wa G20.",
+   "published_date": "Sat, 19 Dec 2026 04:02:56 GMT",
    "score": 0.6
   },
   {
