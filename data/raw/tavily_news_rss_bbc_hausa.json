@@ -2,6 +2,41 @@
  "success": true,
  "results": [
   {
+   "title": "Me ya sa jirgin Tinubu ya kasa zuwa Kano alhali wasu jirage sun sauka?",
+   "url": "https://www.bbc.com/hausa/articles/c39w9wxk2vyyo?at_medium=RSS&at_campaign=rss",
+   "content": "Bayanan da aka tattara daga manhajar Flightradar24, wadda ke nuna zirga-zirgar jiragen sama, sun nuna motsin wasu jirage a lokacin da aka sanar da soke tafiyar Tinubu.",
+   "published_date": "Sun, 20 Dec 2026 03:58:33 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "'Iran ta ƙara tsananta hare-hare kan jiragen ruwa a mashigar Hormuz'",
+   "url": "https://www.bbc.co.uk/hausa/live/c68j4jj8yl94t?at_medium=RSS&at_campaign=rss",
+   "content": "Wannan shafi ne da ke kawo muku labaran abubuwan da ke faruwa a Najeriya da sauran sassan duniya, 20/12/2026",
+   "published_date": "",
+   "score": 0.6
+  },
+  {
+   "title": "Ƙungiyoyin Firimiya na rubibin Watkins, Lukaku zai koma Valencia",
+   "url": "https://www.bbc.com/hausa/articles/credqd7v0glyo?at_medium=RSS&at_campaign=rss",
+   "content": "Ƙila Ollie Watkins ya samu damar komawa taka leda a gasar Firimiya, Manchester United na nazari kan ɗanwasan baya na gefen dama da za ta ɗauko, yayin da Dominik Szoboszlai zai yanke hukunci kan cigaba da zama a Liverpool.",
+   "published_date": "Sun, 20 Dec 2026 03:59:15 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Ko ƙuri'ar mata za ta iya tantance wanda zai lashe zaɓen Najeriya?",
+   "url": "https://www.bbc.com/hausa/articles/cqx2wwj9d0r7o?at_medium=RSS&at_campaign=rss",
+   "content": "Tasirin ƙuri'ar Mata a zaɓe ne ya sa wasu daga cikin Maza ƴan siyasa suke fargaba, idan Mata zasu hada kai a jam'iyya guda cikin sauƙi zasu sauya gwamnati saboda jajircewa da riƙon amana irin na Mata.",
+   "published_date": "Sun, 20 Dec 2026 03:59:42 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Yadda rashin isasshen bacci ke shafar lafiyar ƙwaƙwalwa",
+   "url": "https://www.bbc.com/hausa/articles/ck9d7d433d93o?at_medium=RSS&at_campaign=rss",
+   "content": "A bayyane yake cewa ƙarancin barci na yin mummunan tasiri ga jikinmu. To amma, wane tasiri ne rashin isasshen barci ke yi ga lafiyar ƙwaƙwalwarmu?",
+   "published_date": "Sun, 20 Dec 2026 03:59:58 GMT",
+   "score": 0.6
+  },
+  {
    "title": "Na ga ƙauna a wajen mutanen Kano - Tinubu",
    "url": "https://www.bbc.co.uk/hausa/live/cq20x0ed6rk2t?at_medium=RSS&at_campaign=rss",
    "content": "Wannan shafi ne da ke kawo muku labaran abubuwan da ke faruwa a Najeriya da sauran sassan duniya, 19/12/2026",
@@ -27,41 +62,6 @@
    "url": "https://www.bbc.com/hausa/articles/cm36g614l1ego?at_medium=RSS&at_campaign=rss",
    "content": "BBC inakuletea masuala makuu yaliyojitokeza katika mkutano wa mwaka huu wa G20.",
    "published_date": "Sat, 19 Dec 2026 04:02:56 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Fitattun mutanen da ake biya don yaɗa labaran ƙarya kan hanyoyin hana ɗaukar ciki",
-   "url": "https://www.bbc.com/hausa/articles/c6x2e2n8elv0o?at_medium=RSS&at_campaign=rss",
-   "content": "Kamfanoni na kashe maƙudan kuɗaɗe wajen yaɗa bayanan ƙarya game da ƙwayoyin hana ɗaukar ciki a Amurka da Birtaniya.",
-   "published_date": "Sat, 19 Dec 2026 04:03:30 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "'Dole ne a kawo ƙarshen yaƙin Iran kafin sabuwar shekara'",
-   "url": "https://www.bbc.co.uk/hausa/live/cw62ppmd0zl3t?at_medium=RSS&at_campaign=rss",
-   "content": "Wannan shafi ne da ke kawo muku labaran abubuwan da ke faruwa a Najeriya da sauran sassan duniya, 18/12/2026",
-   "published_date": "",
-   "score": 0.6
-  },
-  {
-   "title": "Yadda Ukraine ta lalata babbar gadar shiga Rasha daga Crimea",
-   "url": "https://www.bbc.com/hausa/articles/cm3wgwqe2d20o?at_medium=RSS&at_campaign=rss",
-   "content": "Ma'aikatar sufuri ta Rasha ta ce an dakatar da zirga-zirgar jiragen ƙasa na ɗan lokaci, amma ba a san adadin ɓarnar da harin ya yi ba.",
-   "published_date": "Fri, 18 Dec 2026 18:28:43 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Abu biyar da ke janyo rikici a wuraren yaƙin neman zaɓe",
-   "url": "https://www.bbc.com/hausa/articles/cmgreee0l98do?at_medium=RSS&at_campaign=rss",
-   "content": "Yayin da Najeriya ake tunkarar babban zaɓen 2027, ana ci gaba da nuna damuwa kan yadda rikice-rikicen siyasa ke ƙara zama barazana ga zaman lafiya, musamman a wuraren gangamin yaƙin neman zaɓe na jam'iyyun siyasa.",
-   "published_date": "Fri, 18 Dec 2026 12:12:26 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Yadda ƴan Republican suka juya wa Trump baya ba zato ba tsammani",
-   "url": "https://www.bbc.com/hausa/articles/cm1ewep4j9n7o?at_medium=RSS&at_campaign=rss",
-   "content": "Kusan shekaru biyu kenan, 'yan jam'iyyar Republican a Majalisar Wakilai da Majalisar Dattawa suka shafe lokaci suna ƙoƙarin ciyar da manufofin Trump gaba, ciki har da rage haraji, ƙara kuɗaɗen gudanar da harkokin shige da fice, da kuma amincewa da waɗanda ya naɗa a gwamnati da bangaren shari'a.",
-   "published_date": "Fri, 18 Dec 2026 15:06:34 GMT",
    "score": 0.6
   },
   {
@@ -111,6 +111,41 @@
    "url": "https://www.bbc.com/hausa/articles/cwm2j64rmmj6o?at_medium=RSS&at_campaign=rss",
    "content": "Watakil Liverpool ta dauko ɗan wasan Newcastle Joe Willock, ba tare da biyan kuɗin sayensa ba, ita kuwa RB Leipzig ta buƙaci Arsenal ta bayar da fam miliyan 108 kan Antonio Nusa.",
    "published_date": "Wed, 16 Dec 2026 03:56:23 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Fitattun mutanen da ake biya don yaɗa labaran ƙarya kan hanyoyin hana ɗaukar ciki",
+   "url": "https://www.bbc.com/hausa/articles/c6x2e2n8elv0o?at_medium=RSS&at_campaign=rss",
+   "content": "Kamfanoni na kashe maƙudan kuɗaɗe wajen yaɗa bayanan ƙarya game da ƙwayoyin hana ɗaukar ciki a Amurka da Birtaniya.",
+   "published_date": "Sat, 19 Dec 2026 04:03:30 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Yadda ƴan Republican suka juya wa Trump baya ba zato ba tsammani",
+   "url": "https://www.bbc.com/hausa/articles/cm1ewep4j9n7o?at_medium=RSS&at_campaign=rss",
+   "content": "Kusan shekaru biyu kenan, 'yan jam'iyyar Republican a Majalisar Wakilai da Majalisar Dattawa suka shafe lokaci suna ƙoƙarin ciyar da manufofin Trump gaba, ciki har da rage haraji, ƙara kuɗaɗen gudanar da harkokin shige da fice, da kuma amincewa da waɗanda ya naɗa a gwamnati da bangaren shari'a.",
+   "published_date": "Fri, 18 Dec 2026 15:06:34 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Yadda Ukraine ta lalata babbar gadar shiga Rasha daga Crimea",
+   "url": "https://www.bbc.com/hausa/articles/cm3wgwqe2d20o?at_medium=RSS&at_campaign=rss",
+   "content": "Ma'aikatar sufuri ta Rasha ta ce an dakatar da zirga-zirgar jiragen ƙasa na ɗan lokaci, amma ba a san adadin ɓarnar da harin ya yi ba.",
+   "published_date": "Fri, 18 Dec 2026 18:28:43 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Abu biyar da ke janyo rikici a wuraren yaƙin neman zaɓe",
+   "url": "https://www.bbc.com/hausa/articles/cmgreee0l98do?at_medium=RSS&at_campaign=rss",
+   "content": "Yayin da Najeriya ake tunkarar babban zaɓen 2027, ana ci gaba da nuna damuwa kan yadda rikice-rikicen siyasa ke ƙara zama barazana ga zaman lafiya, musamman a wuraren gangamin yaƙin neman zaɓe na jam'iyyun siyasa.",
+   "published_date": "Fri, 18 Dec 2026 12:12:26 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "'Dole ne a kawo ƙarshen yaƙin Iran kafin sabuwar shekara'",
+   "url": "https://www.bbc.co.uk/hausa/live/cw62ppmd0zl3t?at_medium=RSS&at_campaign=rss",
+   "content": "Wannan shafi ne da ke kawo muku labaran abubuwan da ke faruwa a Najeriya da sauran sassan duniya, 18/12/2026",
+   "published_date": "",
    "score": 0.6
   },
   {
@@ -174,41 +209,6 @@
    "url": "https://www.bbc.com/hausa/articles/cmgre8v290y5o?at_medium=RSS&at_campaign=rss",
    "content": "Jessica Lancini, wadda aka yanke wa hukuncin ɗaurin shekaru 30 saboda kisan gillar, ta tsere tun ranar Lahadi.",
    "published_date": "Wed, 16 Dec 2026 16:28:41 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "'Jihohi 5 da aka fi kashe mutane a Najeriya a 2026'",
-   "url": "https://www.bbc.com/hausa/articles/cr742pyje0l2o?at_medium=RSS&at_campaign=rss",
-   "content": "Alƙaluman sun kuma nuna cewa waɗannan jihohi biyar kaɗai sun ɗauki kusan kashi 65 cikin 100 na jimillar mutanen da aka ruwaito an kashe a Najeriya a wannan lokaci, abin da ke nuna yadda matsalar rashin tsaro ta fi tsananta a wasu yankunan ƙasar.",
-   "published_date": "Wed, 16 Dec 2026 11:09:06 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Isra'ila ta kashe sojojin Majalisar Dinkin Duniya a Syria",
-   "url": "https://www.bbc.co.uk/hausa/live/cq702p5p69k8t?at_medium=RSS&at_campaign=rss",
-   "content": "Rundunar sojin Isra'ila ta kai hari kan wani sansanin Majalisar Ɗinkin Duniya a kudancin Siriya, inda ta kashe sojojin wanzar da zaman lafiya huɗu 'yan ƙasar Nepal, tare da jikkata wasu aƙalla goma. Wannan shafi ne da ke kawo muku labaran abubuwan da ke faruwa a Najeriya da sauran sassan duniya, Laraba 16/12/2026",
-   "published_date": "",
-   "score": 0.6
-  },
-  {
-   "title": "Me ya sa karanta wa yara littattafai tun suna ƙanana ke inganta rayuwarsu?",
-   "url": "https://www.bbc.com/hausa/articles/crkgv7wp4dv3o?at_medium=RSS&at_campaign=rss",
-   "content": "\"Maganganunta abin mamaki ne matuƙa. Ba zan iya bayyana irin yadda take iya magana ba,\" in ji Eryn McCormack, mahaifiyar Emmie mai shekara biyu, cikin farin ciki da alfahari da ɗiyarta.",
-   "published_date": "Thu, 17 Dec 2026 03:56:22 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "A cikin hotuna: Yadda aka yi bikin baje kolin dabbobin gida don shiga kundin tarihi a Legas",
-   "url": "https://www.bbc.com/hausa/articles/ckge3l4njv4ro?at_medium=RSS&at_campaign=rss",
-   "content": "Masu shirya gasar sun yi ƙoƙarin karya tarihin tara dabbobin gida mafi girma a Afirka.",
-   "published_date": "Wed, 16 Dec 2026 17:10:50 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Yadda Rasha da Ukraine suka fara musayar fursunoni mafi girma tun fara yaƙi",
-   "url": "https://www.bbc.com/hausa/articles/cqkgmj5jek1ko?at_medium=RSS&at_campaign=rss",
-   "content": "An yi kashi na farko na musayar a Belarus ranar Talata, bayan an amince da musayar a lokacin tattaunawa a Abu Dhabi a watan da ya gabata.",
-   "published_date": "Wed, 16 Dec 2026 03:56:37 GMT",
    "score": 0.6
   }
  ],

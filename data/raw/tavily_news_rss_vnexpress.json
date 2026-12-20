@@ -1,21 +1,6 @@
 {
  "success": true,
- "results": [
-  {
-   "title": "Thư Thor nhận lời cầu hôn trên sân khấu The Face",
-   "url": "https://vnexpress.net/thu-thor-nhan-loi-cau-hon-tren-san-khau-the-face-5158067.html",
-   "content": "Quán quân The Face Vietnam Thư Thor bất ngờ khi bạn trai cầu hôn trên sân khấu ngay sau khi cô vừa giành chiến thắng cuộc thi.",
-   "published_date": "Sun, 20 Dec 2026 07:50:43 +0700",
-   "score": 0.6
-  },
-  {
-   "title": "Thí sinh 1,48 m và 1,82 m cùng đoạt quán quân The Face Vietnam",
-   "url": "https://vnexpress.net/thi-sinh-1-48-m-va-1-82-m-cung-doat-quan-quan-the-face-vietnam-5158039.html",
-   "content": "Cô gái 1,48 m Thư Thor và người mẫu 1,82 m Hương Nguyên cùng đoạt quán quân The Face Vietnam mùa thứ năm.",
-   "published_date": "Sun, 20 Dec 2026 00:00:00 +0700",
-   "score": 0.6
-  }
- ],
+ "results": [],
  "engine": "rss",
  "_tag": "rss_vnexpress",
  "_query": "https://vnexpress.net/rss/tin-moi-nhat.rss",
