@@ -2,6 +2,13 @@
  "success": true,
  "results": [
   {
+   "title": "Paris to tax air passengers to pay for new rail link",
+   "url": "https://www.rapporteur.com/news/paris-to-tax-air-passengers-to-pay-for-new-rail-link/",
+   "content": "The aim is to help the state repay a loan for a new express train to the capital",
+   "published_date": "Sun, 20 Dec 2026 11:38:14 +0000",
+   "score": 0.6
+  },
+  {
    "title": "EU’s Costa accuses Russia over Black Sea drone attacks",
    "url": "https://www.rapporteur.com/news/romania-accuses-russia-over-black-sea-drone-attacks-on-ships/",
    "content": "Friday's drone attacks took place in two waves, one in the afternoon and two more in the early evening",
@@ -202,13 +209,6 @@
    "url": "https://www.rapporteur.com/news/voltage-car-co2-standards-vs-made-in-europe/",
    "content": "In today's edition: gas subsidies, green budget, seabed mining",
    "published_date": "Fri, 18 Dec 2026 08:23:40 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "FIRST AID: The fight for a pancreatic cancer drug",
-   "url": "https://www.rapporteur.com/news/first-aid-the-fight-for-a-pancreatic-cancer-drug/",
-   "content": "In today's edition: EU-India deal, tobacco reform, HIV funding",
-   "published_date": "Fri, 18 Dec 2026 08:17:31 +0000",
    "score": 0.6
   }
  ],

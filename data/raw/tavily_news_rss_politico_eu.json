@@ -2,6 +2,20 @@
  "success": true,
  "results": [
   {
+   "title": "4 dead and dozens injured following Russian strikes on Ukrainian city",
+   "url": "https://www.politico.eu/article/4-dead-dozens-injured-following-russian-strikes-ukrainian-city/",
+   "content": "News of the attacks came as Moscow once again accused Kyiv of hitting the strategically important Kerch Bridge in Crimea.",
+   "published_date": "Sun, 20 Dec 2026 10:21:31 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Security Sunday: Wie KI den Krieg verändert – mit General Michael Vetter",
+   "url": "https://www.politico.eu/podcast/berlin-playbook-podcast/security-sunday-wie-ki-den-krieg-verandert-mit-general-michael-vetter/",
+   "content": "Der Krieg der Zukunft wird nicht nur mit Panzern, sondern mit Algorithmen gewonnen. Während die politische Zeitenwende in aller Munde ist, vollzieht sich auf dem digitalen Gefechtsfeld längst eine technologische Revolution. Wie die Bundeswehr auf diese seismischen Veränderungen reagiert, analysiert General Michael Vetter, Leiter der Abteilung Cyber und Innovation im Verteidigungsministerium. Er gibt konkrete Einblicke […]",
+   "published_date": "Sun, 20 Dec 2026 08:42:35 +0000",
+   "score": 0.6
+  },
+  {
    "title": "Three ships hit by drones off Romania’s Black Sea coast",
    "url": "https://www.politico.eu/article/three-ships-hit-by-drones-black-sea-coast-romania/",
    "content": "A security briefing is taking place Saturday morning to discuss the incident with Romanian President Nicuşor Dan.",
@@ -55,20 +69,6 @@
    "url": "https://www.politico.eu/article/more-eu-countries-in-talks-to-join-uk-defense-procurement-scheme/",
    "content": "Germany, Estonia, Lithuania and Denmark are interested in joining the Multilateral Defence Mechanism.",
    "published_date": "Fri, 18 Dec 2026 14:21:06 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "German states approve step toward possible ban of far-right AfD",
-   "url": "https://www.politico.eu/article/german-states-approve-step-toward-a-possible-ban-of-far-right-afd-intensifying-long-running-debate/",
-   "content": "The move has been hotly debated, and even some of the Alternative for Germany’s opponents fear efforts to ban the far-right party could backfire.",
-   "published_date": "Fri, 18 Dec 2026 12:25:32 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Ukraine strikes Crimean Bridge again, Russian authorities say",
-   "url": "https://www.politico.eu/article/ukraine-strikes-crimean-bridge-again-halting-traffic/",
-   "content": "The attack comes a month after a Ukrainian strike brought down a section of the bridge.",
-   "published_date": "Fri, 18 Dec 2026 08:50:33 +0000",
    "score": 0.6
   }
  ],

@@ -2,6 +2,20 @@
  "success": true,
  "results": [
   {
+   "title": "Ukraine Says It Hit Oil Refinery in Southern Russia’s Krasnodar Region",
+   "url": "https://www.themoscowtimes.com/2026/12/20/ukraine-says-it-hit-oil-refinery-in-southern-russias-krasnodar-region-a812578",
+   "content": "Ukraine's military said on Saturday it had struck the Ilsky oil refinery in Russia's southern Krasnodar region, causing multiple explosions and fires at the facility.",
+   "published_date": "Sun, 20 Dec 2026 08:39:51 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "U.S. Links Russia's GRU Military Intelligence to Serbia Plant Blasts, NYT Reports",
+   "url": "https://www.themoscowtimes.com/2026/12/20/us-links-russias-gru-military-intelligence-to-serbia-plant-blasts-nyt-reports-a812577",
+   "content": "The Dec. 12 blasts at a plant ‌run by Prva Iskra-Namenska Proizvodnja, a state-owned Serbian defense and chemical manufacturing company, killed 14 people and ruined hundreds of homes.",
+   "published_date": "Sun, 20 Dec 2026 08:22:32 GMT",
+   "score": 0.6
+  },
+  {
    "title": "At Least 9 Injured in Fire at Moscow Restaurant During Christmas Brunch",
    "url": "https://www.themoscowtimes.com/2026/12/19/at-least-9-injured-in-fire-at-moscow-restaurant-during-christmas-brunch-a812576",
    "content": "The fire at the Butler restaurant near Patriarch’s Ponds reportedly started when a children’s entertainer performed a magic trick that went wrong.",
@@ -195,20 +209,6 @@
    "url": "https://www.themoscowtimes.com/2026/12/16/russia-and-ukraine-begin-second-day-of-major-pow-exchange-a812538",
    "content": "White House envoys Jared Kushner and Steve Witkoff, who were in Belarus to oversee the swap, described it as a “breakthrough” in U.S.-led efforts to end the war.",
    "published_date": "Wed, 16 Dec 2026 09:55:16 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Russian Firm Used AI to Lure Foreign Men to Fight in Ukraine, AI Companies Say",
-   "url": "https://www.themoscowtimes.com/2026/12/15/russian-firm-used-ai-to-lure-foreign-men-to-fight-in-ukraine-ai-companies-say-a812536",
-   "content": "The campaign targeted economically vulnerable people in as many as 20 countries with promises of large signing bonuses and monthly salaries if they agreed to noncombat roles with the Russian Armed Forces.",
-   "published_date": "Tue, 15 Dec 2026 17:55:25 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "European Spy Agencies Carry Out Covert Cyberattacks Against Russia – De Volkskrant",
-   "url": "https://www.themoscowtimes.com/2026/12/15/european-spy-agencies-carry-out-covert-cyberattacks-against-russia-de-volkskrant-a812535",
-   "content": "The network, codenamed Legoland, targets infrastructure Russia uses in its war against Ukraine.",
-   "published_date": "Tue, 15 Dec 2026 17:31:47 GMT",
    "score": 0.6
   }
  ],

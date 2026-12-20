@@ -1,6 +1,14 @@
 {
  "success": true,
- "results": [],
+ "results": [
+  {
+   "title": "Healthcare leader, OFW ‘nanay’ in Dubai receive Presidential Awards",
+   "url": "https://www.rappler.com/people/newsmakers/dubai-overseas-filipino-workers-presidential-awards-2026/",
+   "content": "After turning early hardships abroad into service for fellow Filipinos, health executive Dr. Dan Lester Dabon and longtime OFW advocate Emille Parcia earn 2026 Presidential Awards",
+   "published_date": "Sun, 20 Dec 2026 16:00:00 +0800",
+   "score": 0.6
+  }
+ ],
  "engine": "rss",
  "_tag": "rss_rappler",
  "_query": "https://www.rappler.com/feed/",

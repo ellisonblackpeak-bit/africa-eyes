@@ -2,6 +2,13 @@
  "success": true,
  "results": [
   {
+   "title": "Arab News | Africa, EU face strategic choice on Afro-Eurasian corridor",
+   "url": "https://www.arabnews.com/opinion/africa-eu-face-strategic-choice-on-afro-eurasian-corridor-3016990",
+   "snippet": "The Dakhla Atlantic Port, a $1.2-1.3 billion project that was 47 percent complete as of October 2025, will link Sahel countries to the Atlantic when it becomes operational in early 2029. The Nigeria-Morocco African Atlantic Gas Pipeline is a 6,800km, 13-country project estimated at $26 billion with capacity for 30 billion cubic meters annually. [...] Egypt anchors Corridor 11 (Cairo-Khartoum-Juba-",
+   "published": "Sat, 19 Dec 2026 19:10:07 GMT",
+   "source": "tavily"
+  },
+  {
    "title": "Kuwait Backs Nigeria-Morocco Gas Pipeline, Atlantic Initiative For Sahel - Majorwaves Energy Report",
    "url": "https://www.majorwavesenergyreport.com/kuwait-backs-nigeria-morocco-gas-pipeline-atlantic-initiative-for-sahel",
    "snippet": "# Kuwait Backs Nigeria-Morocco Gas Pipeline, Atlantic Initiative for Sahel\nThe Nigeria-Morocco African Atlantic Gas Pipeline, jointly promoted by the Nigerian National Petroleum Company Limited (NNPC) and Morocco’s Office National des Hydrocarbures et des Mines (ONHYM), is designed to transport up to 30 billion cubic metres of natural gas annually across nearly 6,900 kilometres. [...] According to",
@@ -9,10 +16,17 @@
    "source": "tavily"
   },
   {
-   "title": "Front End Engineering Design (FEED) for Nigeria Morocco ...",
+   "title": "Front End Engineering Design (FEED) for Nigeria Morocco Gas Pipeline (NMGP) – Nigeria Segment | Nigeria Development Cooperation Dashboard",
    "url": "https://ndcd.ng/activities/4814",
-   "snippet": "The proposed project aims at preparing the studies and design needed for the construction works of the gas pipeline and improving its bankability to attract",
+   "snippet": "The proposed project aims at preparing the studies and design needed for the construction works of the gas pipeline and improving its bankability to attract potential international sponsors from the private sector.… [...] \n|  |  |\n|---|---|\n| Dashboard ID | 4814 |\n| Donor project code | XM-DAC-46025-ISDB-NGA1038 |\n| GoN budget code |  |\n| Project Status | Implementation |\n| Reported by | Islamic D",
    "published": "Tue, 15 Dec 2026 07:00:00 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "Morocco: Kuwait Commends Royal Initiatives in Africa | africa.com",
+   "url": "https://africa.com/apo/morocco-kuwait-commends-royal-initiatives-in-africa",
+   "snippet": "# Morocco: Kuwait Commends Royal Initiatives in Africa\nThe State of Kuwait on Wednesday praised the enlightened Vision of HM King Mohammed VI, may God assist him, for Africa and the pioneering role of the Kingdom of Morocco in promoting sustainable development, regional integration, and the consolidation of the foundations of peace and security on the continent, as well as in laying the groundwork",
+   "published": "Thu, 17 Dec 2026 14:00:00 GMT",
    "source": "tavily"
   }
  ],
