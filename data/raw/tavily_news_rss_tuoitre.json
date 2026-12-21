@@ -1,6 +1,14 @@
 {
  "success": true,
- "results": [],
+ "results": [
+  {
+   "title": "Anh Thư diện đầm phiên bản khác của mẫu Cardi B từng mặc tại Mỹ",
+   "url": "https://tuoitre.vn/anh-thu-dien-dam-phien-ban-khac-cua-mau-cardi-b-tung-mac-tai-my-100261221111233429.htm",
+   "content": "Siêu mẫu Anh Thư diện phiên bản màu bạc của mẫu đầm Cardi B từng mặc tại Mỹ trong đêm chung kết The Face Vietnam 2026 tối 19-12.",
+   "published_date": "12/21/2026 1:18:00 PM",
+   "score": 0.6
+  }
+ ],
  "engine": "rss",
  "_tag": "rss_tuoitre",
  "_query": "https://tuoitre.vn/rss/tin-moi-nhat.rss",

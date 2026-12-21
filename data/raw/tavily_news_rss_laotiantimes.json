@@ -1,6 +1,14 @@
 {
  "success": true,
- "results": [],
+ "results": [
+  {
+   "title": "Laos, Vietnam Joint Venture Sign Agreement to Study 3,280 MW Solar Project in Attapeu",
+   "url": "https://laotiantimes.com/2026/12/21/laos-vietnam-joint-venture-sign-agreement-to-study-3280-mw-solar-project-in-attapeu/",
+   "content": "On 18 December, Laos and Vietnam signed a feasibility study agreement for a 3,280-megawatt (MW) solar power project in Attapeu Province, according to the Vietnam News Agency (VNA). The Lao government signed the agreement with Vietnam-Laos Power Joint Venture Company (VIETLAOPOWER), which was established in 2003, in Vientiane Capital. With an estimated initial investment of […]",
+   "published_date": "Mon, 21 Dec 2026 05:06:52 +0000",
+   "score": 0.6
+  }
+ ],
  "engine": "rss",
  "_tag": "rss_laotiantimes",
  "_query": "https://laotiantimes.com/feed/",
