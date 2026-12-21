@@ -2,6 +2,20 @@
  "success": true,
  "results": [
   {
+   "title": "SpaceX postpones Starship launch after leak derails latest test flight",
+   "url": "https://www.euronews.com/2026/12/20/spacex-postpones-starship-launch-after-leak-derails-latest-test-flight",
+   "content": "SpaceX halted the countdown just over 20 minutes before take-off after detecting a problem with the ground-side propellant system.",
+   "published_date": "Sun, 20 Dec 2026 23:06:26 +0100",
+   "score": 0.6
+  },
+  {
+   "title": "US Senate passes bills to tighten chip exports after Nvidia scandal",
+   "url": "https://www.euronews.com/2026/12/20/us-senate-passes-bills-to-tighten-chip-exports-after-nvidia-scandal",
+   "content": "The proposed restrictions have exposed divisions in Washington, with lawmakers pushing for tighter controls despite President Donald Trump's support for Nvidia president Jensen Huang.",
+   "published_date": "Sun, 20 Dec 2026 22:44:04 +0100",
+   "score": 0.6
+  },
+  {
    "title": "Two killed after Hezbollah stages huge Beirut rally over disarmament plans",
    "url": "https://www.euronews.com/2026/12/20/two-killed-after-hezbollah-stages-huge-beirut-rally-over-disarmament-plans",
    "content": "At least two people died, and five were injured in a shooting after around 200,000 Hezbollah supporters gathered in Beirut to oppose government plans to disarm the group.",
@@ -195,20 +209,6 @@
    "url": "https://www.euronews.com/video/2026/12/18/paris-protesters-hold-mock-funeral-for-frances-university-admissions-system",
    "content": "Around 50 protesters in Paris held a mock funeral for Parcoursup, denouncing France's university admissions platform as it enters its final cycle.",
    "published_date": "Fri, 18 Dec 2026 11:38:04 +0100",
-   "score": 0.6
-  },
-  {
-   "title": "Russia plans limit on foreign mobile traffic as VPN curbs tighten",
-   "url": "https://www.euronews.com/2026/12/18/russia-plans-limit-on-foreign-mobile-traffic-as-vpn-curbs-tighten",
-   "content": "A draft law would cap foreign mobile traffic at 50 GB per month and charge subscribers extra for more. The ministry said it would keep costs down for most users, but experts said it would make VPNs more expensive. Separately, fines for advertising on Telegram and YouTube will start on 1 January.",
-   "published_date": "Fri, 18 Dec 2026 11:34:09 +0100",
-   "score": 0.6
-  },
-  {
-   "title": "Australian inquiry on antisemitism finds no intelligence failures before Bondi Hanukkah shooting",
-   "url": "https://www.euronews.com/2026/12/18/australian-inquiry-on-antisemitism-finds-no-intelligence-failures-before-bondi-hanukkah-sh",
-   "content": "A royal commission into antisemitism in Australia found \"no reasonable basis\" to say intelligence failures led to the Bondi Beach attack, but warned there was an enduring threat to Jewish Australians.",
-   "published_date": "Fri, 18 Dec 2026 11:04:08 +0100",
    "score": 0.6
   }
  ],
