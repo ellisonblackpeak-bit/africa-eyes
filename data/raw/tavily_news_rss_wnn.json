@@ -9,27 +9,6 @@
    "score": 0.6
   },
   {
-   "title": "Nuclear-powered icebreaker Leningrad launched",
-   "url": "https://www.world-nuclear-news.org/articles/nuclear-powered-icebreaker-leningrad-launched",
-   "content": "The sixth of Russia's nuclear-powered Project 22220 icebreakers, the Leningrad , has been officially launched.",
-   "published_date": "Mon, 07 Dec 2026 12:28:57 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Kaleidos microreactor to start up at test bed 'in days'",
-   "url": "https://www.world-nuclear-news.org/articles/kaleidos-microreactor-to-start-up-at-test-bed-in-days",
-   "content": "Radiant says it is set to become the first microreactor company to test a fully fuelled, commercial-scale microreactor at Idaho National Laboratory's DOME facility after receiving start-up authorisation from the US Department of Energy - and criticality is expected soon.",
-   "published_date": "Mon, 07 Dec 2026 15:36:33 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Fuel and materials for US SMR designs to be tested in Dutch reactor",
-   "url": "https://www.world-nuclear-news.org/articles/fuel-and-materials-for-us-smr-designs-to-be-tested-in-dutch-reactor",
-   "content": "Dutch nuclear service provider NRG-Pallas is to conduct irradiation testing of graphite and reactor pressure vessel steel for use in Kairos Power's KP-FHR reactor. It will also test nuclear fuel for NANO Nuclear Energy's KRONOS MMR microreactor.",
-   "published_date": "Mon, 07 Dec 2026 16:18:20 GMT",
-   "score": 0.6
-  },
-  {
    "title": "Work begins for Russian Far East's first large nuclear power plant",
    "url": "https://www.world-nuclear-news.org/articles/work-begins-for-russias-far-easts-first-large-nuclear-power-plant",
    "content": "Site preparation works have begun for the construction and assembly base for the Primorskaya nuclear power plant, which will be the first large-capacity plant in Russia's Far East.",
@@ -170,10 +149,38 @@
    "score": 0.6
   },
   {
-   "title": "Zaporizhzhia's external power supply restored",
-   "url": "https://www.world-nuclear-news.org/articles/zaporizhzhias-external-power-supply-restored",
-   "content": "External power has been restored to Zaporizhzhia Nuclear Power Plant, ending eleven days of relying on backup diesel generators. A localised ceasefire allowed the repair work to take place.",
-   "published_date": "Mon, 07 Dec 2026 09:35:01 GMT",
+   "title": "Proposals invited for SMR project in Argentina",
+   "url": "https://www.world-nuclear-news.org/articles/proposals-invited-for-smr-project-in-argentina",
+   "content": "A tender process is being officially launched by Nucleoeléctrica Argentina for the development of a small modular reactor at a site next to Atucha Nuclear Power Plant.",
+   "published_date": "Mon, 21 Dec 2026 11:57:16 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "EDF awards civil engineering contract for EPR2 construction",
+   "url": "https://www.world-nuclear-news.org/articles/edf-awards-engineering-contract-for-epr2-construction",
+   "content": "France's EDF has signed a contract for the main civil engineering works for its proposed six EPR2 reactors with the NEXEN-EPR2 consortium, which includes Eiffage Génie Civil, Bouygues Travaux Publics, VINCI Construction Grands Projets, NGE Génie Civil and Razel-Bec.",
+   "published_date": "Mon, 21 Dec 2026 12:51:44 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Amazon, Vistra, X-energy announce Pennsylvania SMR project",
+   "url": "https://www.world-nuclear-news.org/articles/amazon-vistra-x-energy-announce-pennsylvania-smr-project",
+   "content": "Amazon, Vistra and X-energy have signed commercial agreements on a proposed project for the construction of 12 Xe-100 advanced small modular reactors, alongside a 20-year power purchase agreement for the existing nuclear units at the Beaver Valley site.",
+   "published_date": "Mon, 21 Dec 2026 13:42:04 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Fuel loading under way for Sanmen 3",
+   "url": "https://www.world-nuclear-news.org/articles/fuel-loading-under-way-for-sanmen-3",
+   "content": "The process of loading fuel into unit 3 at the Sanmen nuclear power plant in China's Zhejiang province began at 15:10 on 18 December, the power plant company has announced.",
+   "published_date": "Mon, 21 Dec 2026 13:44:00 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "First criticality for MARVEL research reactor",
+   "url": "https://www.world-nuclear-news.org/articles/first-criticality-for-marvel-research-reactor",
+   "content": "The US Department of Energy's MARVEL microreactor, a new test bed designed to accelerate advanced nuclear technologies, is the first new US research reactor to be started up at Idaho National Laboratory in five decades.",
+   "published_date": "Mon, 21 Dec 2026 15:46:13 GMT",
    "score": 0.6
   },
   {
@@ -202,13 +209,6 @@
    "url": "https://www.world-nuclear-news.org/articles/france-launches-second-phase-of-epr2-programme",
    "content": "With a final investment decision on the construction of the first six EPR2 reactors due by the end of this year, France's Nuclear Policy Council has called for the construction of an additional eight EPR2s - and is considering further units beyond those.",
    "published_date": "Tue, 08 Dec 2026 14:27:23 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Study highlights economic benefits of new nuclear in Finland",
-   "url": "https://www.world-nuclear-news.org/articles/study-highlights-economic-benefits-of-new-nuclear-in-finland",
-   "content": "New nuclear power in Finland is likely to require support and risk-sharing mechanisms with the state, but its economic benefits could extend well beyond the costs of support, according to a study by AFRY Management Consulting Oy on behalf of Finnish utility Fortum.",
-   "published_date": "Thu, 10 Dec 2026 13:48:27 GMT",
    "score": 0.6
   }
  ],
