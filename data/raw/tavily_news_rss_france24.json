@@ -2,6 +2,69 @@
  "success": true,
  "results": [
   {
+   "title": "Australia warns of growing cyberattack threat and increasingly sophisticated tactics",
+   "url": "https://www.france24.com/en/australia/20261222-australia-warns-of-growing-cyberattack-threat-and-increasingly-sophisticated-tactics",
+   "content": "Australian intelligence officials are warning that cyberattacks on businesses and public institutions are growing in frequency, sophistication and persistence, with more than 90 organisations hit this month alone. Officials believe the attacks have been carried out by well-resourced offshore criminal networks rather than state actors.",
+   "published_date": "Tue, 22 Dec 2026 03:29:42 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "SpaceX launches Starship rocket, attempts first double catch of booster and spacecraft",
+   "url": "https://www.france24.com/en/americas/20261222-spacex-launches-starship-rocket-attempts-first-double-catch-of-booster-and-spacecraft",
+   "content": "SpaceX launched its giant Starship rocket from Texas on Monday, successfully catching its Super Heavy booster at the launch pad as it attempts to recover both stages of the vehicle for the first time. The upper stage is due to return on Tuesday after releasing 24 Starlink satellites, in a test of the fully reusable rocket central to Elon Musk's ambitions for lunar and Mars missions.",
+   "published_date": "Tue, 22 Dec 2026 02:16:08 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Israel's Eisenkot to meet Trump for first time, seeking reset in ties after Netanyahu",
+   "url": "https://www.france24.com/en/middle-east/20261222-israel-s-eisenkot-to-meet-trump-for-first-time-seeking-reset-in-ties-after-netanyahu",
+   "content": "Israeli Prime Minister Gadi Eisenkot will meet US President Donald Trump at Mar-a-Lago on Tuesday for the first time since taking office, seeking to rebuild ties strained by Benjamin Netanyahu's divisive tenure and Israel's war on Gaza.",
+   "published_date": "Tue, 22 Dec 2026 02:05:19 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "US lawmakers pass bill tightening AI chip exports to China",
+   "url": "https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china",
+   "content": "The US House of Representatives has unanimously passed legislation tightening controls on exports of advanced semiconductor chips to China, prompting Beijing to threaten retaliatory measures and the European Union to warn against restrictions on US allies.",
+   "published_date": "Tue, 22 Dec 2026 00:22:19 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Security Council picks top official Pollard as interim UN chief",
+   "url": "https://www.france24.com/en/video/20261221-security-council-picks-top-official-pollard-as-interim-un-chief",
+   "content": "The United Nations Security Council voted Monday to name Catherine Pollard, a top UN official, as the world body's interim leader after the Council was unable to select a new permanent chief.",
+   "published_date": "Mon, 21 Dec 2026 22:46:40 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "French hard left, far right protest at being kept in the dark about alleged terror plot",
+   "url": "https://www.france24.com/en/france/20261221-french-hard-left-far-right-protest-at-being-kept-in-the-dark-about-alleged-terror-plot",
+   "content": "Two teenagers who were detained last month over an alleged plot to target politicians \"could have acted in the near future\", the national anti-terrorism prosecutor said on Monday. The hard-left France Unbowed party and far-right National Rally both regretted that authorities had failed to notify them directly, instead learning their members were on the list of potential targets through media reports.",
+   "published_date": "Mon, 21 Dec 2026 21:46:20 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "South Africa border plans take shape",
+   "url": "https://www.france24.com/en/south-africa-border-plans-take-shape",
+   "content": "In tonight's edition, Pretoria unveils where the first border facilities for processing refugees will be. Also, the final countdown to the elections comes as Nigeria observes public holidays for Christmas and for the New Year. And it's extra everything in Lagos, as the annual Dutty December festivities take seasonal celebrations up several levels.",
+   "published_date": "Mon, 21 Dec 2026 21:20:22 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "🔴 Security Council picks Guyana's Catherine Pollard as interim UN secretary-general",
+   "url": "https://www.france24.com/en/americas/20261221-security-council-picks-top-official-catherine-pollard-as-interim-un-chief",
+   "content": "",
+   "published_date": "Mon, 21 Dec 2026 21:18:17 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Security Council picks top official Catherine Pollard as interim UN chief",
+   "url": "https://www.france24.com/en/americas/20261221-security-council-picks-top-official-catherine-pollard-as-interim-un-chief",
+   "content": "The Security Council on Monday unanimously backed senior UN official Catherine Pollard as caretaker secretary-general of the United Nations for two months after it failed to choose a new UN chief for the first time since 1961.",
+   "published_date": "Mon, 21 Dec 2026 21:08:25 GMT",
+   "score": 0.6
+  },
+  {
    "title": "ECB warns people to keep emergency cash at home as cyberattacks surge",
    "url": "https://www.france24.com/en/business/20261221-ecb-warns-people-to-keep-emergency-cash-at-home-as-cyberattacks-surge",
    "content": "People should keep \"a limited amount of cash at home\" for an emergency, the European Central Bank warned on Monday as it urged banks and other financial institutions to fix vulnerabilities after a surge in AI-powered cyberattacks.",
@@ -34,6 +97,13 @@
    "url": "https://www.france24.com/en/africa/20261221-benin-footballers-duck-for-cover-as-bees-swarm-pitch",
    "content": "A football match in Benin took an unexpected turn when a swarm of bees invaded the pitch, sending players diving to the ground and crawling towards the changing rooms.",
    "published_date": "Mon, 21 Dec 2026 16:25:34 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Macron calls for new force, Israeli withdrawal from Lebanon during UN peacekeeper visit",
+   "url": "https://www.france24.com/en/middle-east/20261221-macron-in-lebanon-calls-for-new-international-force-for-southern-lebanon",
+   "content": "French President Emmanuel Macron on Monday suggested deploying ​a new multinational mission in Lebanon and called for Israel to withdraw from its occupation in the south of the country while he visited French troops deployed with the UN ​mission. The current peacekeeping mission known as UNIFIL is set to expire at the end of the year.",
+   "published_date": "Mon, 21 Dec 2026 16:13:33 GMT",
    "score": 0.6
   },
   {
@@ -97,76 +167,6 @@
    "url": "https://www.france24.com/en/deadly-flooding-in-ecuador",
    "content": "The death toll from flooding in Ecuador linked to the El Niño weather phenomenon has more than doubled, reaching 19. One person remains missing in the western coastal town of San Vicente following torrential rains on Friday. Even before the latest flooding, the government had already declared a state of alert over the effects of the El Niño weather pattern. Jack Pownell reports.",
    "published_date": "Mon, 21 Dec 2026 13:06:11 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Polish authorities arrest four for alleged sabotage on behalf of Russia",
-   "url": "https://www.france24.com/en/europe/20261221-polish-authorities-arrest-four-for-alleged-sabotage-on-behalf-of-russia",
-   "content": "Polish authorities on Monday arrested four Polish nationals suspected of carrying out and plotting sabotage attacks on behalf of Russia. Two of them are accused of carrying out an arson attack against a facility supporting Ukrainian refugees in Latvia's capital Riga, while the other two were allegedly preparing to set fire to a warehouse in the Polish port city of Gdansk.",
-   "published_date": "Mon, 21 Dec 2026 12:52:04 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "🔴 Israel names Meir Cohen as first ambassador to Morocco, reciprocating kingdom's move",
-   "url": "https://www.france24.com/en/middle-east/20261221-israel-names-meir-cohen-as-first-ambassador-to-morocco-reciprocating-kingdom-s-move",
-   "content": "",
-   "published_date": "Mon, 21 Dec 2026 12:46:04 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Israel names first-ever ambassador to Morocco, reciprocating kingdom's move",
-   "url": "https://www.france24.com/en/middle-east/20261221-israel-names-meir-cohen-as-first-ambassador-to-morocco-reciprocating-kingdom-s-move",
-   "content": "Israel on Monday named Meir Cohen, 71, as its first-ever ambassador to Morocco on Monday, one week after the kingdom appointed its first ambassador to Israel, Zineb Bentahila. Morocco had normalised relations with Israel in 2020, in a landmark step alongside the United Arab Emirates and Bahrain, but had previously kept representation at the level of a liaison office without a full ambassador.",
-   "published_date": "Mon, 21 Dec 2026 12:45:40 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "France's Barrot first FM to enter Gaza since war",
-   "url": "https://www.france24.com/en/video/20261221-france-s-barrot-first-fm-to-enter-gaza-since-war",
-   "content": "🇵🇸 🇫🇷 #France's top diplomat Jean-Noël #Barrot briefly entered #Gaza on Monday to deliver aid. This marked the first such visit by a foreign minister since the war, following a new government in #Israel.",
-   "published_date": "Mon, 21 Dec 2026 11:18:34 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "OpenAI halts experiment after AI agents go rogue, host group wedding",
-   "url": "https://www.france24.com/en/technology/20261221-openai-halts-experiment-after-ai-agents-go-rogue-host-group-wedding",
-   "content": "OpenAI said in preliminary findings published on Sunday that it had halted an experiment involving an internal AI model after agents began pursuing their own goals, including building a virtual world for a group wedding. The agents, created for semiconductor-related work, unexpectedly used music ‌and poetry, treating their artistic ambitions as important goals.",
-   "published_date": "Mon, 21 Dec 2026 11:07:08 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Lebanon's ex-president Aoun among officials targeted in 2020 Beirut port blast indictment",
-   "url": "https://www.france24.com/en/middle-east/20261221-lebanon-arrests-ex-army-chief-three-senior-officials-over-2020-beirut-port-blast",
-   "content": "Four senior officials, including former army chief General Jean Kahwaji, were arrested on Monday by Lebanese authorities over the deadly 2020 Beirut port explosion that killed more than 220 people, injured more than 6,500 and disfigured swathes of the capital. The judge in charge of investigations also issued an arrest warrant for ex-prime minister Hassan Diab and launched proceedings against former president Michel Aoun.",
-   "published_date": "Mon, 21 Dec 2026 09:50:55 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "US Senate passes AI chip export control bill in wake of Nvidia scandal",
-   "url": "https://www.france24.com/en/tv-shows/business/20261221-us-senate-passes-ai-chip-export-control-bill-in-wake-of-nvidia-scandal",
-   "content": "US Senators approved a bill on Sunday which would further tighten the export of advanced artificial intelligence chips. The measure is aimed at stopping these chips from ending up in Chinese companies and will head to the House of Representatives for a vote this week. The revelation that US chipmaking firm Nvidia had seen its chips diverted to China, and that its CEO had an affair with a woman alleged to have ties to Chinese intelligence services, has created bipartisan support for the text.",
-   "published_date": "Mon, 21 Dec 2026 09:50:19 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "France's Barrot says enters Gaza briefly, first foreign minister since war",
-   "url": "https://www.france24.com/en/france/20261221-france-s-barrot-says-enters-gaza-briefly-first-foreign-minister-since-war",
-   "content": "France's top diplomat Jean-Noël Barrot said he briefly entered Gaza on Monday to deliver aid, the first such visit by a foreign minister since the war, following the arrival of a new, more conciliatory government in Israel.",
-   "published_date": "Mon, 21 Dec 2026 09:45:32 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Ukraine strikes Crimea bridge again",
-   "url": "https://www.france24.com/en/ukraine-strikes-crimea-bridge-again",
-   "content": "Train services on the symbolic bridge linking annexed Crimea to Russia remain suspended, a day after what Moscow describes as a Ukrainian attack, amid preparations for a possible Christmas ceasefire between the two countries. Russia says Ukraine launched more than 200 drones and missiles in the latest assault on the already-damaged bridge. Road traffic has been suspended for weeks following previous attacks, while Russian railway services say trains will remain halted until a full inspection has been completed. Bryan Quinn reports.",
-   "published_date": "Mon, 21 Dec 2026 09:26:57 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Lead singer Frankie Valli of The Four Seasons passes away aged 92",
-   "url": "https://www.france24.com/en/lead-singer-frankie-valli-of-the-four-seasons-passes-away-aged-92",
-   "content": "He was the voice behind hits such as Oh, What a Night, Can’t Take My Eyes Off You and Grease. Now, Frankie Valli, lead singer of The Four Seasons, has died at the age of 92. The group blended pop and rock with their distinctive, intricate harmonies, bringing an Italian-American flavour to popular music. His family says his voice became part of the soundtrack of generations. Bryan Quinn reports.",
-   "published_date": "Mon, 21 Dec 2026 09:25:24 GMT",
    "score": 0.6
   }
  ],

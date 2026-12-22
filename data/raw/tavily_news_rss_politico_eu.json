@@ -2,10 +2,38 @@
  "success": true,
  "results": [
   {
+   "title": "My not-so-fun, not entirely practical guide for surviving wartime Ukraine",
+   "url": "https://www.politico.eu/article/ukraine-war-survival-guide-kyiv-journalist/",
+   "content": "Power cuts, missile alerts and 14 flights of stairs: Welcome to my daily routine.",
+   "published_date": "Tue, 22 Dec 2026 03:00:00 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "US tells Europe: Make a security deal with Putin or we won’t protect Ukraine",
+   "url": "https://www.politico.eu/article/europe-eu-donald-trump-russia-vladimir-putin-rewrite-security-order/",
+   "content": "Jared Kushner names the price for considering an American security guarantee to Kyiv as European officials push back.",
+   "published_date": "Mon, 21 Dec 2026 21:00:37 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Coming Soon 20261203",
+   "url": "https://www.politico.eu/sponsored-content/coming-soon-20261203/",
+   "content": "",
+   "published_date": "Mon, 21 Dec 2026 20:30:00 +0000",
+   "score": 0.6
+  },
+  {
    "title": "German carolers won’t sing for new far-right leader",
    "url": "https://www.politico.eu/article/german-carol-singers-wont-sing-for-new-far-right-leader/",
    "content": "Joy to the world! (But not the AfD)",
    "published_date": "Mon, 21 Dec 2026 18:18:50 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "This tiny country is pushing for global nicotine control",
+   "url": "https://www.politico.eu/article/palau-global-nicotine-control/",
+   "content": "Palau has triggered a review of the World Health Organization's classification of nicotine after an \"explosion\" in the number of teens vaping in the country.",
+   "published_date": "Mon, 21 Dec 2026 17:22:26 +0000",
    "score": 0.6
   },
   {
@@ -23,6 +51,13 @@
    "score": 0.6
   },
   {
+   "title": "Chinese job recruiters seek Brussels insiders — but the mission may be espionage",
+   "url": "https://www.politico.eu/article/china-job-recruiters-seek-brussels-insiders-the-mission-may-be-espionage/",
+   "content": "Western security services have warned about Chinese intelligence services making contact through social media and professional networking platforms.",
+   "published_date": "Mon, 21 Dec 2026 16:00:28 +0000",
+   "score": 0.6
+  },
+  {
    "title": "UK and EU strike deal to dodge Brexit EV tariff cliff edge",
    "url": "https://www.politico.eu/article/uk-eu-deal-brexit-ev-tariff/",
    "content": "Without the changes, around 70% of the two-way electric vehicle trade would have faced new duties, the industry estimates.​",
@@ -34,41 +69,6 @@
    "url": "https://www.politico.eu/article/eu-says-perturbed-by-reports-linking-russia-to-serbia-explosion/",
    "content": "\"We are deeply concerned by these intelligence reports, and we will be following everything very closely,” said a European Commission spokesperson.",
    "published_date": "Mon, 21 Dec 2026 14:36:04 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "‘Completely macabre’: Greenland reveals it prepared for Trump to kidnap the PM",
-   "url": "https://www.politico.eu/article/greenland-jens-frederik-nielsen-donald-trump-kidnap/",
-   "content": "“When we look back in 10 years, I hope we think it's completely absurd,” Prime Minister Jens-Frederik Nielsen said about the annexation row.",
-   "published_date": "Mon, 21 Dec 2026 13:23:29 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Eurostar suffers cyberattack affecting customer data",
-   "url": "https://www.politico.eu/article/eurostar-suffers-cyberattack-affecting-customer-data/",
-   "content": "Incident comes as people will be using Eurostar services to travel home from Christmas.",
-   "published_date": "Mon, 21 Dec 2026 11:22:02 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "More EU countries in talks to join UK defense procurement scheme",
-   "url": "https://www.politico.eu/article/more-eu-countries-in-talks-to-join-uk-defense-procurement-scheme/",
-   "content": "Germany, Estonia, Lithuania and Denmark are interested in joining the Multilateral Defence Mechanism.",
-   "published_date": "Mon, 21 Dec 2026 11:05:58 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "EU countries fail again to agree on ‘Made in Europe’ industrial rules",
-   "url": "https://www.politico.eu/article/eu-countries-fail-again-to-agree-on-industrial-accelerator-act-and-car-package/",
-   "content": "The Lithuanian presidency will take over leading negotiations in January.",
-   "published_date": "Mon, 21 Dec 2026 10:02:45 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Was für ein Jahr! Rückblick mit dem POLITICO-Team",
-   "url": "https://www.politico.eu/podcast/berlin-playbook-podcast/was-fur-ein-jahr-ruckblick-mit-dem-politico-team/",
-   "content": "Das POLITICO-Team blickt in dieser Weihnachts-Sonderfolge gemeinsam auf 2026 zurück. Kaum etwas hat das Jahr so geprägt wie der Iran-Krieg, der seit dem 28. Februar die Energiepreise nach oben trieb, die Debatten in der Koalition bestimmte und bis heute die Straße von Hormuz faktisch blockiert. Dazu ein Donald Trump, der mit der Entführung von Nicolás […]",
-   "published_date": "Mon, 21 Dec 2026 04:30:00 +0000",
    "score": 0.6
   }
  ],
