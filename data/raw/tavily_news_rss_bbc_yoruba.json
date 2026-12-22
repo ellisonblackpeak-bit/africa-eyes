@@ -2,6 +2,13 @@
  "success": true,
  "results": [
   {
+   "title": "Lẹ́yìn ọdún márùndínlọ́gbọ̀n tí wọ́n pa Bola Ige sílé rẹ̀ nílùú Ibadan, níbo ni ìwádìí dé dúró?",
+   "url": "https://www.bbc.com/yoruba/articles/crq88x784444o?at_medium=RSS&at_campaign=rss",
+   "content": "Titi di asiko yii, pupọ ninu awọn eeyan ti awọn agbanipa gbẹmi wọn yii lo jẹ pe wọn ko tii ri idajọ ododo gba ti ijọba ko si le fidi rẹ mulẹ pe ẹni pato bayii lo pa wọn ati eredi igbesẹ naa.",
+   "published_date": "Tue, 22 Dec 2026 17:31:50 GMT",
+   "score": 0.6
+  },
+  {
    "title": "20,000 Arab láti Niger tó ya wọ Nàìjíríà, wo ipa rẹ̀ lára ọrọ̀ ajé àti ètò aàbò",
    "url": "https://www.bbc.com/yoruba/articles/cmzee549nw44o?at_medium=RSS&at_campaign=rss",
    "content": "Bi eeyan ẹgbẹrun lọna ogun ajeji se ya wọ Naijiria lati Niger, BBC News Yoruba se agbeyẹwo ipa ti eyi le e ni lori ọrọ aje ati eto aabo orilẹede wa.",
@@ -9,10 +16,31 @@
    "score": 0.6
   },
   {
+   "title": "Èmi àti Pásítọ̀ Bolaji Idowu kò ní àjọṣepọ̀ akọ sí akọ, ẹ má fún fídíò tí ọ̀rẹ́ mi gbé sorí ayélujára ní ìtumọ̀ míì - Callistus Obinna",
+   "url": "https://www.bbc.com/yoruba/articles/cmp86gpxepl6o?at_medium=RSS&at_campaign=rss",
+   "content": "Ninu fidio tuntun to gbe sita ni Obinna ti n salaye pe oun ko ni ajọsepọ akọ si akọ pẹlu Pasitọ Bolaji Idowu.",
+   "published_date": "Tue, 22 Dec 2026 13:00:58 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Kò ṣe é má gbọ̀ ọ́",
+   "url": "https://www.bbc.com/yoruba/articles/c87e81lzqqvo?at_medium=RSS&at_campaign=rss",
+   "content": "Àkójọpọ̀ ìròyìn káàkiri àgbáyé tí kò ṣe è má gbọ̀ ọ́",
+   "published_date": "Tue, 22 Dec 2026 12:41:43 GMT",
+   "score": 0.6
+  },
+  {
    "title": "Russia kò mọ nípa ikú àwon ṣọ́jà Ukraine – Iléeṣẹ́ aláàbò Russia ṣàlàyé",
    "url": "https://www.bbc.com/yoruba/articles/cj200rlvrz63o?at_medium=RSS&at_campaign=rss",
    "content": "Russia loun ko gba awọn ọdọbinrin lati maa huwa yii, wọn ni Ukraine gan-an lo n ṣe bẹe.",
    "published_date": "Tue, 22 Dec 2026 10:20:06 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Christmas: Ìdí tí Bàbá Kérésì fi máà n wọ aṣọ pupa àti funfun nígbà gbogbo",
+   "url": "https://www.bbc.com/yoruba/articles/cmn88jvdzjzeo?at_medium=RSS&at_campaign=rss",
+   "content": "Ohun to yẹ ki o mọ nipa bi Baba Keresimesi ṣe maa n wọ aṣọ funfun ati pupa.",
+   "published_date": "Tue, 22 Dec 2026 13:35:17 GMT",
    "score": 0.6
   },
   {
@@ -33,7 +61,7 @@
    "title": "Kò ṣe é má gbọ̀ ọ́",
    "url": "https://www.bbc.com/yoruba/articles/c87e81lzqqvo?at_medium=RSS&at_campaign=rss",
    "content": "Àkójọpọ̀ ìròyìn káàkiri àgbáyé tí kò ṣe è má gbọ̀ ọ́",
-   "published_date": "Mon, 21 Dec 2026 13:24:16 GMT",
+   "published_date": "Tue, 22 Dec 2026 12:41:43 GMT",
    "score": 0.6
   },
   {
@@ -86,24 +114,17 @@
    "score": 0.6
   },
   {
+   "title": "Èmi àti Pásítọ̀ Bolaji Idowu kò ní àjọṣepọ̀ akọ sí akọ, ẹ má fún fídíò tí ọ̀rẹ́ mi gbé sorí ayélujára ní ìtumọ̀ míì - Callistus Obinna",
+   "url": "https://www.bbc.com/yoruba/articles/cmp86gpxepl6o?at_medium=RSS&at_campaign=rss",
+   "content": "Ninu fidio tuntun to gbe sita ni Obinna ti n salaye pe oun ko ni ajọsepọ akọ si akọ pẹlu Pasitọ Bolaji Idowu.",
+   "published_date": "Tue, 22 Dec 2026 13:00:58 GMT",
+   "score": 0.6
+  },
+  {
    "title": "Irọ́ ni pé Ijọba mi n gbè lẹ́yìn awọn kan, a ti gbé ìgbìmọ̀ ìwádìí kalẹ̀- Gomina ipinlẹ Plateau, Caleb Mutfwang",
    "url": "https://www.bbc.com/yoruba/articles/c920x0mdx35do?at_medium=RSS&at_campaign=rss",
    "content": "Ọpọ eeyan ni ẹmi won ti sọnu sinu oniruru ikọlu ni Naijiria, lẹnu lọlọ yii, idile kan ṣoṣo padanu odidi eeyan mẹsan an.",
    "published_date": "Tue, 22 Dec 2026 10:48:18 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Ìjọba àpapọ tako ìwádìí tó pe Naijiiria ní orílẹ̀èdè kejì tí ikú ti ń wáyé jùlọ lágbàáyé látàrí ìkọlù",
-   "url": "https://www.bbc.com/yoruba/articles/cm8e035ex2y5o?at_medium=RSS&at_campaign=rss",
-   "content": "Tẹ o ba gbagbe, ACLED ni lẹyin Ukraine, Naijiiria lo kan ti rogbodiyan ti n mu iku wa ju lagbaaye ni 2026.",
-   "published_date": "Sat, 19 Dec 2026 09:07:29 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Wo àwọn rògbòdìyàn ẹgbẹ́ awakọ̀ NURTW tó ti ṣẹlẹ̀ l'Osun ṣáájú ikú alága ẹ̀ka Apomu tí wọ́n ṣẹ̀ṣẹ̀ yìnbọn pa",
-   "url": "https://www.bbc.com/yoruba/articles/c6m255r0pj91o?at_medium=RSS&at_campaign=rss",
-   "content": "Awọn rogbodiyan naa waye latari ija agba ni gareeji ati ti ẹgbẹ oṣelu to yatọ sira wọn",
-   "published_date": "Sat, 19 Dec 2026 05:27:23 GMT",
    "score": 0.6
   },
   {
@@ -188,27 +209,6 @@
    "url": "https://www.bbc.com/yoruba/articles/cmly7r9jgxjjo?at_medium=RSS&at_campaign=rss",
    "content": "‎Iṣẹlẹ naa lo waye ni irọlẹ ọjọ Aiku ọjọ Kẹtala osu Kejila ọdun 2026 lagbegbe Agbungbu ni oju ọna to lọ lati Ilu Ile-ifẹ si Ilu Ede ni ijọba ibilẹ Ifẹ North nipinlẹ Ọsun.",
    "published_date": "Tue, 15 Dec 2026 07:09:14 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Ẹgbẹ́ àgbábọ́ọ̀lù wo ni kò tíí dé ipò rẹligésàn rí nínú ìdíje Premier League?",
-   "url": "https://www.bbc.com/yoruba/articles/c5dj1vprwr2jo?at_medium=RSS&at_campaign=rss",
-   "content": "Manchester United si wa ninu ewu pe o le ja kuro ninu isọri awọn agba ọjẹ ẹgbẹ agbabọọlu ti ko lọ si rẹligasan ri nitori isesi ti ko wu ni lori to wa lati osu mẹrin akọkọ ti saa liigi yii ti bẹrẹ.",
-   "published_date": "Wed, 16 Dec 2026 08:48:44 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Ilé ẹjọ́ pàṣẹ pé Iru Ekun kò gbọdọ̀ lo ohun ìjà tàbí ṣiṣẹ́ káàkiri ìpínlẹ̀ Oyo fún ìgbà kan ná",
-   "url": "https://www.bbc.com/yoruba/articles/cmlyjdrdw0ryo?at_medium=RSS&at_campaign=rss",
-   "content": "Isẹlẹ akọtun yii si lo n waye lẹyin ti Seyi Makinde ati Igboho gbena woju ara wọn lọsẹ to kọja tori bi gomina ipinlẹ Oyo naa se rọ oludari ikọ aabo ara ẹni, laabo ilu, NSCDS nipinlẹ Oyo lati fofin de ikọ alaabo Iru Ekun.",
-   "published_date": "Wed, 16 Dec 2026 06:48:58 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "'Àkàndá ẹ̀dá ni mi, àmọ́ àwọn èèyàn mí-ìn tí ara wọn dápé tún máa ń tọrọ owó lọ́wọ́ mi- Adedeji, olùdásílẹ̀ ilé ẹ̀kọ́",
-   "url": "https://www.bbc.com/yoruba/articles/c6rmg9r7vkjyo?at_medium=RSS&at_campaign=rss",
-   "content": "Olufemi Adedeji ni ipenija ẹsẹ loootọ, amọ o da ile ẹkọ silẹ, o si dẹni ti awọn abarapa kan tun n tọrọ owo lọwọ rẹ.",
-   "published_date": "Tue, 15 Dec 2026 07:16:58 GMT",
    "score": 0.6
   }
  ],
