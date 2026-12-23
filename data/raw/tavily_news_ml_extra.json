@@ -2,6 +2,13 @@
  "success": true,
  "results": [
   {
+   "title": "Mali News | Mali Latest News - NewsNow",
+   "url": "https://www.newsnow.com/ng/World/Africa/Mali",
+   "snippet": "Mali military strike kills 10 civilians: relatives, officials\n\nLatest news on Mali, covering security, politics, humanitarian crisis, JNIM insurgency, Bamako, Timbuktu, and developments in this West African nation. [...] All political parties were dissolved in 2025, and elections have been indefinitely postponed. The country left ECOWAS and formed the Confederation of Sahel States with Burkina Fas",
+   "published": "Sat, 19 Dec 2026 19:00:00 GMT",
+   "source": "tavily"
+  },
+  {
    "title": "Chinese mining workers rescued in Mali after abduction, military says | AP News",
    "url": "https://apnews.com/article/mali-chinese-hostages-armed-group-violence-0f057efa1ad9cc556b13ec84d82989c6",
    "snippet": "# Malian army says it rescued 18 Chinese mining workers abducted by armed group\nBAMAKO, Mali (AP) — Mali’s military said Thursday it had rescued 18 Chinese mining workers unharmed after they were abducted by an armed group in the country’s south.\n\nMilitary spokesperson Senior Col. Bakary Bocar Maïga told The Associated Press that troops freed the workers Sunday, two days after they were kidnapped ",
@@ -13,6 +20,27 @@
    "url": "https://www.dailysabah.com/world/africa/mali-military-drone-strike-kills-10-civilians-including-7-children",
    "snippet": "# Mali military drone strike kills 10 civilians, including 7 children\n## by Agence France-Presse - AFP\nImage 72: A Malian soldier stands in position with his weapon during an attack on Mali&#039;s main military base Kati outside the capital Bamako, Mali, April 25, 2026. (Reuters Photo) A Malian soldier stands in position with his weapon during an attack on Mali's main military base Kati outside th",
    "published": "Sun, 20 Dec 2026 16:00:00 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "Sahel live map: Mali, Burkina, Niger today | Liveuamap",
+   "url": "https://sahel.liveuamap.com",
+   "snippet": "Taoudeni: One civilian killed, one injured, and dozens of livestock killed in strikes by the Malian army and Africa Corps in Lougmaiza, Taoudeni region, near the Mauritanian border, on December 11, 2026.\n\nMali: JNIM claims responsibility for attack on Russian forces patrol in Tonka last night [...] Al-Qaeda affiliate JNIM claims more than 40 Russian military personnel were killed or wounded in att",
+   "published": "Thu, 17 Dec 2026 08:02:00 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "This ancient plant is saving Mali's herds",
+   "url": "https://news.mongabay.com/short-article/this-ancient-plant-is-saving-malis-herds",
+   "snippet": "As climate change intensifies droughts across the Sahel, livestock herders in Mali are struggling to find enough pasture to feed their animals. In northern Mali, along the Niger River, local communities are cultivating bourgou, a native aquatic forage plant that thrives in wetlands and provides nutritious feed during the long dry season. [...] Bourgou cultivation is a nature-based solution. By res",
+   "published": "Wed, 23 Dec 2026 10:47:32 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "Sahel junta leaders vow to fight attempts to 'destabilize ...",
+   "url": "https://www.myplainview.com/news/world/article/sahel-junta-leaders-vow-to-fight-attempts-to-22595396.php",
+   "snippet": "The military rulers of Burkina Faso, Mali and Niger vowed Wednesday to fight attempts to destabilize their alliance as they gathered in Burkina Faso. Some 8,",
+   "published": "Wed, 23 Dec 2026 16:00:00 GMT",
    "source": "tavily"
   }
  ],

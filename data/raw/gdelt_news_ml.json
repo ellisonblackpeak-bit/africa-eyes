@@ -1,0 +1,23 @@
+{
+ "success": true,
+ "results": [
+  {
+   "title": "OMVS : la Guinée prend la présidence de lorganisation",
+   "url": "https://malijet.com/a_la_une_du_mali/313377-omvs-la-guinee-prend-la-presidence-de-lorganisation.html",
+   "content": "",
+   "published_date": "2026-12-21T23:30:00Z",
+   "score": 0.5
+  }
+ ],
+ "engine": "gdelt",
+ "_tag": "ml",
+ "_query": "Mali OR Bamako OR jihadist OR orpaillage",
+ "_domains": [
+  "malijet.com",
+  "maliweb.net",
+  "reuters.com",
+  "africanews.com",
+  "allafrica.com"
+ ],
+ "_days": 3
+}

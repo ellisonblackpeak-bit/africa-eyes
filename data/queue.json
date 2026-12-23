@@ -1,1 +1,20 @@
-[]
+[
+ {
+  "key": "7641a8f0eb5f7e83",
+  "group": "news",
+  "field": "body",
+  "en": "President Bola Ahmed Tinubu on Wednesday evening arrived in Lagos ahead of the Christmas and New Year holidays. The President’s plane touched down at the Presidential Wing of the Murtala Mohammed Airport in Ikeja at 6.10 pm. He was received by the Lagos State Governor Babajide Sanwo-Olu and his wife Ibijoke, his deputy and the […]"
+ },
+ {
+  "key": "b5393053735a252c",
+  "group": "news",
+  "field": "summary",
+  "en": "President Bola Ahmed Tinubu on Wednesday evening arrived in Lagos ahead of the Christmas and New Year holidays."
+ },
+ {
+  "key": "de77216430f96af8",
+  "group": "news",
+  "field": "title",
+  "en": "Tinubu arrives Lagos for Christmas, New Year Holidays"
+ }
+]

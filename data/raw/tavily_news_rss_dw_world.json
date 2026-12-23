@@ -2,9 +2,16 @@
  "success": true,
  "results": [
   {
-   "title": "Hollywood monument Clint Eastwood has died",
-   "url": "https://www.dw.com/en/hollywood-monument-clint-eastwood-has-died/a-80283173?maca=en-rss-en-world-4025-rdf",
-   "content": "A spaghetti western star whose \"Dirty Harry\" films made him an anti-hero of the political right, the Oscar-winning actor and filmmaker kept directing until 2024. He has died at the age of 96.",
+   "title": "Pakistan's mineral ambitions hampered by division, violence",
+   "url": "https://www.dw.com/en/pakistan-s-mineral-ambitions-hampered-by-division-violence/a-80287877?maca=en-rss-en-world-4025-rdf",
+   "content": "A deadly attack on Pakistan's Reko Diq copper and gold project, amid other violent incidents in Balochistan, have renewed doubts regarding Islamabad's plans to become a major player in the global minerals market.",
+   "published_date": "",
+   "score": 0.6
+  },
+  {
+   "title": "DR Congo: Fighting threatens efforts to contain Ebola",
+   "url": "https://www.dw.com/en/dr-congo-fighting-threatens-efforts-to-contain-ebola/a-80287510?maca=en-rss-en-world-4025-rdf",
+   "content": "As Ebola spreads in eastern DR Congo, fighting is forcing families from their homes and blocking humanitarian access. The WHO is calling for truces to help health workers contain the outbreak.",
    "published_date": "",
    "score": 0.6
   },
@@ -12,6 +19,20 @@
    "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
    "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf",
    "content": "A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now.",
+   "published_date": "",
+   "score": 0.6
+  },
+  {
+   "title": "Can the US and China preserve their brittle truce in 2027?",
+   "url": "https://www.dw.com/en/can-the-us-and-china-preserve-their-brittle-truce-in-2027/a-80284283?maca=en-rss-en-world-4025-rdf",
+   "content": "US Democrats are set to push for more Taiwan support and curbs on chip exports as they take control of the Congress. While Donald Trump's political capital might be waning, Xi Jinping is once again consolidating power.",
+   "published_date": "",
+   "score": 0.6
+  },
+  {
+   "title": "Clint Eastwood, Hollywood star and director, dies at 96",
+   "url": "https://www.dw.com/en/clint-eastwood-hollywood-star-and-director-dies-at-96/a-80283173?maca=en-rss-en-world-4025-rdf",
+   "content": "Eastwood rose to fame as a spaghetti western star. The Oscar-winning actor and filmmaker continued directing until 2024.",
    "published_date": "",
    "score": 0.6
   },
@@ -61,34 +82,6 @@
    "title": "Iran-US conflict: Will tensions escalate again in 2027?",
    "url": "https://www.dw.com/en/iran-us-conflict-will-tensions-escalate-again-in-2027/a-80277524?maca=en-rss-en-world-4025-rdf",
    "content": "Tehran is preparing for a prolonged confrontation with the Trump administration as economic pressure mounts. Could the US blockade force Iran into a deal, or trigger another round of military escalation?",
-   "published_date": "",
-   "score": 0.6
-  },
-  {
-   "title": "Why Asia continues to struggle with deadly mining accidents",
-   "url": "https://www.dw.com/en/why-asia-continues-to-struggle-with-deadly-mining-accidents/a-80270270?maca=en-rss-en-world-4025-rdf",
-   "content": "From India and Pakistan to Indonesia, being a miner often means putting your life on the line. DW looks into safety and oversight issues contributing to the human cost of resource extraction.",
-   "published_date": "",
-   "score": 0.6
-  },
-  {
-   "title": "Why are Iran's top universities slipping in the rankings?",
-   "url": "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011?maca=en-rss-en-world-4025-rdf",
-   "content": "The work of Iranian academics and the achievements of their students abroad have long served as a powerful propaganda point for the regime. But with Iran's future \"on hold,\" its universities are falling behind.",
-   "published_date": "",
-   "score": 0.6
-  },
-  {
-   "title": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
-   "url": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-world-4025-rdf",
-   "content": "It's been more than 90 years since the Holodomor in Ukraine, a famine that killed almost 4 million people. Mykhailo Rudenko, 102, can still recall the hunger and death, and how his family only just survived.",
-   "published_date": "",
-   "score": 0.6
-  },
-  {
-   "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
-   "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-rdf",
-   "content": "Ukraine says its latest attacks have fully cut transport links between Russia and Russian-occupied Crimea.",
    "published_date": "",
    "score": 0.6
   }

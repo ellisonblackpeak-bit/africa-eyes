@@ -2,6 +2,27 @@
  "success": true,
  "results": [
   {
+   "title": "Hezbollah plans further escalation amid Israeli warnings, sources tell Euronews",
+   "url": "https://www.euronews.com/2026/12/23/hezbollah-plans-further-escalation-amid-israeli-warnings-sources-tell-euronews",
+   "content": "Sources close to Hezbollah told Euronews that the group launched its mobilisation against the Lebanese authorities on 1 December after receiving assurances from Iran that Tehran would not stand idly by in the event of Israeli military intervention.",
+   "published_date": "Wed, 23 Dec 2026 19:15:12 +0100",
+   "score": 0.6
+  },
+  {
+   "title": "At least two killed in explosion at chemical plant in northern China according to state media",
+   "url": "https://www.euronews.com/2026/12/23/at-least-two-killed-in-explosion-at-chemical-plant-in-northern-china-according-to-state-me",
+   "content": "The blast sparked a major fire and shattered windows in nearby buildings, with residents reporting tremors dozens of kilometres away.",
+   "published_date": "Wed, 23 Dec 2026 18:45:38 +0100",
+   "score": 0.6
+  },
+  {
+   "title": "Latest news bulletin | December 23rd, 2026 – Evening",
+   "url": "https://www.euronews.com/video/2026/12/23/latest-news-bulletin-december-23rd-2026-evening",
+   "content": "Catch up with the most important stories from around Europe and beyond this December 23rd, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+   "published_date": "Wed, 23 Dec 2026 18:00:26 +0100",
+   "score": 0.6
+  },
+  {
    "title": "Afghanistan says 12 civilians killed in Pakistani airstrikes as Islamabad reports 19 militants dead",
    "url": "https://www.euronews.com/2026/12/23/afghanistan-says-12-civilians-killed-in-pakistani-airstrikes-as-islamabad-reports-19-milit",
    "content": "The latest strikes deepen tensions between the two neighbours following a deadly attack on a major mining project in Pakistan, with both sides offering conflicting accounts of the casualties.",
@@ -188,27 +209,6 @@
    "url": "https://www.euronews.com/video/2026/12/22/latest-news-bulletin-december-22nd-2026-midday",
    "content": "Catch up with the most important stories from around Europe and beyond this December 22nd, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
    "published_date": "Tue, 22 Dec 2026 12:00:16 +0100",
-   "score": 0.6
-  },
-  {
-   "title": "Kremlin-linked sites seed chatbots with false stories, researcher says",
-   "url": "https://www.euronews.com/2026/12/22/kremlin-linked-sites-seed-chatbots-with-false-stories-researcher-says",
-   "content": "A fabricated Macron-Burnham call spread via pro-Kremlin media and the Pravda Network into AI chatbots, Dosimeter researcher Pavel Gurov told Euronews. His team found Kremlin narratives in up to 23% of AI answers about Spain from fake local news sites, although he said the election impact is unknown.",
-   "published_date": "Tue, 22 Dec 2026 11:40:07 +0100",
-   "score": 0.6
-  },
-  {
-   "title": "Germany 'a bit out of training' but no case for restructuring, says economy minister",
-   "url": "https://www.euronews.com/2026/12/22/germany-a-bit-out-of-training-but-no-case-for-restructuring-says-economy-minister",
-   "content": "Industrial AI, defence start-ups and nuclear rethink: Katherina Reiche explains to Euronews how Germany can regain economic strength and why the EU should ease off regulation.",
-   "published_date": "Tue, 22 Dec 2026 11:10:28 +0100",
-   "score": 0.6
-  },
-  {
-   "title": "UK and Azerbaijan sign the 'largest' defence cooperation plan for 2027",
-   "url": "https://www.euronews.com/2026/12/22/uk-and-azerbaijan-sign-the-largest-defence-cooperation-plan-for-2027",
-   "content": "In a significant geopolitical move, Azerbaijan and the UK sign a joint 2027 defence plan covering military training, cybersecurity and capability development.",
-   "published_date": "Tue, 22 Dec 2026 10:51:28 +0100",
    "score": 0.6
   }
  ],

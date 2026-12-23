@@ -1,6 +1,14 @@
 {
  "success": true,
- "results": [],
+ "results": [
+  {
+   "title": "Học sinh trường tư thục tại TP.HCM nhận Huân chương Lao động hạng nhì",
+   "url": "https://tuoitre.vn/hoc-sinh-truong-tu-thuc-tai-tphcm-nhan-huan-chuong-lao-dong-hang-nhi-100261223155417325.htm",
+   "content": "Với những thành tích nổi bật trên đấu trường cờ vua trong nước và quốc tế, nữ sinh Minh Phương - lớp 11 tại Sedbergh Vietnam - vừa được nhận Huân chương Lao động hạng nhì.",
+   "published_date": "12/23/2026 7:00:00 PM",
+   "score": 0.6
+  }
+ ],
  "engine": "rss",
  "_tag": "rss_tuoitre",
  "_query": "https://tuoitre.vn/rss/tin-moi-nhat.rss",
