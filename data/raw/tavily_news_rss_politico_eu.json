@@ -2,6 +2,20 @@
  "success": true,
  "results": [
   {
+   "title": "Italy reopens a murky Cold War cold case: The murder of filmmaker Pasolini",
+   "url": "https://www.politico.eu/article/italy-cold-war-cold-case-pier-paolo-pasolini-murder/",
+   "content": "The director's friends and supporters have long suspected a political dimension to his brutal slaying in 1975.",
+   "published_date": "Wed, 23 Dec 2026 03:00:00 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Laura Kuenssberg spills Westminster’s secrets",
+   "url": "https://www.politico.eu/podcast/westminster-insider/laura-kuenssberg-spills-westminsters-secrets/",
+   "content": "",
+   "published_date": "Wed, 23 Dec 2026 03:00:00 +0000",
+   "score": 0.6
+  },
+  {
    "title": "CDC outlines its plan to fix America’s measles problem",
    "url": "https://www.politico.com/news/2026/12/22/cdc-outlines-its-plan-to-fix-americas-measles-problem-01224274",
    "content": "The plan to win back the nation's measles-eliminations status includes improving immunization coverage.",
@@ -20,6 +34,13 @@
    "url": "https://www.politico.eu/article/eu-seeks-talks-with-us-over-chip-curbs-holds-fire-on-retaliation/",
    "content": "Brussels plans no immediate retaliation — and still hopes dialogue can prevail.",
    "published_date": "Tue, 22 Dec 2026 19:09:23 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "‘It’s a mess’: US ambassador slams Brussels Airport, new EU border checks",
+   "url": "https://www.politico.eu/article/its-a-mess-us-ambassador-slams-brussels-airport-new-eu-border-checks/",
+   "content": "Airline and airport groups warn of long delays as millions traversing Europe during the Christmas holidays contend with the EU Entry/Exit System.",
+   "published_date": "Tue, 22 Dec 2026 18:14:06 +0000",
    "score": 0.6
   },
   {
@@ -48,27 +69,6 @@
    "url": "https://www.politico.eu/article/commerce-ia-ukraine-les-deputes-europeens-veulent-amadouer-leurs-homologues-americains/",
    "content": "Des parlementaires européens vont se rendre à Washington en début d’année prochaine pour échanger avec les démocrates, désormais majoritaires au Congrès. Mais ils ne savent pas quel accueil leur sera réservé.",
    "published_date": "Tue, 22 Dec 2026 15:16:16 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Brussels completes €45B payout to cash-strapped Ukraine",
-   "url": "https://www.politico.eu/article/brussels-completes-e45b-payout-to-cash-strapped-ukraine/",
-   "content": "EU leaders are preparing another multibillion-euro loan to help Kyiv finance its war effort in 2027.",
-   "published_date": "Tue, 22 Dec 2026 13:03:41 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Poland’s president invokes Orwell’s 1984 to block bill targeting Russian disinformation",
-   "url": "https://www.politico.eu/article/poland-president-invokes-orwell-1984-block-bill-targeting-russia-disinformation/",
-   "content": "In his latest clash with Donald Tusk’s government, Karol Nawrocki said the law was \"dangerous for citizens.\"",
-   "published_date": "Tue, 22 Dec 2026 12:56:56 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Ukraine hit first Russian target with homegrown ballistic missile, Zelenskyy says",
-   "url": "https://www.politico.eu/article/ukraine-hit-first-russian-target-with-homegrown-ballistic-missile-zelenskyy-says/",
-   "content": "The use of the FP-7 is a positive sign for Europe's Freyja missile shield program, which relies on the Ukrainian-made interceptor.",
-   "published_date": "Tue, 22 Dec 2026 12:52:38 +0000",
    "score": 0.6
   }
  ],
