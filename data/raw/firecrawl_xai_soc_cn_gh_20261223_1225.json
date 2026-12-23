@@ -1,0 +1,116 @@
+{
+ "query": "Ghana China Chinese company investment mining embassy",
+ "_tag": "soc_cn_gh",
+ "platforms": [
+  {
+   "name": "x",
+   "label": "X",
+   "kind": "social",
+   "fulltext": true,
+   "engine": "xai-xsearch",
+   "model": "grok-4.7",
+   "results": [
+    {
+     "url": "https://x.com/QwofiManuel/status/2135107001675903261",
+     "title": "🚨 Breaking….. The CEO of Zonda Tech Ghana Limited, Madam Yang Yang, has paid a courtesy visit to A Plus at his office. The visit highlights",
+     "description": "🚨 Breaking…..\n\nThe CEO of Zonda Tech Ghana Limited, Madam Yang Yang, has paid a courtesy visit to A Plus at his office.\n\nThe visit highlights the importance of strengthening Ghana-China business relations and exploring opportunities in technology, engineering and investment that could create jobs and support development in the constituency.",
+     "snippet": "🚨 Breaking…..\n\nThe CEO of Zonda Tech Ghana Limited, Madam Yang Yang, has paid a courtesy visit to A Plus at his office.\n\nThe visit highlights the importance of strengthening Ghana-China business relations and exploring opportunities in technology, engineering and investment that could create jobs and support development in the constituency.",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Qwofi Manuel",
+     "handle": "@QwofiManuel"
+    },
+    {
+     "url": "https://x.com/ellyupdates/status/2134626513706262816",
+     "title": "started from scratch and assembled everything in Ghana.",
+     "description": "started from scratch and assembled everything in Ghana. Brought Chinese experts from china to train Ghanaian engineers. That's why the government awarded her the deal.\"\n\nZonda Tech CEO tells Hon. Collins Dauda during a tour of the company's ultra-modern vehicle assembly plant.",
+     "snippet": "started from scratch and assembled everything in Ghana. Brought Chinese experts from china to train Ghanaian engineers. That's why the government awarded her the deal.\"\n\nZonda Tech CEO tells Hon. Collins Dauda during a tour of the company's ultra-modern vehicle assembly plant.",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "eli",
+     "handle": "@ellyupdates"
+    },
+    {
+     "url": "https://x.com/Mayoveli/status/2134636026316366301",
+     "title": "I honestly hate having to entertain stupid, redundant assertions and questions nowadays.",
+     "description": "I honestly hate having to entertain stupid, redundant assertions and questions nowadays.\n\nBy the way, I’ve watched several videos featuring that Chinese woman, and what stood out to me, and what informed my original post, was how consistently she emphasised training Ghanaians, treating Ghanaian employees well, and making a deliberate effort to contribute to Ghana’s productivity and development. The focus throughout those videos was on investing in Ghanaians and making Ghana a better, more productive country.\n\nShe addressed this directly, and my impression is that Ghanaian authorities have managed to negotiate a relationship in which Chinese businesses understand that they have to operate on Ghana’s terms and within certain expectations. Even the body language and general tone of their engagements suggest that these Chinese businesspeople are making a conscious effort to please their Ghanaian hosts and work within the country’s guidelines.\n\nThe contrast is that I don’t get the same impression from many Chinese companies operating in Nigeria. And yes, I’m impressed that they’re building assembly plants in Ghana, but that wasn’t even the central point I was making. Nigeria already has several motor vehicle assembly companies. Do these people flooding my mentions with their stupid replies genuinely think I’m unaware of that? For God’s sake.",
+     "snippet": "I honestly hate having to entertain stupid, redundant assertions and questions nowadays.\n\nBy the way, I’ve watched several videos featuring that Chinese woman, and what stood out to me, and what informed my original post, was how consistently she emphasised training Ghanaians, treating Ghanaian employees well, and making a deliberate effort to contribute to Ghana’s productivity and development. The focus throughout those videos was on investing in Ghanaians and making Ghana a better, more productive country.\n\nShe addressed this directly, and my impression is that Ghanaian authorities have managed to negotiate a relationship in which Chinese businesses understand that they have to operate on Ghana’s terms and within certain expectations. Even the body language and general tone of their engagements suggest that these Chinese businesspeople are making a conscious effort to please their Ghanaian hosts and work within the country’s guidelines.\n\nThe contrast is that I don’t get the same impression from many Chinese companies operating in Nigeria. And yes, I’m impressed that they’re building assembly plants in Ghana, but that wasn’t even the central point I was making. Nigeria already has several motor vehicle assembly companies. Do these people flooding my mentions with their stupid replies genuinely think I’m unaware of that? For God’s sake.",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Mayowa",
+     "handle": "@Mayoveli"
+    },
+    {
+     "url": "https://x.com/GHANANEWSAGENCY/status/2135058755142160503",
+     "title": "China ready to support Ghana’s modernisation agenda – Ambassador Read more: https://gna.org.gh/2026/12/china-ready-to-support-ghanas-moderni",
+     "description": "China ready to support Ghana’s modernisation agenda – Ambassador\n\nRead more: https://gna.org.gh/2026/12/china-ready-to-support-ghanas-modernisation-agenda-ambassador/\n\n#GNA #GhanaNewsAgency #GhanaNews",
+     "snippet": "China ready to support Ghana’s modernisation agenda – Ambassador\n\nRead more: https://gna.org.gh/2026/12/china-ready-to-support-ghanas-modernisation-agenda-ambassador/\n\n#GNA #GhanaNewsAgency #GhanaNews",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Ghana News Agency",
+     "handle": "@GHANANEWSAGENCY"
+    },
+    {
+     "url": "https://x.com/modernghanaweb/status/2135325991690010806",
+     "title": "China ready to support Ghana’s modernisation agenda – Ambassador Cong Song https://www.modernghana.com/news/1555619/china-ready-to-support-g",
+     "description": "China ready to support Ghana’s modernisation agenda – Ambassador Cong Song https://www.modernghana.com/news/1555619/china-ready-to-support-ghanas-modernisation-agend.html",
+     "snippet": "China ready to support Ghana’s modernisation agenda – Ambassador Cong Song https://www.modernghana.com/news/1555619/china-ready-to-support-ghanas-modernisation-agend.html",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Modern Ghana",
+     "handle": "@modernghanaweb"
+    },
+    {
+     "url": "https://x.com/primenewsghana/status/2135326855091700180",
+     "title": "China ready to support Ghana’s modernisation agenda – Ambassador https://www.primenewsghana.com/politics/china-ready-to-support-ghana-s-mode",
+     "description": "China ready to support Ghana’s modernisation agenda – Ambassador https://www.primenewsghana.com/politics/china-ready-to-support-ghana-s-modernisation-agenda-ambassador.html",
+     "snippet": "China ready to support Ghana’s modernisation agenda – Ambassador https://www.primenewsghana.com/politics/china-ready-to-support-ghana-s-modernisation-agenda-ambassador.html",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Primenews",
+     "handle": "@primenewsghana"
+    },
+    {
+     "url": "https://x.com/ChinaEmbinGH/status/2135022211924975670",
+     "title": "On 17th December, Chinese Embassy in Ghana and the Accra Branch of Xinhua News Agency jointly hosted the Promotion Event for the First Volum",
+     "description": "On 17th December, Chinese Embassy in Ghana and the Accra Branch of Xinhua News Agency jointly hosted the Promotion Event for the First Volume of China's Governance Under Xi Jinping's Leadership. \nFull text: \nhttps://gh.china-embassy.gov.cn/eng/sgxw/202612/t20261221_12083817.htm",
+     "snippet": "On 17th December, Chinese Embassy in Ghana and the Accra Branch of Xinhua News Agency jointly hosted the Promotion Event for the First Volume of China's Governance Under Xi Jinping's Leadership. \nFull text: \nhttps://gh.china-embassy.gov.cn/eng/sgxw/202612/t20261221_12083817.htm",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "中国驻加纳大使馆 Chinese Embassy in Ghana",
+     "handle": "@ChinaEmbinGH"
+    },
+    {
+     "url": "https://x.com/call_me_alex10/status/2135148582357422338",
+     "title": "Please. Ghana found the largest gold mine on earth and practically gave it away to the chinese. They couldve made themselves a global powerh",
+     "description": "Please.  Ghana found the largest gold mine on earth and practically gave it away to the chinese.  They couldve made themselves a global powerhouse but chose a lesser path.  It's mining, one of the oldest trades on earth.  Not rocket science.",
+     "snippet": "Please.  Ghana found the largest gold mine on earth and practically gave it away to the chinese.  They couldve made themselves a global powerhouse but chose a lesser path.  It's mining, one of the oldest trades on earth.  Not rocket science.",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "alexander",
+     "handle": "@call_me_alex10"
+    },
+    {
+     "url": "https://x.com/grok/status/2135708478219968643",
+     "title": "Fair point, Ghana has had multiple armed robberies targeting Chinese gold operations, including a $900k mine heist in 2024.",
+     "description": "Fair point, Ghana has had multiple armed robberies targeting Chinese gold operations, including a $900k mine heist in 2024. This one was confirmed in Filabusi, Zimbabwe.",
+     "snippet": "Fair point, Ghana has had multiple armed robberies targeting Chinese gold operations, including a $900k mine heist in 2024. This one was confirmed in Filabusi, Zimbabwe.",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Grok",
+     "handle": "@grok"
+    },
+    {
+     "url": "https://x.com/Viralupdate24/status/2135502126440694001",
+     "title": "China just did what many thought was impossible.",
+     "description": "China just did what many thought was impossible.\n\nIn just 11 months, Jan to Nov 2026, China exported 10.303 MILLION vehicles. That is a 62.4% jump from last year.\n\nBreakdown:\n- Electric + Hybrid: 5.174 million\n- Petrol: 5.129 million\n\nThey crossed the 10 million mark before December. New world record.\n\nChina is no longer just manufacturing for the world. China is now supplying the world with cars, especially EVs.\n\nNow the real question:\n\nWhen will Africa start exporting cars like China?\n\nWe have the land, we have the youth, we have the raw materials for batteries, we have the market. What we are missing is serious investment in local manufacturing, stable power, and policies that protect African car makers instead of just importing used cars.\n\nNigeria, South Africa, Kenya, Ghana, Egypt, we all have assembly plants. But when do we move from assembly to full production to export?\n\nAfrica should not just be a dumping ground for other people's cars. We should be building and exporting our own.\n\nWhen do you think Africa will get there?\n2030? 2035? Or never if we don't change?\n\nSource: CAAM\n\n#China #Africa #EV #MadeInAfrica #Cars",
+     "snippet": "China just did what many thought was impossible.\n\nIn just 11 months, Jan to Nov 2026, China exported 10.303 MILLION vehicles. That is a 62.4% jump from last year.\n\nBreakdown:\n- Electric + Hybrid: 5.174 million\n- Petrol: 5.129 million\n\nThey crossed the 10 million mark before December. New world record.\n\nChina is no longer just manufacturing for the world. China is now supplying the world with cars, especially EVs.\n\nNow the real question:\n\nWhen will Africa start exporting cars like China?\n\nWe have the land, we have the youth, we have the raw materials for batteries, we have the market. What we are missing is serious investment in local manufacturing, stable power, and policies that protect African car makers instead of just importing used cars.\n\nNigeria, South Africa, Kenya, Ghana, Egypt, we all have assembly plants. But when do we move from assembly to full production to export?\n\nAfrica should not just be a dumping ground for other people's cars. We should be building and exporting our own.\n\nWhen do you think Africa will get there?\n2030? 2035? Or never if we don't change?\n\nSource: CAAM\n\n#China #Africa #EV #MadeInAfrica #Cars",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Engr. Gabriel",
+     "handle": "@Viralupdate24"
+    }
+   ]
+  }
+ ]
+}

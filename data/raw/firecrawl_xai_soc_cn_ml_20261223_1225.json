@@ -1,0 +1,116 @@
+{
+ "query": "Mali China Chinese company agreement Bamako",
+ "_tag": "soc_cn_ml",
+ "platforms": [
+  {
+   "name": "x",
+   "label": "X",
+   "kind": "social",
+   "fulltext": true,
+   "engine": "xai-xsearch",
+   "model": "grok-4.7",
+   "results": [
+    {
+     "url": "https://x.com/mb_baraka/status/2135126837818753157",
+     "title": "On me dit qu’au Mali 🇲🇱 une société chinoise va investir 12 milliards de francs cfa dans l’aviculture ?",
+     "description": "On me dit qu’au Mali 🇲🇱 une société chinoise va investir 12 milliards de francs cfa dans l’aviculture ? 18 millions d’euros ? Qui a des infos confirmées svp ?",
+     "snippet": "On me dit qu’au Mali 🇲🇱 une société chinoise va investir 12 milliards de francs cfa dans l’aviculture ? 18 millions d’euros ? Qui a des infos confirmées svp ?",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "BARAKA MB",
+     "handle": "@mb_baraka"
+    },
+    {
+     "url": "https://x.com/danmo24/status/2134712107396735443",
+     "title": "L’arrivée des chinois dans l’aviculture au Mali.",
+     "description": "L’arrivée des chinois dans l’aviculture au Mali. La recette de Me Mamata pour éviter les dégâts .\n\nhttps://infhonnete.com/investissements-chinois-dans-laviculture-la-recette-de-me-mamata-toure/",
+     "snippet": "L’arrivée des chinois dans l’aviculture au Mali. La recette de Me Mamata pour éviter les dégâts .\n\nhttps://infhonnete.com/investissements-chinois-dans-laviculture-la-recette-de-me-mamata-toure/",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Mohamed Dagnoko",
+     "handle": "@danmo24"
+    },
+    {
+     "url": "https://x.com/thegeopoldesk/status/2135072056106435001",
+     "title": "China–Mali trade hit $2B in the first nine months of 2026, powered by Chinese-backed lithium mines at Goulamina and Bougouni.",
+     "description": "China–Mali trade hit $2B in the first nine months of 2026, powered by Chinese-backed lithium mines at Goulamina and Bougouni. \n\nEven with renewed AFRICOM talks in Bamako, displacing Beijing and Moscow’s Africa Corps won’t be easy. \n\nExplore the Sahel’s resource race in our latest report:",
+     "snippet": "China–Mali trade hit $2B in the first nine months of 2026, powered by Chinese-backed lithium mines at Goulamina and Bougouni. \n\nEven with renewed AFRICOM talks in Bamako, displacing Beijing and Moscow’s Africa Corps won’t be easy. \n\nExplore the Sahel’s resource race in our latest report:",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "The Geopolitical Desk",
+     "handle": "@thegeopoldesk"
+    },
+    {
+     "url": "https://x.com/MEBriefNews/status/2135084423158825437",
+     "title": "📰 Algeria's military says it received six Chinese nationals after they were held in Mali 💬 Analysis The operation gives Algeria a practical",
+     "description": "📰 Algeria's military says it received six Chinese nationals after they were held in Mali\n\n💬 Analysis\nThe operation gives Algeria a practical channel of influence in Mali's security file, after its ability to play a traditional political mediating role declined following tensions with Bamako. It comes after communications between the two countries resumed, airspace was reopened, and ambassadors were exchanged, suggesting the return of limited functional cooperation on hostage affairs and combating armed groups—without yet indicating the establishment of a stable security partnership or the resolution of differences over northern Mali. The case also reveals that Chinese workers and facilities have become a key pressure point in the Sahel's war economy, which could prompt Beijing to demand greater security guarantees from Bamako, while strengthening Algeria's value as a potential mediator in sensitive files.",
+     "snippet": "📰 Algeria's military says it received six Chinese nationals after they were held in Mali\n\n💬 Analysis\nThe operation gives Algeria a practical channel of influence in Mali's security file, after its ability to play a traditional political mediating role declined following tensions with Bamako. It comes after communications between the two countries resumed, airspace was reopened, and ambassadors were exchanged, suggesting the return of limited functional cooperation on hostage affairs and combating armed groups—without yet indicating the establishment of a stable security partnership or the resolution of differences over northern Mali. The case also reveals that Chinese workers and facilities have become a key pressure point in the Sahel's war economy, which could prompt Beijing to demand greater security guarantees from Bamako, while strengthening Algeria's value as a potential mediator in sensitive files.",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Middle East Brief | News & Intelligence",
+     "handle": "@MEBriefNews"
+    },
+    {
+     "url": "https://x.com/larevueafrique/status/2135416052896911633",
+     "title": "🇩🇿 🇲🇱 🇨🇳 FLASH | 6 #otages chinois détenus par Daesh au #Mali ont été récupérés par l'#Algérie.",
+     "description": "🇩🇿 🇲🇱 🇨🇳 FLASH | 6 #otages chinois détenus par Daesh au #Mali ont été récupérés par l'#Algérie. #Bamako n'est pas mentionné une seule fois dans le communiqué algérien : Alger montre qu'elle garde de l’influence dans le nord du Mali, où l'État malien peine à s'imposer.\n\nUne question demeure. Comment Alger a obtenu ce que ni la #Chine ni le Mali n’ont réussi à obtenir ? ⤵️",
+     "snippet": "🇩🇿 🇲🇱 🇨🇳 FLASH | 6 #otages chinois détenus par Daesh au #Mali ont été récupérés par l'#Algérie. #Bamako n'est pas mentionné une seule fois dans le communiqué algérien : Alger montre qu'elle garde de l’influence dans le nord du Mali, où l'État malien peine à s'imposer.\n\nUne question demeure. Comment Alger a obtenu ce que ni la #Chine ni le Mali n’ont réussi à obtenir ? ⤵️",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "La Revue Afrique",
+     "handle": "@larevueafrique"
+    },
+    {
+     "url": "https://x.com/REF_INFO24/status/2135390504938271150",
+     "title": "Alger récupère six otages chinois détenus par Daech au Sahel Après plus d’un an de captivité au Mali, six ressortissants chinois ont été lib",
+     "description": "Alger récupère six otages chinois détenus par Daech au Sahel \nAprès plus d’un an de captivité au Mali, six ressortissants chinois ont été libérés à la suite d’une opération menée par les services de renseignement algériens. Annoncée le 21 décembre par le ministère algérien de la Défense nationale, cette opération a permis de récupérer les six hommes détenus par un groupe armé affilié à l’organisation État islamique au Sahel.\n\nDans un communiqué, le ministère a précisé que leur libération était intervenue le 20 décembre, « dans le cadre d’une opération de renseignement de qualité », conduite par les services de sécurité de l’Armée nationale populaire (ANP).\n\nLa gratitude de Pékin envers Alger\n\nLes six ressortissants chinois ont ensuite été transférés à bord d’un avion spécial de l’aéroport de Bordj Badji Mokhtar, dans le sud de l’Algérie, vers la base aérienne de Boufarik, près d’Alger. Pris en charge par les services médicaux algériens, les anciens otages sont tous en bonne santé, selon les autorités.\n\n« Nous remercions les plus hautes autorités de l’Algérie, et à leur tête Monsieur Abdelmadjid Tebboune, Président de la République algérienne démocratique et populaire », a déclaré l’un des rescapés dans une vidéo diffusée par le ministère algérien des Affaires étrangères.\n\nCette libération revêt également une dimension diplomatique. Le chef de la diplomatie algérienne, Ahmed Attaf, a reçu l’ambassadeur de Chine à Alger, Dong Guangli. Ce dernier a exprimé « la profonde gratitude de son pays envers les autorités algériennes pour cette opération de qualité, ainsi que pour les efforts déployés en vue de libérer les ressortissants chinois ».",
+     "snippet": "Alger récupère six otages chinois détenus par Daech au Sahel \nAprès plus d’un an de captivité au Mali, six ressortissants chinois ont été libérés à la suite d’une opération menée par les services de renseignement algériens. Annoncée le 21 décembre par le ministère algérien de la Défense nationale, cette opération a permis de récupérer les six hommes détenus par un groupe armé affilié à l’organisation État islamique au Sahel.\n\nDans un communiqué, le ministère a précisé que leur libération était intervenue le 20 décembre, « dans le cadre d’une opération de renseignement de qualité », conduite par les services de sécurité de l’Armée nationale populaire (ANP).\n\nLa gratitude de Pékin envers Alger\n\nLes six ressortissants chinois ont ensuite été transférés à bord d’un avion spécial de l’aéroport de Bordj Badji Mokhtar, dans le sud de l’Algérie, vers la base aérienne de Boufarik, près d’Alger. Pris en charge par les services médicaux algériens, les anciens otages sont tous en bonne santé, selon les autorités.\n\n« Nous remercions les plus hautes autorités de l’Algérie, et à leur tête Monsieur Abdelmadjid Tebboune, Président de la République algérienne démocratique et populaire », a déclaré l’un des rescapés dans une vidéo diffusée par le ministère algérien des Affaires étrangères.\n\nCette libération revêt également une dimension diplomatique. Le chef de la diplomatie algérienne, Ahmed Attaf, a reçu l’ambassadeur de Chine à Alger, Dong Guangli. Ce dernier a exprimé « la profonde gratitude de son pays envers les autorités algériennes pour cette opération de qualité, ainsi que pour les efforts déployés en vue de libérer les ressortissants chinois ».",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "REF_INFO",
+     "handle": "@REF_INFO24"
+    },
+    {
+     "url": "https://x.com/MiddleEast_24/status/2135359952478953822",
+     "title": "ALGERIAN INTELLIGENCE SECURES RELEASE OF SIX CHINESE HOSTAGES FROM ISIS LINKED GROUP Six Chinese nationals arrived in Algeria on Monday afte",
+     "description": "ALGERIAN INTELLIGENCE SECURES RELEASE OF SIX CHINESE HOSTAGES FROM ISIS LINKED GROUP\n\nSix Chinese nationals arrived in Algeria on Monday after Algerian intelligence secured their release from an ISIS-affiliated armed group in Mali, where they had been held captive for more than a year.\n\nAlgeria’s Defense Ministry described Sunday’s rescue effort as a major operation but did not disclose operational details.",
+     "snippet": "ALGERIAN INTELLIGENCE SECURES RELEASE OF SIX CHINESE HOSTAGES FROM ISIS LINKED GROUP\n\nSix Chinese nationals arrived in Algeria on Monday after Algerian intelligence secured their release from an ISIS-affiliated armed group in Mali, where they had been held captive for more than a year.\n\nAlgeria’s Defense Ministry described Sunday’s rescue effort as a major operation but did not disclose operational details.",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "ME24 - Middle East 24",
+     "handle": "@MiddleEast_24"
+    },
+    {
+     "url": "https://x.com/tv3_ghana/status/2135671254246150422",
+     "title": "Algerian army security services have recovered six Chinese nationals held hostage for more than a year in Mali by a group linked to the Isla",
+     "description": "Algerian army security services have recovered six Chinese nationals held hostage for more than a year in Mali by a group linked to the Islamic State in the Sahel. All six are in good health, the Algerian defence ministry says.\n\nhttps://3news.com/news/world/algeria-recovers-six-chinese-hostages-mali?utm_source=x&utm_medium=social&utm_campaign=autopost&utm_content=tv3_ghana",
+     "snippet": "Algerian army security services have recovered six Chinese nationals held hostage for more than a year in Mali by a group linked to the Islamic State in the Sahel. All six are in good health, the Algerian defence ministry says.\n\nhttps://3news.com/news/world/algeria-recovers-six-chinese-hostages-mali?utm_source=x&utm_medium=social&utm_campaign=autopost&utm_content=tv3_ghana",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "#TV3GH",
+     "handle": "@tv3_ghana"
+    },
+    {
+     "url": "https://x.com/3NewsGH/status/2135670760257548376",
+     "title": "Algerian army security services have recovered six Chinese nationals held hostage for more than a year in Mali by a group linked to the Isla",
+     "description": "Algerian army security services have recovered six Chinese nationals held hostage for more than a year in Mali by a group linked to the Islamic State in the Sahel. All six are in good health, the Algerian defence ministry says.\n\nhttps://3news.com/news/world/algeria-recovers-six-chinese-hostages-mali?utm_source=x&utm_medium=social&utm_campaign=autopost&utm_content=3newsgh",
+     "snippet": "Algerian army security services have recovered six Chinese nationals held hostage for more than a year in Mali by a group linked to the Islamic State in the Sahel. All six are in good health, the Algerian defence ministry says.\n\nhttps://3news.com/news/world/algeria-recovers-six-chinese-hostages-mali?utm_source=x&utm_medium=social&utm_campaign=autopost&utm_content=3newsgh",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "#3NewsGH",
+     "handle": "@3NewsGH"
+    },
+    {
+     "url": "https://x.com/AfrikEcho_media/status/2135436837351256544",
+     "title": "#Mali : comment l’Algérie a contribué à la libération de six otages chinois https://afrikecho.com/articles/mali-comment-lalgerie-a-contribue",
+     "description": "#Mali : comment l’Algérie a contribué à la libération de six otages chinois\nhttps://afrikecho.com/articles/mali-comment-lalgerie-a-contribue-a-la-liberation-de-six-otages-chinois via @AfrikEcho_media",
+     "snippet": "#Mali : comment l’Algérie a contribué à la libération de six otages chinois\nhttps://afrikecho.com/articles/mali-comment-lalgerie-a-contribue-a-la-liberation-de-six-otages-chinois via @AfrikEcho_media",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Afrik Echo",
+     "handle": "@AfrikEcho_media"
+    }
+   ]
+  }
+ ]
+}
