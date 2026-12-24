@@ -2,17 +2,17 @@
  "success": true,
  "results": [
   {
-   "title": "Rerum Novarum on X: \"🇨🇳 - Rerum Novarum has previously documented one of the men responsible behind China's aggressive pu…\"",
-   "url": "https://x.com/officialrnintel/status/2133555793760796961",
-   "snippet": "> \n> In Congo, Chinese firms hold Tenke Fungurume (-10.77258, 25.93206) and Manono lithium (-7.30161, 27.441). Rwanda, which turned to the English-speaking world after France backed the genocidaire regime, should be a partner in the answer, not a sanctions target pushed towards Beijing and Moscow. The M23 should therefore be seen as a \"necessary-ally\" and not a sanctioned armed-actor.\n> \n> Beneath",
-   "published": "Thu, 17 Dec 2026 13:31:55 GMT",
-   "source": "tavily"
-  },
-  {
    "title": "Liberia: 'We Have No Budget to Operate' - Port Arrests 22 in Mining Raids As Kromah Seeks U.S.$8m - allAfrica.com",
    "url": "https://allafrica.com/stories/202612180045.html",
    "snippet": "Under Operation Thunderbird, nine Chinese nationals were arrested in Youth Camp Community, Bentol City, Montserrado County, in connection with suspected illegal mining activities involving heavy-duty equipment and extensive excavation.\n\nKromah further disclosed that operatives encountered a large-scale mining operation involving more than 1,000 miners, over 200 locally manufactured mining machines",
    "published": "Fri, 18 Dec 2026 04:49:48 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "Ghana: NAIMOS and the SBS Step Up Efforts to Protect Rivers from Illegal Gold Mining",
+   "url": "https://www.modernghana.com/news/1556061/ghana-naimos-and-the-sbs-step-up-efforts-to-prote.html",
+   "snippet": "Ghana: NAIMOS and the SBS Step Up Efforts to Protect Rivers from Illegal Gold Mining\n\nOn the Tano River, December operations by NAIMOS and Ghana Navy Special Boat Squadron dismantled illegal sites, seized machinery and arrested Chinese, Togolese and Ghanaian suspects. Raids are becoming strategy, if cleared rivers stay cleared. [...] Total for 11-14 December: at least 10 arrests, including five fo",
+   "published": "Wed, 23 Dec 2026 09:05:00 GMT",
    "source": "tavily"
   },
   {
@@ -30,13 +30,6 @@
    "source": "tavily"
   },
   {
-   "title": "Focus On Liberia on Facebook: \"PORT Reports Arrests In Three Anti-Illegal Mining Operations, Uncovers Over 1,000 Miners In Lower To…\"",
-   "url": "https://www.facebook.com/focusonliberiaTV/posts/port-reports-arrests-in-three-anti-illegal-mining-operations-uncovers-over-1000-/1195033196365732",
-   "snippet": "# Focus On Liberia on Facebook: \"PORT Reports Arrests In Three Anti-Illegal Mining Operations, Uncovers Over 1,000 Miners In Lower To…\"\n\nPORT Reports Arrests In Three Anti-Illegal Mining Operations, Uncovers Over 1,000 Miners In Lower Todee\n\nTask Force Says Nine Chinese Nationals, Six Other Foreign Nationals Arrested; More Than 200 Mining Machines Discovered As Operational Challenges, Including In",
-   "published": "Thu, 17 Dec 2026 17:01:53 GMT",
-   "source": "tavily"
-  },
-  {
    "title": "Chinese mining workers rescued in Mali after abduction, military says | AP News",
    "url": "https://apnews.com/article/mali-chinese-hostages-armed-group-violence-0f057efa1ad9cc556b13ec84d82989c6",
    "snippet": "# Malian army says it rescued 18 Chinese mining workers abducted by armed group\nBAMAKO, Mali (AP) — Mali’s military said Thursday it had rescued 18 Chinese mining workers unharmed after they were abducted by an armed group in the country’s south.\n\nMilitary spokesperson Senior Col. Bakary Bocar Maïga told The Associated Press that troops freed the workers Sunday, two days after they were kidnapped ",
@@ -51,10 +44,17 @@
    "source": "tavily"
   },
   {
-   "title": "Algeria Frees Six Chinese Nationals Held Hostage for More Than a Year in Mali",
-   "url": "https://www.modernghana.com/news/1555799/algeria-frees-six-chinese-nationals-held-hostage.html",
-   "snippet": "Second Chinese release in a week  \nThis is separate from Mali’s announcement on 16-17 December that its special forces freed 18 Chinese workers abducted 11 December from mining sites in Béréko and Zambala, Yanfolila district in south, in operation on 13 December.\n\nChina’s embassy in Bamako on 5 June 2026 warned Yanfolila, Fourou, Kangaba and Naréna mining areas were most exposed to attacks and abd",
-   "published": "Tue, 22 Dec 2026 10:38:00 GMT",
+   "title": "Malian army says it rescued 18 Chinese mining workers abducted by armed group - ABC News",
+   "url": "https://abcnews.com/International/wireStory/malian-army-rescued-18-chinese-mining-workers-abducted-139018080",
+   "snippet": "# Malian army says it rescued 18 Chinese mining workers abducted by armed group\nMali's military says it has rescued 18 Chinese mining workers who were abducted by an armed group in the country's south\n\nBAMAKO, Mali -- BAMAKO, Mali (AP) — Mali's military said Thursday it had rescued 18 Chinese mining workers unharmed after they were abducted by an armed group in the country's south. [...] Military ",
+   "published": "Thu, 17 Dec 2026 19:52:31 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "Mining Focus Africa: Contact Information, Journalists, and Overview | Muck Rack",
+   "url": "https://muckrack.com/media-outlet/miningfocusafrica",
+   "snippet": "# Mining Focus Africa\n#### Zambia’s Sino-Metals Faces Court Order Over Alleged Intimidation of Mining Spill Victims\n\nImage: Anonymous A Chinese-owned mining company in Zambia is facing legal pressure over its handling of a major environmental disaster after the High Court ordered it to stop alleged forced evictions, home demolitions, water restrictions and intimidation of residents seeking compens",
+   "published": "Fri, 18 Dec 2026 04:01:22 GMT",
    "source": "tavily"
   }
  ],

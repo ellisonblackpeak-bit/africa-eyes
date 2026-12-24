@@ -2,24 +2,38 @@
  "success": true,
  "results": [
   {
-   "title": "Su wane ne Larabawan Muhamid, kuma mece ce alaƙarsu da Najeriya?",
-   "url": "https://www.bbc.com/hausa/articles/c5y44ndv374xo?at_medium=RSS&at_campaign=rss",
-   "content": "Masanin tarihin ya ce ba zai yiwu a fahimci lamarin da kyau ba sai an tariya an koma baya, inda ya bayyana cewa tarihin asalin Larabawa na komawa ne kakanni biyu, wato Adnan da Qahtan.",
-   "published_date": "Thu, 24 Dec 2026 03:56:38 GMT",
+   "title": "Attajirai 10 da suka fi arziki a duniya a 2026",
+   "url": "https://www.bbc.com/hausa/articles/c52ee7jz4k9jo?at_medium=RSS&at_campaign=rss",
+   "content": "A cewar alƙaluman Bloomberg Billionaires Index, ya zuwa ranar 18 ga Disamban 2026, attajirai goma da suka fi kowa kuɗi a duniya na da dukiyar da jimillarta ta kai tiriliyoyin dalolin Amurka.",
+   "published_date": "Thu, 24 Dec 2026 13:38:48 GMT",
    "score": 0.6
   },
   {
-   "title": "An naɗa mace ta farko domin jagorantar MDD",
+   "title": "Netherlands ta hana Meta sayar da gilashin da ke ɗaukar bidiyo a asirce",
    "url": "https://www.bbc.co.uk/hausa/live/cmr44lwnl674t?at_medium=RSS&at_campaign=rss",
    "content": "Wannan shafi ne da ke kawo muku labaran labaran abubuwan da ke faruwa a Najeriya da sauran sassan duniya, Alhamis 24/12/2026",
    "published_date": "",
    "score": 0.6
   },
   {
-   "title": "Man United na zawarcin Nunez, Liverpool na sanya ido kan Camara",
-   "url": "https://www.bbc.com/hausa/articles/cq8eekwrw84lo?at_medium=RSS&at_campaign=rss",
-   "content": "Kocin Manchester United, Mauricio Pochettino, na matsa ƙaimi a yunƙurin ɗaukar Darwin Nunez; yayin da Liverpool ke sa ido kan Lamine Camara.",
-   "published_date": "Thu, 24 Dec 2026 03:55:47 GMT",
+   "title": "Yadda harin ƙunar bakin wake ya kashe mutum 19 yayin jana'iza a Pakistan",
+   "url": "https://www.bbc.com/hausa/articles/c6kgglnjwqygo?at_medium=RSS&at_campaign=rss",
+   "content": "Wani harin ƙunar bakin wake da aka kai yayin jana'iza a arewa maso yammacin Pakistan ya kashe aƙalla mutum 19 tare da jikkata wasu fiye da 50, a cewar jami'ai.",
+   "published_date": "Thu, 24 Dec 2026 16:38:47 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Ƴan siyasar Najeriya 5 da takararsu ke cikin rashin tabbas gabanin zaɓen 2027",
+   "url": "https://www.bbc.com/hausa/articles/c81ddpnv6yr7o?at_medium=RSS&at_campaign=rss",
+   "content": "Hukuncin da kotun ɗaukaka ƙara ta Najeriya ta yanke ranar Laraba, game da shugabancin jam'iyyar ADC mai hamayya a ƙasar, ya sake haifar da tambayoyi kan makomar burin Atiku Abubakar na zama shugaban ƙasa a zaɓen 2027.",
+   "published_date": "Thu, 24 Dec 2026 11:29:30 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Su wane ne Larabawan Muhamid, kuma mece ce alaƙarsu da Najeriya?",
+   "url": "https://www.bbc.com/hausa/articles/c5y44ndv374xo?at_medium=RSS&at_campaign=rss",
+   "content": "Masanin tarihin ya ce ba zai yiwu a fahimci lamarin da kyau ba sai an tariya an koma baya, inda ya bayyana cewa tarihin asalin Larabawa na komawa ne kakanni biyu, wato Adnan da Qahtan.",
+   "published_date": "Thu, 24 Dec 2026 03:56:38 GMT",
    "score": 0.6
   },
   {
@@ -51,20 +65,6 @@
    "score": 0.6
   },
   {
-   "title": "Shin rufe iyakokin Najeriya zai hana shigowar Larabawan Mahamid?",
-   "url": "https://www.bbc.com/hausa/articles/cw7881gykk8eo?at_medium=RSS&at_campaign=rss",
-   "content": "Matakin da gwamnatin Najeriya ta ɗauka na rufe wasu daga cikin iyakokinta da Nijar na ci gaba da haifar da muhawara kan tasirin hakan wajen dakile kwararar Larabawan Mahamid zuwa ƙasar.",
-   "published_date": "Wed, 23 Dec 2026 15:01:28 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Yadda magoya bayan Hezbollah suka hana shiga filin jirgin saman Beirut, yayin da zanga-zanga ke zafafa",
-   "url": "https://www.bbc.com/hausa/articles/c6j99nj877mmo?at_medium=RSS&at_campaign=rss",
-   "content": "Firaministan Lebanon, Nawaf Salam, ya bayar da umarnin tsaurara matakan tsaro bayan magoya bayan Hezbollah sun ƙara zanga-zangar adawa da gwamnati tare da toshe hanyoyi a babban birnin ƙasar, Beirut.",
-   "published_date": "Wed, 23 Dec 2026 20:00:54 GMT",
-   "score": 0.6
-  },
-  {
    "title": "Sauke manhaja",
    "url": "https://www.bbc.com/hausa/articles/c68xkyvg0n81o?at_medium=RSS&at_campaign=rss",
    "content": "Mahnajar BBC World News za ta ba ku damar samun labaran duniya da na cikin gida da ɗumi-ɗumi.",
@@ -72,7 +72,14 @@
    "score": 0.6
   },
   {
-   "title": "Ba za mu gaggawar dawo da Saka fili ba - Arteta",
+   "title": "Man United na zawarcin Nunez, Liverpool na sanya ido kan Camara",
+   "url": "https://www.bbc.com/hausa/articles/cq8eekwrw84lo?at_medium=RSS&at_campaign=rss",
+   "content": "Kocin Manchester United, Mauricio Pochettino, na matsa ƙaimi a yunƙurin ɗaukar Darwin Nunez; yayin da Liverpool ke sa ido kan Lamine Camara.",
+   "published_date": "Thu, 24 Dec 2026 03:55:47 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Ba za mu yi gaggawar dawo da Saka fili ba - Arteta",
    "url": "https://www.bbc.co.uk/hausa/live/cqlyynx871n5t?at_medium=RSS&at_campaign=rss",
    "content": "Wannan shafi ne da ke kawo muku labaran abubuwan da ke faruwa a fagen wasanni a sassan duniya",
    "published_date": "",
@@ -100,10 +107,10 @@
    "score": 0.6
   },
   {
-   "title": "Man Utd za ta yi Kirsimeti a matsayi na 20 a Premier, Arsenal ta 1",
-   "url": "https://www.bbc.co.uk/hausa/live/cm20qvnplpd9t?at_medium=RSS&at_campaign=rss",
-   "content": "Wannan shafi ne da ke kawo muku labaran wasanni daga faɗin duniya na ranakun 15 zuwa 20 ga watan Disamban 2026.",
-   "published_date": "",
+   "title": "Shin rufe iyakokin Najeriya zai hana shigowar Larabawan Mahamid?",
+   "url": "https://www.bbc.com/hausa/articles/cw7881gykk8eo?at_medium=RSS&at_campaign=rss",
+   "content": "Matakin da gwamnatin Najeriya ta ɗauka na rufe wasu daga cikin iyakokinta da Nijar na ci gaba da haifar da muhawara kan tasirin hakan wajen dakile kwararar Larabawan Mahamid zuwa ƙasar.",
+   "published_date": "Wed, 23 Dec 2026 15:01:28 GMT",
    "score": 0.6
   },
   {
@@ -202,13 +209,6 @@
    "url": "https://www.bbc.com/hausa/articles/cwm22n417mx8o?at_medium=RSS&at_campaign=rss",
    "content": "Gwamnatin Najeriya ta sanar da rufe wasu daga cikin iyakokinta da Jamhuriyar Nijar, a wani mataki na dakile shigowar dubban Larabawan Mahamid da hukumomin Nijar suka kora daga ƙasar.",
    "published_date": "Mon, 21 Dec 2026 18:57:05 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "''Musulmi ɗan uwan musulmi ne, Kanawa ba za su zaɓi mai suna Peter shugaban ƙasa ba\"",
-   "url": "https://www.bbc.co.uk/hausa/live/cqrmmw8z4mgzt?at_medium=RSS&at_campaign=rss",
-   "content": "Wannan shafi ne da ke kawo muku labaran abubuwan da ke faruwa a Najeriya da sauran sassan duniya a ranar Litinin 21/12/2026",
-   "published_date": "",
    "score": 0.6
   }
  ],

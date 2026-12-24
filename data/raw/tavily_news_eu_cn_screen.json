@@ -2,10 +2,10 @@
  "success": true,
  "results": [
   {
-   "title": "The China 5: Command, Friction, Limits, Pressure",
-   "url": "https://chinabusinessspotlight.substack.com/p/the-china-5-command-friction-limits",
-   "snippet": "# Fourth Adaptation: Europe’s Industrial Firewall Takes Shape\nFDI screening applies to equity stakes of 30 percent or more and greenfield projects exceeding 70 to 100 million euros in four energy and raw material sectors where a single country controls more than 40 percent of global capacity, a threshold currently met only by China. Foreign investment approval carries binding conditions: a maximum",
-   "published": "Sat, 19 Dec 2026 10:01:51 GMT",
+   "title": "Beijing seeks investment carve-out in EU foreign subsidy rules – Thailand Business News",
+   "url": "https://www.thailand-business-news.com/news/346617-beijing-seeks-investment-carve-out-in-eu-foreign-subsidy-rules",
+   "snippet": "# China-EU FSR Talks Stall Over Investment Exemption Demands\nChina is pressing the European Union to amend the Foreign Subsidies Regulation (FSR) during the current trade dialogue, requesting that Brussels exclude greenfield projects, completed investments, and brownfield acquisitions from scrutiny. Sources familiar with the negotiations indicate the European Commission views the regulation as a n",
+   "published": "Fri, 18 Dec 2026 21:31:11 GMT",
    "source": "tavily"
   },
   {
@@ -23,6 +23,13 @@
    "source": "tavily"
   },
   {
+   "title": "Should the EU have the power to vet foreign takeovers?",
+   "url": "https://www.bruegel.org/blog-post/should-eu-have-power-vet-foreign-takeovers",
+   "snippet": "# Should the EU have the power to vet foreign takeovers?\nBut this setback for France, Germany and Italy may only be temporary. The Financial Times recently reported that, in his State of the Union speech on 13 September, the European Commission president, Jean-Claude Juncker, “will call for more rigorous screening of foreign takeovers of European companies, as it seeks to address mounting concerns",
+   "published": "Tue, 22 Dec 2026 00:00:00 GMT",
+   "source": "tavily"
+  },
+  {
    "title": "China's commerce ministry urges EU to provide fair business environment for Chinese enterprises | english.scio.gov.cn",
    "url": "https://english.scio.gov.cn/pressroom/2026-12/18/content_118818954.html",
    "snippet": "The report shows that most Chinese-invested enterprises in the EU face problems including tightening investment screening, higher market access barriers and abuse of trade protection tools, which have led to rising uncertainty in the business environment and increasing risks and challenges, Huang said. [...] According to the report, most Chinese-invested enterprises in the EU remain committed to l",
@@ -34,6 +41,13 @@
    "url": "https://www.thedailystar.net/business/news/chinese-investment-europe-story-cash-and-concerns-1719571",
    "snippet": "# Chinese investment in Europe: A story of cash and concerns\nChinese investment Europe.jpg Advertisement\n\nChinese firms have plowed at least 145 billion euros ($164 billion) into Europe since 2010, but investment has been slowing recently as several European governments tighten rules on acquisitions by foreign firms.\n\nAs President Xi Jinping makes a crucial visit to Italy promoting China's new Sil",
    "published": "Sat, 19 Dec 2026 18:10:00 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "EU trade relations with China",
+   "url": "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/china_en",
+   "snippet": "# Trade picture\n- The EU’s investment stock in China stood at €239.3 billion in 2024, with EU foreign invest direct investment (FDI) flow reaching €10.1 billion in 2023. EU investment in China in 2025 mostly centred on automotive, pharmaceuticals and biotechnology, and basic materials. [...] \n- China’s investment stock in the EU stood at €79.8 billion in 2024, and Chinese FDI flow amounted to €10.",
+   "published": "Mon, 21 Dec 2026 12:00:00 GMT",
    "source": "tavily"
   },
   {
@@ -55,20 +69,6 @@
    "url": "https://www.scmp.com/economy/global-economy/article/3378616/beijing-wants-exclude-some-investment-eu-rules-targeting-foreign-subsidies-source",
    "snippet": "Advertisement\n\n# ExclusiveBeijing wants to exclude some investment from EU rules targeting foreign subsidies: source\n\n### But analysts say European Union unlikely to budge in face of Chinese opposition to its Foreign Subsidies Regulation probes\n\n3-MIN READ3-MIN\n\n8\n\nListen\n\nAn employee of China Railway Rolling Stock Corporation affiliate Puzhen Alstom Transportation Systems installs monorail equipm",
    "published": "Fri, 18 Dec 2026 10:00:15 GMT",
-   "source": "tavily"
-  },
-  {
-   "title": "China urges EU to provide fair, transparent business environment for Chinese enterprises",
-   "url": "https://www.bastillepost.com/global/article/6467742-china-urges-eu-to-provide-fair-transparent-business-environment-for-chinese-enterprises",
-   "snippet": "China on Thursday urged the European Union (EU) to fully address the concerns of Chinese companies and provide a fair, transparent, open and predictable business environment, citing a recent survey highlighting growing operational risks for Chinese-funded enterprises in Europe. [...] \"A recent report by the CCCEU shows that many Chinese-funded enterprises in Europe are encountering a range of chal",
-   "published": "Thu, 17 Dec 2026 13:08:00 GMT",
-   "source": "tavily"
-  },
-  {
-   "title": "EU trade relations with China",
-   "url": "https://ec.europa.eu/trade/policy/countries-and-regions/countries/china/index_en.htm",
-   "snippet": "# Trade picture\n- The EU’s investment stock in China stood at €239.3 billion in 2024, with EU foreign invest direct investment (FDI) flow reaching €10.1 billion in 2023. EU investment in China in 2025 mostly centred on automotive, pharmaceuticals and biotechnology, and basic materials. [...] \n- China’s investment stock in the EU stood at €79.8 billion in 2024, and Chinese FDI flow amounted to €10.",
-   "published": "Thu, 17 Dec 2026 12:00:00 GMT",
    "source": "tavily"
   }
  ],

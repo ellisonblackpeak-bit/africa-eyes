@@ -2,13 +2,6 @@
  "success": true,
  "results": [
   {
-   "title": "Daily News Nabire Today Page 1 - Kompas.com",
-   "url": "https://go.kompas.com/tag/nabire",
-   "snippet": "Read without ads.\n\nSubscribe KOMPAS.com+\n\n#Nabire\n\nNews\n\nDPR Member: Dismantle Illegal Gold Mining Involving Foreign Nationals in Nabire!\n\n### DPR Member: Dismantle Illegal Gold Mining Involving Foreign Nationals in Nabire!\n\nA member of the House of Representatives urges authorities to dismantle illegal gold mining involving foreign nationals from China in Nabire: If there are individuals protecti",
-   "published": "Thu, 17 Dec 2026 14:00:00 GMT",
-   "source": "tavily"
-  },
-  {
    "title": "PORT Reports Major Illegal Mining Crackdown in Three Counties | News | liberianobserver.com",
    "url": "https://www.liberianobserver.com/news/port-reports-major-illegal-mining-crackdown-in-three-counties/article_a5facc1b-65c9-497f-8602-755603208018.html",
    "snippet": "The arrests followed coordinated operations conducted under the code names Operations Golden Shield, Thunderbird and Falcon, targeting illegal dredging, unauthorized foreign mining operators, unlawful possession and transportation of minerals, and networks involved in the exploitation of the country's natural resources. [...] At Youth Camp Community in Bentol City, PORT operatives arrested nine Ch",
@@ -16,24 +9,10 @@
    "source": "tavily"
   },
   {
-   "title": "PNP Police Community Affairs and Development Group on Facebook: \"PNP SEIZES PHP111.03M WORTH OF ILLEGAL GOODS IN SEPARATE OPERATIONS; CHINESE NATIONAL ARRESTED An es…\"",
-   "url": "https://www.facebook.com/tagapagugnaypcadg/videos/pnp-seizes-php11103m-worth-of-illegal-goods-in-separate-operations-chinese-natio/1024355586857768",
-   "snippet": "An estimated PHP111.03 million worth of suspected counterfeit, smuggled, and illegally sourced goods was seized by the Philippine National Police (PNP) in separate operations conducted in Bulacan, Occidental Mindoro, and Iligan City on December 14, 2026. The operations resulted in the arrest of a Chinese national and the confiscation of counterfeit footwear and manufacturing materials, suspected i",
-   "published": "Thu, 17 Dec 2026 09:58:32 GMT",
-   "source": "tavily"
-  },
-  {
    "title": "Liberia: 'We Have No Budget to Operate' - Port Arrests 22 in Mining Raids As Kromah Seeks U.S.$8m - allAfrica.com",
    "url": "https://allafrica.com/stories/202612180045.html",
    "snippet": "Under Operation Thunderbird, nine Chinese nationals were arrested in Youth Camp Community, Bentol City, Montserrado County, in connection with suspected illegal mining activities involving heavy-duty equipment and extensive excavation.\n\nKromah further disclosed that operatives encountered a large-scale mining operation involving more than 1,000 miners, over 200 locally manufactured mining machines",
    "published": "Fri, 18 Dec 2026 04:49:48 GMT",
-   "source": "tavily"
-  },
-  {
-   "title": "Focus On Liberia on Facebook: \"PORT Reports Arrests In Three Anti-Illegal Mining Operations, Uncovers Over 1,000 Miners In Lower To…\"",
-   "url": "https://www.facebook.com/focusonliberiaTV/posts/port-reports-arrests-in-three-anti-illegal-mining-operations-uncovers-over-1000-/1195033196365732",
-   "snippet": "# Focus On Liberia on Facebook: \"PORT Reports Arrests In Three Anti-Illegal Mining Operations, Uncovers Over 1,000 Miners In Lower To…\"\n\nPORT Reports Arrests In Three Anti-Illegal Mining Operations, Uncovers Over 1,000 Miners In Lower Todee\n\nTask Force Says Nine Chinese Nationals, Six Other Foreign Nationals Arrested; More Than 200 Mining Machines Discovered As Operational Challenges, Including In",
-   "published": "Thu, 17 Dec 2026 17:01:53 GMT",
    "source": "tavily"
   },
   {
@@ -51,10 +30,31 @@
    "source": "tavily"
   },
   {
+   "title": "Ghana: NAIMOS and the SBS Step Up Efforts to Protect Rivers from Illegal Gold Mining",
+   "url": "https://www.modernghana.com/news/1556061/ghana-naimos-and-the-sbs-step-up-efforts-to-prote.html",
+   "snippet": "Ghana: NAIMOS and the SBS Step Up Efforts to Protect Rivers from Illegal Gold Mining\n\nOn the Tano River, December operations by NAIMOS and Ghana Navy Special Boat Squadron dismantled illegal sites, seized machinery and arrested Chinese, Togolese and Ghanaian suspects. Raids are becoming strategy, if cleared rivers stay cleared. [...] Three Chinese nationals and several Ghanaian suspects were arres",
+   "published": "Wed, 23 Dec 2026 09:05:00 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "Asikopan Torau & Eivo Torau question illegal Chinese mining in Constituency - Post Courier",
+   "url": "https://www.postcourier.com.pg/asikopan-torau-eivo-torau-question-illegal-chinese-mining-in-constituency",
+   "snippet": "The ongoing unregulated alluvial mining activities currently taking place at Kopani and Kanavitu by Chinese nationals are becoming a very big cause of concern, says civil and political rights activist Justin Rasta Kungkei.\n\nPNG News",
+   "published": "Mon, 21 Dec 2026 03:38:00 GMT",
+   "source": "tavily"
+  },
+  {
    "title": "Ghana's Illegal Gold Mining Explained",
    "url": "https://www.riotimesonline.com/ghana-galamsey-illegal-gold-mining-explained",
    "snippet": "# Ghana’s Illegal Gold Mining Explained\nMore: Ghana news in English, every day from The Rio Times.\n\nFurther reading: Ghana hands illegal mining fight to regions; Ghana miners warn over Gold Fields lease; Ghana deports Chinese illegal mining boss.\n\nFor the background, read our guide to Ghana economy. It explains the background in plain English.\n\n## Frequently Asked Questions\n\n### What Is Galamsey?\n",
    "published": "Mon, 21 Dec 2026 19:55:08 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "Chinese mining workers rescued in Mali after abduction, military says | AP News",
+   "url": "https://apnews.com/article/mali-chinese-hostages-armed-group-violence-0f057efa1ad9cc556b13ec84d82989c6",
+   "snippet": "# Malian army says it rescued 18 Chinese mining workers abducted by armed group\nBAMAKO, Mali (AP) — Mali’s military said Thursday it had rescued 18 Chinese mining workers unharmed after they were abducted by an armed group in the country’s south.\n\nMilitary spokesperson Senior Col. Bakary Bocar Maïga told The Associated Press that troops freed the workers Sunday, two days after they were kidnapped ",
+   "published": "Thu, 17 Dec 2026 19:52:32 GMT",
    "source": "tavily"
   }
  ],
