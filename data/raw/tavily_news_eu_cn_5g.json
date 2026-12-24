@@ -9,13 +9,6 @@
    "source": "tavily"
   },
   {
-   "title": "France says won’t bar Huawei from 5G network | The Daily Star",
-   "url": "https://www.thedailystar.net/business/global-business/news/france-says-wont-bar-huawei-5g-network-1867639",
-   "snippet": "# France says won’t bar Huawei from 5G network\nFrance on Thursday said Chinese telecommunications firm Huawei would not be excluded from supplying equipment for 5G networks in the country but could be subject to restrictions and Paris may prioritise European operators.\n\n\"There is no discrimination towards Huawei... No, Huawei will not be excluded from the 5G in France,\" Economy and Finance Ministe",
-   "published": "Thu, 17 Dec 2026 02:00:00 GMT",
-   "source": "tavily"
-  },
-  {
    "title": "Britain to allow Huawei restricted access to 5G network | The Daily Star",
    "url": "https://www.thedailystar.net/business/news/britain-allow-huawei-restricted-access-5g-network-1734253",
    "snippet": "# Britain to allow Huawei restricted access to 5G network\nA security source told Reuters that Britain would block Huawei from all core parts of the 5G network and access to non-core parts would be restricted. A second source confirmed that. Both spoke on condition of anonymity.\n\nEuropean nations are treading a fine line in the dispute between the world’s two most powerful countries, under pressure",
@@ -23,17 +16,17 @@
    "source": "tavily"
   },
   {
-   "title": "UK to purge Huawei from 5G by 2027, angering China and pleasing Trump | The Daily Star",
-   "url": "https://www.thedailystar.net/lifestyle/tech/news/uk-purge-huawei-5g-2027-angering-china-and-pleasing-trump-1930273",
-   "snippet": "# UK to purge Huawei from 5G by 2027, angering China and pleasing Trump\nHuawei.JPG\n\nPrime Minister Boris Johnson ordered Huawei equipment to be purged completely from Britain's 5G network by 2027, risking the ire of China by signalling that the world's biggest telecoms equipment maker is no longer welcome in the West. [...] The United States had long pushed Johnson to reverse a decision he made in",
-   "published": "Thu, 17 Dec 2026 02:00:00 GMT",
-   "source": "tavily"
-  },
-  {
    "title": "German security rulebook to keep 5G door open to Huawei | The Daily Star",
    "url": "https://www.thedailystar.net/business/global-business/news/german-security-rulebook-keep-5g-door-open-huawei-1813762",
    "snippet": "# German security rulebook to keep 5G door open to Huawei\nA new German security rulebook will not exclude Chinese telecoms equipment maker Huawei Technologies from supplying gear for the country’s 5G mobile networks, a senior government source said on Monday.\n\nThe ‘security catalogue’, due to be published this week, will confirm Germany’s decision to keep a level playing field for suppliers to nex",
    "published": "Thu, 17 Dec 2026 18:10:00 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "Germany weighs curbs on Huawei | The Daily Star",
+   "url": "https://www.thedailystar.net/business/global-economy/news/germany-weighs-curbs-huawei-3423956",
+   "snippet": "# Germany weighs curbs on Huawei\nThe ministry wants to impose the changes to 5G networks after a review highlighted Germany's reliance on the two Chinese suppliers, as Berlin reassesses its relationship with a country it dubs both a partner and a systemic rival.\n\nThe ministry has designed a staggered approach to try to avoid too much disruption as operators remove all critical components from Chin",
+   "published": "Sat, 19 Dec 2026 18:10:00 GMT",
    "source": "tavily"
   },
   {
@@ -60,7 +53,7 @@
   {
    "title": "Deutsche Telekom to Modernize 7,700 5G Sites — Telecom Gazette",
    "url": "https://telecomgazette.com/articles/deutsche-telekom-to-modernize-7-700-sites-most-on-huawei-gear",
-   "snippet": "# Deutsche Telekom to modernize 7,700 sites, most on Huawei gear\n## What would a ban cost?\nBarclays estimated in 2023 that a full Huawei replacement would run to about €1.1 billion ($1.2 billion), equal to roughly 16% of annual mobile service revenues. If phased over the natural upgrade cycle, the impact would be \"minimal,\" the bank said, given annual German RAN capex of about €300 million ($322 m",
+   "snippet": "# Deutsche Telekom to modernize 7,700 sites, most on Huawei gear\n## What does the law actually require?\nHöttges is not breaking current German law. The rules imposed in mid-2024, based on regulator advice that classified only the core and management systems as critical, demand removal of Huawei from the core by the end of this year and from RAN and transport management systems by the end of 2029.\n",
    "published": "Fri, 18 Dec 2026 13:25:39 GMT",
    "source": "tavily"
   },
@@ -69,6 +62,13 @@
    "url": "https://gazewire.com/technology-innovation/telecom-and-internet/deutsche-telekom-presses-ahead-with-huawei-upgrades-amid-regulatory-shift",
    "snippet": "# Deutsche Telekom Presses Ahead With Huawei Upgrades Amid Regulatory Shift\n## Regulatory Timeline and Compliance Approach\n## Regulatory Timeline and Compliance Approach #\n\nGerman rules introduced in mid-2024 require operators to remove Huawei gear from the network core by the end of 2024 and from RAN management systems and transport networks by the end of 2029. Those requirements were based on a ",
    "published": "Fri, 18 Dec 2026 11:46:00 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "US ups pressure on Europe over 5G infrastructure from China's Huawei | The Daily Star",
+   "url": "https://www.thedailystar.net/business/global-business/news/us-ups-pressure-europe-over-5g-infrastructure-chinas-huawei-1715200",
+   "snippet": "# US ups pressure on Europe over 5G infrastructure from China's Huawei\nThe US upped pressure on Europe Wednesday to avoid turning to Huawei for 5G telecom infrastructure, with a top commander saying NATO forces would cease communicating with their German colleagues if Berlin teams up with the Chinese firm. [...] The US and several other Western nations, fearful of the security risks posed by a com",
+   "published": "Mon, 21 Dec 2026 04:39:39 GMT",
    "source": "tavily"
   }
  ],

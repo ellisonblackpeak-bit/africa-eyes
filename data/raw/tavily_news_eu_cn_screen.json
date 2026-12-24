@@ -23,10 +23,10 @@
    "source": "tavily"
   },
   {
-   "title": "China’s strategic investments in Europe: The case of maritime ports",
-   "url": "https://www.bruegel.org/blog-post/chinas-strategic-investments-europe-case-maritime-ports",
-   "snippet": "# China’s strategic investments in Europe: The case of maritime ports\nThe EU is currently working on a new framework for screening foreign direct investments (FDI). Maritime ports represent the cornerstone of the EU trad [...] In September 2017 Jean-Claude Juncker, president of the European Commission, proposed a new EU framework for screening foreign direct investments (FDI), arguing that ‘if a f",
-   "published": "Mon, 21 Dec 2026 00:00:00 GMT",
+   "title": "China's commerce ministry urges EU to provide fair business environment for Chinese enterprises | english.scio.gov.cn",
+   "url": "https://english.scio.gov.cn/pressroom/2026-12/18/content_118818954.html",
+   "snippet": "The report shows that most Chinese-invested enterprises in the EU face problems including tightening investment screening, higher market access barriers and abuse of trade protection tools, which have led to rising uncertainty in the business environment and increasing risks and challenges, Huang said. [...] According to the report, most Chinese-invested enterprises in the EU remain committed to l",
+   "published": "Fri, 18 Dec 2026 00:00:00 GMT",
    "source": "tavily"
   },
   {
@@ -34,13 +34,6 @@
    "url": "https://www.thedailystar.net/business/news/chinese-investment-europe-story-cash-and-concerns-1719571",
    "snippet": "# Chinese investment in Europe: A story of cash and concerns\nChinese investment Europe.jpg Advertisement\n\nChinese firms have plowed at least 145 billion euros ($164 billion) into Europe since 2010, but investment has been slowing recently as several European governments tighten rules on acquisitions by foreign firms.\n\nAs President Xi Jinping makes a crucial visit to Italy promoting China's new Sil",
    "published": "Sat, 19 Dec 2026 18:10:00 GMT",
-   "source": "tavily"
-  },
-  {
-   "title": "Europe’s China Awakening - The National Interest",
-   "url": "https://nationalinterest.org/feature/europes-china-awakening",
-   "snippet": "# Europe’s China Awakening\n## The EU’s China Position\nAlthough this approach has spurred the rollout of the EU’s investment-screening mechanism, initiated anti-subsidy investigations into Chinese electric vehicles (EVs) and solar panels, and resulted in the freezing of the Comprehensive Agreement on Investment (CAI), it remains unclear whether these measures will suffice to counter Chinese influen",
-   "published": "Sat, 19 Dec 2026 00:00:00 GMT",
    "source": "tavily"
   },
   {
@@ -67,8 +60,15 @@
   {
    "title": "China urges EU to provide fair, transparent business environment for Chinese enterprises",
    "url": "https://www.bastillepost.com/global/article/6467742-china-urges-eu-to-provide-fair-transparent-business-environment-for-chinese-enterprises",
-   "snippet": "\"A recent report by the CCCEU shows that many Chinese-funded enterprises in Europe are encountering a range of challenges, including increasingly stringent investment screening, growing market access barriers, and the misuse of trade protection instruments. These issues have heightened uncertainty within the business environment and increased the risks and challenges faced by these companies,\" Min",
+   "snippet": "China on Thursday urged the European Union (EU) to fully address the concerns of Chinese companies and provide a fair, transparent, open and predictable business environment, citing a recent survey highlighting growing operational risks for Chinese-funded enterprises in Europe. [...] \"A recent report by the CCCEU shows that many Chinese-funded enterprises in Europe are encountering a range of chal",
    "published": "Thu, 17 Dec 2026 13:08:00 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "EU trade relations with China",
+   "url": "https://ec.europa.eu/trade/policy/countries-and-regions/countries/china/index_en.htm",
+   "snippet": "# Trade picture\n- The EU’s investment stock in China stood at €239.3 billion in 2024, with EU foreign invest direct investment (FDI) flow reaching €10.1 billion in 2023. EU investment in China in 2025 mostly centred on automotive, pharmaceuticals and biotechnology, and basic materials. [...] \n- China’s investment stock in the EU stood at €79.8 billion in 2024, and Chinese FDI flow amounted to €10.",
+   "published": "Thu, 17 Dec 2026 12:00:00 GMT",
    "source": "tavily"
   }
  ],

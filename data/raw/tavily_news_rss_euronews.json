@@ -2,6 +2,13 @@
  "success": true,
  "results": [
   {
+   "title": "Latest news bulletin | December 24th, 2026 – Morning",
+   "url": "https://www.euronews.com/video/2026/12/24/latest-news-bulletin-december-24th-2026-morning",
+   "content": "Catch up with the most important stories from around Europe and beyond this December 24th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+   "published_date": "Thu, 24 Dec 2026 07:00:32 +0100",
+   "score": 0.6
+  },
+  {
    "title": "Finland: Final Christmas preparations are underway at Santa's Arctic home",
    "url": "https://www.euronews.com/video/2026/12/23/finland-final-christmas-preparations-are-underway-at-santas-arctic-home",
    "content": "Santa Claus is making his final preparations for his traditional Christmas Eve journey around the world. In the snow-covered landscapes of Rovaniemi, in Finnish Lapland, Father Christmas is feeding his reindeer and taking sleigh rides ahead of the big night.",
@@ -202,13 +209,6 @@
    "url": "https://www.euronews.com/video/2026/12/22/underwater-santa-spreads-christmas-cheer-at-kuala-lumpur-aquarium",
    "content": "Underwater Santa in a Kuala Lumpur aquarium fed fish and rays, charmed children through the glass and gave visitors a unique festive marine experience.",
    "published_date": "Tue, 22 Dec 2026 16:11:08 +0100",
-   "score": 0.6
-  },
-  {
-   "title": "Drone strike in Iraq kills at least four as Iran hits Kuwait base",
-   "url": "https://www.euronews.com/2026/12/22/drone-strike-in-iraq-kills-at-least-four-as-iran-hits-kuwait-base",
-   "content": "Baghdad condemned the Dhi Qar strike as a violation of sovereignty without naming a culprit, while Kataib Hezbollah militia blamed the US and Israel. Meanwhile, the IRGC said it hit a Patriot system in Kuwait in response to a US attack on Iran.",
-   "published_date": "Tue, 22 Dec 2026 14:44:12 +0100",
    "score": 0.6
   }
  ],

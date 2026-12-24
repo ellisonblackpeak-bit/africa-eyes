@@ -16,13 +16,6 @@
    "source": "tavily"
   },
   {
-   "title": "News - The Russian Government",
-   "url": "http://government.ru/en/news/49830",
-   "snippet": "In his remarks at the business forum, Alexander Novak cited data on Russian energy sales to China and assessed the prospects for expanded cooperation in fossil fuel, renewable energy sources, and climatic initiatives.\n\n“Russia holds the key positions in the Chinese oil market. Last year, Russia supplied over 15 billion cubic metres of gas via the Power of Siberia (Sila Sibiri) gas pipeline. This y",
-   "published": "Thu, 17 Dec 2026 10:45:00 GMT",
-   "source": "tavily"
-  },
-  {
    "title": "Russia, China developing new natural gas projects to bolster energy partnership — envoy - Business & Economy - TASS",
    "url": "https://tass.com/economy/2238257",
    "snippet": "BEIJING, December 19. /TASS/. Russia and China are developing new natural gas projects intended to bolster their energy partnership, Russian Ambassador to China Igor Morgulov told the newspaper Huanqiu Shibao (the Global Times).\n\n\"In the natural gas sector, the two sides are actively advancing new large-scale projects that will further strengthen the Russia-China energy partnership,\" the ambassado",
@@ -41,6 +34,13 @@
    "url": "https://www.thedailystar.net/business/global-economy/news/china-reaps-energy-windfall-west-shuns-russian-supplies-3119696",
    "snippet": "# China reaps energy windfall as West shuns Russian supplies\nThe growing cooperation, to be further deepened with Chinese President Xi Jinping's meeting with Russia's Vladimir Putin in Uzbekistan on Thursday, is a boon for both countries.\n\nChina has gained access to cheaper energy while Russia is able to offset losses from the European Union and other allies scaling back on purchases of Russian ex",
    "published": "Mon, 21 Dec 2026 04:39:39 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "News - The Russian Government",
+   "url": "http://government.ru/en/news/49830",
+   "snippet": "In his remarks at the business forum, Alexander Novak cited data on Russian energy sales to China and assessed the prospects for expanded cooperation in fossil fuel, renewable energy sources, and climatic initiatives.\n\n“Russia holds the key positions in the Chinese oil market. Last year, Russia supplied over 15 billion cubic metres of gas via the Power of Siberia (Sila Sibiri) gas pipeline. This y",
+   "published": "",
    "source": "tavily"
   },
   {

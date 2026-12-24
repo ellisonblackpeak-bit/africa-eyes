@@ -2,6 +2,41 @@
  "success": true,
  "results": [
   {
+   "title": "Su wane ne Larabawan Muhamid, kuma mece ce alaƙarsu da Najeriya?",
+   "url": "https://www.bbc.com/hausa/articles/c5y44ndv374xo?at_medium=RSS&at_campaign=rss",
+   "content": "Masanin tarihin ya ce ba zai yiwu a fahimci lamarin da kyau ba sai an tariya an koma baya, inda ya bayyana cewa tarihin asalin Larabawa na komawa ne kakanni biyu, wato Adnan da Qahtan.",
+   "published_date": "Thu, 24 Dec 2026 03:56:38 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "An naɗa mace ta farko domin jagorantar MDD",
+   "url": "https://www.bbc.co.uk/hausa/live/cmr44lwnl674t?at_medium=RSS&at_campaign=rss",
+   "content": "Wannan shafi ne da ke kawo muku labaran labaran abubuwan da ke faruwa a Najeriya da sauran sassan duniya, Alhamis 24/12/2026",
+   "published_date": "",
+   "score": 0.6
+  },
+  {
+   "title": "Man United na zawarcin Nunez, Liverpool na sanya ido kan Camara",
+   "url": "https://www.bbc.com/hausa/articles/cq8eekwrw84lo?at_medium=RSS&at_campaign=rss",
+   "content": "Kocin Manchester United, Mauricio Pochettino, na matsa ƙaimi a yunƙurin ɗaukar Darwin Nunez; yayin da Liverpool ke sa ido kan Lamine Camara.",
+   "published_date": "Thu, 24 Dec 2026 03:55:47 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Manyan abubuwan da suka faru yayin ganawar Trump da magajin Netanyahu",
+   "url": "https://www.bbc.com/hausa/articles/cm200pqrpw6do?at_medium=RSS&at_campaign=rss",
+   "content": "Ganawar na zuwa ne a daidai lokacin da rikici ke ƙara ƙamari a Gabas ta Tsakiya, inda yiwuwar sake kai hare-hare kan Iran ke cikin muhimman batutuwan da suka tattauna.",
+   "published_date": "Thu, 24 Dec 2026 03:56:23 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Yadda aka horas da karnukan soji don kai wa abokan gaba hari",
+   "url": "https://www.bbc.com/hausa/articles/cm2kkdlvpylko?at_medium=RSS&at_campaign=rss",
+   "content": "A lokacin yaƙin duniya na ɗaya ne aka fara amfani da tankunan yaƙi, waɗanda suka zama ɗaya daga cikin muhimman makaman yaƙi. Duk da cewa an fara amfani da su ne a ƙarshen yaƙin, an fahimci irin ƙarfin da suke da shi.",
+   "published_date": "Thu, 24 Dec 2026 03:56:05 GMT",
+   "score": 0.6
+  },
+  {
    "title": "Abin da kotu ta ce kan shugabancin David Mark da takarar Atiku a ADC",
    "url": "https://www.bbc.com/hausa/articles/cm3wwq6q4z5no?at_medium=RSS&at_campaign=rss",
    "content": "Kotun ɗaukaka ƙara da ke Abuja, babban birnin Najeriya, ta tabbatar da hukuncin babbar kotun tarayya da ta ayyana shugabancin riƙon ƙwarya na jam'iyyar ADC ƙarƙashin jagorancin Sanata David Mark a matsayin wanda bai halatta ba.",
@@ -27,41 +62,6 @@
    "url": "https://www.bbc.com/hausa/articles/c6j99nj877mmo?at_medium=RSS&at_campaign=rss",
    "content": "Firaministan Lebanon, Nawaf Salam, ya bayar da umarnin tsaurara matakan tsaro bayan magoya bayan Hezbollah sun ƙara zanga-zangar adawa da gwamnati tare da toshe hanyoyi a babban birnin ƙasar, Beirut.",
    "published_date": "Wed, 23 Dec 2026 20:00:54 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Waɗanne matakai suka rage don kawo ƙarshen taƙaddamar takarar NDC a Kano?",
-   "url": "https://www.bbc.com/hausa/articles/cm7448k055zxo?at_medium=RSS&at_campaign=rss",
-   "content": "Hukuncin da babbar kotun jihar Kano ta yanke na haramta wa ɗan takarar gwamnan jihar a ƙarƙashin jam'iyyar NDC, Comr Aminu Abdussalam Gwarzo shiga zaɓen 2027 ya sake ɗaukar hankalin jama'a kan taƙaddamar da ta dabaibaye takarar jam'iyyar.",
-   "published_date": "Wed, 23 Dec 2026 12:05:23 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Gwamnonin arewacin Najeriya 10 da suka kasa lashe zaɓensu a wa'adi na biyu",
-   "url": "https://www.bbc.com/hausa/articles/cx6224dqd3veo?at_medium=RSS&at_campaign=rss",
-   "content": "A Najeriya, kundin tsarin mulkin ƙasar ya bai wa gwamna damar yin wa'adin mulki na shekara huɗu, tare da damar sake tsayawa takara domin samun ƙarin shekara huɗu, abin da ke nufin cewa gwamna na iya yin wa'adi biyu na shekara takwas.",
-   "published_date": "Wed, 23 Dec 2026 03:57:43 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Yadda ƴan Iran ke ƙorafi kan ƙaruwar azabtarwa da zartar da hukuncin kisa",
-   "url": "https://www.bbc.com/hausa/articles/cr3ee95ed33xo?at_medium=RSS&at_campaign=rss",
-   "content": "Mako guda bayan an kashe dubban masu zanga-zangar Iran a watan Janairu, Azar - ba ainihin sunanta ba - ta fice daga gidanta cikin dare.",
-   "published_date": "Wed, 23 Dec 2026 03:57:26 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Abubuwa huɗu da kan janyo ciwon baya da yadda za a kauce musu",
-   "url": "https://www.bbc.com/hausa/articles/cw7vv6r4ez7mo?at_medium=RSS&at_campaign=rss",
-   "content": "Tsayuwa a kan ƙafafu biyu na tilasta wa ƙashin gadon baya ɗaukar nauyin dukkan jiki, lamarin da ke sa shi fuskantar matsala ko da kuwa an samu ƙaramin rashin daidaito a tsokoki.",
-   "published_date": "Wed, 23 Dec 2026 03:56:41 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Yadda ƴanbindiga suka kashe masu neman itace 24 a jihar Zamfara",
-   "url": "https://www.bbc.com/hausa/articles/c6eqqn0xvpj5o?at_medium=RSS&at_campaign=rss",
-   "content": "Aƙalla mutane 24 ne aka kashe, yayin da wasu 11 suka jikkata a wani hari da ƴan bindiga suka kai kan wasu mutane da suka fita neman itace a garin Kunchin-Kalgo, da ke ƙaramar hukumar Tsafe a Jihar Zamfara.",
-   "published_date": "Tue, 22 Dec 2026 19:34:26 GMT",
    "score": 0.6
   },
   {
@@ -104,6 +104,41 @@
    "url": "https://www.bbc.co.uk/hausa/live/cm20qvnplpd9t?at_medium=RSS&at_campaign=rss",
    "content": "Wannan shafi ne da ke kawo muku labaran wasanni daga faɗin duniya na ranakun 15 zuwa 20 ga watan Disamban 2026.",
    "published_date": "",
+   "score": 0.6
+  },
+  {
+   "title": "Waɗanne matakai suka rage don kawo ƙarshen taƙaddamar takarar NDC a Kano?",
+   "url": "https://www.bbc.com/hausa/articles/cm7448k055zxo?at_medium=RSS&at_campaign=rss",
+   "content": "Hukuncin da babbar kotun jihar Kano ta yanke na haramta wa ɗan takarar gwamnan jihar a ƙarƙashin jam'iyyar NDC, Comr Aminu Abdussalam Gwarzo shiga zaɓen 2027 ya sake ɗaukar hankalin jama'a kan taƙaddamar da ta dabaibaye takarar jam'iyyar.",
+   "published_date": "Wed, 23 Dec 2026 12:05:23 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Gwamnonin arewacin Najeriya 10 da suka kasa lashe zaɓensu a wa'adi na biyu",
+   "url": "https://www.bbc.com/hausa/articles/cx6224dqd3veo?at_medium=RSS&at_campaign=rss",
+   "content": "A Najeriya, kundin tsarin mulkin ƙasar ya bai wa gwamna damar yin wa'adin mulki na shekara huɗu, tare da damar sake tsayawa takara domin samun ƙarin shekara huɗu, abin da ke nufin cewa gwamna na iya yin wa'adi biyu na shekara takwas.",
+   "published_date": "Wed, 23 Dec 2026 03:57:43 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Yadda ƴanbindiga suka kashe masu neman itace 24 a jihar Zamfara",
+   "url": "https://www.bbc.com/hausa/articles/c6eqqn0xvpj5o?at_medium=RSS&at_campaign=rss",
+   "content": "Aƙalla mutane 24 ne aka kashe, yayin da wasu 11 suka jikkata a wani hari da ƴan bindiga suka kai kan wasu mutane da suka fita neman itace a garin Kunchin-Kalgo, da ke ƙaramar hukumar Tsafe a Jihar Zamfara.",
+   "published_date": "Tue, 22 Dec 2026 19:34:26 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Yadda ƴan Iran ke ƙorafi kan ƙaruwar azabtarwa da zartar da hukuncin kisa",
+   "url": "https://www.bbc.com/hausa/articles/cr3ee95ed33xo?at_medium=RSS&at_campaign=rss",
+   "content": "Mako guda bayan an kashe dubban masu zanga-zangar Iran a watan Janairu, Azar - ba ainihin sunanta ba - ta fice daga gidanta cikin dare.",
+   "published_date": "Wed, 23 Dec 2026 03:57:26 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Abubuwa huɗu da kan janyo ciwon baya da yadda za a kauce musu",
+   "url": "https://www.bbc.com/hausa/articles/cw7vv6r4ez7mo?at_medium=RSS&at_campaign=rss",
+   "content": "Tsayuwa a kan ƙafafu biyu na tilasta wa ƙashin gadon baya ɗaukar nauyin dukkan jiki, lamarin da ke sa shi fuskantar matsala ko da kuwa an samu ƙaramin rashin daidaito a tsokoki.",
+   "published_date": "Wed, 23 Dec 2026 03:56:41 GMT",
    "score": 0.6
   },
   {
@@ -174,41 +209,6 @@
    "url": "https://www.bbc.co.uk/hausa/live/cqrmmw8z4mgzt?at_medium=RSS&at_campaign=rss",
    "content": "Wannan shafi ne da ke kawo muku labaran abubuwan da ke faruwa a Najeriya da sauran sassan duniya a ranar Litinin 21/12/2026",
    "published_date": "",
-   "score": 0.6
-  },
-  {
-   "title": "Jihohin Najeriya 10 da suka fi yawan masu zaɓe a 2027",
-   "url": "https://www.bbc.com/hausa/articles/ck4gglx4lv97o?at_medium=RSS&at_campaign=rss",
-   "content": "Bayanan da hukumar zaɓen ƙasar (INEC) ta fitar sun nuna cewa akwai kimanin mutane miliyan 100 da suka yi rajistar zaɓe a faɗin ƙasar, lamarin da ke nuna girman yawan al'ummar da ke da damar shiga zaɓen shugaban ƙasa na 2027.",
-   "published_date": "Mon, 21 Dec 2026 14:01:55 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Yadda zanga-zangar magoya bayan Hezbollan ta durkusar da harkoki a Lebanon",
-   "url": "https://www.bbc.com/hausa/articles/cwn88lk19vz5o?at_medium=RSS&at_campaign=rss",
-   "content": "Dubban dubban magoya bayan ƙungiyar Hezbollah ta Lebanon sun gudanar da zanga-zanga a tsakiyar birnin Beirut, yayin da takun-saka tsakaninta da gwamnati ke ƙara tsananta.",
-   "published_date": "Mon, 21 Dec 2026 15:23:30 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Abin da Larabawan Mahamid ke cewa kan tarbar da aka musu a Najeriya",
-   "url": "https://www.bbc.com/hausa/articles/c67929413ylqo?at_medium=RSS&at_campaign=rss",
-   "content": "Ya ce zuwa yanzu an samu mutane sama da 12,000, amma ana ci gaba da aikin ƙididdiga domin samun cikakken bayani.",
-   "published_date": "Mon, 21 Dec 2026 04:02:49 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Me ya sa jirgin Tinubu ya kasa zuwa Kano alhali wasu jirage sun sauka?",
-   "url": "https://www.bbc.com/hausa/articles/c39w9wxk2vyyo?at_medium=RSS&at_campaign=rss",
-   "content": "Bayanan da aka tattara daga manhajar Flightradar24, wadda ke nuna zirga-zirgar jiragen sama, sun nuna motsin wasu jirage a lokacin da aka sanar da soke tafiyar Tinubu.",
-   "published_date": "Sun, 20 Dec 2026 03:58:33 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Me ya sa ba a taɓa zaɓen mace shugaban ƙasa ko gwamna ba a Najeriya?",
-   "url": "https://www.bbc.com/hausa/articles/cqp83gxz640lo?at_medium=RSS&at_campaign=rss",
-   "content": "Okwori ta ce ta kafa nata jam'iyyar siyasa, National Democratic Party (NDP), bayan fuskantar nuna wariyar a tsohuwar jam'iyyarta.",
-   "published_date": "Mon, 21 Dec 2026 04:02:00 GMT",
    "score": 0.6
   }
  ],
