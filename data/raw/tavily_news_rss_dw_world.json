@@ -2,6 +2,13 @@
  "success": true,
  "results": [
   {
+   "title": "Storms spark US holiday travel chaos",
+   "url": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-world-4025-rdf",
+   "content": "Thousands of flights have been delayed or grounded at one of the busiest times of the year for air travel.",
+   "published_date": "",
+   "score": 0.6
+  },
+  {
    "title": "India and Pakistan close 2026 with old rows, new accusations",
    "url": "https://www.dw.com/en/india-and-pakistan-close-2026-with-old-rows-new-accusations/a-80292177?maca=en-rss-en-world-4025-rdf",
    "content": "A month after a Pakistani minister visited New Delhi, India and Pakistan are again trading blame over Balochistan and Punjab, with old feuds threatening to reignite in 2027.",
@@ -68,20 +75,6 @@
    "title": "Gaza's Board of Peace ceasefire process stalls amid political deadlock",
    "url": "https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041?maca=en-rss-en-world-4025-rdf",
    "content": "Donald Trump's 20-point ceasefire plan outlines a path forward for Gaza, but its implementation faces major security and governance obstacles.",
-   "published_date": "",
-   "score": 0.6
-  },
-  {
-   "title": "Christmas comes early for Spain's El Gordo lottery winners",
-   "url": "https://www.dw.com/en/christmas-comes-early-for-spain-s-el-gordo-lottery-winners/a-80281974?maca=en-rss-en-world-4025-rdf",
-   "content": "Spain's centuries old Christmas lottery has handed out nearly €2.9 billion in prizes, with extravagant celebrations marking one of the country’s most cherished festive traditions.",
-   "published_date": "",
-   "score": 0.6
-  },
-  {
-   "title": "Hezbollah's protests grow as Lebanon, Israel push disarmament",
-   "url": "https://www.dw.com/en/hezbollah-s-protests-grow-as-lebanon-israel-push-disarmament/a-80277834?maca=en-rss-en-world-4025-rdf",
-   "content": "As Hezbollah calls on Lebanon's prime minister and president to step down, the confrontation between the two sides intensifies over government efforts to force the Iran-backed group to disarm.",
    "published_date": "",
    "score": 0.6
   }
