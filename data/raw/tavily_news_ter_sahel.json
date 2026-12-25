@@ -2,13 +2,6 @@
  "success": true,
  "results": [
   {
-   "title": "Sahel Security Situation Report, 18 December 2026 · CrisisBrief",
-   "url": "https://crisisbrief.ai/analysis/sahel-security-situation-report-18-december-2026-9c9313c1",
-   "snippet": "# Sahel Security Situation Report, 18 December 2026\n## BLUF\nThe Sahel’s security picture remains acute but uneven: recorded jihadist-related deaths in Burkina Faso fell sharply between June and September, while attacks remained steady and JNIM has imposed a fuel blockade on Ouagadougou. Niger’s expulsion of people identifying as Shuwa/Mahamid Arabs has created a cross-border protection concern in ",
-   "published": "Fri, 18 Dec 2026 04:05:34 GMT",
-   "source": "tavily"
-  },
-  {
    "title": "Chad turns back to France as Sahel leaders weigh their options | Responsible Statecraft",
    "url": "https://responsiblestatecraft.org/chad-france-military",
    "snippet": "Second, Chad faces substantially different military and political threats than do Mali, Burkina Faso, or Niger. Those three countries are beset by long-running jihadist insurgencies, which have rendered considerable swathes of territory difficult for government forces to control. Jihadists have also repeatedly struck at the heart of military-political power in the central Sahel, attacking Mali’s c",
@@ -23,16 +16,9 @@
    "source": "tavily"
   },
   {
-   "title": "EU and the Sahel: A relaunch of diplomatic ties?",
-   "url": "https://www.dw.com/en/a-reset-of-diplomatic-ties-between-the-eu-and-the-sahel/a-80230135",
-   "snippet": "# A reset of diplomatic ties between the EU and the Sahel?\n## Could the EU be supporting violence and abuse?\nThe residents of Mali, Burkina Faso and Niger continue to face violent attacks and human rights abuses by armed jihadi groups almost daily, resulting in their populations being repeatedly displaced and their soldiers continuously killed in ambush attacks.\n\n## Turning toward the opposition: ",
-   "published": "Fri, 18 Dec 2026 06:39:41 GMT",
-   "source": "tavily"
-  },
-  {
    "title": "MALI & MAURITANIA: On the Frontlines of the Sahel War",
    "url": "https://www.youtube.com/watch?v=9mEJdS0STLQ",
-   "snippet": "# MALI & MAURITANIA: On the Frontlines of the Sahel War\n## Transcript\nThis is the home of the Dogon, an ethnic group indigenous to eastern Mali. Steep cliffs dominate the landscape. Villages were carved out of the rock here in the 15th century. A decade ago, this area was the top tourist destination in Mali, But ever since 2016, jihadists have wielded control in the region. This area is now the mo",
+   "snippet": "# MALI & MAURITANIA: On the Frontlines of the Sahel War\n## Transcript\n[3:07] The jihadists burned down the villages. More than 12 were destroyed. They stole money and killed many people.\n[3:15] Then they burned down all the houses, the storage facilities. They took all the animals. They have brought all their animals.\n[3:23] Although their homes are just 20 kilometers away, Matour and his men only",
    "published": "Sun, 20 Dec 2026 00:00:00 GMT",
    "source": "tavily"
   },
@@ -69,6 +55,20 @@
    "url": "https://www.modernghana.com/news/1554714/sahel-juntas-outlast-isolation-in-diplomatic-gambl.html",
    "snippet": "All three countries continue to grapple with a deadly jihadist insurgency, which this year managed to mount attacks in the capitals of Mali and Niger.",
    "published": "Fri, 18 Dec 2026 11:44:00 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "Sahel Tensions: JNIM and Isl… · Burkina Faso (BFA) · n45126 · 2026-10-15 20:04 | NFSI Geopolitical Risk Analysis",
+   "url": "https://nationfiles.com/en/country/bfa/news/n45126",
+   "snippet": "# Sahel Tensions: JNIM and Islamic State in Open Conflict\n## Direct answer\nThe security environment deteriorated as JNIM fighters launched assaults on Islamic State positions in the Kossi and Mouhoun provinces. Local observers reported heavy exchanges resulting in multiple combatant casualties on both sides and the displacement of numerous civilians from nearby villages. These engagements have sev",
+   "published": "Wed, 23 Dec 2026 22:08:20 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "L'UE relance sa coopération sécuritaire au Sahel, malgré ses divisions - 18/12/2026 à 16:51 - Boursorama",
+   "url": "https://www.boursorama.com/actualite-economique/actualites/l-ue-relance-sa-cooperation-securitaire-au-sahel-malgre-ses-divisions-14019deb2d9af89296f031952dd560ad",
+   "snippet": "Ces trois pays sahéliens, en proie depuis plus de 10 ans aux violences de groupes jihadistes, sont dirigés par des militaires arrivés au pouvoir par des coups d'État entre 2020 et 2023, qui se revendiquent souverainistes et ont tourné le dos à la France, ancienne puissance colonisatrice.",
+   "published": "Fri, 18 Dec 2026 15:51:16 GMT",
    "source": "tavily"
   }
  ],
