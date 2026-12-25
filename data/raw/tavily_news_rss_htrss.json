@@ -2,6 +2,55 @@
  "success": true,
  "results": [
   {
+   "title": "Four held for stabbing 17-year-old boy to death in Delhi's Sonia Vihar",
+   "url": "https://www.hindustantimes.com/india-news/four-held-for-stabbing-17-year-old-boy-to-death-in-delhis-sonia-vihar-101798208605592.html",
+   "content": "The boy was stabbed on December 20 and died at GTB Hospital the next day. Police say the fight began with an exchange of abusive language.",
+   "published_date": "Fri, 25 Dec 2026 22:42:03 +0530",
+   "score": 0.6
+  },
+  {
+   "title": "Delhi sees massive traffic congestion as Christmas revellers step out to celebrate",
+   "url": "https://www.hindustantimes.com/india-news/delhi-sees-massive-traffic-congestion-as-christmas-revellers-step-out-to-celebrate-101798215486163.html",
+   "content": "South Delhi reportedly witnessed some of the worst traffic congestion, particularly around the Saket malls, where parking facilities were packed.",
+   "published_date": "Fri, 25 Dec 2026 22:30:47 +0530",
+   "score": 0.6
+  },
+  {
+   "title": "MNS workers attack BJP spokesperson’s office in Mumbai, war of words continues",
+   "url": "https://www.hindustantimes.com/india-news/mns-workers-attack-bjp-spokesperson-s-office-in-mumbai-war-of-words-continues-101798217224365.html",
+   "content": "BJP workers retaliated by damaging a library maintained by the local MNS branch in Andheri.",
+   "published_date": "Fri, 25 Dec 2026 22:30:07 +0530",
+   "score": 0.6
+  },
+  {
+   "title": "‘Modi ji, why are you silent?’ Rahul Gandhi targets BJP as former Uttar Pradesh MLA seeks ‘reservation-free’ India",
+   "url": "https://www.hindustantimes.com/india-news/rahul-gandhi-targets-bjp-after-former-up-mla-seeks-reservation-free-india-101798205427470.html",
+   "content": "Gandhi shared a video in which former UP MLA and BJP leader Uday Bhan Karwariya can purportedly be heard advocating the removal of reservation system.",
+   "published_date": "Fri, 25 Dec 2026 19:17:06 +0530",
+   "score": 0.6
+  },
+  {
+   "title": "Read Indian philosophers before glorifying Western thinkers: Rajnath Singh",
+   "url": "https://www.hindustantimes.com/india-news/read-indian-philosophers-before-glorifying-western-thinkers-rajnath-singh-101798199549297.html",
+   "content": "Defence Minister Rajnath Singh called on ABVP activists to practise self-reliance, align actions with beliefs and bring positive change.",
+   "published_date": "Fri, 25 Dec 2026 17:40:07 +0530",
+   "score": 0.6
+  },
+  {
+   "title": "17-year-old found shot dead in rented Thar in east Delhi, probe underway",
+   "url": "https://www.hindustantimes.com/india-news/17yearold-found-shot-dead-in-rented-thar-in-east-delhi-madhu-vihar-injuries-probe-101798198422895.html",
+   "content": "A Class 11 student was reportedly found shot dead inside a rented SUV parked at an empty ground in east Delhi.",
+   "published_date": "Fri, 25 Dec 2026 17:16:24 +0530",
+   "score": 0.6
+  },
+  {
+   "title": "Faulty gear, unlicensed trainer: Details in Indian woman's disappearance from Pattaya scuba dive",
+   "url": "https://www.hindustantimes.com/india-news/indian-womans-disappearance-from-pattaya-scuba-dive-thailand-faulty-gear-unlicensed-trainer-multi-agency-search-operations-latest-news-101798187169731.html",
+   "content": "Saranya Ravichandiran, 31, has been untraceable for five days despite an extensive multi-agency search operation involving divers, boats, and drones.",
+   "published_date": "Fri, 25 Dec 2026 14:15:17 +0530",
+   "score": 0.6
+  },
+  {
    "title": "'Few customers suspected to be compromised': What we know on Bank of India cyberattack threat",
    "url": "https://www.hindustantimes.com/india-news/bank-of-india-cyberattack-threat-digital-banking-services-transactions-customers-compromised-sbi-cbs-bank-latest-news-101798181925796.html",
    "content": "The BOI said it detected a suspected cyberattack attempt on Thursday, prompting a temporary suspension of digital banking services.",
@@ -86,9 +135,9 @@
    "score": 0.6
   },
   {
-   "title": "Sheikh Hasina Bangladesh return LIVE: Hasina’s return about ‘restoring democratic norms,' says Awami League",
+   "title": "Sheikh Hasina Bangladesh return highlights: Awami League calls upon people to gather on Dec 28 for Hasina’s return",
    "url": "https://www.hindustantimes.com/india-news/sheikh-hasina-bangladesh-return-live-updates-kolkata-benapole-petrapole-border-awami-league-protests-dhaka-news-101798165424188.html",
-   "content": "Sheikh Hasina Bangladesh return LIVE updates: Former Bangladesh Prime Minister Sheikh Hasina is slated to return to Dhaka after two years of self-exile in neighbouring India. Ahead of her planned return, tensions have escalated across the country as her supporters carry out blockades.",
+   "content": "Sheikh Hasina Bangladesh return highlights: Former Bangladesh Prime Minister Sheikh Hasina is slated to return to Dhaka after two years of self-exile in neighbouring India. Ahead of her planned return, tensions have escalated across the country as her supporters carry out blockades.",
    "published_date": "Fri, 25 Dec 2026 08:15:17 +0530",
    "score": 0.6
   },
@@ -160,55 +209,6 @@
    "url": "https://www.hindustantimes.com/india-news/amit-shah-attacks-congress-over-2g-scam-targets-rahul-gandhi-on-women-s-reservation-101798123158280.html",
    "content": "Amit Shah accused the Congress-led UPA of tarnishing India’s telecom sector through the 2G controversy and praised the Vajpayee government’s telecom reforms.",
    "published_date": "Thu, 24 Dec 2026 20:09:17 +0530",
-   "score": 0.6
-  },
-  {
-   "title": "Delhi court dismisses plea seeking FIR against Assam CM Sarma over alleged hate speech",
-   "url": "https://www.hindustantimes.com/india-news/delhi-court-dismisses-plea-seeking-fir-against-assam-cm-himanta-sarma-over-alleged-hate-speech-101798118007816.html",
-   "content": "A Delhi court dismissed a plea seeking an FIR against Assam CM Himanta Sarma over a February 2025 Babarpur rally speech, finding no cognisable offence.",
-   "published_date": "Thu, 24 Dec 2026 19:27:01 +0530",
-   "score": 0.6
-  },
-  {
-   "title": "‘Total opacity, arbitrariness’: Delhi HC judge slams collegium system in farewell note, recalls being superseded twice",
-   "url": "https://www.hindustantimes.com/india-news/total-opacity-arbitrariness-delhi-hc-judge-girish-kathpalia-slams-collegium-system-101798120395142.html",
-   "content": "Justice Girish Kathpalia said he became a high court judge \"despite the collegium system\", not because of it.",
-   "published_date": "Thu, 24 Dec 2026 19:23:14 +0530",
-   "score": 0.6
-  },
-  {
-   "title": "New CCTV captures moment DTC bus mowed down vehicles, dragged people in Delhi's Sangam Vihar",
-   "url": "https://www.hindustantimes.com/india-news/fresh-front-view-cctv-captures-dtc-bus-mowing-down-vehicles-dragging-people-in-delhi-crash-that-killed-8-101798115176672.html",
-   "content": "The DTC bus accident took place on December 21 and claimed eight lives and left at least 30 people injured.",
-   "published_date": "Thu, 24 Dec 2026 18:27:47 +0530",
-   "score": 0.6
-  },
-  {
-   "title": "Heritage, tourism emerge as growth engines as India steps up conservation, destination development",
-   "url": "https://www.hindustantimes.com/india-news/heritage-tourism-emerge-as-growth-engines-as-india-steps-up-conservation-destination-development-101798110972314.html",
-   "content": "Financial assistance is being extended to households and village communities as part of focus on tribal tourism",
-   "published_date": "Thu, 24 Dec 2026 16:46:11 +0530",
-   "score": 0.6
-  },
-  {
-   "title": "Rebalancing hubs: Air India eyes more westbound flights from Mumbai to dodge airspace curbs",
-   "url": "https://www.hindustantimes.com/india-news/rebalancing-hubs-air-india-eyes-more-westbound-flights-from-mumbai-to-dodge-airspace-curbs-101798110672413.html",
-   "content": "“Mumbai is one of India’s largest aviation markets, and we see significant opportunities to expand connectivity from the city,\" said Tewolde Gebremariam",
-   "published_date": "Thu, 24 Dec 2026 16:41:11 +0530",
-   "score": 0.6
-  },
-  {
-   "title": "‘Had a warm conversation’: PM Modi speaks to Nepal's Balen Shah, says both sides committed to strengthening ties",
-   "url": "https://www.hindustantimes.com/india-news/had-a-warm-conversation-pm-modi-speaks-to-nepals-balen-shah-says-both-sides-committed-to-strengthening-ties-101798108962774.html",
-   "content": "Modi reiterated India's commitment to strengthening bilateral ties and expanding cooperation with Nepal.",
-   "published_date": "Thu, 24 Dec 2026 16:14:27 +0530",
-   "score": 0.6
-  },
-  {
-   "title": "Sangam Vihar bus driver did not apply brakes or press emergency stop button before crash: Delhi Police to court",
-   "url": "https://www.hindustantimes.com/india-news/sangam-vihar-bus-driver-did-not-apply-brakes-or-press-emergency-stop-button-before-crash-delhi-police-to-court-101798107536638.html",
-   "content": "The submissions were made by Additional Public Prosecutor Jayaditya before Judicial Magistrate Chatinder Singh of Saket courts.",
-   "published_date": "Thu, 24 Dec 2026 16:00:41 +0530",
    "score": 0.6
   }
  ],

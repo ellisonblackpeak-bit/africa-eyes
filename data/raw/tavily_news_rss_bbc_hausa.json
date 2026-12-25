@@ -2,24 +2,31 @@
  "success": true,
  "results": [
   {
-   "title": "Dalilai 5 da za su iya sa zaɓen Najeriya na 2027 ya je zagaye na biyu",
-   "url": "https://www.bbc.com/hausa/articles/c35yyr25pd4wo?at_medium=RSS&at_campaign=rss",
-   "content": "Yayin da ake tunkarar babban zaɓen shugaban Najeriya na 2027, tambayar da mutane da dama ke yi ita ce shin ko za a iya samun ɗan takarar da zai samu nasarar lashe zaɓen a zagayen farko, ko kuwa za a iya kaiwa zagaye na biyu tsakanin manyan 'yan takarar da za su fafata da juna?.",
-   "published_date": "Fri, 25 Dec 2026 03:56:23 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Kirsimeti na tunatar da mu cewa Allah na tare da mu - Fafaroma",
+   "title": "Aƙalla mutum 19 sun mutu yayin rabon shinkafar Kirsimeti a Najeriya",
    "url": "https://www.bbc.co.uk/hausa/live/cj3vvlvx7pxzt?at_medium=RSS&at_campaign=rss",
    "content": "Wannan shafi ne da ke kawo muku labaran labaran abubuwan da ke faruwa a Najeriya da sauran sassan duniya, Juma'a 25/12/2026",
    "published_date": "",
    "score": 0.6
   },
   {
-   "title": "Arsenal ta farfaɗo da zawarcin Vinicius, Roma na harin Gittens",
-   "url": "https://www.bbc.com/hausa/articles/cw7vv3q7qy65o?at_medium=RSS&at_campaign=rss",
-   "content": "Arsenal na shirin ɗaukar Vinicius Jr a watan Janairu bayan gazawar cimma hakan a lokacin bazara, yayin da Roma ke nuna sha'awar ɗaukar Jamie Gittens daga Chelsea.",
-   "published_date": "Fri, 25 Dec 2026 03:55:19 GMT",
+   "title": "Tarihin gicciye Yesu a mahangar addinin Kirista",
+   "url": "https://www.bbc.com/hausa/articles/c9859xw4lyno?at_medium=RSS&at_campaign=rss",
+   "content": "Mabiya addinin Kirisita a fadin duniya kan gudanar da bukukuwan Easter duk shekara domin tunawa da gicciyewa da kuma tashin Yesu Almasihu daga cikin matattu.",
+   "published_date": "Fri, 25 Dec 2026 16:44:17 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Me ya sa ake saka jar hula a lokacin bukukuwan Kirsimeti?",
+   "url": "https://www.bbc.com/hausa/articles/cd9zw3wjpklo?at_medium=RSS&at_campaign=rss",
+   "content": "Kamar kowane tarihi, labarin waliyyi Santa Claus ko Father Chrismas na da sauye-sauye, inda wasu suke ganin labarin tasuniya ce.",
+   "published_date": "Fri, 25 Dec 2026 12:14:46 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Dalilai 5 da za su iya sa zaɓen Najeriya na 2027 ya je zagaye na biyu",
+   "url": "https://www.bbc.com/hausa/articles/c35yyr25pd4wo?at_medium=RSS&at_campaign=rss",
+   "content": "Yayin da ake tunkarar babban zaɓen shugaban Najeriya na 2027, tambayar da mutane da dama ke yi ita ce shin ko za a iya samun ɗan takarar da zai samu nasarar lashe zaɓen a zagayen farko, ko kuwa za a iya kaiwa zagaye na biyu tsakanin manyan 'yan takarar da za su fafata da juna?.",
+   "published_date": "Fri, 25 Dec 2026 03:56:23 GMT",
    "score": 0.6
   },
   {
@@ -58,13 +65,6 @@
    "score": 0.6
   },
   {
-   "title": "Ƴan siyasar Najeriya 5 da takararsu ke cikin rashin tabbas gabanin zaɓen 2027",
-   "url": "https://www.bbc.com/hausa/articles/c81ddpnv6yr7o?at_medium=RSS&at_campaign=rss",
-   "content": "Hukuncin da kotun ɗaukaka ƙara ta Najeriya ta yanke ranar Laraba, game da shugabancin jam'iyyar ADC mai hamayya a ƙasar, ya sake haifar da tambayoyi kan makomar burin Atiku Abubakar na zama shugaban ƙasa a zaɓen 2027.",
-   "published_date": "Thu, 24 Dec 2026 11:29:30 GMT",
-   "score": 0.6
-  },
-  {
    "title": "Sauke manhaja",
    "url": "https://www.bbc.com/hausa/articles/c68xkyvg0n81o?at_medium=RSS&at_campaign=rss",
    "content": "Mahnajar BBC World News za ta ba ku damar samun labaran duniya da na cikin gida da ɗumi-ɗumi.",
@@ -72,10 +72,10 @@
    "score": 0.6
   },
   {
-   "title": "Man United na zawarcin Nunez, Liverpool na sanya ido kan Camara",
-   "url": "https://www.bbc.com/hausa/articles/cq8eekwrw84lo?at_medium=RSS&at_campaign=rss",
-   "content": "Kocin Manchester United, Mauricio Pochettino, na matsa ƙaimi a yunƙurin ɗaukar Darwin Nunez; yayin da Liverpool ke sa ido kan Lamine Camara.",
-   "published_date": "Thu, 24 Dec 2026 03:55:47 GMT",
+   "title": "Arsenal ta farfaɗo da zawarcin Vinicius, Roma na harin Gittens",
+   "url": "https://www.bbc.com/hausa/articles/cw7vv3q7qy65o?at_medium=RSS&at_campaign=rss",
+   "content": "Arsenal na shirin ɗaukar Vinicius Jr a watan Janairu bayan gazawar cimma hakan a lokacin bazara, yayin da Roma ke nuna sha'awar ɗaukar Jamie Gittens daga Chelsea.",
+   "published_date": "Fri, 25 Dec 2026 03:55:19 GMT",
    "score": 0.6
   },
   {
@@ -86,6 +86,20 @@
    "score": 0.6
   },
   {
+   "title": "Lokutan da Man Utd ta samu kanta a ƙasan teburin Premier",
+   "url": "https://www.bbc.com/hausa/articles/cqzee50115pro?at_medium=RSS&at_campaign=rss",
+   "content": "Kasancewar Manchester United a ƙasan teburin a wannan Kirsimeti ba yana nufin komai ya ƙare a gare ta ba.",
+   "published_date": "Mon, 21 Dec 2026 09:57:19 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Man United na zawarcin Nunez, Liverpool na sanya ido kan Camara",
+   "url": "https://www.bbc.com/hausa/articles/cq8eekwrw84lo?at_medium=RSS&at_campaign=rss",
+   "content": "Kocin Manchester United, Mauricio Pochettino, na matsa ƙaimi a yunƙurin ɗaukar Darwin Nunez; yayin da Liverpool ke sa ido kan Lamine Camara.",
+   "published_date": "Thu, 24 Dec 2026 03:55:47 GMT",
+   "score": 0.6
+  },
+  {
    "title": "Osimhen na son komawa Man United, Sunderland na zawarcin Amad",
    "url": "https://www.bbc.com/hausa/articles/c62kkd4n2nneo?at_medium=RSS&at_campaign=rss",
    "content": "Victor Osimhen na sha'awar komawa Manchester United, yayin da Sunderland ke son sake ɗaukar Amad Diallo",
@@ -93,17 +107,10 @@
    "score": 0.6
   },
   {
-   "title": "Man Utd na neman Fernandez, Liverpool ta ƙi sayar da Ngumoha",
-   "url": "https://www.bbc.com/hausa/articles/ckreededgqyxo?at_medium=RSS&at_campaign=rss",
-   "content": "Manchester United na sha'awar ɗan wasan gaba na Espanyol, Roberto Fernandez; Liverpool ta yi watsi da batun sayar da Rio Ngumoha",
-   "published_date": "Tue, 22 Dec 2026 03:55:59 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Lokutan da Man Utd ta samu kanta a ƙasan teburin Premier",
-   "url": "https://www.bbc.com/hausa/articles/cqzee50115pro?at_medium=RSS&at_campaign=rss",
-   "content": "Kasancewar Manchester United a ƙasan teburin a wannan Kirsimeti ba yana nufin komai ya ƙare a gare ta ba.",
-   "published_date": "Mon, 21 Dec 2026 09:57:19 GMT",
+   "title": "Ƴan siyasar Najeriya 5 da takararsu ke cikin rashin tabbas gabanin zaɓen 2027",
+   "url": "https://www.bbc.com/hausa/articles/c81ddpnv6yr7o?at_medium=RSS&at_campaign=rss",
+   "content": "Hukuncin da kotun ɗaukaka ƙara ta Najeriya ta yanke ranar Laraba, game da shugabancin jam'iyyar ADC mai hamayya a ƙasar, ya sake haifar da tambayoyi kan makomar burin Atiku Abubakar na zama shugaban ƙasa a zaɓen 2027.",
+   "published_date": "Thu, 24 Dec 2026 11:29:30 GMT",
    "score": 0.6
   },
   {
@@ -202,13 +209,6 @@
    "url": "https://www.bbc.com/hausa/articles/cqzeegl0y51jo?at_medium=RSS&at_campaign=rss",
    "content": "Sabon hukuncin Kotun Tarayya da ke Kano ya sake kawo cikas ga shigar jam'iyyar NDC cikin zaɓen, bayan da kotun ta hana INEC karɓar sunayen 'yan takarar jam'iyyar a zaɓen gwamnan jihar na 2027.",
    "published_date": "Tue, 22 Dec 2026 14:11:01 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Ƙasar da ke biyan matasa maƙudan kuɗi don zama a wani birninta",
-   "url": "https://www.bbc.com/hausa/articles/crz99pk0v8l0o?at_medium=RSS&at_campaign=rss",
-   "content": "Tsibirin Sicily da ke ƙasar Italiya ya amince da wani shiri na biyan matasa euro 500 duk wata idan suka yanke shawarar ci gaba da zama a yankin, a wani yunƙuri na dakile ƙaurar matasa zuwa wasu wurare domin neman ingantacciyar rayuwa.",
-   "published_date": "Tue, 22 Dec 2026 18:36:21 GMT",
    "score": 0.6
   }
  ],

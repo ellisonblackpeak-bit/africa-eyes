@@ -2,10 +2,24 @@
  "success": true,
  "results": [
   {
+   "title": "Finland says downed unmanned object likely Russian missile",
+   "url": "https://www.rapporteur.com/news/finland-says-downed-unmanned-object-likely-russian-missile/",
+   "content": "A Finnish fighter jet on Wednesday shot down an unmanned flying object in the area between Pihtiputaa and Pyhasalmi in central Finland",
+   "published_date": "Fri, 25 Dec 2026 12:05:56 +0000",
+   "score": 0.6
+  },
+  {
    "title": "Weight-loss drugs challenge Christmas habits",
    "url": "https://www.rapporteur.com/news/weight-loss-drugs-challenge-christmas-habits/",
    "content": "Some consider skipping their injections. Others swear by a chia bowl before heading to the Christmas market",
    "published_date": "Fri, 25 Dec 2026 05:00:29 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "The risks of online bets on clinical trials",
+   "url": "https://www.rapporteur.com/news/the-risks-of-online-bets-on-clinical-trials/",
+   "content": "Several EU countries, such as Belgium and France, acted to restrict or ban prediction market platforms",
+   "published_date": "Fri, 25 Dec 2026 05:00:15 +0000",
    "score": 0.6
   },
   {
@@ -195,20 +209,6 @@
    "url": "https://www.rapporteur.com/news/merz-rejects-commission-to-examine-afd-ban/",
    "content": "The proposal was supported by 12 of Germany’s 16 federal states",
    "published_date": "Tue, 22 Dec 2026 14:07:17 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Czechia rethinks maternity care as births plunge by almost a third [Partner Content]",
-   "url": "https://www.rapporteur.com/news/czechia-rethinks-maternity-care-as-births-plunge-by-almost-a-third/",
-   "content": "The rapid decline in births is making it increasingly difficult to maintain stable teams at maternity wards, Czech expert warn",
-   "published_date": "Tue, 22 Dec 2026 13:34:37 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "US threat to EU food names puts Brussels under pressure",
-   "url": "https://www.rapporteur.com/news/us-threat-to-eu-food-names-puts-brussels-under-pressure/",
-   "content": "The US Farm Bill threatens to strip European food names of protection abroad",
-   "published_date": "Tue, 22 Dec 2026 13:28:32 +0000",
    "score": 0.6
   }
  ],
