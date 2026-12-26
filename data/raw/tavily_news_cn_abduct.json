@@ -2,13 +2,6 @@
  "success": true,
  "results": [
   {
-   "title": "Arab News | Nigerian gunmen attack cargo ships, kidnap 12",
-   "url": "https://www.arabnews.com/archive/349302",
-   "snippet": "The crew members seized near Bonny in southern Rivers state on Friday have not been identified, but the military believe they are from eastern Europe.\n\n\"Gunmen attacked the cargo vessel BBC Palonia and one other four nautical miles south of Bonny River,\" said navy spokesman Lt. Edward Yeibo. \"The gunmen shot one dead and took others hostage.\"\n\nMilitary officials were in contact with the kidnappers",
-   "published": "Sat, 19 Dec 2026 12:27:06 GMT",
-   "source": "tavily"
-  },
-  {
    "title": "The FE - Gunmen kill 24, abduct at least 40 in northern Nigeria attacks",
    "url": "https://thefinancialexpress.com.bd/world/gunmen-kill-24-abduct-at-least-40-in-northern-nigeria-attacks",
    "snippet": "Armed gangs killed at least 24 people, wounded 11 and abducted more than 40 in separate attacks in northern Nigeria, a community watch member and residents said on Tuesday, as violence escalates ahead of next month’s national elections.\n\nAdvertisement\n\nGunmen on motorcycles killed 24 villagers and wounded 11 others as they gathered firewood along the Kunchin-Kalgo route in Zamfara state’s Tsafe di",
@@ -23,13 +16,6 @@
    "source": "tavily"
   },
   {
-   "title": "Nigeria troops rescue 64 kidnap victims, says official | The Daily Star",
-   "url": "https://www.thedailystar.net/news/world/news/nigeria-troops-rescue-64-kidnap-victims-says-official-3617396",
-   "snippet": "# Nigeria troops rescue 64 kidnap victims, says official\nNigeria troops have rescued 64 women and children kidnapped by criminal gangs weeks ago in Zamfara state, a government spokesman said yesterday.\n\nMass kidnappings for ransom are common in Nigeria's northwest and central states, where heavily armed gangs known locally as bandits often target remote villages to loot and abduct residents. [...]",
-   "published": "Fri, 18 Dec 2026 18:00:00 GMT",
-   "source": "tavily"
-  },
-  {
    "title": "Arab News | Gunmen kill 24, abduct at least 40 in northern Nigeria attacks",
    "url": "https://www.arabnews.com/world/gunmen-kill-24-abduct-at-least-40-in-northern-nigeria-attacks-3017431",
    "snippet": "MAIDUGURI, Nigeria: Armed gangs killed at least 24 people, wounded 11 and abducted more than 40 in separate attacks in northern Nigeria, a community watch member and residents said on Tuesday, as violence escalates ahead of next month’s national elections.\n\nGunmen on motorcycles killed 24 villagers and wounded 11 others as they gathered firewood along the Kunchin-Kalgo route in ⁠Zamfara state’s Ts",
@@ -37,10 +23,10 @@
    "source": "tavily"
   },
   {
-   "title": "Gunmen Kill 24, Abduct at Least 40 in Northern Nigeria Attacks",
-   "url": "https://www.usnews.com/news/world/articles/2026-12-22/gunmen-kill-24-abduct-at-least-40-in-northern-nigeria-attacks",
-   "snippet": "MAIDUGURI, Nigeria, Dec 22 (Reuters) - Armed ⁠gangs ⁠killed at least ⁠24 people, wounded 11 and abducted more ​than 40 in separate attacks in northern Nigeria, a ‌community watch member and ‌residents said on Tuesday, as violence escalates ⁠ahead ⁠of next month's national elections.\n\nGunmen on motorcycles killed 24 ​villagers and wounded 11 others as they gathered firewood along the Kunchin-Kalgo ",
-   "published": "Tue, 22 Dec 2026 13:35:00 GMT",
+   "title": "Gunmen Kill 24, Abduct More Than 40 in Fresh Attacks Across Northern Nigeria",
+   "url": "https://parrotnigeria.com/2026/12/22/gunmen-kill-24-abduct-more-than-40-in-fresh-attacks-across-northern-nigeria",
+   "snippet": "# Gunmen Kill 24, Abduct More Than 40 in Fresh Attacks Across Northern Nigeria\nThe latest attacks also place renewed attention on the Federal Government’s security strategy and its capacity to prevent further violence, rescue abducted victims and restore confidence among affected communities.\n\nWith communities continuing to face threats to their safety and livelihoods, the latest incidents undersc",
+   "published": "Tue, 22 Dec 2026 18:12:50 GMT",
    "source": "tavily"
   },
   {
@@ -51,10 +37,24 @@
    "source": "tavily"
   },
   {
-   "title": "Police rescue 11 kidnap victims, arrest scores in nationwide crackdown - P.M. News",
-   "url": "https://pmnewsnigeria.com/2026/12/20/police-rescue-11-kidnap-victims-arrest-scores-in-nationwide-crackdown",
-   "snippet": "# Police rescue 11 kidnap victims, arrest scores in nationwide crackdown\nPolice\n\n##  Quick Read\n\nIn Kogi State, Iniedu said eight passengers abducted during an attack on a Toyota Hiace bus conveying 19 travellers from Kaduna to Otukpo along the Benue-Kogi Road were rescued. [...] The Nigeria Police Force has rescued 11 kidnapped victims, arrested dozens of criminal suspects and recovered several f",
-   "published": "Sun, 20 Dec 2026 15:07:19 GMT",
+   "title": "Three students dead after Nigeria school kidnapping, says principal | The Daily Star",
+   "url": "https://www.thedailystar.net/world/africa/news/three-students-dead-after-nigeria-school-kidnapping-says-principal-2114665",
+   "snippet": "# Three students dead after Nigeria school kidnapping, says principal\nnigeria.JPG Advertisement\n\nThree children have died following a school kidnapping of 94 students and eight staff in northwest Nigeria this week, the establishment's principal said on Sunday.\n\nThe kidnapping for ransom is the latest in a series of such incidents in northern Nigeria, with a sharp rise in abductions since late 2020",
+   "published": "Tue, 22 Dec 2026 02:00:00 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "‘They said they will waste the six of us tomorrow’ - P.M. News",
+   "url": "https://pmnewsnigeria.com/2026/12/21/they-said-they-will-waste-the-six-of-us-tomorrow",
+   "snippet": "# ‘They said they will waste the six of us tomorrow’\nAfeez was one of six Nigerians abducted in broad daylight last Sunday on the Ile-Ife–Sekona–Ede axis of Osun State by a gang that also murdered a promising young man before his wife and children. [...] \n## Quick Read\nHe is now pursuing a PhD in the Department of Software Engineering at Osun State University, where he also teaches.\n\nThat was the ",
+   "published": "Mon, 21 Dec 2026 08:31:52 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "Northern Nigeria attacks kill 24 and abduct dozens | The Straits Times",
+   "url": "https://www.straitstimes.com/world/gunmen-kill-24-abduct-at-least-40-in-northern-nigeria-attacks?ref=latest-headlines",
+   "snippet": "# Gunmen kill 24, abduct at least 40 in northern Nigeria attacks\nYour 2026 recap is here: Explore ST Rewind now\n\nMAIDUGURI, Nigeria, Dec 22 - Armed gangs killed at least 24 people, wounded 11 and abducted more than 40 in separate attacks in northern Nigeria, a community watch member and residents said on Tuesday, as violence escalates ahead of next month's national elections. [...] Gunmen on motor",
+   "published": "Tue, 22 Dec 2026 13:37:44 GMT",
    "source": "tavily"
   }
  ],

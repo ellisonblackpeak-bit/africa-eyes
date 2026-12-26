@@ -2,13 +2,6 @@
  "success": true,
  "results": [
   {
-   "title": "EU extends Myanmar sanctions by a year | The Daily Star",
-   "url": "https://www.thedailystar.net/news/world/news/eu-extends-myanmar-sanctions-year-4162541",
-   "snippet": "# EU extends Myanmar sanctions by a year\nThe European Union yesterday extended its sanctions against Myanmar until at least May 2027, in an effort to maintain pressure on the country’s military rulers more than five years after their coup toppled an elected government.\n\nThe measures include asset freezes, travel bans and an arms embargo for 105 individuals and 22 entities. [...] “The EU reiterates",
-   "published": "Fri, 18 Dec 2026 18:00:00 GMT",
-   "source": "tavily"
-  },
-  {
    "title": "Concerns grow that tougher international sanctions could deepen Myanmar’s economic hardship | Burma News International",
    "url": "https://www.bnionline.net/en/news/concerns-grow-tougher-international-sanctions-could-deepen-myanmars-economic-hardship",
    "snippet": "On December 16, the European Parliament voted to step up sanctions against junta officers following the International Court of Justice (ICJ) ruling that Myanmar committed genocide against the Rohingya.\n\nSince the 2021 coup, the United States, European Union (EU), United Kingdom, Canada, Australia and Switzerland have imposed sanctions freezing junta-linked overseas assets, restricting financial se",
@@ -37,6 +30,13 @@
    "source": "tavily"
   },
   {
+   "title": "Free EU Consolidated Sanctions Check — SanctScan",
+   "url": "https://sanctscan.app/check/eu?q=AMD",
+   "snippet": "# Free EU Consolidated Sanctions Check\n## What programs does the EU list cover?\nThe current EU consolidated list runs across more than 40 country- and theme-based programs. The largest by volume are Russia (post-2022 expansion has added thousands of entries), Belarus, Iran, Syria, and Myanmar. Thematic regimes cover terrorism (CFSP 931), cyber-attacks, chemical weapons proliferation, and human rig",
+   "published": "Tue, 22 Dec 2026 09:00:31 GMT",
+   "source": "tavily"
+  },
+  {
    "title": "Communiqués de presse et déclarations - Consilium",
    "url": "https://www.consilium.europa.eu/fr/press/press-releases?dateTo=2020%2F01%2F07&filters=1653&page=89",
    "snippet": "# Communiqués de presse et déclarations\n  - Myanmar/Birmanie: Le Conseil adopte des conclusions\nLe Conseil a adopté des conclusions sur le Myanmar/la Birmanie, à la lumière de la situation humanitaire et en matière de droits de l'homme dans l'État de Rakhine.\n- ## 13 octobre 2017",
@@ -44,17 +44,17 @@
    "source": "tavily"
   },
   {
-   "title": "US slaps sanctions on Myanmar military chief over Rohingya atrocities | The Daily Star",
-   "url": "https://www.thedailystar.net/rohingya-crisis/news/us-slaps-sanctions-myanmar-military-chief-over-rohingya-atrocities-1838818",
-   "snippet": "# US slaps sanctions on Myanmar military chief over Rohingya atrocities\nA 2017 military crackdown in Myanmar drove more than 730,000 Rohingya Muslims to flee to neighboring Bangladesh. United Nations investigators have said Myanmar's operation included mass killings, gang rapes and widespread arson and was executed with \"genocidal intent.\"\n\nMyanmar, formerly known as Burma, denied accusations of w",
-   "published": "Fri, 18 Dec 2026 18:00:00 GMT",
+   "title": "Regime-Aligned DKBA Chief Denies Role in Myanmar’s Scam Crisis",
+   "url": "https://www.irrawaddy.com/in-person/interview/regime-aligned-dkba-chief-denies-role-in-myanmars-scam-crisis.html",
+   "snippet": "The anniversary ceremony was attended by DKBA Commander-in-Chief General Saw Shwe Wah, Deputy Commander-in-Chief Lt-Gen Saw Ba Nyein Aung, Chief of Staff Maj-Gen Saw San Aung, and other senior members including Maj-Gen Sai Kyaw Hla and Brig-Gen Saw Sein Win.\n\nSaw Shwe Wah has been sanctioned by the United States along with five other DKBA leaders including local commander Saw A One. Sai Kyaw Hla, ",
+   "published": "Wed, 23 Dec 2026 10:29:14 GMT",
    "source": "tavily"
   },
   {
-   "title": "Myanmar · 2eu.brussels",
-   "url": "https://2eu.brussels/en/myanmar",
-   "snippet": "# ICJ finds Myanmar committed genocide against the Rohingya in 2017; EU calls for full implementation of judgment\nThe ICJ found genocide against the Rohingya during the 2017 operations and ordered Myanmar to provide reparations. The EU calls for implementation; compensation amounts will be determined later. State responsibility is distinct from individual criminal convictions.\n\nShelters and paths ",
-   "published": "Sat, 19 Dec 2026 00:00:00 GMT",
+   "title": "Myanmar central bank lifts sanctions on 31 exporters | MBJ",
+   "url": "https://myanmarbusinessjournal.com/articles/myanmar-cbm-removes-31-exporters-blacklist-december-2026",
+   "snippet": "The Central Bank of Myanmar removed 31 companies and their board members from a blacklist and lifted related travel bans after the firms brought overdue export proceeds back into the country, Global New Light of Myanmar reported on December 18. The report attributed the decision to a December 15 central bank announcement. It said the bank closed 34 case files involving the companies after recoveri",
+   "published": "Sun, 20 Dec 2026 22:03:55 GMT",
    "source": "tavily"
   }
  ],

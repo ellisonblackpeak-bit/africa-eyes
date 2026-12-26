@@ -2,6 +2,13 @@
  "success": true,
  "results": [
   {
+   "title": "BSF on high alert ahead of Sheikh Hasina’s proposed return to Bangladesh",
+   "url": "https://www.hindustantimes.com/india-news/bsf-on-high-alert-ahead-of-sheikh-hasina-s-proposed-return-to-bangladesh-101798217744047.html",
+   "content": "Hasina's party announced her potential return on the morning of December 28 through the Benapole land port on the India-Bangladesh border.",
+   "published_date": "Fri, 25 Dec 2026 23:11:35 +0530",
+   "score": 0.6
+  },
+  {
    "title": "Four held for stabbing 17-year-old boy to death in Delhi's Sonia Vihar",
    "url": "https://www.hindustantimes.com/india-news/four-held-for-stabbing-17-year-old-boy-to-death-in-delhis-sonia-vihar-101798208605592.html",
    "content": "The boy was stabbed on December 20 and died at GTB Hospital the next day. Police say the fight began with an exchange of abusive language.",
@@ -37,7 +44,7 @@
    "score": 0.6
   },
   {
-   "title": "17-year-old found shot dead in rented Thar in east Delhi, probe underway",
+   "title": "17-year-old boy shoots self in Delhi, body found next to Thar SUV at deserted ground in Madhu Vihar",
    "url": "https://www.hindustantimes.com/india-news/17yearold-found-shot-dead-in-rented-thar-in-east-delhi-madhu-vihar-injuries-probe-101798198422895.html",
    "content": "A Class 11 student was reportedly found shot dead inside a rented SUV parked at an empty ground in east Delhi.",
    "published_date": "Fri, 25 Dec 2026 17:16:24 +0530",
@@ -202,13 +209,6 @@
    "url": "https://www.hindustantimes.com/india-news/matter-of-grave-concern-india-condemns-attack-on-oman-bound-tanker-carrying-13-indians-2-missing-101798127501166.html",
    "content": "MEA added that eight seafarers had been safely evacuated and that the three injured were undergoing treatment.",
    "published_date": "Thu, 24 Dec 2026 22:20:52 +0530",
-   "score": 0.6
-  },
-  {
-   "title": "Amit Shah attacks Congress over 2G scam, targets Rahul Gandhi on women’s reservation",
-   "url": "https://www.hindustantimes.com/india-news/amit-shah-attacks-congress-over-2g-scam-targets-rahul-gandhi-on-women-s-reservation-101798123158280.html",
-   "content": "Amit Shah accused the Congress-led UPA of tarnishing India’s telecom sector through the 2G controversy and praised the Vajpayee government’s telecom reforms.",
-   "published_date": "Thu, 24 Dec 2026 20:09:17 +0530",
    "score": 0.6
   }
  ],
