@@ -2,24 +2,17 @@
  "success": true,
  "results": [
   {
-   "title": "Mutum 21 sun mutu a turmutsitsin rabon kyaututtukan Kirsimeti a Bauchi",
+   "title": "'Bai kamata ɗan Najeriya ya rasa ransa a neman tallafin abinci ba'",
    "url": "https://www.bbc.co.uk/hausa/live/c6e332kxzd0kt?at_medium=RSS&at_campaign=rss",
    "content": "Wannan shafi ne da ke kawo muku labaran labaran abubuwan da ke faruwa a Najeriya da sauran sassan duniya, Asabar 26/12/2026",
    "published_date": "",
    "score": 0.6
   },
   {
-   "title": "Akwatin gawa da masu ƙaho cikin al'adun Kirsimeti masu ban mamaki",
+   "title": "Wasu al'adun Kirsimeti da za su ba ku mamaki",
    "url": "https://www.bbc.com/hausa/articles/cmdxxzg37w5go?at_medium=RSS&at_campaign=rss",
    "content": "Wasu daga cikinsu na da ban mamaki, wasu na da kyau, wasu kuma na cike da hayaniya da hargitsi, yayin da wasu ma kan iya ba da tsoro.",
    "published_date": "Sat, 26 Dec 2026 16:05:55 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Sinadaran bitamin uku da ke taimakawa wajen rage tsufa",
-   "url": "https://www.bbc.com/hausa/articles/c5y447w43203o?at_medium=RSS&at_campaign=rss",
-   "content": "Duk da cewa mayukan shafawa na iya rage bayyanar alamomin tsufa a wuraren da aka shafa su, ba lallai ne su iya yaƙi da tsufan da ke faruwa a cikin jiki ba. Su kuwa bitamin, suna aiki ne daga cikin jiki, wanda hakan ke taimakawa wajen inganta lafiyar jiki daga ciki.",
-   "published_date": "Sat, 26 Dec 2026 13:49:55 GMT",
    "score": 0.6
   },
   {
@@ -27,6 +20,13 @@
    "url": "https://www.bbc.com/hausa/articles/c9vggl6v05g3o?at_medium=RSS&at_campaign=rss",
    "content": "Najeriya, wadda ke da jihohi 36 da Babban Birnin Tarayya Abuja, na da tsarin zaɓen shugaban ƙasa da ba wai kawai yawan ƙuri'un da ɗan takara ya samu a faɗin ƙasar ne ke da muhimmanci ba, har ma da yadda ƙuri'un suka bazu a tsakanin jihohin ƙasar.",
    "published_date": "Sat, 26 Dec 2026 03:59:41 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Sinadaran bitamin uku da ke taimakawa wajen rage tsufa",
+   "url": "https://www.bbc.com/hausa/articles/c5y447w43203o?at_medium=RSS&at_campaign=rss",
+   "content": "Duk da cewa mayukan shafawa na iya rage bayyanar alamomin tsufa a wuraren da aka shafa su, ba lallai ne su iya yaƙi da tsufan da ke faruwa a cikin jiki ba. Su kuwa bitamin, suna aiki ne daga cikin jiki, wanda hakan ke taimakawa wajen inganta lafiyar jiki daga ciki.",
+   "published_date": "Sat, 26 Dec 2026 13:49:55 GMT",
    "score": 0.6
   },
   {
