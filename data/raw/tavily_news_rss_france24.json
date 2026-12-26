@@ -2,6 +2,20 @@
  "success": true,
  "results": [
   {
+   "title": "Boko Haram attack kills more than 50 Chadian soldiers",
+   "url": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers",
+   "content": "A Boko Haram attack on a Chadian military patrol in the Lake Chad region killed 56 soldiers and wounded 145, the army said on Friday. Army spokesman General Chanane Issakha Acheikh said more than 200 of the group’s militants had been killed in the fighting.",
+   "published_date": "Sat, 26 Dec 2026 07:15:13 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Ukraine war live: Russian missiles strike Kyiv as Christmas truce ends",
+   "url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
+   "content": "Russian ballistic missiles struck Kyiv about an hour after the 48-hour Christmas ceasefire expired on Friday night. Explosions rocked the Ukrainian capital and residents were urged to take shelter, Kyiv Mayor Vitali Klitschko said. Follow our liveblog for the latest developments.",
+   "published_date": "Sat, 26 Dec 2026 06:05:34 GMT",
+   "score": 0.6
+  },
+  {
    "title": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
    "url": "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban",
    "content": "Qatari broadcaster Al Jazeera \"strongly condemned\" Islamabad's decision to stop its operations in the country on Friday, describing the ban as undermining \"the independence of journalism\". Pakistan's information ministry, for its part, said the network had failed to submit necessary documentation and meet the requirements to continue operating in the country and pointed to Al Jazeera's coverage of a deadly attack on a mining project earlier this month.",
@@ -153,20 +167,6 @@
    "url": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary",
    "content": "US President Donald Trump said Thursday he would decide in the \"next couple of weeks\" whether to launch military operations against Cuba.",
    "published_date": "Thu, 24 Dec 2026 21:29:40 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
-   "url": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides",
-   "content": "A temporary US-brokered Christmas truce on Thursday was largely holding between Kyiv and Moscow, despite each accusing the other of violations along the front line. The 48-hour ceasefire is the first of three planned around the holidays, but negotiations to end the war remain deadlocked.",
-   "published_date": "Thu, 24 Dec 2026 19:54:09 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "France to get accelerated access to pancreatic cancer treatment Rasonque",
-   "url": "https://www.france24.com/en/health/20261224-france-accelerated-access-to-pancreatic-cancer-treatment-rasonque",
-   "content": "US startup Revolution Medicines has agreed to speed up access in France to the pancreatic cancer treatment Rasonque, President Emmanuel Macron said Thursday. The drug, which marked the first significant breakthrough against pancreatic cancer in decades, could be available in the country as early as January.",
-   "published_date": "Thu, 24 Dec 2026 18:59:47 GMT",
    "score": 0.6
   }
  ],

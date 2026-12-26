@@ -2,6 +2,27 @@
  "success": true,
  "results": [
   {
+   "title": "Russian missiles target Kyiv after Christmas truce ends",
+   "url": "https://www.rapporteur.com/news/russian-missiles-target-kyiv-after-christmas-truce-ends/",
+   "content": "Russia had rejected Ukrainian and European calls for the truce to be extended",
+   "published_date": "Sat, 26 Dec 2026 07:23:02 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Spain’s next right-wing government faces Morocco test",
+   "url": "https://www.rapporteur.com/news/spains-next-right-wing-government-faces-morocco-test/",
+   "content": "The People's Party is looking for a 'reset' in relations with Spain's north African neighbour",
+   "published_date": "Sat, 26 Dec 2026 07:00:40 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Holiday hazard: Is the EU really cleaning up online marketplaces?",
+   "url": "https://www.rapporteur.com/news/holiday-hazard-is-the-eu-cleaning-up-online-marketplaces-in-time/",
+   "content": "MEPs, industry and consumer groups warn that new product rules fall short",
+   "published_date": "Sat, 26 Dec 2026 03:00:22 +0000",
+   "score": 0.6
+  },
+  {
    "title": "Finland says downed unmanned object likely Russian missile",
    "url": "https://www.rapporteur.com/news/finland-says-downed-unmanned-object-likely-russian-missile/",
    "content": "A Finnish fighter jet on Wednesday shot down an unmanned flying object in the area between Pihtiputaa and Pyhasalmi in central Finland",
@@ -188,27 +209,6 @@
    "url": "https://www.rapporteur.com/news/a-new-cold-front-europes-energy-system-under-siege/",
    "content": "Grid operators and secret services race to stay ahead of Kremlin-backed hackers and home-grown saboteurs",
    "published_date": "Wed, 23 Dec 2026 03:00:26 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "First new EU pharma rules unpacked for Christmas",
-   "url": "https://www.rapporteur.com/news/first-new-eu-pharma-rules-unpacked-for-christmas/",
-   "content": "Measures to tackle medicine shortages and incentives to develop new antimicrobials are among the first provisions to apply",
-   "published_date": "Wed, 23 Dec 2026 03:00:18 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "EU sends Ukraine €8.4 billion for drones and air defence",
-   "url": "https://www.rapporteur.com/news/eu-sends-ukraine-e8-4-billion-for-drones-and-air-defence/",
-   "content": "The package includes exemptions for US-made equipment, particularly PAC-3 air defence missiles",
-   "published_date": "Tue, 22 Dec 2026 15:22:11 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Merz rejects commission to examine AfD ban",
-   "url": "https://www.rapporteur.com/news/merz-rejects-commission-to-examine-afd-ban/",
-   "content": "The proposal was supported by 12 of Germany’s 16 federal states",
-   "published_date": "Tue, 22 Dec 2026 14:07:17 +0000",
    "score": 0.6
   }
  ],

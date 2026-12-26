@@ -2,13 +2,6 @@
  "success": true,
  "results": [
   {
-   "title": "Mali News | Mali Latest News - NewsNow",
-   "url": "https://www.newsnow.com/ng/World/Africa/Mali",
-   "snippet": "Mali military strike kills 10 civilians: relatives, officials\n\nLatest news on Mali, covering security, politics, humanitarian crisis, JNIM insurgency, Bamako, Timbuktu, and developments in this West African nation. [...] Mali, a landlocked West African nation of approximately 26 million people, faces a complex humanitarian and security crisis. The capital Bamako, home to over 3 million residents, ",
-   "published": "Sat, 19 Dec 2026 19:00:00 GMT",
-   "source": "tavily"
-  },
-  {
    "title": "Mali: military activity, conflict events, and daily brief, 21 Dec 2026 - Conflict Tracker",
    "url": "https://conflict-tracker.com/countries/mali",
    "snippet": "# Mali\n## This week in Mali\nMost reported places Tonka 4 Kidal 2 Gao 2 Dogofri 2\n\n## Executive Summary\n\nMali's Armed Forces (FAMa) said they targeted a group near Tonka, killing at least three militants, and struck a camp near Dogofri, killing at least four militants and setting five nearby shelters on fire, as part of Operation Dougoukoloko1, 2. [...] Survivors and local elected officials accused",
@@ -34,6 +27,13 @@
    "url": "https://www.rfi.fr/fr/afrique/20261220-mali-dix-civils-d-une-m%C3%AAme-famille-tu%C3%A9s-par-un-drone-l-arm%C3%A9e-et-africa-corps-mis-en-cause",
    "snippet": "# Mali: dix civils d'une même famille tués par un drone, l'armée et Africa Corps mis en cause\nDix civils, tous membres d'une même famille, dont un nourrisson de 10 jours, ont été tués samedi 19 décembre par une frappe de drone dans la région de Taoudénit, dans le nord du Mali, alors qu'ils fuyaient vers la frontière mauritanienne. Des rescapés et des élus locaux accusent l'armée malienne et son pa",
    "published": "Sun, 20 Dec 2026 18:25:06 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "Mali News | Mali Latest News - NewsNow",
+   "url": "https://www.newsnow.com/ng/World/Africa/Mali",
+   "snippet": "Burkina Faso, Mali, Niger warn against plots to ‘destabilise’ AES alliance\n\nBurkina Faso, Mali and Niger: Can trade survive the ECOWAS split?\n\nLatest news on Mali, covering security, politics, humanitarian crisis, JNIM insurgency, Bamako, Timbuktu, and developments in this West African nation. [...] Mali, a landlocked West African nation of approximately 26 million people, faces a complex humanita",
+   "published": "Sat, 19 Dec 2026 12:00:00 GMT",
    "source": "tavily"
   },
   {
@@ -65,10 +65,10 @@
    "source": "tavily"
   },
   {
-   "title": "Mali military drone strike kills 10 civilians, including 7 children | Daily Sabah",
-   "url": "https://www.dailysabah.com/world/africa/mali-military-drone-strike-kills-10-civilians-including-7-children",
-   "snippet": "A drone strike carried out by Mali's military near the border with Mauritania killed 10 civilians, including at least four children, on Saturday, according to relatives of the victims, local officials and security sources cited by Agence France-Presse (AFP) on Sunday.\n\nThe attack took place in the northern Taoudenit region, where a local elected official confirmed the death toll and said the milit",
-   "published": "Sun, 20 Dec 2026 16:00:00 GMT",
+   "title": "Mali : actualités en direct",
+   "url": "https://www.ouest-france.fr/monde/mali",
+   "snippet": "Une attaque attribuée à l’État islamique a fait plus de quarante morts civils lundi 19 octobre dans le nord-est du Mali. Elle aurait été menée en représailles d’opérations militaires dans la zone de la part de la j...\n\nPlus de douze ans après le crash du vol d’Air Algérie qui avait causé la mort des 116 personnes dans le nord du Mali, le tribunal de Paris a jugé coupable la compagnie aérienne Swif",
+   "published": "Thu, 24 Dec 2026 00:00:00 GMT",
    "source": "tavily"
   }
  ],

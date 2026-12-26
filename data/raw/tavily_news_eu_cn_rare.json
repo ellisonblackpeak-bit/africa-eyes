@@ -2,8 +2,8 @@
  "success": true,
  "results": [
   {
-   "title": "Europe got tough on China in 2026. But is it ready to pay the price? - Yahoo News Singapore",
-   "url": "https://sg.news.yahoo.com/europe-got-tough-china-2026-060647275.html",
+   "title": "Europe got tough on China in 2026. But is it ready to pay the price?",
+   "url": "https://www.yahoo.com/news/world/articles/europe-got-tough-china-2026-060647430.html",
    "snippet": "# Europe got tough on China in 2026. But is it ready to pay the price?\n## China's rare earths trump card\nChina holds considerable leverage over Europe through its dominance of the production and processing of rare earths, essential to the EU's green technology, defence and digital industries. In 2025, Beijing had already demonstrated its ability to weaponise this dependency by restricting access t",
    "published": "Mon, 21 Dec 2026 06:06:47 GMT",
    "source": "tavily"
@@ -13,13 +13,6 @@
    "url": "https://www.euronews.com/2026/12/21/europe-got-tough-on-china-in-2026-but-is-it-ready-to-pay-the-price",
    "snippet": "# China's rare earths trump card\nChina holds considerable leverage over Europe through its dominance of the production and processing of rare earths, essential to the EU’s green technology, defence and digital industries. In 2025, Beijing had already demonstrated its ability to weaponise this dependency by restricting access to the strategic minerals amid its trade war with the US.\n\nThroughout 202",
    "published": "Mon, 21 Dec 2026 06:06:47 GMT",
-   "source": "tavily"
-  },
-  {
-   "title": "Dec 19, 2026 · Supply Chain & Manufacturing Daily Digest | Swil-News",
-   "url": "https://news.supwil.com/en/news/supply-chain/2026-12-19",
-   "snippet": "# Dec 19, 2026 · Supply Chain & Manufacturing Daily Digest\n## I. Chips & Critical Materials\nCommentary:\n\nThe bottleneck in China's domestic AI compute push is shifting from logic chips to HBM, and memory supply will set the real ceiling on domestic accelerator output.\n\n### 2. EU Joint Research Centre: About 94% of Rare Earth Magnets Come From China; Prioritise Metallization and Alloy Capacity (Rar",
-   "published": "Sat, 19 Dec 2026 08:00:00 GMT",
    "source": "tavily"
   },
   {
@@ -69,6 +62,13 @@
    "url": "https://x.com/euobs/status/2135696044218286265",
    "snippet": "# EUobserver on X: \"China is considering a ban on rare earth exports in retaliation for a new US law restricting its acc…\"\n- Author: @euobs (EUobserver)\n- Posted: 2026-12-23T11:16:30+00:00\n- In reply to: post by @euobs\n- Views: 55\n- Likes: 1\n- Reposts: 2\n- Replies: 1\n- Quotes: 0\n- Bookmarks: 0\n- Links: \n- Card: China considers rare earth export ban in response to US chip curbs, after warning Europ",
    "published": "Wed, 23 Dec 2026 11:16:30 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "Готов ли ЕС расплачиваться за ужесточение торговой политики в отношении Китая? | Евронью́с",
+   "url": "https://ru.euronews.com/2026/12/21/eu-china-price-of-strong-antidemping-policy",
+   "snippet": "# Козырь Китая: редкоземельные металлы\nКНР обладает значительным рычагом влияния на Европу, благодаря доминированию в добыче и переработке редкоземельных металлов - жизненно важных для зелёных технологий, оборонной и цифровой отраслей ЕС. В 2025 году Пекин продемонстрировал способность использовать эту зависимость как оружие, ограничив доступ к стратегическим минералам на фоне торговой войны с США",
+   "published": "Mon, 21 Dec 2026 08:30:00 GMT",
    "source": "tavily"
   }
  ],

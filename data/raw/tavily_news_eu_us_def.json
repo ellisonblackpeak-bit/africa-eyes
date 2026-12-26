@@ -2,13 +2,6 @@
  "success": true,
  "results": [
   {
-   "title": "US Defense Budget and Spending by Year | GovtBudget",
-   "url": "https://govtbudget.com/us-budget/defense-budget",
-   "snippet": "# US Defense Budget: Spending by Fiscal Year\n## US defense spending beside seven European allies\nUnited States: $1,032.8bn, Germany: $147.0bn, United Kingdom: $110.3bn, France: $79.8bn, Italy: $57.0bn, Poland: $53.1bn, Spain: $41.8bn, Netherlands: $32.9bn.\n\nNATO expects the United States to spend $1.03 trillion in 2026, Germany $147 billion and the United Kingdom $110 billion. These are estimates ",
-   "published": "Wed, 23 Dec 2026 00:00:00 GMT",
-   "source": "tavily"
-  },
-  {
    "title": "America Paid 69% of NATO's Bill in 2014. Now It's 57%. Here's the Ledger",
    "url": "https://www.youtube.com/watch?v=sHpapYg3-1Q",
    "snippet": "# America Paid 69% of NATO's Bill in 2014. Now It's 57%. Here's the Ledger\nOn July 7, 2026, NATO published its annual defence spending estimates. Of about $1.8 trillion in core defence spending, the United States accounts for $1.03 trillion, and Europe plus Canada for $777 billion. In 2014 the U.S. share was about 69%. Now it is about 57% (our calculation from NATO's table). So who pays for NATO? ",
@@ -46,7 +39,7 @@
   {
    "title": "EU Defence Spending by Country | GovtBudget",
    "url": "https://govtbudget.com/eu-budget/defence-spending-by-country",
-   "snippet": "# Defence Spending of the EU Countries\n## What the NATO countries have agreed\nThe NATO figures on this page show core defence only. For 2026 they put Estonia, Greece, Latvia, Lithuania and Poland at 3.5% or more. The United States stands at 3.17% and the United Kingdom at 2.56%.⁠\\",
+   "snippet": "# Defence Spending of the EU Countries\n## What the NATO countries have agreed\nThe NATO figures on this page show core defence only. For 2026 they put Estonia, Greece, Latvia, Lithuania and Poland at 3.5% or more. The United States stands at 3.17% and the United Kingdom at 2.56%.⁠\\ [...] \n- NATO as a whole: It is expected to spend 2.86% of GDP in 2026, about $1,810 billion.⁠\\\n- European members and",
    "published": "Wed, 23 Dec 2026 00:00:00 GMT",
    "source": "tavily"
   },
@@ -65,6 +58,13 @@
    "source": "tavily"
   },
   {
+   "title": "Defending Europe: NATO, Russia, and the Rise of the Far Right | NewsFusion",
+   "url": "https://www.newsfusion.com/news/85900680/defending-europe-nato-russia-and-the-rise-of-the-far-right",
+   "snippet": "# Defending Europe: NATO, Russia, and the Rise of the Far Right\nWhether you call it a “Zeitenwende” or “NATO 3.0,” almost half a decade into a major land war on its Eastern flank, with increasingly alarming “gray zone” attacks on European soil, and with grave doubts about the future of the U.S. military commitment to the continent, European countries are finally spending on their militaries. NATO ",
+   "published": "Sat, 19 Dec 2026 12:00:03 GMT",
+   "source": "tavily"
+  },
+  {
    "title": "Europe must defend itself – but does it have a plan? - The New World",
    "url": "https://www.thenewworld.co.uk/tom-arms-europe-must-defend-itself-but-does-it-have-a-plan",
    "snippet": "# Suggested Reading\n## We’re running out of time to checkmate Putin\nThe Brussels-based Bruegel think tank and the Kiel Institute for the World Economy estimated in February 2025 that defending Europe without America would require an additional 300,000 troops and an extra €250bn in annual European defence expenditure.\n\nThe IISS estimated in May 2025 that replacing American conventional military cap",
@@ -72,17 +72,17 @@
    "source": "tavily"
   },
   {
-   "title": "Defending Europe: NATO, Russia, and the Rise of the Far Right",
-   "url": "https://time.com/article/2026/12/19/defending-europe-nato-russia-and-the-rise-of-the-far-right",
-   "snippet": "Advertisement\n\nWhether you call it a “Zeitenwende” or “NATO 3.0,” almost half a decade into a major land war on its Eastern flank, with increasingly alarming “gray zone” attacks on European soil, and with grave doubts about the future of the U.S. military commitment to the continent, European countries are finally spending on their militaries. [...] \n# Military spending\nNATO soldiers run durring a",
-   "published": "Sat, 19 Dec 2026 12:00:03 GMT",
-   "source": "tavily"
-  },
-  {
    "title": "Defense analysis and commentary | DefenseMatrixLab",
    "url": "https://www.defensematrixlab.com/en/analysis",
    "snippet": "Alliances & Geopolitics NATO in 2026: the 5% spending target, America's changing role, enlargement and the alliance's internal tensions A year after the Hague pledge, NATO spends more than at any time since the Cold War, yet Washington is cutting the forces it commits to Europe. Where the 5% target, the US role, Ukraine's bid and the alliance's rifts stand at the end of 2026. Haci Yusuf ALAGÖZ, Ed",
    "published": "Wed, 23 Dec 2026 00:00:00 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "Défendre l'Europe : l'OTAN, la Russie et la montée de l'extrême droite",
+   "url": "https://www.timefrance.fr/idees/defendre-leurope-lotan-la-russie-et-la-montee-de-lextreme-droite",
+   "snippet": "Que l’on parle de « Zeitenwende » ou d’« OTAN 3.0 », près de cinq ans après le début d’une guerre terrestre majeure sur son flanc oriental, face à des attaques de plus en plus préoccupantes dans la « zone grise » sur le sol européen, et alors que de sérieux doutes pèsent sur l’avenir de l’engagement militaire américain sur le continent, les pays européens investissent enfin dans leurs forces armée",
+   "published": "Wed, 23 Dec 2026 09:13:48 GMT",
    "source": "tavily"
   }
  ],

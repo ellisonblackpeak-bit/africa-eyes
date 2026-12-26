@@ -1,14 +1,20 @@
 [
  {
-  "key": "d354bb00bac1c613",
+  "key": "bf28012f26c8e039",
   "group": "news",
-  "field": "summary",
-  "en": "据 sahel.liveuamap.com 报道：Mali: JNIM beansprucht… – Gao Region, Mali。该来源未开放正文与摘要，点击下方原文可查看完整内容。"
+  "field": "body",
+  "en": "Deji Elumoye in Abuja President Bola Tinubu has approved the inauguration of 11 completed infrastructure projects in the Federal Capital Territory, Abuja. According to a release issued yesterday by presidential spokesperson,"
  },
  {
-  "key": "1ae630d6d804f831",
+  "key": "0be617f72afe9e25",
+  "group": "news",
+  "field": "summary",
+  "en": "Deji Elumoye in Abuja President Bola Tinubu has approved the inauguration of 11 completed infrastructure projects in the Federal Capital Territory, Abuja."
+ },
+ {
+  "key": "a16d7e044527682c",
   "group": "news",
   "field": "title",
-  "en": "Mali: JNIM beansprucht"
+  "en": "Tinubu To Inaugurate 11 FCT Infrastructure Projects Within Two Weeks From Tuesday"
  }
 ]
