@@ -2,6 +2,13 @@
  "success": true,
  "results": [
   {
+   "title": "Saičić elected as Serbia’s president",
+   "url": "https://www.rapporteur.com/news/saicic-elected-as-serbias-president/",
+   "content": "Radomir Saičić will be Serbia's new head of state marking an end to the Aleksandar Vučić era",
+   "published_date": "Sun, 27 Dec 2026 20:33:06 +0000",
+   "score": 0.6
+  },
+  {
    "title": "Lebanon slams ‘dangerous escalation’ after Israeli strike kills Hezbollah commander",
    "url": "https://www.rapporteur.com/news/lebanon-slams-dangerous-escalation-after-israeli-strike-kills-hezbollah-commander/",
    "content": "Iran condemned the killing of Abu Issa as a 'terrorist act'",
@@ -202,13 +209,6 @@
    "url": "https://www.rapporteur.com/news/greek-pms-nephew-arrested-after-refusing-to-testify-in-spyware-case/",
    "content": "Three-quarters of Kyriakos Mitsotakis' supporters consider the case to be serious",
    "published_date": "Wed, 23 Dec 2026 11:32:48 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "EU food safety watchdog reaffirms Bovaer’s safety",
-   "url": "https://www.rapporteur.com/news/eu-food-safety-watchdog-reaffirms-bovaers-safety/",
-   "content": "Danish farmers claim the feed additive is linked to cow deaths",
-   "published_date": "Wed, 23 Dec 2026 11:15:11 +0000",
    "score": 0.6
   }
  ],
