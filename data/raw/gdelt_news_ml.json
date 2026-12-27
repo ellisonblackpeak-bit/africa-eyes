@@ -1,0 +1,44 @@
+{
+ "success": true,
+ "results": [
+  {
+   "title": "Formation professionnelle : le Mali rejoint un cadre mondial de normes",
+   "url": "https://malijet.com/education_et_formation_au_mali/313431-formation-professionnelle-le-mali-rejoint-un-cadre-mondial.html",
+   "content": "",
+   "published_date": "2026-12-25T10:15:00Z",
+   "score": 0.5
+  },
+  {
+   "title": "Mali : les militaires auront droit à une indemnité de départ à la retraite",
+   "url": "https://malijet.com/actualite_de_la_nation_malienne/313429-mali-les-militaires-auront-droit-a-une-indemnite-de-depart.html",
+   "content": "",
+   "published_date": "2026-12-25T10:15:00Z",
+   "score": 0.5
+  },
+  {
+   "title": "Discours à loccasion de la cérémonie de graduation cumulée des 5e et 6e promotions de la Licence Journalisme de lESJSC , le samedi 26 décembre 2026 , à 9h30 , au CICB . ",
+   "url": "https://malijet.com/a_la_une_du_mali/313450-discours-a-loccasion-de-la-ceremonie-de-graduation-cumulee.html",
+   "content": "",
+   "published_date": "2026-12-27T14:45:00Z",
+   "score": 0.5
+  },
+  {
+   "title": "PMU Mali :: LE PARI MUTUEL URBAIN DU MALI",
+   "url": "https://pmu.malijet.com/detail-du-programme-du-27_12_2026-2688.html",
+   "content": "",
+   "published_date": "2026-12-27T02:00:00Z",
+   "score": 0.5
+  }
+ ],
+ "engine": "gdelt",
+ "_tag": "ml",
+ "_query": "Mali OR Bamako OR jihadist OR orpaillage",
+ "_domains": [
+  "malijet.com",
+  "maliweb.net",
+  "reuters.com",
+  "africanews.com",
+  "allafrica.com"
+ ],
+ "_days": 3
+}

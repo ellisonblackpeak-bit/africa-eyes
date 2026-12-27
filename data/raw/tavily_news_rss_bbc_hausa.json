@@ -2,17 +2,24 @@
  "success": true,
  "results": [
   {
+   "title": "An kama mutum sama da 100 kan zanga-zangar adawa da gwamnatin Isra'ila",
+   "url": "https://www.bbc.co.uk/hausa/live/cm755zllklrpt?at_medium=RSS&at_campaign=rss",
+   "content": "Wannan shafi ne da ke kawo muku labaran labaran abubuwan da ke faruwa a Najeriya da sauran sassan duniya, Lahadi 27/12/2026",
+   "published_date": "",
+   "score": 0.6
+  },
+  {
+   "title": "Lokuta 6 da aka yi munanan turmutsitsi a wajen rabon tallafi a Najeriya",
+   "url": "https://www.bbc.com/hausa/articles/c34ggx9pqp4xo?at_medium=RSS&at_campaign=rss",
+   "content": "A wannan maƙala, za mu duba wasu lokuta biyar da aka samu turmutsitsi da ya ɗaga hankalin ƴan Najeriya.",
+   "published_date": "Sun, 27 Dec 2026 15:58:58 GMT",
+   "score": 0.6
+  },
+  {
    "title": "Zaghawa: 'Ƙabilar da tarihi ya nuna ta mulki yankin Kanem a ƙarni na 9'",
    "url": "https://www.bbc.com/hausa/articles/cme88nnpp51jo?at_medium=RSS&at_campaign=rss",
    "content": "Farfesan ya ce Zaghawa sun kasance makiyaya masu kiwon raƙuma, waɗanda suka san hanyoyin hamadar Sahara da wuraren samun ruwa.",
    "published_date": "Sun, 27 Dec 2026 10:33:23 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Za ci gaba da kai wa maƙiyanmu hare-hare ba ƙaƙƙautawa - Isra'ila",
-   "url": "https://www.bbc.co.uk/hausa/live/cm755zllklrpt?at_medium=RSS&at_campaign=rss",
-   "content": "Wannan shafi ne da ke kawo muku labaran labaran abubuwan da ke faruwa a Najeriya da sauran sassan duniya, Lahadi 27/12/2026",
-   "published_date": "",
    "score": 0.6
   },
   {
@@ -23,7 +30,7 @@
    "score": 0.6
   },
   {
-   "title": "Ina zamani ya kai bukukuwa Hausawa na gargajiya?",
+   "title": "Ina zamani ya kai bukukuwan Hausawa na gargajiya?",
    "url": "https://www.bbc.com/hausa/articles/ckd7111rl83do?at_medium=RSS&at_campaign=rss",
    "content": "Masana tarihi sun kwatanta al'ada da yadda rayuwar ɗan Adam ta ke, al'adun gargajiya na da lokaci kuma sannu a hankali sai su ƙare watau su ɓace amma shigowar addinin Musulunci da Ilimin Zamani sun haifar da ɓacewar bukukuwan gargajiya na Hausawa.",
    "published_date": "Sun, 27 Dec 2026 04:05:31 GMT",
@@ -55,13 +62,6 @@
    "url": "https://www.bbc.com/hausa/articles/c9vggl6v05g3o?at_medium=RSS&at_campaign=rss",
    "content": "Najeriya, wadda ke da jihohi 36 da Babban Birnin Tarayya Abuja, na da tsarin zaɓen shugaban ƙasa da ba wai kawai yawan ƙuri'un da ɗan takara ya samu a faɗin ƙasar ne ke da muhimmanci ba, har ma da yadda ƙuri'un suka bazu a tsakanin jihohin ƙasar.",
    "published_date": "Sat, 26 Dec 2026 03:59:41 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Sinadaran bitamin uku da ke taimakawa wajen rage tsufa",
-   "url": "https://www.bbc.com/hausa/articles/c5y447w43203o?at_medium=RSS&at_campaign=rss",
-   "content": "Duk da cewa mayukan shafawa na iya rage bayyanar alamomin tsufa a wuraren da aka shafa su, ba lallai ne su iya yaƙi da tsufan da ke faruwa a cikin jiki ba. Su kuwa bitamin, suna aiki ne daga cikin jiki, wanda hakan ke taimakawa wajen inganta lafiyar jiki daga ciki.",
-   "published_date": "Sat, 26 Dec 2026 13:49:55 GMT",
    "score": 0.6
   },
   {
@@ -104,6 +104,13 @@
    "url": "https://www.bbc.com/hausa/articles/cq8eekwrw84lo?at_medium=RSS&at_campaign=rss",
    "content": "Kocin Manchester United, Mauricio Pochettino, na matsa ƙaimi a yunƙurin ɗaukar Darwin Nunez; yayin da Liverpool ke sa ido kan Lamine Camara.",
    "published_date": "Thu, 24 Dec 2026 03:55:47 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Sinadaran bitamin uku da ke taimakawa wajen rage tsufa",
+   "url": "https://www.bbc.com/hausa/articles/c5y447w43203o?at_medium=RSS&at_campaign=rss",
+   "content": "Duk da cewa mayukan shafawa na iya rage bayyanar alamomin tsufa a wuraren da aka shafa su, ba lallai ne su iya yaƙi da tsufan da ke faruwa a cikin jiki ba. Su kuwa bitamin, suna aiki ne daga cikin jiki, wanda hakan ke taimakawa wajen inganta lafiyar jiki daga ciki.",
+   "published_date": "Sat, 26 Dec 2026 13:49:55 GMT",
    "score": 0.6
   },
   {
@@ -202,13 +209,6 @@
    "url": "https://www.bbc.com/hausa/articles/cm3wwq6q4z5no?at_medium=RSS&at_campaign=rss",
    "content": "Kotun ɗaukaka ƙara da ke Abuja, babban birnin Najeriya, ta tabbatar da hukuncin babbar kotun tarayya da ta ayyana shugabancin riƙon ƙwarya na jam'iyyar ADC ƙarƙashin jagorancin Sanata David Mark a matsayin wanda bai halatta ba.",
    "published_date": "Wed, 23 Dec 2026 17:55:16 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Yadda aka horas da karnukan soji don kai wa abokan gaba hari",
-   "url": "https://www.bbc.com/hausa/articles/cm2kkdlvpylko?at_medium=RSS&at_campaign=rss",
-   "content": "A lokacin yaƙin duniya na ɗaya ne aka fara amfani da tankunan yaƙi, waɗanda suka zama ɗaya daga cikin muhimman makaman yaƙi. Duk da cewa an fara amfani da su ne a ƙarshen yaƙin, an fahimci irin ƙarfin da suke da shi.",
-   "published_date": "Thu, 24 Dec 2026 03:56:05 GMT",
    "score": 0.6
   }
  ],

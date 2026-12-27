@@ -2,10 +2,24 @@
  "success": true,
  "results": [
   {
+   "title": "China's BYD Overtakes Hyundai, Then Kia in the EU, Set to Neutralize Tariff Barriers Next Year - English News1",
+   "url": "https://www.news1.kr/en/industry/1000023707",
+   "snippet": "After the EU imposed steep tariffs on Chinese-made battery electric vehicles (BEVs), BYD expanded sales of plug-in hybrid vehicles (PHEVs), which are excluded from those duties. The company also plans to start building electric vehicles in Hungary next year, which would neutralize the tariff barrier. Next year is expected to be tougher for both Hyundai Motor and Kia.\n\nBYD, 6,000 vehicles behind Ki",
+   "published": "Wed, 23 Dec 2026 22:35:07 GMT",
+   "source": "tavily"
+  },
+  {
    "title": "China’s PHEV exports to EU surge 486% ahead of quotas - Read Qatar Tribune on the go for unrivalled news coverage",
    "url": "https://www.qatar-tribune.com/article/271016/business/chinas-phev-exports-to-eu-surge-486-ahead-of-quotas",
    "snippet": "The latest restrictions follow years of trade friction between Beijing and Brussels over China’s rapidly expanding automotive industry.\n\nIn October 2024, the EU imposed additional tariffs of up to 35.3 per cent on Chinese-made battery electric vehicles (EVs) for five years, on top of an existing 10 per cent import duty, after concluding that Chinese manufacturers benefited from unfair subsidies th",
    "published": "Tue, 22 Dec 2026 21:29:00 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "BYD Overtakes Hyundai Motor and Kia in Monthly European Sales for First Time; Hungary Plant Launch Next Year Could Undermine Tariff Barriers — BigGo Finance",
+   "url": "https://finance.biggo.com/news/9c947b3f-ba70-4e40-af02-01042a95713c",
+   "snippet": "It was the first time BYD has beaten both South Korean automakers on a monthly basis since entering the European market. With its Hungary plant set to begin full operations next year — allowing it to sidestep the EU's tariffs on Chinese-made EVs — the operating environment for Hyundai Motor and Kia in Europe is expected to grow even tougher. [...] BYD's European surge is tied to a strategy that wo",
+   "published": "Wed, 23 Dec 2026 23:05:22 GMT",
    "source": "tavily"
   },
   {
@@ -16,10 +30,10 @@
    "source": "tavily"
   },
   {
-   "title": "UK to dodge Brexit EU electric car tariffs…for now | Auto Express",
-   "url": "https://www.autoexpress.co.uk/news/371259/uk-dodge-brexit-eu-electric-car-tariffsfor-now",
-   "snippet": "# UK to dodge Brexit EU electric car tariffs…for now\nThe EU currently imposes a baseline 10 per cent tariff on all Chinese-branded models, with some makers such as BYD, Chery and MG’s SAIC parent company receiving a further 20 to 30 per cent. In contrast, the UK imposes no surplus tariffs, allowing many of China’s often state-supported companies to bring over cars at prices that local companies ca",
-   "published": "Tue, 22 Dec 2026 16:19:14 GMT",
+   "title": "The Real Threat of Chinese Car Dominance | Chris Miller",
+   "url": "https://www.foreignaffairs.com/china/real-threat-chinese-car-dominance",
+   "snippet": "# ZERO TO SIXTY\nIn 2024, the European Union imposed manufacturer-specific duties of up to 35 percent on Chinese-made electric vehicles on top of its standard ten percent tariff on cars. More recently, the EU struck a deal with China to limit imports of hybrids, which Brussels says will cut shipments by more than half. Even some emerging markets have made similar moves.",
+   "published": "Thu, 24 Dec 2026 09:00:00 GMT",
    "source": "tavily"
   },
   {
@@ -37,24 +51,10 @@
    "source": "tavily"
   },
   {
-   "title": "BYD beats Kia in the EU before the cap on Chinese hybrids",
-   "url": "https://www.autonext.co/news/byd-outsells-kia-eu-chinese-hybrid-cap",
-   "snippet": "# BYD passes Kia in the EU as Chinese brands double their European sales\n## Plug-in hybrids made up more than half of the 160,311 Chinese-brand sales\nImport duties treat the two drivetrains differently: a plug-in hybrid from China pays the EU's standard 10 percent tariff, while an electric BYD carries an extra 17 percent countervailing duty on top. Electric cars were the slower side of the month, ",
-   "published": "Tue, 22 Dec 2026 00:00:00 GMT",
-   "source": "tavily"
-  },
-  {
-   "title": "Electric vehicle demand shows resilience! European car sales grow for 10th consecutive month as Chinese automakers accelerate market share gains",
-   "url": "https://www.moomoo.com/news/post/1008256303/electric-vehicle-demand-shows-resilience-european-car-sales-grow-for",
-   "snippet": "Notably, the EU previously imposed additional tariffs of up to 35% on Chinese-made battery electric vehicles, prompting some Chinese automakers to increase exports of hybrid models. Now, as the EU further restricts imports of hybrid vehicles, Chinese automakers may shift more resources toward battery electric vehicles and accelerate the establishment of local production facilities in Europe to mit",
-   "published": "Tue, 22 Dec 2026 06:23:59 GMT",
-   "source": "tavily"
-  },
-  {
-   "title": "BYD's Hungary EV Plant Delayed to 2027! 300,000-Unit Capacity & EU Tariff Strategy (2026)",
-   "url": "https://custommapposter.com/article/byd-s-hungary-ev-plant-delayed-to-2027-300-000-unit-capacity-eu-tariff-strategy/14072",
-   "snippet": "# BYD's Szeged EV Plant in Hungary Targets 2027 Start With 300,000-Unit Capacity Goal\n## Building a Full-Process EU Base Amid Tariffs\nLocal EU manufacturing also addresses trade barriers. Starting in October 2024, the EU introduced a five-year additional anti-subsidy tariff policy on battery electric vehicles imported from China, subjecting BYD to an extra 17.0% tariff on top of the existing 10% d",
-   "published": "Sun, 20 Dec 2026 21:01:46 GMT",
+   "title": "BYD's Hungary EV Plant Delayed to 2027: 300,000-Car Capacity & EU Tariff Strategy Explained (2026)",
+   "url": "https://custommapposter.com/article/byd-s-hungary-ev-plant-delayed-to-2027-300-000-car-capacity-eu-tariff-strategy-explained/14059",
+   "snippet": "# BYD Plans to Begin Production at Szeged EV Plant in 2027 Amid EU Tariffs and Regulatory Checks\n## Broader Footprint in Hungary and EU Tariff Context\nThe passenger EV factory in Szeged builds on an earlier timeline and sits alongside wider industrial activity in Hungary:\n- EU tariff pressure: Local EU manufacturing helps address trade barriers on battery electric vehicles (BEVs) imported from Chi",
+   "published": "Sun, 27 Dec 2026 15:58:26 GMT",
    "source": "tavily"
   },
   {
