@@ -2,6 +2,34 @@
  "success": true,
  "results": [
   {
+   "title": "Crisis-hit OSCE reaches leadership deal",
+   "url": "https://www.rapporteur.com/news/crisis-hit-osce-reaches-leadership-deal/",
+   "content": "Norway would lead the organisation in 2027, followed by Azerbaijan, Austria and Armenia",
+   "published_date": "Sun, 27 Dec 2026 11:40:59 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Serbia votes for president with student-backed candidate set to win",
+   "url": "https://www.rapporteur.com/news/serbia-votes-for-president-with-student-backed-candidate-set-to-win/",
+   "content": "Hopes of a rapprochement with the EU remain uncertain despite the Student List's rise to power",
+   "published_date": "Sun, 27 Dec 2026 06:00:16 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "INTERVIEW: Why Europeans need to be part of EU budget decisions",
+   "url": "https://www.rapporteur.com/news/interview-why-europeans-need-to-be-part-of-eu-budget-decisions/",
+   "content": "Capitals made very little progress in consulting the public for the next EU budget",
+   "published_date": "Sun, 27 Dec 2026 05:00:41 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Robots are coming for Europe’s factory workers’ know-how",
+   "url": "https://www.rapporteur.com/news/robots-are-coming-for-europes-factory-workers-know-how/",
+   "content": "The EU's advisor on industrial AI sees robots as the 'next frontier' but before bots can power up productivity they need to be trained",
+   "published_date": "Sun, 27 Dec 2026 03:00:33 +0000",
+   "score": 0.6
+  },
+  {
    "title": "Thousands without heating in Kyiv as Russia resumes strikes",
    "url": "https://www.rapporteur.com/news/russian-missiles-target-kyiv-after-christmas-truce-ends/",
    "content": "Moscow resumed missile strikes less than an hour after the US-brokered Christmas ceasefire expired, Zelensky said",
@@ -181,34 +209,6 @@
    "url": "https://www.rapporteur.com/news/zelenskyy-slams-russian-attacks-hours-before-christmas-ceasefire/",
    "content": "The attack occurred hours before the first of three ceasefires comes into effect",
    "published_date": "Wed, 23 Dec 2026 11:12:51 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Patient sues French ministers to access life-extending drug",
-   "url": "https://www.rapporteur.com/news/patient-sues-french-ministers-to-access-life-extending-drug/",
-   "content": "Drugmaker Revolution Medicines submitted an application for a standard reimbursement procedure in France",
-   "published_date": "Wed, 23 Dec 2026 09:28:23 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "France extends ban on pesticide-tainted food imports",
-   "url": "https://www.rapporteur.com/news/france-extends-ban-on-pesticide-tainted-food-imports/",
-   "content": "Brussels faces mounting pressure from trading partners over plans for bloc-wide restrictions",
-   "published_date": "Wed, 23 Dec 2026 03:00:52 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Russia’s shadow army is Europe’s next security problem",
-   "url": "https://www.rapporteur.com/opinion/russias-shadow-army-is-europes-next-security-problem/",
-   "content": "Europe must prepare for the risks of a militarised, criminalised and traumatised Russia",
-   "published_date": "Wed, 23 Dec 2026 03:00:40 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "A new cold front: Europe’s energy system under siege",
-   "url": "https://www.rapporteur.com/news/a-new-cold-front-europes-energy-system-under-siege/",
-   "content": "Grid operators and secret services race to stay ahead of Kremlin-backed hackers and home-grown saboteurs",
-   "published_date": "Wed, 23 Dec 2026 03:00:26 +0000",
    "score": 0.6
   }
  ],
