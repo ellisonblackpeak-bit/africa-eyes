@@ -2,17 +2,17 @@
  "success": true,
  "results": [
   {
-   "title": "Informationsreisen | Veranstaltungen | Ausschüsse | Europäisches Parlament",
-   "url": "https://www.europarl.europa.eu/committees/de/events/events-missions",
-   "snippet": "# Informationsreisen\nA delegation from the European Parliament's Committee on Security and Defence (SEDE), led by the Chair Marie-Agnes Strack-Zimmermann, visited Japan from 27 to 30 October 2026. This was SEDE's first mission to Japan following the conclusion of the EU-Japan Security and Defence Partnership (SDP) in November 2024. The purpose of the mission was to take stock of its implementation",
-   "published": "Sun, 20 Dec 2026 00:00:00 GMT",
-   "source": "tavily"
-  },
-  {
    "title": "New article on Japan-EU security relations | Centre for East and South-East Asian Studies",
    "url": "https://www.ace.lu.se/article/new-article-japan-eu-security-relations",
    "snippet": "In November 2024, the European Union and Japan expanded on their 2018 agreements with a new security and defence partnership. While it promises greater cooperation, the agreement remains largely exploratory and vague, lagging behind the rapid pace of global geopolitical shifts. [...] Shared concerns over rising authoritarian powers and threats to the rules-based order underpin the partnership, but",
    "published": "Mon, 21 Dec 2026 07:58:00 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "EU Expands Maritime Security Cooperation With India and Japan",
+   "url": "https://www.nepalaaja.com/posts/eu-expands-maritime-security-cooperation-india-japan",
+   "snippet": "The European Union (EU) has stepped up efforts to strengthen its naval ties with India and Japan, aiming to expand maritime security cooperation in the Indian Ocean and the Indo-Pacific region. The bloc is widening strategic collaboration with Asian partners in response to the need for secure sea lanes, freedom of navigation, and growing regional challenges. [...] \n# Discussions With Japan\nMeanwhi",
+   "published": "Fri, 25 Dec 2026 06:16:00 GMT",
    "source": "tavily"
   },
   {
@@ -23,17 +23,17 @@
    "source": "tavily"
   },
   {
+   "title": "Japan's $410bn defence overhaul wins US and European support as China and Russia object - Yahoo News Singapore",
+   "url": "https://sg.news.yahoo.com/japans-410bn-defence-overhaul-wins-160123858.html",
+   "snippet": "# Japan's $410bn defence overhaul wins US and European support as China and Russia object\nJapan has approved a major security overhaul, with plans to spend 66.3 trillion yen ($410 billion) on defence over the next five years. But China, Russia and North Korea have reacted adversely to Japan's moves.\n\nPrime Minister Sanae Takaichi's cabinet approved amendments to three key security policy papers on",
+   "published": "Sun, 20 Dec 2026 16:31:14 GMT",
+   "source": "tavily"
+  },
+  {
    "title": "Japão aprova revisão da defesa de 410 mil milhões: EUA e Europa apoiam, China e Rússia contestam | Euronews",
    "url": "https://pt.euronews.com/2026/12/20/japao-aprova-revisao-da-defesa-de-410-mil-milhoes-eua-e-europa-apoiam-china-e-russia-conte",
    "snippet": "# Apoio dos EUA e aliados europeus\nO ministro britânico para a Prontidão e Indústria de Defesa, Luke Pollard, também saudou a abordagem do Japão, sublinhando o aumento das ligações entre as questões de segurança europeias e indo-pacíficas.\n\nA chefe da missão diplomática da Alemanha no Japão, Petra Sigmund, expressou apoio às alterações. Disse que o Japão, tal como a Alemanha, procura reforçar as c",
    "published": "Sun, 20 Dec 2026 19:59:48 GMT",
-   "source": "tavily"
-  },
-  {
-   "title": "Japan's $410bn defence overhaul wins US and European support as China and Russia object - AOL",
-   "url": "https://www.aol.com/articles/japans-410bn-defence-overhaul-wins-160123000.html",
-   "snippet": "# Japan's $410bn defence overhaul wins US and European support as China and Russia object\nEuronews\n\nJapan has approved a major security overhaul, with plans to spend 66.3 trillion yen ($410 billion) on defence over the next five years. But China, Russia and North Korea have reacted adversely to Japan’s moves. [...] \n## Backed by US and European allies\nAdvertisement\n\n“China strongly deplores and fi",
-   "published": "Sun, 20 Dec 2026 16:01:23 GMT",
    "source": "tavily"
   },
   {
@@ -44,10 +44,24 @@
    "source": "tavily"
   },
   {
-   "title": "Germany’s GCAP ambitions test Japan’s fighter deadline - The Japan Times",
-   "url": "https://www.japantimes.co.jp/commentary/2026/12/22/japan/germany-gcap-ambitions-test-japan",
-   "snippet": "A new partner could strengthen Europe’s next-generation fighter aircraft program. But for Japan, expanding the partnership could mean waiting longer for the aircraft it urgently needs by 2035. [...] The Global Combat Air Program is currently a trilateral initiative uniting Japan, the United Kingdom and Italy. Conceived in December 2022 through the merger of the U.K.-Italian Tempest project and Jap",
-   "published": "Tue, 22 Dec 2026 17:40:00 GMT",
+   "title": "Weak Yen, Soaring Prices: Why Is Takaichi Pouring $3.5 Billion into Ukraine—and Who Will Pay for It? - China Beyond the Wall",
+   "url": "https://chinabeyondthewall.org/weak-yen-soaring-prices-why-is-takaichi-pouring-3-5-billion-into-ukraine-and-who-will-pay-for-it",
+   "snippet": "##### II. Pressured on Three Fronts, Japan Sees the EU as a Key Strategic Partner\n\nThe Takaichi government’s eagerness to step up support for Ukraine is closely linked to the diplomatic pressures Japan faces on several fronts. Its relations with the United States, China and Russia are all marked by significant uncertainties.\n\nThe US alliance: security guarantees are becoming less certain. US forei",
+   "published": "Mon, 21 Dec 2026 18:29:26 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "Japan's $410bn defence overhaul wins US and European support as China and Russia object - AOL",
+   "url": "https://www.aol.com/articles/japans-410bn-defence-overhaul-wins-160123000.html",
+   "snippet": "# Japan's $410bn defence overhaul wins US and European support as China and Russia object\nEuronews\n\nJapan has approved a major security overhaul, with plans to spend 66.3 trillion yen ($410 billion) on defence over the next five years. But China, Russia and North Korea have reacted adversely to Japan’s moves. [...] \n## Backed by US and European allies\nAdvertisement\n\n“China strongly deplores and fi",
+   "published": "Sun, 20 Dec 2026 16:01:23 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "Five takeaways from Japan’s new defense documents - The Japan Times",
+   "url": "https://www.japantimes.co.jp/news/2026/12/21/japan/politics/defense-documents-five-takeaways",
+   "snippet": "Other named partners include India, Southeast Asian nations, Pacific Islands countries, Canada, New Zealand, as well as various members of the European Union and NATO.\n\nThis broader engagement does not diminish the central importance of the United States in Japan’s defense designs. The documents repeatedly reaffirm the Japan-U.S. alliance as indispensable to Japan’s security and regional stability",
+   "published": "Mon, 21 Dec 2026 10:48:00 GMT",
    "source": "tavily"
   },
   {
@@ -55,20 +69,6 @@
    "url": "https://www.facebook.com/newsoriaeng/posts/japans-410bn-defence-overhaul-wins-us-eu-support-china-russia-object-japan-has-a/122214316556906322",
    "snippet": "# Newsoria on Facebook: \"🚀 Japan's 410bn defence overhaul wins US EU support, China Russia object Japan has approved a major …\"\n\n🚀 Japan's 410bn defence overhaul wins US  EU support, China  Russia object\n\nJapan has approved a major security overhaul, with plans to spend 66.3 trillion yen ($410 billion) on defence over the next five years. But China, Russia and North Korea have reacted adversely to",
    "published": "Mon, 21 Dec 2026 09:45:02 GMT",
-   "source": "tavily"
-  },
-  {
-   "title": "Япония утвердила оборонный план на 410 млрд долларов. Соседи недовольны | Евронью́с",
-   "url": "https://ru.euronews.com/2026/12/20/japan-defence-expences",
-   "snippet": "# Поддержка со стороны США и европейских союзников\nВ Вашингтоне заявили, что увеличение оборонных расходов укрепит возможности обеих стран предотвращать и отражать потенциальные угрозы безопасности в регионе, и подтвердили поддержку обороны Японии.\n\nВеликобритания также приветствовала обновлённый подход Японии к вопросам безопасности. [...] Посол Германии в Японии Петра Зигмунд выразила поддержку ",
-   "published": "Sun, 20 Dec 2026 16:35:09 GMT",
-   "source": "tavily"
-  },
-  {
-   "title": "EU Commission Full Briefing 22/12/2026 - US Chips, Ukraine, Meta AI, Russian Visas, Migration",
-   "url": "https://www.youtube.com/watch?v=KRqSlFKZDqw",
-   "snippet": "# EU Commission Full Briefing 22/12/2026 - US Chips, Ukraine, Meta AI, Russian Visas, Migration\n## Channel: Europe Echo\n### Description\nForeign affairs questions focus on Kaja Kallas's talks with Chinese Foreign Minister Wang Yi about restoring freedom of navigation in the Black Sea, Russian attacks on merchant shipping, grain exports and the planned Black Sea maritime security hub. Other topics i",
-   "published": "Tue, 22 Dec 2026 00:00:00 GMT",
    "source": "tavily"
   }
  ],

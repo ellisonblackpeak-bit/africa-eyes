@@ -2,17 +2,17 @@
  "success": true,
  "results": [
   {
-   "title": "What is happening in the Sahel? 2026 tracker | World Monitor",
-   "url": "https://www.worldmonitor.app/crises/sahel-insurgency",
-   "snippet": "# What is happening in the Sahel?\n## Background\nA UN experts' report submitted to the Security Council in August 2026 put JNIM at 7,000 to 8,000 fighters and the Islamic State group at about 2,000. Coups in Mali (2020, 2021), Burkina Faso (2022) and Niger (July 2023) installed juntas that expelled French forces and turned to Russia. Sources: Al Jazeera (1, 2, 3, 4, 5), Africanews, UN News. [...] T",
-   "published": "Mon, 21 Dec 2026 03:00:00 GMT",
-   "source": "tavily"
-  },
-  {
    "title": "Sahel junta leaders vow to fight attempts to ‘destabilize’ their alliance as security worsens | AP News",
    "url": "https://apnews.com/article/burkina-faso-mali-niger-security-france-russia-12ba5c6cd6826984cfb9655ebee75591",
    "snippet": "# Sahel junta leaders vow to fight attempts to ‘destabilize’ their alliance as security worsens\nLicense this photo\n\nDAKAR, Senegal (AP) — The military rulers of Burkina Faso, Mali and Niger vowed Wednesday to fight attempts to destabilize their alliance as they gathered in Burkina Faso for their annual summit against a backdrop of worsening violence in the Sahel. [...] “The various attempts to des",
    "published": "Wed, 23 Dec 2026 17:04:45 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "What is happening in the Sahel? 2026 tracker | World Monitor",
+   "url": "https://www.worldmonitor.app/crises/sahel-insurgency",
+   "snippet": "# What is happening in the Sahel?\n## Background\nA UN experts' report submitted to the Security Council in August 2026 put JNIM at 7,000 to 8,000 fighters and the Islamic State group at about 2,000. Coups in Mali (2020, 2021), Burkina Faso (2022) and Niger (July 2023) installed juntas that expelled French forces and turned to Russia. Sources: Al Jazeera (1, 2, 3, 4, 5), Africanews, UN News. [...] T",
+   "published": "Mon, 21 Dec 2026 03:00:00 GMT",
    "source": "tavily"
   },
   {
@@ -37,10 +37,17 @@
    "source": "tavily"
   },
   {
-   "title": "Iran agrees strategic partnership with Sahel states in Niger",
-   "url": "https://www.defensematrixlab.com/en/news/iran-sahel-aes-strategic-partnership-niamey-araghchi-libya-visit",
-   "snippet": "# Iran agrees 'strategic partnership' with Sahel juntas in Niamey as Araghchi makes first Libya visit in 15 years\n## What did Iran and the Sahel states agree in Niamey?\nWhether the Niamey understanding leads to concrete security or energy deals will only become clear if such agreements are announced.\n\n## Who are the AES juntas and why do they matter to Iran?\n\nNiger, Mali and Burkina Faso are all g",
-   "published": "Sat, 19 Dec 2026 21:15:25 GMT",
+   "title": "How America Can Rebuild Influence in the Sahel - The National Interest",
+   "url": "https://nationalinterest.org/feature/how-america-can-rebuild-influence-in-the-sahel",
+   "snippet": "# How America Can Rebuild Influence in the Sahel\nA recent major offensive from Jama’at Nusrat al-Islam wal-Muslimin (JNIM), a West African Al-Qaeda affiliate, has given the group and its partners control over significant portions of northern Mali. While the Malian junta has kept its grip on power, it is undoubtedly weakened and humiliated, as are its Russian partners. [...] \n## In the Sahel, Russi",
+   "published": "Wed, 23 Dec 2026 00:00:00 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "Sahel junta leaders vow to fight attempts to undermine their alliance as security worsens",
+   "url": "https://www.yahoo.com/news/world/articles/sahel-junta-leaders-vow-fight-170445222.html",
+   "snippet": "# Sahel junta leaders vow to fight attempts to undermine their alliance as security worsens\nBurkina Faso Sahel Summit\n\nThe military rulers of Burkina Faso, Mali and Niger vowed Wednesday to fight attempts to destabilize their alliance as they gathered in Burkina Faso for their annual summit against a backdrop of worsening violence in the Sahel.",
+   "published": "Wed, 23 Dec 2026 17:04:45 GMT",
    "source": "tavily"
   },
   {
@@ -58,6 +65,13 @@
    "source": "tavily"
   },
   {
+   "title": "Mali Is on the Brink of Collapse—and Europe Should Be Worried - The National Interest",
+   "url": "https://nationalinterest.org/feature/mali-is-on-the-brink-of-collapse-and-europe-should-be-worried",
+   "snippet": "# Mali Is on the Brink of Collapse—and Europe Should Be Worried\n## The fall of Mali’s military junta will profoundly destabilize West Africa, and potentially its neighbors as well.\nIn one particularly brazen move, the rebels attacked the junta’s military headquarters in Kati, a fortified town outside the capital of Bamako—breaking in and killing the Malian defense minister in a firefight.\n\nThe att",
+   "published": "Wed, 23 Dec 2026 00:00:00 GMT",
+   "source": "tavily"
+  },
+  {
    "title": "Sahel junta leaders vow to fight attempts to undermine their alliance as security worsens",
    "url": "https://www.bastillepost.com/global/article/6483500-sahel-junta-leaders-vow-to-fight-attempts-to-destabilize-their-alliance-as-security-worsens",
    "snippet": "The military rulers of Burkina Faso, Mali and Niger vowed Wednesday to fight attempts to destabilize their alliance as they gathered in Burkina Faso for their annual summit against a backdrop of worsening violence in the Sahel. [...] Some 8,700 people were killed in Burkina Faso, Mali and western Niger just during the first nine months of 2026, according to the latest figures from the U.N., and ov",
@@ -69,20 +83,6 @@
    "url": "https://www.komu.com/news/nationworld/ukraine-is-fighting-russia-anywhere-it-can-even-in-the-deserts-of-africa/article_29344f59-febf-5a9d-83f7-c2af082b0eb3.html",
    "snippet": "# Growing confidence\nAndriy Yusov, the spokesperson for Ukraine’s Defense Intelligence, said at the time that the rebels received “necessary information” to fight the Russians. And while Ukraine later denied any substantial cooperation with the rebels, Yusov’s comment prompted a backlash from the military juntas of Mali, Niger and Burkina Faso, who lodged an official complaint with the United Nati",
    "published": "Tue, 22 Dec 2026 00:03:00 GMT",
-   "source": "tavily"
-  },
-  {
-   "title": "Sahel junta leaders vow to fight attempts to ‘destabilize’ their alliance as security worsens - The Washington Post",
-   "url": "https://www.washingtonpost.com/world/2026/12/23/burkina-faso-mali-niger-security-france-russia/0794269e-fef3-11f1-80de-af242cb53285_story.html",
-   "snippet": "DAKAR, Senegal — The military rulers of Burkina Faso, Mali and Niger vowed Wednesday to fight attempts to destabilize their alliance as they gathered in Burkina Faso for their annual summit against a backdrop of worsening violence in the Sahel.\n\nBy Monika Pronczuk | AP",
-   "published": "Wed, 23 Dec 2026 17:10:00 GMT",
-   "source": "tavily"
-  },
-  {
-   "title": "Crise política no Níger 2026 - Daily Journal",
-   "url": "https://dailyjournal.news/topics/crise-politica-no-niger-2026",
-   "snippet": "# O golpe de 2023 e o histórico de golpes no Níger\nDesde a independência da França, em 3 de agosto de 1960, o Níger passou por cinco golpes de Estado e quatro períodos de governo militar. O episódio de 2026 se soma a uma sequência de levantes na região que ficou conhecida como \"cinturão dos golpes\", que atingiu também Mali, Burkina Faso e Guiné. [...] \n# A insurgência jihadista no Sahel\nApesar da ",
-   "published": "Mon, 21 Dec 2026 15:25:53 GMT",
    "source": "tavily"
   }
  ],

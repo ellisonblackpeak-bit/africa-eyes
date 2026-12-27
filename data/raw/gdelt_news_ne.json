@@ -1,0 +1,37 @@
+{
+ "success": true,
+ "results": [
+  {
+   "title": "Niger – Russie : à Niamey , lapprentissage du russe sinscrit dans la durée avec lONG EMMNR",
+   "url": "https://www.actuniger.com/societe/niger-russie-a-niamey-lapprentissage-du-russe-sinscrit-dans-la-duree-avec-long-emmnr.html",
+   "content": "",
+   "published_date": "2026-12-26T23:30:00Z",
+   "score": 0.5
+  },
+  {
+   "title": "Coopération / AES : le Premier ministre malien au Niger pour suivre la finale de la 47è édition du Sabre National Kokowa – Le Sahel",
+   "url": "https://www.lesahel.org/cooperation-aes-le-premier-ministre-malien-au-niger-pour-suivre-la-finale-de-la-47e-edition-du-sabre-national-kokowa/",
+   "content": "",
+   "published_date": "2026-12-26T23:30:00Z",
+   "score": 0.5
+  },
+  {
+   "title": "Niger : à 22 ans , Malika Hassane Koba décroche une mention excellente en Master 2 avec un mémoire consacré à la sécurité au Sahel",
+   "url": "https://www.actuniger.com/societe/niger-a-22-ans-malika-hassane-koba-decroche-une-mention-excellente-en-master-2-avec-un-memoire-consacre-a-la-securite-au-sahel.html",
+   "content": "",
+   "published_date": "2026-12-26T23:30:00Z",
+   "score": 0.5
+  }
+ ],
+ "engine": "gdelt",
+ "_tag": "ne",
+ "_query": "Niger OR Niamey OR uranium OR junta",
+ "_domains": [
+  "actuniger.com",
+  "lesahel.org",
+  "airinfo.org",
+  "malijet.com",
+  "maliweb.net"
+ ],
+ "_days": 3
+}
