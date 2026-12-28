@@ -2,6 +2,41 @@
  "success": true,
  "results": [
   {
+   "title": "Belgium pharma sector alarmed, seeks reversal of national production decline [Partner Content]",
+   "url": "https://www.rapporteur.com/news/belgium-seeks-to-reverse-pharma-decline-as-industry-sounds-alarm/",
+   "content": "Slowing R&D growth, declining exports and job losses raise concerns over Belgium’s life sciences ecosystem",
+   "published_date": "Mon, 28 Dec 2026 08:30:06 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Trump says US launches ‘precision’ strike against Cuba",
+   "url": "https://www.rapporteur.com/news/trump-says-us-launches-precision-strike-against-cuba/",
+   "content": "For weeks, US media reports have suggested Trump could move to oust the Cuban government",
+   "published_date": "Mon, 28 Dec 2026 07:52:36 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Serbia’s student movement wins presidency as Vučić era ends",
+   "url": "https://www.rapporteur.com/news/serbias-student-movement-wins-presidency-as-vucic-era-ends/",
+   "content": "Saičić secured nearly 84% of the vote in an election boycotted by the former president's party",
+   "published_date": "Mon, 28 Dec 2026 07:24:05 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Pain, pills and promises: New relief from migraine?",
+   "url": "https://www.rapporteur.com/news/pain-pills-and-promises-new-relief-from-migraine/",
+   "content": "Despite major advances in medication, many sufferers still struggle to find relief",
+   "published_date": "Mon, 28 Dec 2026 05:00:09 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Who really runs the future? AI and the fight for human control",
+   "url": "https://www.rapporteur.com/opinion/who-really-runs-the-future-ai-and-the-fight-for-human-control/",
+   "content": "Laws for human oversight alone are not enough. Science and technology bring duties that go beyond business interests and political rivalry",
+   "published_date": "Mon, 28 Dec 2026 03:00:10 +0000",
+   "score": 0.6
+  },
+  {
    "title": "Saičić elected as Serbia’s president",
    "url": "https://www.rapporteur.com/news/saicic-elected-as-serbias-president/",
    "content": "Radomir Saičić will be Serbia's new head of state marking an end to the Aleksandar Vučić era",
@@ -174,41 +209,6 @@
    "url": "https://www.rapporteur.com/news/france-presidential-election-brought-forward-to-11-and-25-april/",
    "content": "The change is to avoid holding the second round the day after the 1 May Labour Day holiday",
    "published_date": "Wed, 23 Dec 2026 15:47:57 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Finland downs flying object coming from Russian border",
-   "url": "https://www.rapporteur.com/news/finland-downs-flying-object-coming-from-russian-border/",
-   "content": "The incident is being investigated as a 'suspected territorial violation', the defence minister says",
-   "published_date": "Wed, 23 Dec 2026 15:17:47 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "EU budget summit mired in new Spanish uncertainty",
-   "url": "https://www.rapporteur.com/news/eu-budget-summit-mired-in-new-spanish-uncertainty/",
-   "content": "The People's Party mantains it has not been briefed with the information it needs",
-   "published_date": "Wed, 23 Dec 2026 13:45:34 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "A Viennese Christmas standoff: Georgia blocks last-ditch OSCE deal",
-   "url": "https://www.rapporteur.com/news/a-viennese-christmas-standoff-georgia-blocks-last-ditch-osce-deal/",
-   "content": "Participating states still have until 31 December to reach an agreement",
-   "published_date": "Wed, 23 Dec 2026 13:27:05 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Bulgaria asks Brussels to reopen the DSA over gambling ads",
-   "url": "https://www.rapporteur.com/news/bulgaria-asks-brussels-to-reopen-the-dsa-over-gambling-ads/",
-   "content": "Sofia wants online platforms to enforce national gambling-ad bans.",
-   "published_date": "Wed, 23 Dec 2026 12:14:11 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Greek PM’s nephew arrested after refusing to testify in spyware case",
-   "url": "https://www.rapporteur.com/news/greek-pms-nephew-arrested-after-refusing-to-testify-in-spyware-case/",
-   "content": "Three-quarters of Kyriakos Mitsotakis' supporters consider the case to be serious",
-   "published_date": "Wed, 23 Dec 2026 11:32:48 +0000",
    "score": 0.6
   }
  ],

@@ -30,6 +30,13 @@
    "source": "tavily"
   },
   {
+   "title": "Government of Nigeria: Owned Assets - Global Energy Monitor",
+   "url": "https://www.gem.wiki/E100001000296_owned_assets",
+   "snippet": "# Government of Nigeria: Owned Assets\n| Project | Asset type | Country/Area | Status | GEM tracker |\n|---|---|---|---|---|\n| Egbin Node-Alagbado Gas Pipeline | Natural Gas Transmission Pipeline | Nigeria | operating | GGIT |\n| Egbin power station | Oil & Gas Plant | Nigeria | retired, operating | GOGPT |\n| Escravos-Egbin Gas Pipeline | Natural Gas Transmission Pipeline | Nigeria | operating | GGIT",
+   "published": "Sun, 27 Dec 2026 08:34:11 GMT",
+   "source": "tavily"
+  },
+  {
    "title": "Escravos–Lagos Pipeline System - Global Energy Monitor",
    "url": "https://www.gem.wiki/Escravos%E2%80%93Lagos_Pipeline_System",
    "snippet": "# Escravos–Lagos Pipeline System\nPart of the  \nGlobal Gas Infrastructure Tracker,  \na Global Energy Monitor project.\n\nEscravos-Lagos Pipeline System is an operating pipeline in Nigeria.[\\[1\\]](#cite_note-:0-1)\n\n## Location\n\nThe pipeline begins in Escravos to Itoki terminal, Lagos, Nigeria. From there, gas is channeled through other pipeline systems.[\\[2\\]](#cite_note-2)[\\[3\\]](#cite_note-3) [...] ",
@@ -76,13 +83,6 @@
    "url": "https://www.gem.wiki/Tendrara_Export_Pipeline",
    "snippet": "# Tendrara Export Pipeline\nPart of the\n\nGlobal Gas Infrastructure Tracker,\n\na Global Energy Monitor project.\n\nTendrara Export Pipeline is a proposed natural gas pipeline in Morocco, which would connect the Tendrara gas fields to the Maghreb-Europe Gas Pipeline.\n\n## Location\n\nThe pipeline would run from the Tendrara gas fields, near Tendrara, Figuig province, Oriental region, to connect with the Ma",
    "published": "Sat, 26 Dec 2026 16:31:16 GMT",
-   "source": "tavily"
-  },
-  {
-   "title": "Trans Nigeria Gas Pipeline - Global Energy Monitor",
-   "url": "https://www.gem.wiki/Trans_Nigeria_Gas_Pipeline",
-   "snippet": "# Trans Nigeria Gas Pipeline\nPart of the  \nGlobal Gas Infrastructure Tracker,  \na Global Energy Monitor project.\n\nTrans Nigeria Gas Pipeline is a gas pipeline in Nigeria with segments that are under construction and proposed. [...] \n## Background\n### Phase 1\nIn January 2020, the Nigerian government announced a sovereign debt guarantee for US$2.5 billion in financing for the pipeline's construction",
-   "published": "Sat, 26 Dec 2026 15:16:20 GMT",
    "source": "tavily"
   }
  ],

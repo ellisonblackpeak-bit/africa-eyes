@@ -1,6 +1,14 @@
 {
  "success": true,
- "results": [],
+ "results": [
+  {
+   "title": "60 sản phẩm công nghệ số thắng giải 'Make in Vietnam 2026'",
+   "url": "https://vnexpress.net/60-san-pham-cong-nghe-so-thang-giai-make-in-vietnam-2026-5160953.html",
+   "content": "7 giải vàng, 8 giải bạc và 8 giải đồng được trao cho các sản phẩm công nghệ số xuất sắc tại lễ trao giải Make in Vietnam 2026, sáng 28/12.",
+   "published_date": "Mon, 28 Dec 2026 11:47:39 +0700",
+   "score": 0.6
+  }
+ ],
  "engine": "rss",
  "_tag": "rss_vnexpress",
  "_query": "https://vnexpress.net/rss/tin-moi-nhat.rss",
