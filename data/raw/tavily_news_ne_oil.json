@@ -2,13 +2,6 @@
  "success": true,
  "results": [
   {
-   "title": "Latest China National Petroleum Corporation (CNPC) News",
-   "url": "https://www.distillintelligence.com/news/china-national-petroleum-corporation",
-   "snippet": "This seemingly ordinary administrative directive is in essence the final chapter of an ironic case: an oil-producing country striving, with a narrative of sovereignty, to \"misjudge\" the fruits of Chinese engineering construction, ends up unable to afford fuel again. In March 2024, Niger's military government froze the SORAZ refinery in Zinder ...",
-   "published": "Fri, 25 Dec 2026 21:21:00 GMT",
-   "source": "tavily"
-  },
-  {
    "title": "The $20 Billion Refinery That Broke Nigeria's Fuel Cartel",
    "url": "https://www.youtube.com/watch?v=kCjOsuRm-mA",
    "snippet": "# The $20 Billion Refinery That Broke Nigeria's Fuel Cartel\n## Transcript\nAt six hundred and fifty thousand barrels per day, it would be the largest single-train refinery in the world — one integrated processing line, not several smaller ones bolted together. In May twenty twenty-three, the refinery was officially commissioned. But commissioning is not production. The first diesel and aviation fue",
@@ -55,6 +48,13 @@
    "url": "https://punchng.com/dangote-refinerys-blendstock-imports-hit-2bn-litres-report",
    "snippet": "The Dangote Petroleum Refinery imported approximately 2.002 billion litres of intermediate petroleum products and gasoline blendstock between January and November 2026, while recording refining capacity utilisation above its installed capacity, according to the latest data from the Nigerian Midstream and Downstream Petroleum Regulatory Authority. [...] The figures indicate that the refinery contin",
    "published": "Sat, 26 Dec 2026 23:00:13 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "Nigeria Imports Petrol Despite Africa's Largest Refinery",
+   "url": "https://www.youtube.com/watch?v=wPOxtoJl5FM",
+   "snippet": "# Nigeria Imports Petrol Despite Africa's Largest Refinery\n## Transcript\nGeology was not the binding constraint. The harder questions were allocation, reliability, price, and timing. The Dangote refinery began commercial operations in January 2024. according to the EIA. But through 2025, it was still ramping up and faced unplanned maintenance, labor disputes, and operational issues that reduced ru",
+   "published": "Thu, 24 Dec 2026 00:00:00 GMT",
    "source": "tavily"
   }
  ],

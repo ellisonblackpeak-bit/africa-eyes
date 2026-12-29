@@ -2,6 +2,62 @@
  "success": true,
  "results": [
   {
+   "title": "Mali : l'armée annonce des frappes près de Boulkessi, de Kayes et de Talhandak",
+   "url": "https://malijet.com/actualte_dans_les_regions_du_mali/313482-mali-larmee-annonce-des-frappes-pres-de-boulkessi-de-kay.html",
+   "content": "Les Forces armées maliennes (FAMa) affirment avoir frappé trois positions de groupes armés terroristes les 27 et 28 décembre 2026. L'état-major Général des Armées l'a annoncé ce mardi dans un communiqué.",
+   "published_date": "Tue, 29 Dec 2026 10:47:53 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Mali : 461 cartons de poulets de chair saisis à Kourémalé et à Narena",
+   "url": "https://malijet.com/les_faits_divers_au_mali/313481-mali-461-cartons-de-poulets-de-chair-saisis-a-kouremale-et.html",
+   "content": "Les agents des Douanes ont saisi 461 cartons de poulets de chair en deux opérations, menées en moins d'une semaine à Kourémalé et dans le secteur de Narena.",
+   "published_date": "Tue, 29 Dec 2026 10:43:10 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Niger : 17 armes de guerre et plus de 7 000 munitions saisies près de Dakoro",
+   "url": "https://malijet.com/les_faits_divers_au_mali/313480-niger-17-armes-de-guerre-et-plus-de-7-000-munitions-saisie.html",
+   "content": "La Police nationale de Dakoro a saisi 17 armes de guerre et 7 218 munitions dans la région de Maradi. Deux individus ont été interpellés. Cet arsenal a été présenté le 27 décembre 2026 au gouverneur de la région, l'Inspecteur général Issoufou Mamane.",
+   "published_date": "Tue, 29 Dec 2026 10:04:25 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Ligue 1 : l'AS Kayes fait tomber le Stade Malien",
+   "url": "https://malijet.com/actualite_sportive_au_mali/313479-ligue-1-las-kayes-fait-tomber-le-stade-malien.html",
+   "content": "Le promu a infligé au leader du championnat sa première défaite de la saison (0-1), ce lundi au stade Ouezzin Coulibaly, lors de la 9e journée de Ligue 1 professionnelle.",
+   "published_date": "Tue, 29 Dec 2026 09:46:40 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Coupe du Mali de volleyball : l'USFAS rafle tout",
+   "url": "https://malijet.com/actualite_sportive_au_mali/313478-coupe-du-mali-de-volleyball-lusfas-rafle-tout.html",
+   "content": "L'Union Sportive des Forces Armées et de Sécurité (USFAS) a remporté les deux trophées de la Coupe du Mali de volleyball 2026, chez les dames comme chez les messieurs. Les finales se sont disputées ce lundi dans la salle Mahamane Alassane Haïdara du Stade du 26 Mars.",
+   "published_date": "Tue, 29 Dec 2026 09:38:40 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Cuba, Iran : Hakeem Jeffries veut bloquer les guerres de Trump",
+   "url": "https://malijet.com/actualite_internationale/313477-cuba-iran-hakeem-jeffries-veut-bloquer-les-guerres-de-tru.html",
+   "content": "Les démocrates de la Chambre des représentants veulent freiner Donald Trump sur le terrain militaire. Leur chef de file, Hakeem Jeffries, a annoncé lundi 28 décembre 2026 une résolution pour interdire les hostilités contre Cuba. Il promet aussi de mettre fin à la guerre en Iran.",
+   "published_date": "Tue, 29 Dec 2026 09:35:08 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Cuba : réunion d'urgence du Conseil de sécurité de l'ONU ce mardi",
+   "url": "https://malijet.com/a_la_une_du_mali/313476-cuba-reunion-durgence-du-conseil-de-securite-de-lonu-ce.html",
+   "content": "Le Conseil de sécurité de l'ONU se réunit en urgence ce mardi à 16 h, heure de Paris (15 h GMT), pour discuter de l'attaque américaine contre Cuba.La Russie et la Chine, qui condamnent l'attaque, ont saisi le Conseil. La mission russe auprès de l'ONU dénonce un « usage illégal de la force » par les...",
+   "published_date": "Tue, 29 Dec 2026 09:21:54 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Sadiola : deux présumés trafiquants de drogue interpellés, 410 plaquettes de tramadol saisies",
+   "url": "https://malijet.com/les_faits_divers_au_mali/313475-sadiola-deux-presumes-trafiquants-de-drogue-interpelles-4.html",
+   "content": "Deux hommes soupçonnés de vendre des produits psychotropes ont été interpellés le 23 décembre 2026 à Djourdaloma, un village situé à environ 70 km de Sadiola, dans la région de Kayes. M.B., 27 ans, et A.S., 32 ans, ont été mis à la disposition de la justice.",
+   "published_date": "Tue, 29 Dec 2026 09:12:06 +0000",
+   "score": 0.6
+  },
+  {
    "title": "Cuba : l'ONU condamne l'attaque américaine et appelle à la désescalade",
    "url": "https://malijet.com/actualite_internationale/313474-cuba-lonu-condamne-lattaque-americaine-et-appelle-a-la-d.html",
    "content": "New York, 28 décembre 2026 – « Je condamne cette attaque qui viole la loi internationale. » Le secrétaire général des Nations unies, António Guterres, a réagi ce lundi aux frappes menées par les États-Unis contre Cuba. Des avions américains avaient bombardé, quelques heures plus tôt, des installatio...",
@@ -153,62 +209,6 @@
    "url": "https://malijet.com/actualite-sur-afrique/313453-cameroun-huit-soldats-auraient-ete-tues-dans-une-attaque-a.html",
    "content": "Huit soldats camerounais auraient été tués samedi 26 décembre dans l'attaque d'un poste avancé de l'armée à Darak, dans la région de l'Extrême-Nord. Selon ce bilan provisoire, quatre autres militaires sont portés disparus et un soldat a été capturé.L'attaque est attribuée à Boko Haram. Les assaillan...",
    "published_date": "Sun, 27 Dec 2026 19:47:39 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "La BOAD victime d'une cyberattaque : la banque rassure sur la continuité de ses activités",
-   "url": "https://malijet.com/actualite_economique_du_mali/313452-la-boad-victime-dune-cyberattaque-la-banque-rassure-sur-l.html",
-   "content": "La Banque Ouest Africaine de Développement (BOAD) a confirmé avoir été victime d'un incident de cybersécurité. Un rançongiciel a été détecté, accompagné d'une fuite de données. La banque assure avoir pris les mesures nécessaires pour protéger ses systèmes critiques.",
-   "published_date": "Sun, 27 Dec 2026 17:07:33 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "CENOU : 85 879 étudiants bénéficiaires et 17,3 milliards FCFA d'allocations en 2026",
-   "url": "https://malijet.com/education_et_formation_au_mali/313451-cenou-85-879-etudiants-beneficiaires-et-173-milliards-fcf.html",
-   "content": "Le Centre National des Œuvres Universitaires (CENOU) a tenu sa 31e session ordinaire du Conseil d'Administration, le vendredi 18 décembre 2026 à Kabala. Le bilan 2026 est satisfaisant, avec un taux de réalisation de 91 %. Les efforts se tournent désormais vers le Plan stratégique 2027-2031.",
-   "published_date": "Sun, 27 Dec 2026 14:11:03 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Discours à l’occasion de la cérémonie de graduation cumulée des 5e et 6e promotions de la Licence Journalisme de l’ESJSC, le samedi 26 décembre 2026, à 9h30, au CICB.",
-   "url": "https://malijet.com/a_la_une_du_mali/313450-discours-a-loccasion-de-la-ceremonie-de-graduation-cumulee.html",
-   "content": "Bonjour et bienvenue à cette cérémonie de graduation cumulée des 5e et 6e promotions de la Licence Professionnelle Journalisme ! Pour commencer, je voudrais saluer la présence renouvelée à nos côtés du Ministre de l’Enseignement supérieur et de la Recherche scientifique – Pr Bouréma KANSAYE – et du...",
-   "published_date": "Sun, 27 Dec 2026 13:46:45 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Bamako : le terrain de football de Wolofobougou rénové par TECNO",
-   "url": "https://malijet.com/actualite_sportive_au_mali/313449-bamako-le-terrain-de-football-de-wolofobougou-renove-par-t.html",
-   "content": "Les jeunes de Wolofobougou, en Commune III de Bamako, ont retrouvé leur terrain de football. Entièrement rénové par la marque chinoise de téléphones TECNO, ce terrain synthétique, situé près du cinéma Babemba a été inauguré samedi 26 décembre.",
-   "published_date": "Sun, 27 Dec 2026 12:22:28 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Mauritanie : les autorités ferment 311 plateformes de paris en ligne",
-   "url": "https://malijet.com/actualite-sur-afrique/313448-mauritanie-les-autorites-ferment-311-plateformes-de-paris.html",
-   "content": "La Mauritanie interdit les paris en ligne sur tout son territoire. Depuis le vendredi 18 décembre, les autorités ont ordonné la fermeture de 311 plateformes de jeux d'argent et le blocage de plus de 4 500 sous-domaines, pour empêcher tout contournement.",
-   "published_date": "Sun, 27 Dec 2026 12:12:15 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Mali : l'armée annonce des frappes près de Sikasso, Nioro du Sahel et Kidal",
-   "url": "https://malijet.com/actualte_dans_les_regions_du_mali/313447-mali-larmee-annonce-des-frappes-pres-de-sikasso-nioro-du.html",
-   "content": "Deux bases terroristes ont été frappées et un véhicule a été détruit lors d'interventions les 25 et 26 décembre. Cette annonce a été faite dimanche dans un communiqué de l'état-major général des armées.",
-   "published_date": "Sun, 27 Dec 2026 11:06:01 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Migration : pour Abdoulaye Diop, la répression n'est pas la solution",
-   "url": "https://malijet.com/actualite-politique-au-mali/313446-migration-pour-abdoulaye-diop-la-repression-nest-pas-la.html",
-   "content": "Pour répondre durablement à la migration, il faut transformer l'économie et former les jeunes, ne pas miser sur la répression. C'est le message du ministre des Affaires étrangères, Abdoulaye Diop, samedi 26 décembre, au premier Congrès international de la jeunesse soninké.",
-   "published_date": "Sat, 26 Dec 2026 22:03:44 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Sécurité régionale : le Tchad, l'Algérie et le Niger se concertent",
-   "url": "https://malijet.com/actualite-sur-afrique/313445-securite-regionale-le-tchad-lalgerie-et-le-niger-se-conc.html",
-   "content": "Les ministres des Affaires étrangères du Tchad, de l'Algérie et du Niger se sont réunis samedi soir, 26 décembre, à l'initiative d'Alger. La sécurité dans la région et la coopération entre les trois pays étaient au menu.Le Tchadien Ahmed Kogri, l'Algérien Ahmed Attaf et le Nigérien Bakary Yaou Sanga...",
-   "published_date": "Sat, 26 Dec 2026 21:22:10 +0000",
    "score": 0.6
   }
  ],

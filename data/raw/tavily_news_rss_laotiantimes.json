@@ -1,14 +1,6 @@
 {
  "success": true,
- "results": [
-  {
-   "title": "Lao Police Step Up Road Checks for New Year After 809 Traffic Deaths",
-   "url": "https://laotiantimes.com/2026/12/28/lao-police-step-up-road-checks-for-new-year-after-809-traffic-deaths/",
-   "content": "The Traffic Police Department will station about 70 officers at four checkpoints on key routes, including those linking Vientiane Capital, and tighten law enforcement for the New Year holiday. The move comes after road accidents killed 809 people across the country in the first 11 months of 2026. From 29 December to 2 January, officers […]",
-   "published_date": "Mon, 28 Dec 2026 06:44:26 +0000",
-   "score": 0.6
-  }
- ],
+ "results": [],
  "engine": "rss",
  "_tag": "rss_laotiantimes",
  "_query": "https://laotiantimes.com/feed/",
