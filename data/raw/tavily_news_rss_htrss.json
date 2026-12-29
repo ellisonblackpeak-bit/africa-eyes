@@ -2,6 +2,27 @@
  "success": true,
  "results": [
   {
+   "title": "Indian seafarer killed in drone attack on vessel off UAE coast; 16 others on board",
+   "url": "https://www.hindustantimes.com/india-news/indian-seafarer-killed-in-drone-attack-on-vessel-off-uae-coast-16-others-on-board-101798518476159.html",
+   "content": "Union minister Sarbananda Sonowal identified the deceased as Tudar Bellarmine Fernando and said the seafarer succumbed to serious injuries in the attack.",
+   "published_date": "Tue, 29 Dec 2026 09:58:51 +0530",
+   "score": 0.6
+  },
+  {
+   "title": "Dense fog disrupts train services in Delhi, several trains delayed by over 2 hours",
+   "url": "https://www.hindustantimes.com/india-news/dense-fog-disrupts-train-services-in-delhi-several-trains-delayed-by-over-2-hours-101798513956678.html",
+   "content": "The IMD has forecast very dense fog at isolated places in the northern plains during the night and early morning hours on Tuesday.",
+   "published_date": "Tue, 29 Dec 2026 08:51:03 +0530",
+   "score": 0.6
+  },
+  {
+   "title": "Delhi cops to seek electrical probe of e-rickshaws parked below guesthouse after 2 killed in fire",
+   "url": "https://www.hindustantimes.com/india-news/delhi-police-to-seek-electrical-probe-of-e-rickshaws-parked-below-guesthouse-after-2-killed-in-fire-kabir-nagar-101798511194009.html",
+   "content": "A preliminary investigation suggested that a short circuit in one of the two e-rickshaws may have triggered the blaze.",
+   "published_date": "Tue, 29 Dec 2026 08:03:05 +0530",
+   "score": 0.6
+  },
+  {
    "title": "‘Deeply concerning’: India urges restrain and dialogue after US strikes in Cuba",
    "url": "https://www.hindustantimes.com/india-news/deeply-concerning-india-urges-restrain-and-dialogue-in-first-reaction-to-us-strikes-in-cuba-101798465212880.html",
    "content": "Reacting to US strikes in Cuba, India on Monday urged restrain, dialogue and diplomacy.",
@@ -76,27 +97,6 @@
    "url": "https://www.hindustantimes.com/india-news/trade-suspended-security-along-bangladesh-border-heightened-amid-sheikh-hasina-planned-return-west-bengal-petrapole-101798420462191.html",
    "content": "A senior police officer said Hasina is likely to return to Bangladesh through the India-Bangladesh border in Petrapole on Monday.",
    "published_date": "Mon, 28 Dec 2026 07:01:42 +0530",
-   "score": 0.6
-  },
-  {
-   "title": "Truck movement at India-Bangladesh border in Petrapole halted day before Sheikh Hasina's proposed return",
-   "url": "https://www.hindustantimes.com/india-news/truck-movement-at-india-bangladesh-border-in-petrapole-halted-day-before-sheikh-hasina-proposed-return-101798377224169.html",
-   "content": "Owing to the halt in cargo movement, a few hundred trucks were left stranded on the Indian side of the Benapole-Petrapole border.",
-   "published_date": "Sun, 27 Dec 2026 20:10:51 +0530",
-   "score": 0.6
-  },
-  {
-   "title": "Sheikh Hasina in West Bengal, to leave by road for Petrapole border: Awami League leader",
-   "url": "https://www.hindustantimes.com/india-news/hasina-in-bengal-to-spend-night-at-safe-house-before-heading-to-bangladesh-awami-league-leader-101798373310129.html",
-   "content": "Sheikh Hasina has called on Awami League workers and her supporters to start heading towards Benapole, the Bangladeshi border town opposite Petrapole in India.",
-   "published_date": "Sun, 27 Dec 2026 17:43:59 +0530",
-   "score": 0.6
-  },
-  {
-   "title": "Man dies after being hit by truck while crossing road near Delhi's Mahipalpur",
-   "url": "https://www.hindustantimes.com/india-news/man-dies-after-being-hit-by-truck-while-crossing-road-near-delhis-mahipalpur-101798366443906.html",
-   "content": "Police are examining CCTV footage to identify the deceased and trace the truck involved in the accident near Mahipalpur crossing.",
-   "published_date": "Sun, 27 Dec 2026 16:50:50 +0530",
    "score": 0.6
   }
  ],

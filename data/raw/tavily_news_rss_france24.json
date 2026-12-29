@@ -2,10 +2,45 @@
  "success": true,
  "results": [
   {
+   "title": "Live: UN Security Council to hold emergency meeting on US strikes on Cuba",
+   "url": "https://www.france24.com/en/americas/20261229-live-un-security-council-to-hold-emergency-meeting-on-us-strikes-on-cuba",
+   "content": "An emergency UN Security Council meeting over the US strikes on Cuba ordered by President Donald Trump will take place on Tuesday morning, the Russian Mission to the United Nations said. World leaders have urged Trump to avoid future strikes on the island nation, with protests taking place in cities across the globe. Follow our liveblog for the latest updates.",
+   "published_date": "Tue, 29 Dec 2026 02:48:54 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Brazil, Canada and Mexico urge US to halt further strikes on Cuba",
+   "url": "https://www.france24.com/en/americas/20261229-brazil-canada-and-mexico-urge-us-to-halt-further-strikes-on-cuba",
+   "content": "Brazil, Canada and Mexico called on the United States on Monday to avoid further military action against Cuba, urging Washington to respect the island's sovereignty and pursue diplomacy after President Donald Trump announced a strike on a Havana naval shipyard.",
+   "published_date": "Tue, 29 Dec 2026 02:25:03 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Death toll in Gaza Strip reaches 75,000, health ministry says",
+   "url": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says",
+   "content": "Gaza's health ministry said Monday that the territory's death toll has reached 75,000, more than a year after a US-brokered ceasefire took effect. Thousands more people remain missing beneath the rubble, while continued Israeli strikes have killed at least 1,849 Palestinians since the truce began.",
+   "published_date": "Tue, 29 Dec 2026 00:47:40 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Sudan clashes with Ethiopia over RSF cross border attacks",
+   "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-sudan-clashes-with-ethiopia-over-rsf-cross-border-attacks",
+   "content": "The UN expresses concern over reports that RSF fighters, who are battling the military in Sudan's war, crossed over from neighboring Ethiopia to launch attacks. Khartoum declares Addis Ababa an aggressor state and recalled its envoy from the country. Then, police in Nigeria issues new rules for anyone planning to hand out free gifts to the public, as concerns grow over the rise in fatal stampedes. And in Kinshasa, breakdancing collectives are working to shed light on a discipline still largely unknown to the general public, hoping to see it develop across the DRC.",
+   "published_date": "Tue, 29 Dec 2026 00:38:49 GMT",
+   "score": 0.6
+  },
+  {
    "title": "‘What is the plan?’: Even Trump allies are weary over new foreign intervention in Cuba",
    "url": "https://www.france24.com/en/americas/20261228-strikes-on-cuba-met-with-scattered-support-but-widespread-doubt-in-the-united-states",
    "content": "While south Florida's Cuban diaspora appears to be celebrating amid hopes of imminent regime change in Havana, news of the US strikes on Cuba has divided Republicans and drawn widespread condemnation from Democrats, less than a week before control of Congress changes hands.",
    "published_date": "Mon, 28 Dec 2026 20:29:21 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Thousands rally in Europe against US strikes on Cuba",
+   "url": "https://www.france24.com/en/europe/20261228-thousands-rally-in-europe-against-us-strikes-on-cuba",
+   "content": "Thousands of people rallied Monday in European capitals against US strikes on Havana with banners proclaiming \"Hands off Cuba!\" and \"Yankee go home\".",
+   "published_date": "Mon, 28 Dec 2026 19:19:40 GMT",
    "score": 0.6
   },
   {
@@ -132,41 +167,6 @@
    "url": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
    "content": "",
    "published_date": "Mon, 28 Dec 2026 14:49:57 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Here's what to know about the US military strikes on Cuba",
-   "url": "https://www.france24.com/en/video/20261228-here-s-what-to-know-about-the-us-military-strikes-on-cuba",
-   "content": "The US has attacked a military shipyard in Cuba, with President Donald Trump saying it was meant to destroy the island nation’s drone and missile program.",
-   "published_date": "Mon, 28 Dec 2026 13:51:24 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Seen and heard in Havana after US strikes on Cuba",
-   "url": "https://www.france24.com/en/americas/20261228-seen-and-heard-in-havana-after-us-strikes-on-cuba",
-   "content": "A US attack on military facilities in Havana's port sparked panic in the Cuban capital's historic Old Havana district on Monday, AFP journalists on the ground reported, although many residents were still unaware of the strikes as the city awoke.",
-   "published_date": "Mon, 28 Dec 2026 13:47:40 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "US strikes Cuba, warns against retaliation",
-   "url": "https://www.france24.com/en/video/20261228-us-strikes-cuba-warns-against-retaliation",
-   "content": "President Donald Trump said Monday the United States launched a strike against Cuba's drone and missile program, hitting a military facility and naval shipyard in Havana, after months of pressure on the island's communist government to leave power.",
-   "published_date": "Mon, 28 Dec 2026 13:33:07 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "US strikes on Cuba: The situation on the ground",
-   "url": "https://www.france24.com/en/video/20261228-us-strikes-on-cuba-the-situation-on-the-ground",
-   "content": "President Donald Trump said December 28 that the US launched military strikes on Cuba, a dramatic escalation after threatening its government for months and tightening an economic stranglehold on the island that has dramatically worsened living conditions for ordinary Cubans.",
-   "published_date": "Mon, 28 Dec 2026 12:05:32 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "🔴 Live: President Díaz-Canel says Cuba will do everything possible to avoid a military escalation",
-   "url": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
-   "content": "",
-   "published_date": "Mon, 28 Dec 2026 11:21:20 GMT",
    "score": 0.6
   }
  ],
