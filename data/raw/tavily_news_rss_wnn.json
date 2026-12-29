@@ -2,13 +2,6 @@
  "success": true,
  "results": [
   {
-   "title": "Equilibrion to lead UK study on nuclear-derived marine fuels",
-   "url": "https://www.world-nuclear-news.org/articles/equilibrion-to-lead-uk-study-on-nuclear-derived-marine-fuels",
-   "content": "Technical and strategic nuclear consultancy Equilibrion has been selected to lead a UK government-funded feasibility study examining how advanced nuclear energy could support the production of lower-emission marine fuels at or near UK ports.",
-   "published_date": "Tue, 15 Dec 2026 14:34:07 GMT",
-   "score": 0.6
-  },
-  {
    "title": "Approval sought for Polish SMR project",
    "url": "https://www.world-nuclear-news.org/articles/approval-sought-for-polish-smr-project",
    "content": "An application has been submitted to Poland's Minister of Energy Miłosz Motyka for a decision-in-principle on the construction of a nuclear power plant comprising six BWRX-300 small modular reactors at Pątnów.",
@@ -107,6 +100,13 @@
    "score": 0.6
   },
   {
+   "title": "Construction of innovative Chinese nuclear project fully under way",
+   "url": "https://www.world-nuclear-news.org/articles/construction-of-innovative-chinese-nuclear-project-fully-under-way",
+   "content": "With the pouring of the first concrete for the nuclear island of the second Hualong One reactor at the site, all three reactors that form the initial phase of the Jiangsu Xuwei Nuclear Heating and Power Plant are now under construction.",
+   "published_date": "Tue, 29 Dec 2026 17:56:45 GMT",
+   "score": 0.6
+  },
+  {
    "title": "Blykalla applies for pre-licensing assessment of SMR",
    "url": "https://www.world-nuclear-news.org/articles/blykalla-applies-for-pre-licensing-assessment-of-smr",
    "content": "Swedish lead-cooled small modular reactor technology developer Blykalla has become the first company to apply to the Swedish Radiation Safety Authority for a preliminary decision for a new nuclear power reactor design.",
@@ -121,24 +121,10 @@
    "score": 0.6
   },
   {
-   "title": "Melania Trump and IAEA unveil nuclear educational initiative",
-   "url": "https://www.world-nuclear-news.org/articles/melania-trump-and-iaea-unveil-nuclear-educational-initiative",
-   "content": "US First Lady Melania Trump and the International Atomic Energy Agency have announced a new educational initiative \"with the goal of inspiring young people in America and around the world to learn about the peaceful applications of nuclear science and technology\".",
-   "published_date": "Tue, 15 Dec 2026 14:29:54 GMT",
-   "score": 0.6
-  },
-  {
    "title": "Plant uprates expected to add 1,049 MW to US grid",
    "url": "https://www.world-nuclear-news.org/articles/plant-uprates-expected-to-add-1049-mw-to-us-grid",
    "content": "US nuclear power plant operators plan to add about 1,049 MW of nuclear capacity through planned uprates by 2034, according to reports filed with the Energy Information Administration.",
    "published_date": "Wed, 23 Dec 2026 10:30:39 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Nuclear employment saw strong growth in 2025, says IEA",
-   "url": "https://www.world-nuclear-news.org/articles/nuclear-employment-saw-strong-growth-in-2025-says-iea",
-   "content": "Nuclear employment recorded the fastest growth among power generation technologies in 2025, reaching 1.3 million workers amid growing policy support, according to the International Energy Agency.",
-   "published_date": "Tue, 15 Dec 2026 16:03:16 GMT",
    "score": 0.6
   },
   {
@@ -191,13 +177,6 @@
    "score": 0.6
   },
   {
-   "title": "DISA raises capital for new US uranium processing facility",
-   "url": "https://www.world-nuclear-news.org/articles/disa-raises-capital-for-new-us-uranium-processing-facility",
-   "content": "DISA Uranium Corporation has increased a private placement to more than USD150 million after securing USD45 million in additional investments following the announcement of its plans to develop a new facility at the site of a former uranium mill to recover uranium from legacy wastes in Utah.",
-   "published_date": "Tue, 15 Dec 2026 15:00:14 GMT",
-   "score": 0.6
-  },
-  {
    "title": "Upgraded fuel developed for Akademik Lomonosov",
    "url": "https://www.world-nuclear-news.org/articles/upgraded-fuel-developed-for-akademik-lomonosov",
    "content": "A new generation of fuel has been developed which will extend the time between refuellings from three years to four years for the Akademik Lomonosov floating nuclear power plant in Russia.",
@@ -209,6 +188,27 @@
    "url": "https://www.world-nuclear-news.org/articles/tvo-westinghouse-sign-long-term-atlas-fuel-contract",
    "content": "Following on from the first deployment of Westinghouse's ATLAS fuel in Olkiluoto 3, Finnish power company Teollisuuden Voima Oyj has signed a long-term contract with the company for fuel deliveries for the EPR plant until 2037.",
    "published_date": "Fri, 18 Dec 2026 12:16:10 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Pre-licence milestones for Orano's US enrichment project",
+   "url": "https://www.world-nuclear-news.org/articles/pre-licence-milestones-for-oranos-us-enrichment-project",
+   "content": "Orano has taken final ownership of the land in Tennessee where the Project IKE uranium enrichment facility is to be built - and the US nuclear regulator has made its preliminary recommendation that the plant should be licensed.",
+   "published_date": "Tue, 22 Dec 2026 15:31:14 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "BWXT to 'nearly quadruple' TRISO capacity at Virginia plant",
+   "url": "https://www.world-nuclear-news.org/articles/bwxt-to-quadruple-triso-capacity-at-virginia-plant",
+   "content": "BWX Technologies said it is investing in expanding its TRISO fuel manufacturing capabilities in Lynchburg, Virginia, to support growing customer demand.",
+   "published_date": "Wed, 23 Dec 2026 11:31:33 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Viewpoint: China, France and nuclear's value in future electricity markets",
+   "url": "https://www.world-nuclear-news.org/articles/viewpoint-china-france-and-nuclears-value-in-future-electricity-markets",
+   "content": "China and France start from different places, but the two countries' perspectives are converging on the value of nuclear energy in electricity systems and its integration into green finance, write He Fang, from China National Nuclear Corporation, and Antoine Herzog, from EDF.",
+   "published_date": "Wed, 16 Dec 2026 15:45:53 GMT",
    "score": 0.6
   }
  ],

@@ -1,6 +1,14 @@
 {
  "success": true,
- "results": [],
+ "results": [
+  {
+   "title": "FPT Play được trao Giải Vàng tại giải thưởng của Bộ Khoa học và Công nghệ",
+   "url": "https://tuoitre.vn/fpt-play-duoc-trao-giai-vang-tai-giai-thuong-cua-bo-khoa-hoc-va-cong-nghe-100261229164745689.htm",
+   "content": "Ứng dụng FPT Play là một trong bảy sản phẩm công nghệ tiêu biểu trong nước và là ứng dụng thuộc lĩnh vực dịch vụ truyền hình duy nhất giành cúp vàng tại Giải thưởng Make in Vietnam 2026.",
+   "published_date": "12/29/2026 7:30:00 PM",
+   "score": 0.6
+  }
+ ],
  "engine": "rss",
  "_tag": "rss_tuoitre",
  "_query": "https://tuoitre.vn/rss/tin-moi-nhat.rss",
