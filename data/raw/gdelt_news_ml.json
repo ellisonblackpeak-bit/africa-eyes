@@ -2,6 +2,13 @@
  "success": true,
  "results": [
   {
+   "title": "Mali - France : Bamako pose ses conditions avant toute normalisation",
+   "url": "https://malijet.com/a_la_une_du_mali/313490-mali-france-bamako-pose-ses-conditions-avant-toute-normali.html",
+   "content": "",
+   "published_date": "2026-12-30T11:45:00Z",
+   "score": 0.5
+  },
+  {
    "title": "Entre Nous : La tragédie de Fana",
    "url": "https://malijet.com/editorial/313456-entre-nous-la-tragedie-de-fana.html",
    "content": "",
@@ -13,6 +20,13 @@
    "url": "https://fr.allafrica.com/stories/202612290181.html",
    "content": "",
    "published_date": "2026-12-29T09:45:00Z",
+   "score": 0.5
+  },
+  {
+   "title": "Mali : Mohamed Sidibé succède à Habib Sylla à la tête du HCME",
+   "url": "https://malijet.com/a_la_une_du_mali/313489-mali-mohamed-sidibe-succede-a-habib-sylla-a-la-tete-du-hcm.html",
+   "content": "",
+   "published_date": "2026-12-30T11:00:00Z",
    "score": 0.5
   },
   {
@@ -37,10 +51,31 @@
    "score": 0.5
   },
   {
+   "title": "Afrique de lOuest : Retour de la Coupe Amílcar Cabral en janvier 2027 à Praia",
+   "url": "https://fr.allafrica.com/stories/202612300168.html",
+   "content": "",
+   "published_date": "2026-12-30T12:00:00Z",
+   "score": 0.5
+  },
+  {
    "title": "Cybercriminalité : «. ml » convoité par de sites suspects",
    "url": "https://malijet.com/a_la_une_du_mali/313471-cybercriminalite-ml-convoite-par-de-sites-suspects.html",
    "content": "",
    "published_date": "2026-12-28T19:15:00Z",
+   "score": 0.5
+  },
+  {
+   "title": "Mali : SAMA Money propose une carte Visa virtuelle gratuite",
+   "url": "https://malijet.com/actualite_economique_du_mali/313491-mali-sama-money-propose-une-carte-visa-virtuelle-gratuite.html",
+   "content": "",
+   "published_date": "2026-12-30T11:45:00Z",
+   "score": 0.5
+  },
+  {
+   "title": "Cameroon : 12 soldiers killed in jihadist attack in Lake Chad region , ministry says",
+   "url": "https://www.africanews.com/2026/12/30/cameroon-12-soldiers-killed-in-jihadist-attack-in-lake-chad-region-ministry-says/",
+   "content": "",
+   "published_date": "2026-12-30T10:45:00Z",
    "score": 0.5
   },
   {
@@ -97,6 +132,13 @@
    "url": "https://allafrica.com/stories/202612290165.html",
    "content": "",
    "published_date": "2026-12-29T09:15:00Z",
+   "score": 0.5
+  },
+  {
+   "title": "Afrique : Le trafic de drogue devient une menace pour les Etats",
+   "url": "https://fr.allafrica.com/stories/202612300146.html",
+   "content": "",
+   "published_date": "2026-12-30T12:00:00Z",
    "score": 0.5
   },
   {

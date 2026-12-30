@@ -2,6 +2,34 @@
  "success": true,
  "results": [
   {
+   "title": "Trump hails ‘extremely good’ Cuba talks amid fears of escalation",
+   "url": "https://www.rapporteur.com/news/trump-hails-extremely-good-cuba-talks-amid-fears-of-escalation/",
+   "content": "Statement comes after harsh criticism and calls for restraint from UN security council partners",
+   "published_date": "Wed, 30 Dec 2026 09:52:02 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Google says hacker accessed code from two AI models",
+   "url": "https://www.rapporteur.com/news/google-says-hacker-accessed-code-from-two-ai-models/",
+   "content": "The breach has raised fears that hackers could exploit advanced AI capabilities by stripping away safety safeguards",
+   "published_date": "Wed, 30 Dec 2026 09:51:28 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Brazil seeks retaliation as EU delays lifting poultry ban",
+   "url": "https://www.rapporteur.com/news/brazil-seeks-retaliation-as-eu-delays-lifting-poultry-ban/",
+   "content": "EU decision on resuming imports expected on 19 January",
+   "published_date": "Wed, 30 Dec 2026 09:24:44 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Russian missiles pound Ukraine hours before New Year truce",
+   "url": "https://www.rapporteur.com/news/russian-missiles-pound-ukraine-hours-before-new-year-truce/",
+   "content": "Cities plunged into darkness as Kremlin redoubles attacks in run-up to 48-hour ceasefire",
+   "published_date": "Wed, 30 Dec 2026 08:31:01 +0000",
+   "score": 0.6
+  },
+  {
    "title": "A guilt-free pleasure? What’s changing for chocolate in 2027",
    "url": "https://www.rapporteur.com/news/a-guilt-free-pleasure-whats-changing-for-chocolate-in-2027/",
    "content": "Brussels wants to make chocolate more sustainable, but protecting forests is only one piece of the puzzle",
@@ -181,34 +209,6 @@
    "url": "https://www.rapporteur.com/opinion/who-really-runs-the-future-ai-and-the-fight-for-human-control/",
    "content": "Laws for human oversight alone are not enough. Science and technology bring duties that go beyond business interests and political rivalry",
    "published_date": "Mon, 28 Dec 2026 03:00:10 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Saičić elected as Serbia’s president",
-   "url": "https://www.rapporteur.com/news/saicic-elected-as-serbias-president/",
-   "content": "Radomir Saičić will be Serbia's new head of state marking an end to the Aleksandar Vučić era",
-   "published_date": "Sun, 27 Dec 2026 20:33:06 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Lebanon slams ‘dangerous escalation’ after Israeli strike kills Hezbollah commander",
-   "url": "https://www.rapporteur.com/news/lebanon-slams-dangerous-escalation-after-israeli-strike-kills-hezbollah-commander/",
-   "content": "Iran condemned the killing of Abu Issa as a 'terrorist act'",
-   "published_date": "Sun, 27 Dec 2026 12:13:48 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Crisis-hit OSCE reaches leadership deal",
-   "url": "https://www.rapporteur.com/news/crisis-hit-osce-reaches-leadership-deal/",
-   "content": "Norway would lead the organisation in 2027, followed by Azerbaijan, Austria and Armenia",
-   "published_date": "Sun, 27 Dec 2026 11:40:59 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Serbia votes for president with student-backed candidate set to win",
-   "url": "https://www.rapporteur.com/news/serbia-votes-for-president-with-student-backed-candidate-set-to-win/",
-   "content": "Hopes of a rapprochement with the EU remain uncertain despite the Student List's rise to power",
-   "published_date": "Sun, 27 Dec 2026 06:00:16 +0000",
    "score": 0.6
   }
  ],

@@ -1,21 +1,6 @@
 {
  "success": true,
- "results": [
-  {
-   "title": "FPT Play giành giải vàng tại 'Make in Vietnam 2026'",
-   "url": "https://vnexpress.net/fpt-play-gianh-giai-vang-tai-make-in-vietnam-2026-5161303.html",
-   "content": "Ứng dụng FPT Play giành cúp vàng hạng mục \"Sản phẩm công nghệ số xuất sắc\" lĩnh vực giáo dục, y tế, văn hóa, xã hội tại giải \"Make in Vietnam 2026\", tối 28/12.",
-   "published_date": "Tue, 29 Dec 2026 12:00:00 +0700",
-   "score": 0.6
-  },
-  {
-   "title": "3 lý do thúc đẩy doanh nghiệp chọn văn phòng tại IFC Hanoi",
-   "url": "https://vnexpress.net/3-ly-do-thuc-day-doanh-nghiep-chon-van-phong-tai-ifc-hanoi-5161342.html",
-   "content": "Hệ thống tiện ích tích hợp hạ tầng kỹ thuật đồng bộ và vị trí chiến lược ở khu đô thị Tây Hồ Tây tạo lợi thế cho doanh nghiệp khi đặt trụ sở tại văn phòng hạng A IFC Hanoi.",
-   "published_date": "Tue, 29 Dec 2026 11:00:00 +0700",
-   "score": 0.6
-  }
- ],
+ "results": [],
  "engine": "rss",
  "_tag": "rss_vnexpress",
  "_query": "https://vnexpress.net/rss/tin-moi-nhat.rss",

@@ -2,6 +2,13 @@
  "success": true,
  "results": [
   {
+   "title": "Nigeria-Morocco gas pipeline gets additional $2.8 million from Islamic Development Bank - Businessfront",
+   "url": "https://businessfront.com/energy/news/nigeria-morocco-gas-pipeline-2-8-million-islamic-development-bank",
+   "snippet": "Key takeaways\n- Islamic Development Bank disburses another $2.8 million for Nigeria-Morocco gas pipeline studies.\n- The latest payment brings cumulative disbursements to $6.8 million.\n- The proposed $25 billion pipeline is designed to transport 30 billion cubic metres of gas annually. [...] \n# Pipeline targets 30 billion cubic metres of gas annually\nThe Nigeria-Morocco gas pipeline is designed to ",
+   "published": "Tue, 29 Dec 2026 12:25:16 GMT",
+   "source": "tavily"
+  },
+  {
    "title": "Trans-Sahara Gas Pipeline - Global Energy Monitor",
    "url": "https://www.gem.wiki/Trans-Saharan_Gas_Pipeline",
    "snippet": "# Project details\n## Route\nIn Kano it would connect with the Trans Nigeria Gas Pipeline, and in Hassi R'Mel it would connect with a large regional network of pipelines, including the Maghreb-Europe Gas Pipeline and the Medgaz Gas Pipeline.[\\[7\\]](#cite_note-downstream200209-7)[\\[10\\]](#cite_note-vanguard-10) In June 2022, it was reported that the pipeline would start in Warri, Nigeria, and end in ",
@@ -18,7 +25,7 @@
   {
    "title": "Government of Nigeria: Owned Assets - Global Energy Monitor",
    "url": "https://www.gem.wiki/E100001000296_owned_assets",
-   "snippet": "# Government of Nigeria: Owned Assets\n| Project | Asset type | Country/Area | Status | GEM tracker |\n|---|---|---|---|---|\n| Egbin Node-Alagbado Gas Pipeline | Natural Gas Transmission Pipeline | Nigeria | operating | GGIT |\n| Egbin power station | Oil & Gas Plant | Nigeria | retired, operating | GOGPT |\n| Escravos-Egbin Gas Pipeline | Natural Gas Transmission Pipeline | Nigeria | operating | GGIT",
+   "snippet": "# Government of Nigeria: Owned Assets\n| Project | Asset type | Country/Area | Status | GEM tracker |\n|---|---|---|---|---|\n| Nembe Creek Trunk Line | Oil or NGL Pipeline | Nigeria | operating | GOIT |\n| Nigeria LNG Terminal | LNG Terminals | Nigeria | retired, operating, planned | GGIT |\n| Nigeria-Morocco Gas Pipeline | Natural Gas Transmission Pipeline | Nigeria, Benin, Togo, Ghana, Côte d'Ivoire",
    "published": "Sun, 27 Dec 2026 08:34:11 GMT",
    "source": "tavily"
   },
@@ -30,16 +37,9 @@
    "source": "tavily"
   },
   {
-   "title": "Escravos–Lagos Pipeline System - Global Energy Monitor",
-   "url": "https://www.gem.wiki/Escravos%E2%80%93Lagos_Pipeline_System",
-   "snippet": "# Escravos–Lagos Pipeline System\n## Background\nAlthough the line starts at NGC's gas treatment plant in Warri, piped gas originates from Chevron's Escravos gas plant in Delta State It supplies gas to power plants in the South-west and also feeds the West African Gas Pipeline System, which is a component of the larger Nigeria-Morocco Gas Pipeline.[\\[4\\]](#cite_note-dp-4)",
-   "published": "Wed, 23 Dec 2026 09:12:16 GMT",
-   "source": "tavily"
-  },
-  {
    "title": "West African Gas Pipeline - Global Energy Monitor",
    "url": "https://www.gem.wiki/West_African_Gas_Pipeline",
-   "snippet": "# West African Gas Pipeline\nPart of the  \nGlobal Gas Infrastructure Tracker,  \na Global Energy Monitor project.\n\nThe West African Gas Pipeline is an operating pipeline which delivers gas from Nigeria's Niger Delta to West African nations such as Benin, Togo, and Ghana.[\\[1\\]](#cite_note-1) [...] \n## Project details\n- Operator: West African Gas Pipeline Company limited (WAPCo)\n- Owner: West African",
+   "snippet": "# West African Gas Pipeline\nPart of the  \nGlobal Gas Infrastructure Tracker,  \na Global Energy Monitor project.\n\nThe West African Gas Pipeline is an operating pipeline which delivers gas from Nigeria's Niger Delta to West African nations such as Benin, Togo, and Ghana.[\\[1\\]](#cite_note-1) [...] \n## Expansion projects\n### Ghana–Côte d'Ivoire Expansion\nThe Ghana–Côte d'Ivoire Expansion was proposed",
    "published": "Fri, 25 Dec 2026 19:55:04 GMT",
    "source": "tavily"
   },
@@ -79,10 +79,10 @@
    "source": "tavily"
   },
   {
-   "title": "NNPC and Sonatrach advance construction of $13 billion Trans-Saharan Gas Pipeline with Niger - Businessfront",
-   "url": "https://businessfront.com/energy/news/nnpc-sonatrach-trans-saharan-gas-pipeline",
-   "snippet": "The 4,128-kilometre pipeline is designed to transport up to 30 billion cubic metres of natural gas annually from Nigeria through Niger to Algeria, where it can connect to existing export infrastructure serving European markets.\n\nThe project is being jointly developed by NNPC, Sonatrach and Niger’s state-owned oil company, Société Nigérienne du Pétrole (SONIDEP). [...] \n# Algeria begins constructio",
-   "published": "Mon, 28 Dec 2026 06:38:20 GMT",
+   "title": "Nigeria and Algeria Advance $13 Billion Trans-Saharan Gas Pipeline | NewsFusion",
+   "url": "https://www.newsfusion.com/news/87103046/nigeria-and-algeria-advance-13-billion-trans-saharan-gas-pipeline",
+   "snippet": "# Nigeria and Algeria Advance $13 Billion Trans-Saharan Gas Pipeline\nGrid Constraints Threaten UK Truck and Bus Electrification GoalsThe state energy firms of Nigeria and Algeria are progressing work to reach a final investment decision in 2027 on a proposed major Trans-Saharan Gas Pipeline expected to cost $13 billion.NNPC of Nigeria and Algeria’s Sonatrach are pushing ahead with early constructi",
+   "published": "Mon, 28 Dec 2026 16:30:00 GMT",
    "source": "tavily"
   }
  ],

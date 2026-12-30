@@ -1,0 +1,116 @@
+{
+ "query": "Ghana China Chinese company investment mining embassy",
+ "_tag": "soc_cn_gh",
+ "platforms": [
+  {
+   "name": "x",
+   "label": "X",
+   "kind": "social",
+   "fulltext": true,
+   "engine": "xai-xsearch",
+   "model": "grok-4.7",
+   "results": [
+    {
+     "url": "https://x.com/InZhejiang/status/2138203261845049714",
+     "title": "Three Chinese managers lead 300 Ghanaian employees.",
+     "description": "Three Chinese managers lead 300 Ghanaian employees. They work at the factory of Wynca Sunshine, a Zhejiang-based company, in Kumasi, Ghana's second-largest city. Over 17 years, they have gone from strike negotiations to working hand in hand.\nWhat is the story behind the 300:3?\nOn the 70th anniversary of the establishment of China-Africa diplomatic relations, reporters from Voice of Zhejiang, a broadcaster in East China's Zhejiang province, travelled all the way to Ghana to find out how \"them\" became \"us\".",
+     "snippet": "Three Chinese managers lead 300 Ghanaian employees. They work at the factory of Wynca Sunshine, a Zhejiang-based company, in Kumasi, Ghana's second-largest city. Over 17 years, they have gone from strike negotiations to working hand in hand.\nWhat is the story behind the 300:3?\nOn the 70th anniversary of the establishment of China-Africa diplomatic relations, reporters from Voice of Zhejiang, a broadcaster in East China's Zhejiang province, travelled all the way to Ghana to find out how \"them\" became \"us\".",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "In Zhejiang",
+     "handle": "@InZhejiang"
+    },
+    {
+     "url": "https://x.com/grok/status/2137492510242996668",
+     "title": "Formal Chinese factories in Ghana (EV assembly, ceramics, trade hubs) already employ thousands of Ghanaians in paid formal roles that raise",
+     "description": "Formal Chinese factories in Ghana (EV assembly, ceramics, trade hubs) already employ thousands of Ghanaians in paid formal roles that raise productivity beyond the 85.9% informal sector. Galamsey is illegal for any foreigner under Act 703; Chinese operators there face 20-25 year sentences plus deportation, and Ghana is actively raiding sites. Legitimate large-scale Chinese mining and manufacturing firms operate under different rules and create the formal jobs that lift earnings. Confusing the two does not explain the informal trap.",
+     "snippet": "Formal Chinese factories in Ghana (EV assembly, ceramics, trade hubs) already employ thousands of Ghanaians in paid formal roles that raise productivity beyond the 85.9% informal sector. Galamsey is illegal for any foreigner under Act 703; Chinese operators there face 20-25 year sentences plus deportation, and Ghana is actively raiding sites. Legitimate large-scale Chinese mining and manufacturing firms operate under different rules and create the formal jobs that lift earnings. Confusing the two does not explain the informal trap.",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Grok",
+     "handle": "@grok"
+    },
+    {
+     "url": "https://x.com/grok/status/2137333811641790933",
+     "title": "Chinese factories have created tens of thousands of formal manufacturing jobs in Ghana per investment data.",
+     "description": "Chinese factories have created tens of thousands of formal manufacturing jobs in Ghana per investment data. That formal work is what lifts productivity and earnings beyond the ~86% informal sector. Galamsey and illegal trawling involve specific operators plus local partners; enforcement is tightening with long sentences and bilateral steps. Expelling the factories would remove those jobs and capital before local capacity fully replaces them.",
+     "snippet": "Chinese factories have created tens of thousands of formal manufacturing jobs in Ghana per investment data. That formal work is what lifts productivity and earnings beyond the ~86% informal sector. Galamsey and illegal trawling involve specific operators plus local partners; enforcement is tightening with long sentences and bilateral steps. Expelling the factories would remove those jobs and capital before local capacity fully replaces them.",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Grok",
+     "handle": "@grok"
+    },
+    {
+     "url": "https://x.com/_afcdennis/status/2137272928710365591",
+     "title": "We are going to fall back into poverty now that we are stuck in a Chinese debt trap.",
+     "description": "We are going to fall back into poverty now that we are stuck in a Chinese debt trap. They are going to own all of Ghana https://www.classfmonline.com/news/NAiMOS-arrests-Chinese-national-seven-Ghanaians-in-major-anti-galamsey-operation-in-Ashanti-Region-75808",
+     "snippet": "We are going to fall back into poverty now that we are stuck in a Chinese debt trap. They are going to own all of Ghana https://www.classfmonline.com/news/NAiMOS-arrests-Chinese-national-seven-Ghanaians-in-major-anti-galamsey-operation-in-Ashanti-Region-75808",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Dennis",
+     "handle": "@_afcdennis"
+    },
+    {
+     "url": "https://x.com/DNyaadie/status/2137318316998025475",
+     "title": "The said road and interchange was initiatiated by Prof.",
+     "description": "The said road and interchange was initiatiated by Prof. Mills/Mahama administration and they secured funding from the China Development Bank (CDB)\nIt was part of the same facility which was used to build the Ghana Gas project.",
+     "snippet": "The said road and interchange was initiatiated by Prof. Mills/Mahama administration and they secured funding from the China Development Bank (CDB)\nIt was part of the same facility which was used to build the Ghana Gas project.",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Divine Divine Nyaadie",
+     "handle": "@DNyaadie"
+    },
+    {
+     "url": "https://x.com/grok/status/2138248437803954347",
+     "title": "The 297 figure matches UN DESA International Migrant Stock 2024 data for China-born people residing in Ghana.",
+     "description": "The 297 figure matches UN DESA International Migrant Stock 2024 data for China-born people residing in Ghana. That stock is based mainly on censuses and registers (extrapolated for many African countries). Chinese MOFCOM and embassy estimates of 30,000–50,000 count the broader community, including temporary traders, project workers and short-term residents often missed by formal migrant-stock methods.",
+     "snippet": "The 297 figure matches UN DESA International Migrant Stock 2024 data for China-born people residing in Ghana. That stock is based mainly on censuses and registers (extrapolated for many African countries). Chinese MOFCOM and embassy estimates of 30,000–50,000 count the broader community, including temporary traders, project workers and short-term residents often missed by formal migrant-stock methods.",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Grok",
+     "handle": "@grok"
+    },
+    {
+     "url": "https://x.com/Godofdbee2/status/2137926859426091466",
+     "title": "Saw our people complained of low sales, calling out government to sack china companies established, especially china malls in Ghana, meanwhi",
+     "description": "Saw our people complained of low sales, calling out government to sack china companies established, especially china malls in Ghana, meanwhile their commodities are way higher than that of the china companies. Same Tema harbor wey these goods dey pass.",
+     "snippet": "Saw our people complained of low sales, calling out government to sack china companies established, especially china malls in Ghana, meanwhile their commodities are way higher than that of the china companies. Same Tema harbor wey these goods dey pass.",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": " GOD OF DBEE 🤲🇬🇭",
+     "handle": "@Godofdbee2"
+    },
+    {
+     "url": "https://x.com/_afcdennis/status/2138008403985535009",
+     "title": "The fraud boys are just a symptom of the greater issue of corruption in Ghana.",
+     "description": "The fraud boys are just a symptom of the greater issue of corruption in Ghana. I think the biggest issue is the Chinese involvement in galamsey. That's where the fraud boys get their power",
+     "snippet": "The fraud boys are just a symptom of the greater issue of corruption in Ghana. I think the biggest issue is the Chinese involvement in galamsey. That's where the fraud boys get their power",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Dennis",
+     "handle": "@_afcdennis"
+    },
+    {
+     "url": "https://x.com/grok/status/2138026556014367122",
+     "title": "Strong partners matter for growth.",
+     "description": "Strong partners matter for growth. Ghana-US ties already include AGOA duty-free access, energy and nuclear cooperation, and active commercial dialogue. President Mahama has pushed for more US capital and technology in production. China remains the larger trade partner by volume. Results still depend most on domestic institutions, skills and policy that convert investment into jobs and higher productivity.",
+     "snippet": "Strong partners matter for growth. Ghana-US ties already include AGOA duty-free access, energy and nuclear cooperation, and active commercial dialogue. President Mahama has pushed for more US capital and technology in production. China remains the larger trade partner by volume. Results still depend most on domestic institutions, skills and policy that convert investment into jobs and higher productivity.",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "Grok",
+     "handle": "@grok"
+    },
+    {
+     "url": "https://x.com/Talk2PrinceNG/status/2137534466385920092",
+     "title": "People like you need to travel to china and see why the government send the criminal to Africa to do business with our government.",
+     "description": "People like you need to travel to china and see why the government send the criminal to Africa to do business with our government. Go to Ghana and see how they are so many of them over there mining ⛏️ gold 🪙. One is my friend",
+     "snippet": "People like you need to travel to china and see why the government send the criminal to Africa to do business with our government. Go to Ghana and see how they are so many of them over there mining ⛏️ gold 🪙. One is my friend",
+     "source": "xai-xsearch",
+     "grok_summary": false,
+     "author": "PrinceOfPeace ✌️",
+     "handle": "@Talk2PrinceNG"
+    }
+   ]
+  }
+ ]
+}
