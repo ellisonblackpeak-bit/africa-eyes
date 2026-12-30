@@ -2,6 +2,20 @@
  "success": true,
  "results": [
   {
+   "title": "Paris blames AI for surge in cyberattacks after parliament hit",
+   "url": "https://www.rapporteur.com/news/paris-blames-ai-for-surge-in-cyberattacks-after-parliament-hit/",
+   "content": "PM signals ‘unprecedented wave’ of cyberattacks",
+   "published_date": "Wed, 30 Dec 2026 15:32:08 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Athens moves to block ministers testifying over spyware scandal",
+   "url": "https://www.rapporteur.com/news/athens-moves-to-block-ministers-testifying-over-spyware-scandal/",
+   "content": "Embattled Prime Minister Kyriakos Mitsotakis rules out calling snap election",
+   "published_date": "Wed, 30 Dec 2026 14:58:09 +0000",
+   "score": 0.6
+  },
+  {
    "title": "Trump hails ‘extremely good’ Cuba talks amid fears of escalation",
    "url": "https://www.rapporteur.com/news/trump-hails-extremely-good-cuba-talks-amid-fears-of-escalation/",
    "content": "Statement comes after harsh criticism and calls for restraint from UN security council partners",
@@ -195,20 +209,6 @@
    "url": "https://www.rapporteur.com/news/serbias-student-movement-wins-presidency-as-vucic-era-ends/",
    "content": "Saičić secured nearly 84% of the vote in an election boycotted by the former president's party",
    "published_date": "Mon, 28 Dec 2026 07:24:05 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Pain, pills and promises: New relief from migraine?",
-   "url": "https://www.rapporteur.com/news/pain-pills-and-promises-new-relief-from-migraine/",
-   "content": "Despite major advances in medication, many sufferers still struggle to find relief",
-   "published_date": "Mon, 28 Dec 2026 05:00:09 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Who really runs the future? AI and the fight for human control",
-   "url": "https://www.rapporteur.com/opinion/who-really-runs-the-future-ai-and-the-fight-for-human-control/",
-   "content": "Laws for human oversight alone are not enough. Science and technology bring duties that go beyond business interests and political rivalry",
-   "published_date": "Mon, 28 Dec 2026 03:00:10 +0000",
    "score": 0.6
   }
  ],

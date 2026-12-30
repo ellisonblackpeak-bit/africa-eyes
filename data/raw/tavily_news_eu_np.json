@@ -2,13 +2,6 @@
  "success": true,
  "results": [
   {
-   "title": "China boosts Nepal ties | The Daily Star",
-   "url": "https://www.thedailystar.net/asia/news/china-boosts-nepal-ties-1813498",
-   "snippet": "# China boosts Nepal ties\nChinese President Xi Jinping.jpg Advertisement\n\nChinese President Xi Jinping wound up two days of meetings in Nepal yesterday with separate deals for a rail link to Tibet and a tunnel, an official said, as the Himalayan nation seeks to end an Indian dominance over its trade routes by increasing connectivity with Beijing. [...] The 70-km (42-mile) rail link will connect Gy",
-   "published": "Wed, 23 Dec 2026 18:10:00 GMT",
-   "source": "tavily"
-  },
-  {
    "title": "La cifra oficial de muertos por las inundaciones de agosto en Nepal asciende a 4.568, tras declarar fallecidos a cientos de desaparecidos | Internacional | EL PAÍS",
    "url": "https://elpais.com/internacional/2026-12-24/la-cifra-oficial-de-muertos-por-las-inundaciones-de-agosto-en-nepal-supera-los-4500-tras-declarar-fallecidos-a-cientos-de-desaparecidos.html",
    "snippet": "Nepal ha declarado oficialmente fallecidas a cientos de personas desaparecidas tras las devastadoras inundaciones que se registraron a lo largo de su frontera con China el pasado agosto, según ha informado el responsable de la autoridad nepalí de gestión de desastres. Esta decisión eleva a 4.568 la cifra oficial de fallecidos en el peor desastre sufrido por el país del Himalaya desde el terremoto ",
@@ -18,7 +11,7 @@
   {
    "title": "Nepal Flood Death Toll Reaches 4,568 as Hundreds Missing Declared Dead",
    "url": "https://www.usnews.com/news/world/articles/2026-12-23/nepal-flood-death-toll-reaches-4-568-as-hundreds-missing-declared-dead",
-   "snippet": "By Gopal Sharma\n\nKATHMANDU, Dec 24 (Reuters) - Nepal ⁠has ⁠declared dead hundreds ⁠of people missing since devastating floods along its ​border with China in August, the chief of its disaster authority ‌said, raising the toll from ‌the Himalayan nation's worst disaster since the 2015 ⁠earthquake to ⁠4,568. [...] In China, at least 43 people were killed in the deluge and 519 remain missing, includi",
+   "snippet": "By Gopal Sharma\n\nKATHMANDU, Dec 24 (Reuters) - Nepal ⁠has ⁠declared dead hundreds ⁠of people missing since devastating floods along its ​border with China in August, the chief of its disaster authority ‌said, raising the toll from ‌the Himalayan nation's worst disaster since the 2015 ⁠earthquake to ⁠4,568. [...] The declaration of deaths is essential for families to get the death certificates requ",
    "published": "Thu, 24 Dec 2026 04:13:00 GMT",
    "source": "tavily"
   },
@@ -55,6 +48,13 @@
    "url": "https://www.thehindu.com/news/international/nepal-flood-death-toll-crosses-4500-as-hundreds-missing-declared-dead/article71851516.ece",
    "snippet": "Nepal has declared dead hundreds of people missing ​since devastating floods along its border with China ‌in August, the chief of its ​disaster authority said, raising the toll ⁠from the Himalayan nation’s worst disaster since the 2015 earthquake to 4,568.\n\nAt least 541 people, ‌including 38 foreigners, are among those who have been declared dead after ‌completing due legal processes, latest data ",
    "published": "Thu, 24 Dec 2026 04:54:55 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "Nepal flood death toll reaches 4,568 after August floods | The Straits Times",
+   "url": "https://www.straitstimes.com/asia/nepal-flood-death-toll-reaches-4568-as-hundreds-missing-declared-dead",
+   "snippet": "# Nepal flood death toll reaches 4,568 as hundreds missing declared dead\n- Nepal has raised the flood death toll to 4,568 after declaring hundreds of missing people dead, Reuters reports. The August disaster was caused by a glacial collapse near the China border.\n- The National Disaster Risk Reduction and Management Authority said 541 more people, including 38 foreigners, were legally declared dea",
+   "published": "Thu, 24 Dec 2026 04:14:49 GMT",
    "source": "tavily"
   }
  ],

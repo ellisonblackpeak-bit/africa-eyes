@@ -2,13 +2,6 @@
  "success": true,
  "results": [
   {
-   "title": "France says won’t bar Huawei from 5G network | The Daily Star",
-   "url": "https://www.thedailystar.net/business/global-business/news/france-says-wont-bar-huawei-5g-network-1867639",
-   "snippet": "# France says won’t bar Huawei from 5G network\nFrance on Thursday said Chinese telecommunications firm Huawei would not be excluded from supplying equipment for 5G networks in the country but could be subject to restrictions and Paris may prioritise European operators.\n\n\"There is no discrimination towards Huawei... No, Huawei will not be excluded from the 5G in France,\" Economy and Finance Ministe",
-   "published": "Wed, 23 Dec 2026 18:10:00 GMT",
-   "source": "tavily"
-  },
-  {
    "title": "BT Group News Today (BT) - Investing.com",
    "url": "https://www.investing.com/equities/bt-group-news/35",
    "snippet": "Britain set to ban Huawei from 5G, though timescale unclear By Paul Sandle and Guy Faulconbridge LONDON (Reuters) - Prime Minister Boris Johnson is set to ban Huawei from Britain's 5G...ByReuters•Jul 13, 2020\n\nUK expected to order removal of Huawei 5G equipment by 2025: Telegraph LONDON (Reuters) - The British government is expected to set a deadline of 2025 for removing equipment made by China's ",
@@ -60,15 +53,22 @@
   {
    "title": "12/26 Telecom Summary: Huawei to fully replace Zain Bahrain's network for 5G-A, Zain secures second mobile license in Syria, and US FCC seeks comments on 72-hour subsea cable incident reporting｜local_ai",
    "url": "https://note.com/local_ai/n/n23a5f5c80283?hl=en",
-   "snippet": "Why it matters: While Europe continues to exclude Huawei, the Gulf and South Asia are seeing a series of full-replacement projects for 5G-A, solidifying the East-West divide in the vendor landscape. Zain is pushing for large-scale upgrades in Bahrain following Syria, and whether the group as a whole aligns with the same vendor will influence future procurement scale.",
+   "snippet": "The existing network will be fully replaced and upgraded to support 5G-Advanced (5G-A). The scope covers end-to-end radio, core, transport, billing, and managed services. By utilizing dual-band Massive MIMO in the 2.3GHz and C-bands, as well as FDD+TDD carrier aggregation, the project aims to improve coverage, user experience, and intelligent operations. Both companies will establish a joint worki",
    "published": "Fri, 25 Dec 2026 18:04:03 GMT",
    "source": "tavily"
   },
   {
    "title": "vol 122：Huawei's Phoenix Comeback",
    "url": "https://www.youtube.com/watch?v=bS9ALsxd2ec",
-   "snippet": "# vol 122：Huawei's Phoenix Comeback\nThese sources detail the dramatic decline and strategic reorganization of Huawei’s smartphone business following severe U.S. government sanctions. While restrictions on critical 5G technology and Google services initially removed the company from global market leaderboards, Huawei has responded by launching its independent HarmonyOS. [...] \n## Transcript\nHowever",
+   "snippet": "# vol 122：Huawei's Phoenix Comeback\nThese sources detail the dramatic decline and strategic reorganization of Huawei’s smartphone business following severe U.S. government sanctions. While restrictions on critical 5G technology and Google services initially removed the company from global market leaderboards, Huawei has responded by launching its independent HarmonyOS. [...] \n## Transcript\nBut on ",
    "published": "Fri, 25 Dec 2026 00:00:00 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "【分析】加拿大禁了华为5G，专家警告：中国可能报复 | Radio-Canada.ca",
+   "url": "https://ici.radio-canada.ca/rci/zh-hans/%E6%96%B0%E9%97%BB/1885303/-%E5%88%86%E6%9E%90-%E5%8A%A0%E6%8B%BF%E5%A4%A7%E7%A6%81%E4%BA%86%E5%8D%8E%E4%B8%BA5g-%E4%B8%93%E5%AE%B6%E8%AD%A6%E5%91%8A-%E4%B8%AD%E5%9B%BD%E5%8F%AF%E8%83%BD%E6%8A%A5%E5%A4%8D",
+   "snippet": "# 【分析】加拿大禁了华为5G，专家警告：中国可能报复\n中国回应：加方所谓的“安全”考虑，不过是政治操弄的幌子\n\nJustin Trudeau parle dans un micro. Il regarde l'objectif. \n\n加拿大总理特鲁多周五就禁止华为的决定做出解释。\n\n照片：Radio-Canada / François Gagnon\n\n中国回应：加方所谓的“安全”考虑，不过是政治操弄的幌子\n\n上周五，加拿大政府正式宣布，将禁止中国电信巨头华为以及中兴（ZTE）参与加拿大的5G建设，而电讯运营商必须拆除已经安装的华为5G和4G设备，政府不会给予资助和补偿。\n\n随后，中国驻加拿大大使馆在官方网页中发表声明表示：“加方声称就上述决定同盟友进行了协商，说白了就是要配合美国打压中国企业。加方所谓的安全考虑，不过是政治操弄的幌子”。\n\n而中国外交部发言人汪文斌也记者会上表示，中方对此",
+   "published": "Wed, 23 Dec 2026 21:45:00 GMT",
    "source": "tavily"
   }
  ],

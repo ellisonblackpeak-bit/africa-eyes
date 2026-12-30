@@ -2,13 +2,6 @@
  "success": true,
  "results": [
   {
-   "title": "Approval sought for Polish SMR project",
-   "url": "https://www.world-nuclear-news.org/articles/approval-sought-for-polish-smr-project",
-   "content": "An application has been submitted to Poland's Minister of Energy Miłosz Motyka for a decision-in-principle on the construction of a nuclear power plant comprising six BWRX-300 small modular reactors at Pątnów.",
-   "published_date": "Wed, 16 Dec 2026 16:31:21 GMT",
-   "score": 0.6
-  },
-  {
    "title": "Lead melting begins at Newcleo's non-nuclear reactor demonstrator",
    "url": "https://www.world-nuclear-news.org/articles/lead-melting-begins-at-newcleos-non-nuclear-reactor-demonstrator",
    "content": "Newcleo has completed the assembly of the primary system of its non-nuclear reactor demonstrator, and has begun melting the lead that will act as coolant in the system.",
@@ -209,6 +202,13 @@
    "url": "https://www.world-nuclear-news.org/articles/ukraine-moving-ahead-with-deep-geological-repository-planning",
    "content": "Ukraine, which has identified three sites as potential locations for permanently burying radioactive waste deep underground, has signed a memorandum of understanding with the organisation working on developing such a deep geological repository in Switzerland.",
    "published_date": "Wed, 30 Dec 2026 09:11:55 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Nuclear energy's key moments in 2026",
+   "url": "https://www.world-nuclear-news.org/articles/nuclear-energys-key-moments-in-2026",
+   "content": "There were 8 grid connections and 15 construction starts for nuclear power reactors in 2026. Were they the most-read World Nuclear News stories? And what has World Nuclear Association Director General Sama Bilbao y León picked out as her key moments of 2026? Read a month-by-month summary, and listen to the full podcast episode.",
+   "published_date": "Wed, 23 Dec 2026 16:05:56 GMT",
    "score": 0.6
   }
  ],
