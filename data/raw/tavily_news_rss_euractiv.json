@@ -2,9 +2,16 @@
  "success": true,
  "results": [
   {
+   "title": "Trump signs bill banning Chinese car sales in US for 15 years",
+   "url": "https://www.rapporteur.com/news/trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years/",
+   "content": "The new bill is the second targeting China in recent weeks",
+   "published_date": "Thu, 31 Dec 2026 14:42:14 +0000",
+   "score": 0.6
+  },
+  {
    "title": "Spanish conservative races to form government before EU budget summit",
    "url": "https://www.rapporteur.com/news/spanish-conservative-races-to-form-government-before-eu-budget-summit/",
-   "content": "Spain's next prime minister faces a crucial EU budget summit in Brussels in his first week",
+   "content": "Spain's next prime minister faces a crucial summit in Brussels in his first week",
    "published_date": "Thu, 31 Dec 2026 11:56:16 +0000",
    "score": 0.6
   },
@@ -202,13 +209,6 @@
    "url": "https://www.rapporteur.com/news/the-campaign-to-give-antarctica-a-voice-in-court/",
    "content": "The Antarctic Rights Alliance hopes to build a legal bulwark against resource exploitation, tourism and climate change",
    "published_date": "Tue, 29 Dec 2026 03:00:19 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Ditch green rules or Arab majors could leave EU, Gulf countries warn",
-   "url": "https://www.rapporteur.com/news/ditch-green-rules-or-arab-majors-could-leave-eu-gulf-countries-warn/",
-   "content": "'Current requirements could impact the costs, security, and stability of energy supplies to the EU,' Gulf states warn",
-   "published_date": "Mon, 28 Dec 2026 16:59:31 +0000",
    "score": 0.6
   }
  ],

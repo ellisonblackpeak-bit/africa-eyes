@@ -2,6 +2,41 @@
  "success": true,
  "results": [
   {
+   "title": "India rings in 2027 with fireworks and New Year celebrations across the country",
+   "url": "https://www.hindustantimes.com/india-news/india-rings-in-2027-with-fireworks-and-new-year-celebrations-across-the-country-101798740155214.html",
+   "content": "New Zealand and Australia were among the first countries to enter 2027.",
+   "published_date": "Fri, 01 Jan 2027 00:00:09 +0530",
+   "score": 0.6
+  },
+  {
+   "title": "Naidu orders comprehensive probe into Telugu student's death at JNU",
+   "url": "https://www.hindustantimes.com/india-news/naidu-orders-comprehensive-probe-into-telugu-students-death-at-jnu-101798723090519.html",
+   "content": "Delhi Police arrested his 20-year-old roommate, who allegedly confessed to killing him with a dumbbell.",
+   "published_date": "Thu, 31 Dec 2026 20:43:15 +0530",
+   "score": 0.6
+  },
+  {
+   "title": "Bangladesh police stop march to Indian High Commission over Hasina in Dhaka",
+   "url": "https://www.hindustantimes.com/india-news/bangladesh-police-stop-march-to-indian-high-commission-over-sheikh-hasina-in-dhaka-101798728856573.html",
+   "content": "The protest came three days after former Bangladesh prime minister Sheikh Hasina and hundreds of members of her Awami League party tried to return home.",
+   "published_date": "Thu, 31 Dec 2026 20:41:44 +0530",
+   "score": 0.6
+  },
+  {
+   "title": "Past confrontation, row over girlfriend led to fatal attack, claims JNU murder accused’s family",
+   "url": "https://www.hindustantimes.com/india-news/past-confrontation-row-over-girlfriend-led-to-fatal-attack-claims-jnu-murder-accused-family-101798724858941.html",
+   "content": "Anitha said Delhi Police facilitated a phone call between Narendhar and his family after his arrest, during which he gave his version of events.",
+   "published_date": "Thu, 31 Dec 2026 19:21:08 +0530",
+   "score": 0.6
+  },
+  {
+   "title": "Man dies by suicide at Mandi House metro station in Delhi, Violet Line services disrupted",
+   "url": "https://www.hindustantimes.com/india-news/delhi-metro-services-delayed-on-violet-line-after-passenger-found-on-track-at-mandi-house-dmrc-101798721832336.html",
+   "content": "In a post on X, DMRC said services on all other lines were running normally.",
+   "published_date": "Thu, 31 Dec 2026 18:36:20 +0530",
+   "score": 0.6
+  },
+  {
    "title": "Teen bludgeons 6-year-old girl to death to avenge slap from her father in Delhi: Police",
    "url": "https://www.hindustantimes.com/india-news/girl-bludgeoned-to-death-in-delhi-accused-teen-wanted-to-avenge-slap-from-her-father-police-chandni-chowk-101798720219015.html",
    "content": "Preliminary information suggested the teen lured the girl to an empty plot near Vankhandi Temple and killed her with a stone, police said.",
@@ -146,34 +181,6 @@
    "url": "https://www.hindustantimes.com/india-news/from-giant-namaste-themed-pillars-to-aircraft-murals-delhis-border-points-to-get-41-crore-makeover-101798681772005.html",
    "content": "The project to redesign and upgrade the border entry points of the national capital is being executed by the Delhi Tourism department.",
    "published_date": "Thu, 31 Dec 2026 07:38:27 +0530",
-   "score": 0.6
-  },
-  {
-   "title": "Dharma, Naxalism, Operation Sindoor in new Class 10 book textbook",
-   "url": "https://www.hindustantimes.com/india-news/dharma-naxalism-operation-sindoor-in-new-class-10-book-textbook-pm-narendra-modi-101798658286931.html",
-   "content": "Titled Understanding Society: India and Beyond – Part I, the textbook was released on Wednesday and is aligned with the NEP 2020 and the NCF-SE 2023.",
-   "published_date": "Thu, 31 Dec 2026 00:48:06 +0530",
-   "score": 0.6
-  },
-  {
-   "title": "Medical condition of three Indians injured in Saudi missile attack improves: Embassy",
-   "url": "https://www.hindustantimes.com/india-news/medical-condition-of-three-indians-injured-in-saudi-missile-attack-improves-embassy-101798650329370.html",
-   "content": "The mission also thanked the Saudi authorities and the hospital for their assistance and care.",
-   "published_date": "Wed, 30 Dec 2026 22:49:04 +0530",
-   "score": 0.6
-  },
-  {
-   "title": "7 convicted for kidnapping, sexually exploiting 12-year-old girl in Delhi",
-   "url": "https://www.hindustantimes.com/india-news/7-convicted-for-kidnapping-sexually-exploiting-12-year-old-girl-in-delhi-101798639675848.html",
-   "content": "The child was allegedly subjected to illegal confinement, repeated sexual assault, trafficking and forced prostitution, police said.",
-   "published_date": "Wed, 30 Dec 2026 22:36:09 +0530",
-   "score": 0.6
-  },
-  {
-   "title": "Delhi’s air quality slips to ‘poor’ at 213 amid cold wave, Jahangirpuri worst hit",
-   "url": "https://www.hindustantimes.com/india-news/delhis-air-quality-slips-to-poor-at-213-amid-cold-wave-jahangirpuri-worst-hit-101798646803067.html",
-   "content": "The city's air quality remained in the \"very poor\" category for seven consecutive days, from December 20 to 26, with the AQI ranging between 304 and 373.",
-   "published_date": "Wed, 30 Dec 2026 21:59:55 +0530",
    "score": 0.6
   }
  ],

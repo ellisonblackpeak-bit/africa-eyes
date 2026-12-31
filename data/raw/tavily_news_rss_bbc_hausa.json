@@ -2,17 +2,31 @@
  "success": true,
  "results": [
   {
+   "title": "Me zai faru idan aka yi zaɓen Najeriya ba a kammala shari'o'in ƴantakara ba?",
+   "url": "https://www.bbc.com/hausa/articles/cm788j353y1no?at_medium=RSS&at_campaign=rss",
+   "content": "A wasu lokutan, irin waɗannan shari'o'i kan ɗauki lokaci har a gudanar da zaɓe ba tare da an kai ga yanke hukunci na ƙarshe ba.",
+   "published_date": "Thu, 31 Dec 2026 15:21:07 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Sojojin Najeriya sun kashe ƴan bindiga 2,357 a shekarar 2026",
+   "url": "https://www.bbc.co.uk/hausa/live/ck4gg2j5ve7lt?at_medium=RSS&at_campaign=rss",
+   "content": "Wannan shafi ne na kai tsaye da ke kawo muku labaran abubuwan da ke faruwa a Najeriya da sauran sassan duniya a yau Alhamis 31/12/2026",
+   "published_date": "",
+   "score": 0.6
+  },
+  {
+   "title": "Hotuna 15 da suka fi jan hankalin duniya a 2026",
+   "url": "https://www.bbc.com/hausa/articles/cwg772yv3p93o?at_medium=RSS&at_campaign=rss",
+   "content": "An art historian's guide to some of the most eye-catching photographs of the year – and how they echo masterpieces of the past.",
+   "published_date": "Thu, 31 Dec 2026 17:12:02 GMT",
+   "score": 0.6
+  },
+  {
    "title": "Giɓin tiriliyan 28.35 a kasafin 2027: Me hakan ke nufi ga ƴan Najeriya?",
    "url": "https://www.bbc.com/hausa/articles/ck1wwd79g24no?at_medium=RSS&at_campaign=rss",
    "content": "A ranar Talata 29 ga watan Disamban 2026 ne Shugaba Tinubu ya gabatar da kasafin kuɗin na naira tiriliyan 69.38 a gaban zaman haɗin gwiwa na majalisun ƙasar.",
    "published_date": "Thu, 31 Dec 2026 10:59:12 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Ana fifita ƴan ƙungiyar RRR a kan malaman Izala - Sheikh Alƙali",
-   "url": "https://www.bbc.co.uk/hausa/live/ck4gg2j5ve7lt?at_medium=RSS&at_campaign=rss",
-   "content": "Wannan shafi ne na kai tsaye da ke kawo muku labaran abubuwan da ke faruwa a Najeriya da sauran sassan duniya a yau Alhamis 31/12/2026",
-   "published_date": "",
    "score": 0.6
   },
   {
@@ -48,20 +62,6 @@
    "url": "https://www.bbc.com/hausa/articles/c62eew7rwnk2o?at_medium=RSS&at_campaign=rss",
    "content": "Jam'iyyar APC mai mulkin Najeriya ta zargi tsohon mataimakin shugaban ƙasar, Atiku Abubakar, da wasu shugabannin jam'iyyar ADC da yin kalaman da take ganin suna barazana ga zaman Najeriya a matsayin ƙasa ɗaya.",
    "published_date": "Wed, 30 Dec 2026 17:20:50 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Tattalin arziƙin Najeriya zai bunƙasa a 2027 - CBN",
-   "url": "https://www.bbc.co.uk/hausa/live/c3zxxnzx04q0t?at_medium=RSS&at_campaign=rss",
-   "content": "Wannan shafi ne na kai tsaye da ke kawo muku labaran abubuwan da ke faruwa a Najeriya da sauran sassan duniya a yau Laraba 30/12/2026",
-   "published_date": "",
-   "score": 0.6
-  },
-  {
-   "title": "Matar da ta tsira daga haɗarin jirgi a Imo Benita Ndoms ta rasu",
-   "url": "https://www.bbc.com/hausa/articles/cvj667jz8775o?at_medium=RSS&at_campaign=rss",
-   "content": "Ministan sufurin jiragen sama a Najeriya, Festus Keyamo ya sanar da rasuwar Benita Ndoms inda kuma ya ce kashi 95 cikin 100 na jikinta ya ƙone sanadiyyar haɗarin.",
-   "published_date": "Wed, 30 Dec 2026 08:56:17 GMT",
    "score": 0.6
   },
   {
@@ -104,6 +104,20 @@
    "url": "https://www.bbc.com/hausa/articles/cqzee50115pro?at_medium=RSS&at_campaign=rss",
    "content": "Kasancewar Manchester United a ƙasan teburin a wannan Kirsimeti ba yana nufin komai ya ƙare a gare ta ba.",
    "published_date": "Mon, 21 Dec 2026 09:57:19 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Tattalin arziƙin Najeriya zai bunƙasa a 2027 - CBN",
+   "url": "https://www.bbc.co.uk/hausa/live/c3zxxnzx04q0t?at_medium=RSS&at_campaign=rss",
+   "content": "Wannan shafi ne na kai tsaye da ke kawo muku labaran abubuwan da ke faruwa a Najeriya da sauran sassan duniya a yau Laraba 30/12/2026",
+   "published_date": "",
+   "score": 0.6
+  },
+  {
+   "title": "Matar da ta tsira daga haɗarin jirgi a Imo Benita Ndoms ta rasu",
+   "url": "https://www.bbc.com/hausa/articles/cvj667jz8775o?at_medium=RSS&at_campaign=rss",
+   "content": "Ministan sufurin jiragen sama a Najeriya, Festus Keyamo ya sanar da rasuwar Benita Ndoms inda kuma ya ce kashi 95 cikin 100 na jikinta ya ƙone sanadiyyar haɗarin.",
+   "published_date": "Wed, 30 Dec 2026 08:56:17 GMT",
    "score": 0.6
   },
   {
@@ -195,20 +209,6 @@
    "url": "https://www.bbc.com/hausa/articles/cq788lgj22v2o?at_medium=RSS&at_campaign=rss",
    "content": "Shekarar 2026 ta kasance ɗaya daga cikin shekarun da Najeriya ta fuskanci manyan ƙalubalen tsaro, sakamakon hare-haren ƙungiyoyin masu ɗauke da makamai a sassa daban-daban na Najeriya",
    "published_date": "Tue, 29 Dec 2026 04:14:42 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Fina-finan Kannywood 10 da suka ɗauki hankalin masu kallo a 2026",
-   "url": "https://www.bbc.com/hausa/articles/cmzeegldp8d3o?at_medium=RSS&at_campaign=rss",
-   "content": "Yawaitar amfani da kafafen zamani, musamman YouTube da sauran manhajojin kallon fina-finai, ya ƙara samar da hanyoyin da masu sha'awar fina-finan Hausa za su iya kallon shirye-shiryen da suke so ba tare da sai sun jira an nuna su a talabijin ba.",
-   "published_date": "Mon, 28 Dec 2026 11:26:58 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Abu 4 da za su iya faruwa idan mutane suka ƙi fita kaɗa ƙuri'a",
-   "url": "https://www.bbc.com/hausa/articles/cr5yy88q0q9po?at_medium=RSS&at_campaign=rss",
-   "content": "Masana harkokin zaɓe na ganin cewa rashin fitowar masu zaɓe na iya raunana wakilcin al'umma a gwamnati, musamman idan waɗanda suka samu nasara ba su samu goyon bayan mafi yawan mutanen da ke da damar kaɗa ƙuri'a ba.",
-   "published_date": "Mon, 28 Dec 2026 04:03:16 GMT",
    "score": 0.6
   }
  ],
