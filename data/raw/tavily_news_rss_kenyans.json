@@ -2,6 +2,41 @@
  "success": true,
  "results": [
   {
+   "title": "Manhunt Launched After Detectives Uncover Drugs Worth Ksh 11M at JKIA",
+   "url": "https://www.kenyans.co.ke/news/130616-detectives-uncover-ksh-112m-methamphetamine-concealed-jkia-cargo-bound-philippines",
+   "content": "President William Ruto has urged Parliament to introduce tougher anti-narcotics laws, including asset seizures, as Kenya battles persistent drug trafficking.",
+   "published_date": "2026-12-31T15:43:59+0300",
+   "score": 0.6
+  },
+  {
+   "title": "Motorists Face Uncertainty as Global Prices Increase Ahead of EPRA Fuel Review",
+   "url": "https://www.kenyans.co.ke/news/130615-motorists-face-uncertainty-global-oil-prices-surge-ahead-epra-review",
+   "content": "Despite December fuel price cuts, rising international oil prices could increase Kenya's petroleum import costs, potentially triggering higher pump prices in the upcoming EPRA review.",
+   "published_date": "2026-12-31T14:53:29+0300",
+   "score": 0.6
+  },
+  {
+   "title": "Blow to IEBC as Court Issues New Orders on 2027 Election Tender",
+   "url": "https://www.kenyans.co.ke/news/130613-high-court-stops-iebc-signing-2027-election-tender",
+   "content": "The move comes as the United Opposition is planning protests in January over unmet demands by IEBC, even as 6 months remain to the general elections.",
+   "published_date": "2026-12-31T13:31:30+0300",
+   "score": 0.6
+  },
+  {
+   "title": "JSC Announces Recruitment of New Judges, Advertises Several Other Positions",
+   "url": "https://www.kenyans.co.ke/news/130612-jsc-announces-vacancies-5-elrc-judges-and-senior-court-officials",
+   "content": "The vacancies follow Chief Justice Martha Koome’s December 24 announcement of five key leadership openings within the Judiciary.",
+   "published_date": "2026-12-31T13:01:58+0300",
+   "score": 0.6
+  },
+  {
+   "title": "Nairobi Beats Singapore, London Among World's Cheapest Cities to Live In - Report",
+   "url": "https://www.kenyans.co.ke/news/130611-nairobi-ranks-among-cities-lowest-cost-living-globally-report",
+   "content": "Nairobi has ranked among the world's most affordable cities to live in, beating major global destinations such as Singapore and London in the latest cost-of-living comparison.",
+   "published_date": "2026-12-31T12:40:29+0300",
+   "score": 0.6
+  },
+  {
    "title": "Traffic Officers Arrested Over Colleague’s Murder in Suspected Bribe Dispute",
    "url": "https://www.kenyans.co.ke/news/130610-three-traffic-police-officers-arrested-over-alleged-killing-colleague-makueni",
    "content": "The officers allegedly killed their colleague after a dispute stemming from a bribe, with investigators now probing how the disagreement escalated into a fatal confrontation.",
@@ -104,41 +139,6 @@
    "url": "https://www.kenyans.co.ke/news/130595-sha-warns-1307-healthcare-facilities-over-december-31-contract-deadline",
    "content": "Healthcare facilities that fail to meet the set deadline will risk losing access to SHA services, affecting patients seeking treatment.",
    "published_date": "2026-12-30T11:34:50+0300",
-   "score": 0.6
-  },
-  {
-   "title": "Detectives Make Arrest After Taxi Driver Is Found Dead in Forest",
-   "url": "https://www.kenyans.co.ke/news/130594-dci-arrests-suspect-over-alleged-murder-30-year-old-taxi-driver",
-   "content": "The suspect was arrested after detectives recovered a mobile phone believed to belong to the slain driver, alongside other items linked to the deceased.",
-   "published_date": "2026-12-30T10:16:02+0300",
-   "score": 0.6
-  },
-  {
-   "title": "Regulator Sends Notice to Kenyans With Bank Accounts Over Closure Fears",
-   "url": "https://www.kenyans.co.ke/news/130593-kdic-reassures-kenyans-over-safety-money-banks-after-abc-bank-crisis",
-   "content": "Meanwhile, the regulator has urged customers of the affected bank to continue repaying their loans as it works to conclude the receivership assessment before the stipulated 12-month period.",
-   "published_date": "2026-12-30T09:40:14+0300",
-   "score": 0.6
-  },
-  {
-   "title": "State Responds After Opposition Threatens January School Protests",
-   "url": "https://www.kenyans.co.ke/news/130592-cs-ogamba-responds-ndindi-nyoros-claims-ksh8000-school-funding-shortfall",
-   "content": "The calls come as the United Opposition plans nationwide protests in January 2027 over the government's failure to address key demands affecting the management of the 2027 General Elections.",
-   "published_date": "2026-12-30T09:27:36+0300",
-   "score": 0.6
-  },
-  {
-   "title": "Relief for Kenyans Working in Middle East as Kuwait Lifts Travel Restrictions",
-   "url": "https://www.kenyans.co.ke/news/130590-kuwait-lifts-ebola-travel-restrictions-imposed-kenya",
-   "content": "Kuwait's decision follows Kenya's declaration of an end to its Ebola outbreak on December 23, with attention now turning to other countries yet to lift similar travel restrictions against the country.",
-   "published_date": "2026-12-30T08:42:55+0300",
-   "score": 0.6
-  },
-  {
-   "title": "Kenya Vehicle Import Rules: Taxes, Age Limits and Documents Required",
-   "url": "https://www.kenyans.co.ke/news/130503-kenya-vehicle-import-rules-taxes-age-limits-and-documents-required",
-   "content": "As the year ends and prospective buyers begin planning major purchases for 2027, understanding the importation rules could help Kenyans avoid costly mistakes.",
-   "published_date": "2026-12-30T08:32:18+0300",
    "score": 0.6
   }
  ],

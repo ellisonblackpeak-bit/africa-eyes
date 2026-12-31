@@ -2,17 +2,31 @@
  "success": true,
  "results": [
   {
+   "title": "Giɓin tiriliyan 28.35 a kasafin 2027: Me hakan ke nufi ga ƴan Najeriya?",
+   "url": "https://www.bbc.com/hausa/articles/ck1wwd79g24no?at_medium=RSS&at_campaign=rss",
+   "content": "A ranar Talata 29 ga watan Disamban 2026 ne Shugaba Tinubu ya gabatar da kasafin kuɗin na naira tiriliyan 69.38 a gaban zaman haɗin gwiwa na majalisun ƙasar.",
+   "published_date": "Thu, 31 Dec 2026 10:59:12 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Ana fifita ƴan ƙungiyar RRR a kan malaman Izala - Sheikh Alƙali",
+   "url": "https://www.bbc.co.uk/hausa/live/ck4gg2j5ve7lt?at_medium=RSS&at_campaign=rss",
+   "content": "Wannan shafi ne na kai tsaye da ke kawo muku labaran abubuwan da ke faruwa a Najeriya da sauran sassan duniya a yau Alhamis 31/12/2026",
+   "published_date": "",
+   "score": 0.6
+  },
+  {
+   "title": "Mene ne sabon nau'in man fetur da aka ƙaddamar a Najeriya?",
+   "url": "https://www.bbc.com/hausa/articles/crz99njpgkzzo?at_medium=RSS&at_campaign=rss",
+   "content": "Man fetur na E10 haɗin makamashi ne guda biyu: kashi 10% na sinadarin ethanol (wanda ake sarrafawa daga amfanin gona) sai kuma kashi 90% na man fetur da aka saba amfani da shi.",
+   "published_date": "Thu, 31 Dec 2026 03:13:52 GMT",
+   "score": 0.6
+  },
+  {
    "title": "Yadda bukukuwan ƙarshen shekara za su iya jefa rayuwarku cikin haɗari",
    "url": "https://www.bbc.com/hausa/articles/creddy193gvdo?at_medium=RSS&at_campaign=rss",
    "content": "Lokacin bukukuwan Kirsimeti da hutun ƙarshen shekara domin tarbar sabuwar shekara a Gabashin Afirka na zuwa da shagulgula iri-iri waɗanda suka zama al'ada.",
    "published_date": "Thu, 31 Dec 2026 03:03:49 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "'Yan sanda sun ceto mutum 15 daga masu garkuwa da mutane a Kaduna",
-   "url": "https://www.bbc.co.uk/hausa/live/ck4gg2j5ve7lt?at_medium=RSS&at_campaign=rss",
-   "content": "Wannan shafi ne na kai tsaye da ke kawo muku labaran abubuwan da ke faruwa a Najeriya da sauran sassan duniya a yau Alhamis 31/12/2026",
-   "published_date": "",
    "score": 0.6
   },
   {
@@ -23,14 +37,7 @@
    "score": 0.6
   },
   {
-   "title": "Mene ne man fetur na E10 da ake samarwa daga amfanin gona da Najeriya ta ƙaddamar?",
-   "url": "https://www.bbc.com/hausa/articles/crz99njpgkzzo?at_medium=RSS&at_campaign=rss",
-   "content": "Man fetur na E10 haɗin makamashi ne guda biyu: kashi 10% na sinadarin ethanol (wanda ake sarrafawa daga amfanin gona) sai kuma kashi 90% na man fetur da aka saba amfani da shi.",
-   "published_date": "Thu, 31 Dec 2026 03:13:52 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Zawarawan da suke gudun aure saboda fargaba",
+   "title": "'Ba zan sake yin aure ba' - Yadda 'uƙubar' gidan tsohon miji ke hana mata sake yin aure",
    "url": "https://www.bbc.com/hausa/articles/cvlyjd9dl02ro?at_medium=RSS&at_campaign=rss",
    "content": "Mawuyacin hali da wasu zawarawa suke shiga idan aure ya mutu ga ɗawainiya da ƴa yan da suka haifa a baya, rashin tallafi ya sa yaran ba sa karatu kuma ba sa sana'a.",
    "published_date": "Thu, 31 Dec 2026 03:17:11 GMT",
@@ -55,13 +62,6 @@
    "url": "https://www.bbc.com/hausa/articles/cvj667jz8775o?at_medium=RSS&at_campaign=rss",
    "content": "Ministan sufurin jiragen sama a Najeriya, Festus Keyamo ya sanar da rasuwar Benita Ndoms inda kuma ya ce kashi 95 cikin 100 na jikinta ya ƙone sanadiyyar haɗarin.",
    "published_date": "Wed, 30 Dec 2026 08:56:17 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Hanyoyi uku da Cuba za ta iya mayar wa Amurka martani",
-   "url": "https://www.bbc.com/hausa/articles/cv622jdjn80do?at_medium=RSS&at_campaign=rss",
-   "content": "A cikin jerin ƙasashen da Amurka ta kai wa hare-haren soji a 2026, Cuba ta shiga sahun Venezuela da Iran bayan harin bam da aka kai mata ranar Litinin.",
-   "published_date": "Wed, 30 Dec 2026 15:58:47 GMT",
    "score": 0.6
   },
   {
@@ -104,6 +104,13 @@
    "url": "https://www.bbc.com/hausa/articles/cqzee50115pro?at_medium=RSS&at_campaign=rss",
    "content": "Kasancewar Manchester United a ƙasan teburin a wannan Kirsimeti ba yana nufin komai ya ƙare a gare ta ba.",
    "published_date": "Mon, 21 Dec 2026 09:57:19 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Hanyoyi uku da Cuba za ta iya mayar wa Amurka martani",
+   "url": "https://www.bbc.com/hausa/articles/cv622jdjn80do?at_medium=RSS&at_campaign=rss",
+   "content": "A cikin jerin ƙasashen da Amurka ta kai wa hare-haren soji a 2026, Cuba ta shiga sahun Venezuela da Iran bayan harin bam da aka kai mata ranar Litinin.",
+   "published_date": "Wed, 30 Dec 2026 15:58:47 GMT",
    "score": 0.6
   },
   {
@@ -202,13 +209,6 @@
    "url": "https://www.bbc.com/hausa/articles/cr5yy88q0q9po?at_medium=RSS&at_campaign=rss",
    "content": "Masana harkokin zaɓe na ganin cewa rashin fitowar masu zaɓe na iya raunana wakilcin al'umma a gwamnati, musamman idan waɗanda suka samu nasara ba su samu goyon bayan mafi yawan mutanen da ke da damar kaɗa ƙuri'a ba.",
    "published_date": "Mon, 28 Dec 2026 04:03:16 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Muhimman abubuwa da suka faru a siyasar Najeriya a 2026",
-   "url": "https://www.bbc.com/hausa/articles/cmx28q8x2xnyo?at_medium=RSS&at_campaign=rss",
-   "content": "Tun farkon shekarar ne aka fara samun sauye-sauye a tsarin gudanar da zaɓe, bayan da Shugaba Bola Ahmed Tinubu ya sanya hannu kan sabuwar dokar zaɓen ƙasar ta shekarar 2026.",
-   "published_date": "Mon, 28 Dec 2026 04:02:34 GMT",
    "score": 0.6
   }
  ],
