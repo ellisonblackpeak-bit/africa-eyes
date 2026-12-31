@@ -2,6 +2,27 @@
  "success": true,
  "results": [
   {
+   "title": "Leverkusen building collapse: crews clear debris after eight killed",
+   "url": "https://www.euronews.com/video/2026/12/31/leverkusen-building-collapse-crews-clear-debris-after-eight-killed",
+   "content": "Emergency workers remove debris from a collapsed apartment building where eight people were killed in Leverkusen, Germany, on 30 December 2026.",
+   "published_date": "Thu, 31 Dec 2026 00:14:59 +0100",
+   "score": 0.6
+  },
+  {
+   "title": "Powerful winter storm unleashes floods across northern California",
+   "url": "https://www.euronews.com/video/2026/12/30/powerful-winter-storm-unleashes-floods-across-northern-california",
+   "content": "A powerful winter storm flooded northern California towns, stranding cars, damaging businesses and prompting warnings of more floods and mudslides.",
+   "published_date": "Wed, 30 Dec 2026 23:12:44 +0100",
+   "score": 0.6
+  },
+  {
+   "title": "Somali pirates hijack fishing vessel amid resurgence in piracy off Horn of Africa",
+   "url": "https://www.euronews.com/2026/12/30/somali-pirates-hijack-fishing-vessel-amid-resurgence-in-piracy-off-horn-of-africa",
+   "content": "The hijacking near Puntland comes amid signs of renewed piracy off the Horn of Africa, with maritime authorities warning ships to remain vigilant.",
+   "published_date": "Wed, 30 Dec 2026 21:43:24 +0100",
+   "score": 0.6
+  },
+  {
    "title": "Rio de Janeiro faces power cuts amid heatwave ahead of New Year",
    "url": "https://www.euronews.com/2026/12/30/rio-de-janeiro-faces-power-cuts-amid-heatwave-ahead-of-new-year",
    "content": "Several districts of the Brazilian city are facing power cuts lasting for hours - including Leme and Copacabana - as traders report heavy losses just as the city fills up for New Year.",
@@ -188,27 +209,6 @@
    "url": "https://www.euronews.com/2026/12/29/russia-planning-massive-attack-before-new-year-truce-zelenskyy-warns",
    "content": "The US brokered three festive 48-hour ceasefires between Russia and Ukraine covering Christmas, New Year and Orthodox Christmas in early January.",
    "published_date": "Tue, 29 Dec 2026 16:41:53 +0100",
-   "score": 0.6
-  },
-  {
-   "title": "Two astronauts successfully replace International Space Station cooling pump",
-   "url": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump",
-   "content": "A pump on one of the International Space Station's two cooling systems failed on 21 December, prompting urgent repairs.",
-   "published_date": "Tue, 29 Dec 2026 14:55:30 +0100",
-   "score": 0.6
-  },
-  {
-   "title": "Cartwheels, breaking and nunchuck-style ropes: China's rope skipping goes acrobatic",
-   "url": "https://www.euronews.com/video/2026/12/29/cartwheels-breaking-and-nunchuck-style-ropes-chinas-rope-skipping-goes-acrobatic",
-   "content": "Cartwheels, handstands and breaking lit up the 2026 National Rope Skipping Championships in Shaoxing, with athletes blending art and athleticism.",
-   "published_date": "Tue, 29 Dec 2026 14:16:02 +0100",
-   "score": 0.6
-  },
-  {
-   "title": "Death toll reaches 75,000 in Gaza, Hamas-run health authority says",
-   "url": "https://www.euronews.com/2026/12/29/death-toll-reaches-75000-in-gaza-hamas-run-health-authority",
-   "content": "The 75,000-person toll does not include deaths due to \"cold, malnutrition, disease, severe weather or the collapse of buildings,\" health authorities said.",
-   "published_date": "Tue, 29 Dec 2026 13:14:48 +0100",
    "score": 0.6
   }
  ],

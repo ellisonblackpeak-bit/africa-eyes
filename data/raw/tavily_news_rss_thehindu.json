@@ -2,24 +2,66 @@
  "success": true,
  "results": [
   {
-   "title": "Medical condition of three Indians injured in Saudi missile attack improves: Embassy",
-   "url": "https://www.thehindu.com/news/national/medical-condition-of-three-indians-injured-in-saudi-missile-attack-improves-embassy/article71874048.ece",
-   "content": "Two women — an Egyptian and a Syrian — were killed and 24 others, including Indian nationals, were injured on Saturday (December 26, 2026) after debris from an intercepted missile fell on residential properties in Riyadh",
-   "published_date": "Wed, 30 Dec 2026 23:38:50 +0530",
+   "title": "Guarding against gerrymandering | Explained",
+   "url": "https://www.thehindu.com/news/national/guarding-against-gerrymandering-explained/article71872675.ece",
+   "content": "India’s multiparty electoral system and political choices involved in delimitation create opportunities for gerrymandering, which can distort representation and give parties an electoral advantage; since statistical measures alone cannot establish deliberate boundary manipulation, a transparent delimitation process with greater greater public participation and scrutiny is essential",
+   "published_date": "Thu, 31 Dec 2026 08:46:54 +0530",
    "score": 0.6
   },
   {
-   "title": "J&K High Court allows L-G, Centre as parties in petitions challenging nominations of members to Assembly",
-   "url": "https://www.thehindu.com/news/national/jk-high-court-allows-l-g-centre-as-parties-in-petitionschallenging-nominations-of-members-to-assembly/article71873529.ece",
-   "content": "Referring to the Civil Miscellaneous filed by the Lieutenant-Governor and the Union of India, a division bench, comprising Justices Dr. Pushpendra Singh Bhati and Moksha Khajuria Kazmi, held that their impleadment as parties to the present proceedings are allowed",
-   "published_date": "Wed, 30 Dec 2026 22:20:18 +0530",
+   "title": "Four Indian sanctuaries under threat: the ground reality",
+   "url": "https://www.thehindu.com/sci-tech/energy-and-environment/india-wildlife-sanctuaries-under-threat-shettihalli-kaziranga-sahyadri-melghat-pench-bor-lohit-river-basin-wild-again-2027/article71867560.ece",
+   "content": "As India’s wildlife reserves face threats such as infrastructure and invasive species, Magazine looks at the ground reality at four of them",
+   "published_date": "Thu, 31 Dec 2026 08:18:32 +0530",
    "score": 0.6
   },
   {
-   "title": "C-Dramas of 2026: From ‘Pursuit of Jade’ to ‘The Early Spring’, the year India pressed play",
-   "url": "https://www.thehindu.com/entertainment/c-dramas-of-2026-top-c-dramas-the-pursuit-of-jade-the-early-spring-the-lament-of-autumn/article71871802.ece",
-   "content": "A butcher’s daughter, a steamy workplace romance, and an emotional relationship trilogy that came to a conclusion; 2026 gave even the sceptics a C-drama to love",
-   "published_date": "Wed, 30 Dec 2026 22:14:10 +0530",
+   "title": "Indian-origin healthcare experts, charity workers honoured in King Charles III's New Year list",
+   "url": "https://www.thehindu.com/news/international/indian-origin-healthcare-experts-charity-workers-honoured-in-king-charles-iiis-new-year-list/article71875140.ece",
+   "content": "Raj Kumar Aggarwal, a Wales-based pharmacist and businessman, receives one of the higher honours of a Commander of the Order of the British Empire (CBE) for services to healthcare and social cohesion on a list covering around 37 people of Indian heritage",
+   "published_date": "Thu, 31 Dec 2026 08:11:57 +0530",
+   "score": 0.6
+  },
+  {
+   "title": "Code got cheap in 2026. Caring for it did not",
+   "url": "https://www.thehindu.com/business/code-got-cheap-in-2026-caring-for-it-did-not/article71870170.ece",
+   "content": "AI has given India more software builders than ever. The open question is who will look after what they build",
+   "published_date": "Thu, 31 Dec 2026 08:08:23 +0530",
+   "score": 0.6
+  },
+  {
+   "title": "Delhi govt. claims 226 ‘clean air’ days; only one ‘good’ air day in 2026: data",
+   "url": "https://www.thehindu.com/news/cities/Delhi/delhi-govt-claims-226-clean-air-days-only-one-good-air-day-in-2026-data/article71873648.ece",
+   "content": "When contacted, Environment Minister Manjinder Singh Sirsa said the number of days with ‘good’ to ‘moderate’ air quality was 226 in 2026 (as of Tuesday - December 29, 2026), the second-best spell in 10 years after 2020",
+   "published_date": "Thu, 31 Dec 2026 07:25:37 +0530",
+   "score": 0.6
+  },
+  {
+   "title": "No penalty in trade deal with U.S. if India doesn’t purchase $500 billion worth of goods: Commerce Ministry",
+   "url": "https://www.thehindu.com/business/Economy/no-penalty-in-trade-deal-with-us-if-india-doesnt-purchase-500-billion-worth-of-goods-commerce-ministry/article71872715.ece",
+   "content": "This is unlike the investment commitments made by Canada, the EFTA nations, and New Zealand in their respective trade deals with India, under which India can suspend tariff concessions if the commitments are not met",
+   "published_date": "Thu, 31 Dec 2026 06:56:09 +0530",
+   "score": 0.6
+  },
+  {
+   "title": "Delhi rolls out elaborate New Year security plan, 45 flying squads to patrol; vehicle curbs in Connaught Place",
+   "url": "https://www.thehindu.com/news/cities/Delhi/new-year-traffic-plan-repeat-drunk-driving-can-land-offenders-in-jail-for-2-years-15000-fine/article71873305.ece",
+   "content": "Double barricading, plainclothes spotters and drunk-driving checks planned across the Capital; road closures around Kalkaji and ISKCON, party venues told to regulate entry and provide off-road parking",
+   "published_date": "Thu, 31 Dec 2026 03:19:10 +0530",
+   "score": 0.6
+  },
+  {
+   "title": "India’s unfolding milk shortage is a crisis foretold",
+   "url": "https://www.thehindu.com/data/indias-unfolding-milk-shortage-is-a-crisis-foretold/article71874181.ece",
+   "content": "The issues facing the country’s dairy sector require a multi-pronged approach, focussing not just on herd sizes, but increasing yield and reducing costs",
+   "published_date": "Thu, 31 Dec 2026 02:13:12 +0530",
+   "score": 0.6
+  },
+  {
+   "title": "Ind vs SA T20I: Will regret not converting the start, says Smriti Mandhana",
+   "url": "https://www.thehindu.com/sport/cricket/ind-vs-sa-t20i-will-regret-not-converting-the-start-says-smriti-mandhana/article71874168.ece",
+   "content": "Mandhana top-scored with 37 as India suffered a batting collapse in the series-deciding third T20I",
+   "published_date": "Thu, 31 Dec 2026 01:43:35 +0530",
    "score": 0.6
   }
  ],

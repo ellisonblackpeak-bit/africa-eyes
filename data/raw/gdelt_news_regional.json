@@ -1,0 +1,120 @@
+{
+ "success": true,
+ "results": [
+  {
+   "title": "Afrique : Le trafic de drogue devient une menace pour les Etats",
+   "url": "https://fr.allafrica.com/stories/202612300146.html",
+   "content": "",
+   "published_date": "2026-12-30T12:00:00Z",
+   "score": 0.5
+  },
+  {
+   "title": "Africa : Epidemic Threat - WAHO Warns West Africa , Demands Increased Funding for Disease Preparedness",
+   "url": "https://allafrica.com/stories/202612290317.html",
+   "content": "",
+   "published_date": "2026-12-29T13:45:00Z",
+   "score": 0.5
+  },
+  {
+   "title": "Nigeria : 56 Chadian Soldiers Killed in Boko Haram Raid",
+   "url": "https://allafrica.com/stories/202612290477.html",
+   "content": "",
+   "published_date": "2026-12-29T22:15:00Z",
+   "score": 0.5
+  },
+  {
+   "title": "Liberia UNSC Presidency Delivers Major Diplomatic Gains",
+   "url": "https://allafrica.com/stories/202612300125.html",
+   "content": "",
+   "published_date": "2026-12-30T09:45:00Z",
+   "score": 0.5
+  },
+  {
+   "title": "Togo : Trois morts dans une collision frontale à Agbatitoé",
+   "url": "https://fr.allafrica.com/stories/202612290409.html",
+   "content": "",
+   "published_date": "2026-12-29T19:15:00Z",
+   "score": 0.5
+  },
+  {
+   "title": "Calabar Carnival 2026 : A spectacular explosion of colour , culture and rhythm",
+   "url": "https://www.africanews.com/2026/12/29/calabar-carnival-2026-a-spectacular-explosion-of-colour-culture-and-rhythm/",
+   "content": "",
+   "published_date": "2026-12-29T20:30:00Z",
+   "score": 0.5
+  },
+  {
+   "title": "Sénégal : Thiès a contribué à hauteur de 171 milliards FCFA au secteur extractif en 2025",
+   "url": "https://fr.allafrica.com/stories/202612300166.html",
+   "content": "",
+   "published_date": "2026-12-30T12:00:00Z",
+   "score": 0.5
+  },
+  {
+   "title": "Togo : Entre charité et opacité",
+   "url": "https://fr.allafrica.com/stories/202612300276.html",
+   "content": "",
+   "published_date": "2026-12-30T17:30:00Z",
+   "score": 0.5
+  },
+  {
+   "title": "Afrique de lOuest : Laxe Dakar - Freetown doit se traduire par des projets concrets , selon le vice - président de la Sierra Leone",
+   "url": "https://fr.allafrica.com/stories/202612300145.html",
+   "content": "",
+   "published_date": "2026-12-30T12:00:00Z",
+   "score": 0.5
+  },
+  {
+   "title": "Nigeria Agonistes",
+   "url": "https://allafrica.com/stories/202612300002.html",
+   "content": "",
+   "published_date": "2026-12-30T08:00:00Z",
+   "score": 0.5
+  },
+  {
+   "title": "Togo : Le pays ne frappe plus à la porte , il entre",
+   "url": "https://fr.allafrica.com/stories/202612280180.html",
+   "content": "",
+   "published_date": "2026-12-28T12:00:00Z",
+   "score": 0.5
+  },
+  {
+   "title": "Sénégal : Al Aminou Lo pour lopérationnalisation du Traité de coopération avec la Sierra Leone",
+   "url": "https://fr.allafrica.com/stories/202612300245.html",
+   "content": "",
+   "published_date": "2026-12-30T14:30:00Z",
+   "score": 0.5
+  },
+  {
+   "title": "Thousands of Arabs risk statelessness as they flee Niger ahead of deadline",
+   "url": "https://www.africanews.com/2026/12/29/thousands-of-arabs-risk-statelessness-as-they-flee-niger-ahead-of-deadline/",
+   "content": "",
+   "published_date": "2026-12-29T10:45:00Z",
+   "score": 0.5
+  },
+  {
+   "title": "Liberia :  Clean Up or Face Demolition  ",
+   "url": "https://allafrica.com/stories/202612300133.html",
+   "content": "",
+   "published_date": "2026-12-30T09:45:00Z",
+   "score": 0.5
+  },
+  {
+   "title": "Nigeria : Day Waidi Shaibu Took Yahaya Bello to School in Anyigba",
+   "url": "https://allafrica.com/stories/202612280511.html",
+   "content": "",
+   "published_date": "2026-12-29T01:15:00Z",
+   "score": 0.5
+  }
+ ],
+ "engine": "gdelt",
+ "_tag": "regional",
+ "_query": "Sahel OR ECOWAS OR JNIM OR ISWAP",
+ "_domains": [
+  "reuters.com",
+  "africanews.com",
+  "allafrica.com",
+  "bbc.com"
+ ],
+ "_days": 3
+}
