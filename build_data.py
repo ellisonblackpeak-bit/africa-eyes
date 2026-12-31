@@ -57,6 +57,10 @@ CST = timezone(timedelta(hours=8))
 # aged out at WINDOW_DAYS. Without the pool the page would empty out every run.
 FETCH_DAYS = 3
 WINDOW_DAYS = 3
+# 肯尼亚 2026-12-31 新纳入监测（非洲四国 → 非洲五国）。首期需要一段基线把
+# 涉华项目与青年党活动铺开，3 天只能剩零散快讯；只对 country 含 ke 的条目生效，
+# 其余四国仍严格 WINDOW_DAYS。窗口内的条目按真实发布日期显示「距今 X 天」。
+KE_WINDOW_DAYS = int(os.environ.get("KE_WINDOW_DAYS", "35"))
 # NO exceptions to WINDOW_DAYS (revised 2026-11-04).
 #
 # Two longer windows used to exist here, both added 2026-10-22 so that the rare
@@ -182,6 +186,20 @@ OUTLETS = {
     "airinfo.org": ("Air Info（尼日尔·法语）", "ne", "https://www.airinfo.org/"),
     "malijet.com": ("Malijet（马里·法语）", "ml", "https://malijet.com/"),
     "maliweb.net": ("Maliweb（马里·法语）", "ml", "https://www.maliweb.net/"),
+    # ── 肯尼亚媒体（2026-12-31 新增，非洲五国） ─────────────────────────
+    "the-star.co.ke": ("The Star（肯尼亚）", "ke", "https://www.the-star.co.ke/"),
+    "nation.africa": ("Daily Nation（肯尼亚）", "ke", "https://nation.africa/kenya"),
+    "standardmedia.co.ke": ("The Standard（肯尼亚）", "ke", "https://www.standardmedia.co.ke/"),
+    "capitalfm.co.ke": ("Capital FM（肯尼亚）", "ke", "https://www.capitalfm.co.ke/"),
+    "capitalfm.africa": ("Capital FM（肯尼亚）", "ke", "https://capitalfm.africa/"),
+    "citizen.digital": ("Citizen Digital（肯尼亚）", "ke", "https://www.citizen.digital/"),
+    "tuko.co.ke": ("TUKO（肯尼亚）", "ke", "https://www.tuko.co.ke/"),
+    "kenyans.co.ke": ("Kenyans.co.ke（肯尼亚）", "ke", "https://www.kenyans.co.ke/"),
+    "theeastafrican.co.ke": ("The EastAfrican（东非）", "ke", "https://www.theeastafrican.co.ke/"),
+    "peopledaily.digital": ("People Daily（肯尼亚）", "ke", "https://peopledaily.digital/"),
+    "kenyanews.go.ke": ("Kenya News Agency（肯尼亚官方）", "ke", "https://www.kenyanews.go.ke/"),
+    "kbc.co.ke": ("KBC（肯尼亚国家广播）", "ke", "https://www.kbc.co.ke/"),
+    "nairobinews.nation.co.ke": ("Nairobi News（肯尼亚）", "ke", "https://nairobinews.nation.co.ke/"),
     "aouaga.com": ("Aouaga（布基纳法索·法语）", "wa", "https://www.aouaga.com/"),
     "ecofinagency.com": ("Ecofin Agency（非洲法语区财经）", "af", "https://www.ecofinagency.com/"),
 }
@@ -282,7 +300,7 @@ CN_RX = re.compile(r"(?:%s)|(?:%s)" % (CN_RX.pattern, CN_RX_INTL.pattern),
                    re.I | re.X)
 
 # ── named Chinese assets in the four countries (added 2026-10-26) ───────────
-# "三是在非洲四国发生涉及…中石油尼日尔分公司、津德尔炼油厂、西非原油管道公司、
+# "三是在非洲五国发生涉及…中石油尼日尔分公司、津德尔炼油厂、西非原油管道公司、
 # 尼日尔-贝宁原油管道项目等". These are the reader's own list, and they matter
 # because a story can name the asset and the town WITHOUT ever writing "China" or
 # "Chinese": "Le pipeline Niger-Bénin reprend son débit après l'attaque" is a
@@ -373,9 +391,9 @@ THIRD_RX = [(nm, re.compile(rx, re.I)) for nm, rx in THIRD]
 
 TIER_LABEL = {1: "涉华动态", 2: "涉美动态", 3: "当地政府动态", 4: "其他报道"}
 TIER_DESC = {
-    1: "报道涉及中国人员、中国企业或中国项目（覆盖非洲四国 + 中国周边共 12 个监测国）",
+    1: "报道涉及中国人员、中国企业或中国项目（覆盖非洲五国 + 中国周边共 13 个监测国）",
     2: "报道涉及美国在监测区域的活动（政府、军方、企业或援助机构）",
-    3: "尼日利亚、尼日尔、马里、加纳等当事国政府自身发布的动态，涵盖政治、经济、能源、矿产与战略通道（管道、铁路、公路、港口）等议题",
+    3: "尼日利亚、尼日尔、马里、加纳、肯尼亚等当事国政府自身发布的动态，涵盖政治、经济、能源、矿产与战略通道（管道、铁路、公路、港口）等议题",
     4: "上述三类以外的公开报道（非中美亦非当事国政府），含 MPLJ/FPL/JNIM/EIGS/ISIS/Lakurawa 等恐怖组织的活动报道",
 }
 
@@ -393,6 +411,8 @@ GOV_ACTOR_RX = re.compile(r"""(
  \bgovernment\s+of\s+ghana\b|\bministry\s+of\s+lands\b|\bminerals\s+commission\b|
  \bghana\s+gold\s+board\b|\bgoldbod\b|\bministry\s+of\s+energy\b|
  \bgovernment\s+of\s+mali\b|\btransitional\s+government\b|
+ \bgovernment\s+of\s+kenya\b|\bkenya\s+defence\s+forces\b|\bkdf\b|
+ \bpresident\s+ruto\b|\bstate\s+house\s+kenya\b|\bkenyan\s+government\b|
  \btransmits?\s+bills?\b|\bsigned\s+into\s+law\b|\bexecutive\s+order\b|
  \bcabinet\s+(?:approved|meeting)\b|\bbudget\s+(?:presented|approved|assented)\b|
  \bapproved\s+the\s+sum\s+of\b|\bhas\s+approved\b|\bpresident\s+\w+\s+said\b|
@@ -405,12 +425,15 @@ GOV_DOMAINS = {
     "nnpcgroup.com", "onsa.gov.ng", "nass.gov.ng", "cenbank.org",
     "ghana.gov.gh", "mesti.gov.gh", "lands.gov.gh", "energymin.gov.gh",
     "gouvernement.ne", "gouvernement.ml", "presidence.ne", "primature.gov.ml",
+    "president.go.ke", "treasury.go.ke", "mfa.go.ke", "interior.go.ke",
+    "transport.go.ke", "environment.go.ke",
 }
 GOV_HANDLES = {
     "nigeriaGov", "ngrpresident", "fminonigeria", "solid_min_dev", "official_onsa",
     "nnpclimited", "hqnigerianarmy", "nigeriaarmyinfo", "policeng", "nassnigeria",
     "ghana_gov", "ghanagoldbod", "ghanagoldbodofficial", "mofaga_ghana", "ghanamfa",
     "cenbankng", "nitda", "ecowas_cedeao",
+    "statehousekenya", "interiorke", "kdfkenya", "dci_kenya", "kenya_star",
 }
 
 TOPIC_CN = {"pol": "政治", "eco": "经济", "sec": "安全", "ene": "能源", "min": "矿产",
@@ -472,12 +495,16 @@ def subject_hits(title, summary, min_hits=3):
 #      and the tier-4 cap (30) discarded it ("volume cap: dropped 62 oldest
 #      tier-4 items"). Terror coverage was the first thing thrown away.
 #   2. GEOGRAPHY — "Rival Sahel jihadists clash" names no single country, so it
-#      was tagged `wa` and appeared in NO module (非洲四国 needs ng/ne/ml/gh).
+#      was tagged `wa` and appeared in NO module (非洲五国 needs ng/ne/ml/gh).
 #   3. QUERY — the old angle "MPLJ FPL jihadist Sahel attack" matched Premier
 #      League FANTASY FOOTBALL for "FPL". Replaced with per-group short queries.
 # `FPL` in particular must be disambiguated: in a search index it is the fantasy
 # game far more often than the Front Patriotique de Libération.
 TERROR_RX = re.compile(
+    # al-Shabaab / 索马里青年党（2026-12-31 随肯尼亚加入）。
+    r"\bal[-\s]?shabaab\b|\bal[-\s]?shabab\b|\bshabaab\b|\bharakat\s+al[-\s]?shabaab\b|"
+    r"\bharakatul\s+mujahideen\b|\bal[-\s]?hijra\b|"
+    r"青年党|索马里青年党|青年党武装|青年党分子|招募青年党|"
     r"\bjnim\b|\bjama'?at\s+nusrat|\bmplj\b|\beigs\b|\bisgs\b|\bisis\b|\bisil\b|"
     r"\biswap\b|\blakurawa\b|\bboko\s+haram\b|\bansaru\b|\biscap\b|\bisc-sp\b|"
     r"\bdan\s+na\s+ambassagou\b|\bmacina\b|\bkatiba\b|\bserma\b|"
@@ -502,7 +529,7 @@ TERROR_RX = re.compile(
     r"恐怖主义|反恐|terrorism|terrorist\s+(?:groups?|attacks?|threat)|"
     r"counter-?terror\w*|"
     # ── 法语写法（尼日尔、马里、布基纳法索的通讯社多用这套）──────────────
-    # 读者 2026-11-04：「你要讲这些组织翻译成英语、法语和非洲四国本地语言
+    # 读者 2026-11-04：「你要讲这些组织翻译成英语、法语和非洲五国本地语言
     # 进行关键词检索」。同一条马里战报，英文写 JNIM、法文写 GSIM，只认前者
     # 就会整条漏掉。
     r"\bgsim\b|\baqmi\b|\bdaesh\b|\bdaech\b|"
@@ -710,13 +737,13 @@ def cn_risk(title, summary="", country=None):
     if not t or (not _subj and not _subj_weak):
         return False, ""
 
-    AFRICA4 = {"ng", "ne", "ml", "gh"}
+    AFRICA4 = {"ng", "ne", "ml", "gh", "ke"}   # ke 于 2026-12-31 加入
     PERIPH = {"kr", "ph", "mm", "ru", "in", "np", "vn", "la"}
     if country is not None:
         cs = set(country if isinstance(country, (list, tuple, set)) else [country])
         in4, in_per = bool(cs & AFRICA4), bool(cs & PERIPH)
     else:
-        in4 = bool(re.search(r"nigeria|niger\b|mali|ghana|尼日利亚|尼日尔|马里|加纳",
+        in4 = bool(re.search(r"nigeria|niger\b|mali|ghana|kenya|尼日利亚|尼日尔|马里|加纳|肯尼亚",
                              t, re.I))
         in_per = bool(re.search(r"myanmar|philippines|thailand|vietnam|nepal|laos|"
                                 r"india|russia|korea|缅甸|菲律宾|越南|尼泊尔|老挝|"
@@ -767,7 +794,8 @@ TOPIC_MARKERS = {
             # ISIS = Islamic State (used here as the umbrella; sub-affiliates handled
             #        through ISWAP, EIGS, Lakurawa, etc.)
             # Lakurawa = Nigerian IS-aligned group in NW Nigeria / Sokoto / Kebbi
-            "mplj", "fpl", "eigs", "isis", "isgs", "lakurawa"],
+            "mplj", "fpl", "eigs", "isis", "isgs", "lakurawa",
+            "shabaab", "al-shabaab", "al shabaab", "青年党"],
     "pol": ["election", "elections", "electoral", "president", "presidential", "parliament",
             "parliamentary", "minister", "ministry", "senate", "senator", "governor",
             "governance", "policy", "reform", "reforms", "diplomacy", "diplomatic",
@@ -882,6 +910,20 @@ CTY_MARKERS = {
            "bagbin", "ndc ghana", "nhc ghana", "trades union congress ghana",
            "加纳", "阿克拉", "库马西", "马哈马", "加纳塞地", "非法采金", "加纳黄金局",
            "ghanéen", "ghanéenne"],
+    # ── 肯尼亚（2026-12-31 新增，非洲五国） ────────────────────────────
+    "ke": ["kenya", "kenyan", "kenyans", "kenya's", "nairobi", "mombasa",
+           "kisumu", "nakuru", "eldoret", "naivasha", "kiambu", "thika",
+           "machakos", "garissa", "mandera", "lamu", "wajir", "isiolo",
+           "samburu", "marsabit", "meru", "tana river", "kilifi", "kwale",
+           "taita taveta", "baringo", "west pokot", "turkana", "nyeri",
+           "ruto", "kdf", "sgr", "standard gauge railway",
+           "nairobi expressway", "lamu port", "konza", "mombasa port",
+           "kenya power", "kenha", "shakahola",
+           "肯尼亚", "内罗毕", "蒙巴萨", "基苏木", "纳库鲁", "埃尔多雷特",
+           "纳瓦沙", "基安布", "加里萨", "曼德拉", "拉穆", "瓦吉尔",
+           "伊西奥洛", "桑布鲁", "马萨比特", "梅鲁", "基利菲",
+           "鲁托", "蒙内铁路", "标轨铁路", "内罗毕快速路", "拉穆港",
+           "青年党", "索马里青年党", "肯尼亚国防军", "肯尼亚先令"],
     "wa": ["ecowas", "sahel", "west africa", "west african", "regional bloc",
            "alliance of sahel", "aes states", "gulf of guinea", "burkina faso", "benin",
            "togo", "ivory coast", "cote d'ivoire", "sierra leone", "liberia",
@@ -1216,8 +1258,8 @@ TOPIC_RX = {k: _rx(v) for k, v in TOPIC_MARKERS.items()}
 CTY_RX = {k: _rx(v) for k, v in CTY_MARKERS.items()}
 
 # Every country code the page actually has a module or a filter chip for.
-ALL_CTYS = {"ng", "ne", "ml", "gh", "kr", "ph", "mm", "ru", "in", "np", "vn",
-            "la", "eu"}
+ALL_CTYS = {"ng", "ne", "ml", "gh", "ke", "kr", "ph", "mm", "ru", "in", "np",
+            "vn", "la", "eu"}
 
 # "EU" cannot live in CTY_MARKERS: `_rx()` compiles with re.I, and the French
 # past participle "eu" ("il a eu", "j'ai eu") is an ordinary word that appears in
@@ -1261,7 +1303,9 @@ FOREIGN_MARKERS = [
     "netherlands", "dutch", "荷兰", "belgium", "比利时",
     "saudi", "riyadh", "沙特", "egypt", "egyptian", "cairo", "埃及",
     "ethiopia", "addis ababa", "埃塞俄比亚",
-    "kenya", "nairobi", "肯尼亚", "pakistan", "pakistani", "巴基斯坦",
+    # kenya / nairobi / 肯尼亚 已于 2026-12-31 移出：肯尼亚成为监测国，
+    # 再放在第三国表里会把肯尼亚本国稿件当成"外国的事"直接丢掉。
+    "pakistan", "pakistani", "巴基斯坦",
     "bangladesh", "孟加拉", "indonesia", "indonesian", "jakarta",
     "印度尼西亚", "印尼", "thailand", "thai ", "bangkok", "泰国", "曼谷",
     "singapore", "新加坡", "cambodia", "phnom penh", "柬埔寨",
@@ -1311,7 +1355,7 @@ _WORLD_PATH_RX = re.compile(
 # when the headline names nothing recognisable: "FDI: Plateau, Chinese firm ink
 # $500m deal" is Nigerian, but says "Plateau" rather than "Nigeria", and with
 # only a headline for body text no marker could fire — so the story landed in
-# 泛非洲 and never appeared in the 非洲四国 module. Only country-specific angles
+# 泛非洲 and never appeared in the 非洲五国 module. Only country-specific angles
 # are listed; regional angles (cn_wa, cn_af, ter_wide …) are deliberately absent
 # because they do not pin a country.
 TAG_CTY = {
@@ -1336,6 +1380,8 @@ TAG_CTY = {
     "cn_protest": None, "cn_fined": None, "cn_illegal": None,
     "cn_casualty": None,
     "cn_ml": "ml", "ml_extra": "ml",
+    "cn_ke": "ke", "cn_ke2": "ke", "ke_extra": "ke", "gov_ke": "ke",
+    "ter_shabaab": ["ke"], "ter_shabaab2": ["ke"], "us_ke": "ke",
     "cn_kr": "kr", "cn_ph": "ph", "cn_mm": "mm", "cn_ru": "ru",
     "cn_in": "in", "cn_np": "np", "cn_vn": "vn", "cn_la": "la",
     # ── Europe module angles (added 2026-10-26) ────────────────────────────
@@ -1927,9 +1973,9 @@ ARMED_ACTOR_RX = re.compile(
     r"|(博科圣地|伊斯兰国|武装分子|枪手|匪徒|绑匪|袭击|空袭|伏击|爆炸|屠杀)", re.I)
 
 
-# ── 社会危安 / 民生：非洲四国只要涉华的 ──────────────────────────────────
-# 读者 2026-11-04 原话：「非洲四国发生不涉及中国因素的社会危安事件、民生问题等
-# 新闻、动态我不需要。我只需要涉及中国因素的发生在非洲四国的社会危安等新闻」。
+# ── 社会危安 / 民生：非洲五国只要涉华的 ──────────────────────────────────
+# 读者 2026-11-04 原话：「非洲五国发生不涉及中国因素的社会危安事件、民生问题等
+# 新闻、动态我不需要。我只需要涉及中国因素的发生在非洲五国的社会危安等新闻」。
 #
 # 这条不是"再删一点犯罪新闻"——犯罪类已经由 LOCAL_CRIME_RX 处理掉了。它要删的
 # 是**剩下那一半**：事故、灾害、停电停水、物价粮价、罢工失业、医院学校。这些
@@ -1941,7 +1987,7 @@ ARMED_ACTOR_RX = re.compile(
 # 都不是，才按社会危安删。宁可漏删，不可错杀。
 #
 # ⚠ 中文词一律不加 \b（汉字属 \w，\b 在中文里永不匹配，本项目已踩过三次）。
-AFR4_CTYS = {"ng", "ne", "ml", "gh"}
+AFR4_CTYS = {"ng", "ne", "ml", "gh", "ke"}   # ke 于 2026-12-31 加入
 
 # 经济 / 能源 / 矿产 / 通道（读者三类里的第三类）。
 # 注意：这一张表现在只用于 is_africa_off_topic() 的白名单判断，不再是
@@ -1984,7 +2030,7 @@ ECON_RX = re.compile(
 
 
 # ── 本地民生（一律不收）──────────────────────────────────────────────────
-# 读者 2026-11-05：「还有很多非洲四国本地民生新闻、动态，这些我不关心」。
+# 读者 2026-11-05：「还有很多非洲五国本地民生新闻、动态，这些我不关心」。
 # 这是他 2026-11-04 那句「不涉及中国因素的社会危安事件、民生问题我不需要」
 # 的再次确认——白名单上线后仍有大量漏网。
 #
@@ -2097,13 +2143,13 @@ DEFENSE_POLICY_RX = re.compile(
 
 
 def is_africa_off_topic(title, title_zh="", summary="", countries=None):
-    """非洲四国里，非涉华条目只留读者指定的三类，其余一律不收。
+    """非洲五国里，非涉华条目只留读者指定的三类，其余一律不收。
 
     读者 2026-11-04 原话：
-      「非洲四国除了涉及中国的因素外的新闻、动态，我只关心
+      「非洲五国除了涉及中国的因素外的新闻、动态，我只关心
         一是涉及 MPLJ、JNIM、ISIS、Lakurawa、EIGS 等组织的新闻、动态；
         二是涉及中石油在尼日尔项目，比如 CNPC、SORAZ、尼日尔-贝宁石油管道项目；
-        三是涉及非洲四国政治、经济、能源、矿产、非法黄金开采等」
+        三是涉及非洲五国政治、经济、能源、矿产、非法黄金开采等」
 
     这是**白名单**，不是黑名单：先看涉华和这三类，都不中才删。
     上一版（同一天早些时候）用的是"命中社会危安词表才删"，那种写法管不住
@@ -2121,7 +2167,7 @@ def is_africa_off_topic(title, title_zh="", summary="", countries=None):
     blob = ttl + " " + (summary or "")[:200]
     if CN_RX.search(blob):                 # 涉华：第一优先级，且已含中石油资产
         return False
-    # 涉美（读者 2026-11-04 追加）：「我也关心美国在非洲四国涉及政治、经济、
+    # 涉美（读者 2026-11-04 追加）：「我也关心美国在非洲五国涉及政治、经济、
     # 能源、矿产、军事等的活动情况」。has_us 只认 U.S./United States/
     # Washington/Pentagon/White House 这类**指美国的写法**，US_ABBR 已排除
     # "US$" 金额，US_RX 是大小写敏感的词表（英文代词 "us" 不会命中）。
@@ -3226,7 +3272,7 @@ for fn in news_files:
         # "FDI: Plateau, Chinese firm ink $500m deal" is a Nigerian story — Plateau
         # is a Nigerian state — but the headline says "Plateau", not "Nigeria",
         # and the extractor only returned the headline, so no keyword could fire
-        # and the item was filed under 泛非洲, which the 非洲四国 module does not
+        # and the item was filed under 泛非洲, which the 非洲五国 module does not
         # show. Since the angle that found it was country-specific ("China Nigeria
         # investment"), the tag is a reliable anchor in exactly this situation.
         # It is applied only when NOTHING more specific was found, so it can never
@@ -4327,6 +4373,7 @@ _ENT_RX = [
     ("mplj", _abbr_rx("mplj", "macina", "马西纳解放阵线", "马西纳")),
     ("fpl", _abbr_rx("fpl", r"front patriotique", "爱国解放阵线")),
     ("boko", _abbr_rx(r"boko\s*haram", "博科圣地")),
+    ("shabaab", _abbr_rx(r"al[-\s]?shabaab", r"al[-\s]?shabab", "青年党", "索马里青年党")),
     ("lakurawa", _abbr_rx("lakurawa", "拉库拉瓦")),
     ("ebola", _abbr_rx("ebola", "埃博拉")),
     ("mpox", _abbr_rx("mpox", "monkeypox", "猴痘")),
@@ -5014,7 +5061,7 @@ if _crime:
     for _x in _crime[:10]:
         print("   ·", (_x.get("title_zh") or _x.get("title") or "")[:56])
 
-# 非洲四国：非涉华条目只留三类（读者 2026-11-04 白名单）。
+# 非洲五国：非涉华条目只留三类（读者 2026-11-04 白名单）。
 # 与 is_off_scope 分开两段，是因为范围不同：这一段只作用于 ng/ne/ml/gh，
 # 周边国家模块保持全量。两段按 id 过滤，幂等，同一条被两段命中也没关系。
 _afr_off = [x for x in news + social
@@ -5130,6 +5177,42 @@ with io.open(QUEUE_PATH, "w", encoding="utf-8") as fh:
 # Items with no usable timestamp are dropped rather than guessed at: without a
 # date there is no way to show the reader the piece is current, and a stale
 # story presented as fresh is worse than a gap.
+# ── 肯尼亚精选条目（2026-12-31 新增，非洲五国） ────────────────────────────
+# 这 19 条是人工核校过的肯尼亚涉华 / 安全条目，来自 data/kenya_seed.json：
+# 每条都带真实发布日期、原始链接、中文标题与中文摘要。它们绕过上游的抓取、
+# 去重与主题筛选（那些规则是为西非语料调的，会误杀），只在下面的年龄闸门里
+# 按 KE_WINDOW_DAYS 判定；之后仍要走中文闸门与国名归一，和其他条目同一条路。
+_kenya_brief = None
+_KSEED = os.path.join(ROOT, "data", "kenya_seed.json")
+_KBRIEF = os.path.join(ROOT, "data", "kenya_brief.json")
+if os.path.exists(_KSEED):
+    try:
+        with io.open(_KSEED, encoding="utf-8") as _fh:
+            _seed = json.load(_fh)
+        _have_u = {norm_url(x.get("url") or "") for x in news}
+        _seed_n = 0
+        for _it in _seed:
+            _u = norm_url(_it.get("url") or "")
+            if not _u or _u in _have_u:
+                continue
+            _cs = _it.get("country") or []
+            if "ke" not in _cs:
+                _cs = ["ke"] + list(_cs)
+            _it["country"] = _cs
+            _it.setdefault("tag", "ke_seed")
+            news.append(_it)
+            _have_u.add(_u)
+            _seed_n += 1
+        print("kenya seed: +%d item(s), total news=%d" % (_seed_n, len(news)))
+    except Exception as _e:
+        print("kenya seed unreadable:", _e)
+if os.path.exists(_KBRIEF):
+    try:
+        with io.open(_KBRIEF, encoding="utf-8") as _fh:
+            _kenya_brief = json.load(_fh)
+    except Exception as _e:
+        print("kenya brief unreadable:", _e)
+
 _age_cut = now_utc - timedelta(days=WINDOW_DAYS)
 _age_drop_n = _age_drop_s = 0
 
@@ -5154,7 +5237,11 @@ def _item_ts(x, key):
 _n_keep = []
 for _n in news:
     _t = _item_ts(_n, "_dt")
-    if _t is None or _t < _age_cut.timestamp():
+    # 肯尼亚走 KE_WINDOW_DAYS，其余国家走 WINDOW_DAYS
+    _cut_ts = _age_cut.timestamp()
+    if "ke" in (_n.get("country") or []):
+        _cut_ts = (now_utc - timedelta(days=KE_WINDOW_DAYS)).timestamp()
+    if _t is None or _t < _cut_ts:
         _age_drop_n += 1
         continue
     # 假日期最后一道：去重合并可能把一条 2020 年的旧闻和一条新稿并在一起，
@@ -5178,7 +5265,9 @@ social = _s_keep
 if _age_drop_n or _age_drop_s:
     print("age gate (>%dd): dropped %d news, %d social"
           % (WINDOW_DAYS, _age_drop_n, _age_drop_s))
-_over = [x for x in news + social if (x.get("ageDays") or 0) > WINDOW_DAYS]
+_over = [x for x in news + social
+         if (x.get("ageDays") or 0) > (KE_WINDOW_DAYS if "ke" in (x.get("country") or [])
+                                        else WINDOW_DAYS)]
 if _over:
     # Should be unreachable. Re-filter instead of asserting: a crash here would
     # leave the whole site on yesterday's snapshot, which is a worse failure than
@@ -5386,7 +5475,7 @@ if os.path.exists(_dp):
         print("duties.json unreadable:", e)
 
 TOPIC_CN = {"pol": "政治", "eco": "经济", "sec": "安全", "ene": "能源", "min": "矿产"}
-CTY_CN = {"ng": "尼日利亚", "ne": "尼日尔", "ml": "马里", "gh": "加纳",
+CTY_CN = {"ng": "尼日利亚", "ne": "尼日尔", "ml": "马里", "gh": "加纳", "ke": "肯尼亚",
           "wa": "西非／萨赫勒区域", "af": "非洲整体"}
 ROLE_LEAD = {
     "媒体机构": "该媒体的编辑部",
@@ -5520,7 +5609,7 @@ for dom, cnt in sorted(out_counts.items(), key=lambda kv: -kv[1]):
     }
 
 ORDER_T = {"news": 0, "x": 1, "linkedin": 2, "facebook": 3, "instagram": 4}
-CTY_ORDER = {"ng": 0, "ne": 1, "ml": 2, "gh": 3, "wa": 4, "af": 5}
+CTY_ORDER = {"ng": 0, "ne": 1, "ml": 2, "gh": 3, "ke": 4, "wa": 5, "af": 6}
 people_out = []
 for rec in people.values():
     rec["country"] = sorted(rec["country"], key=lambda c: CTY_ORDER.get(c, 9))
@@ -5567,6 +5656,8 @@ data = {
     "appName": "China Eyes",
     "window": "近 %d 日" % WINDOW_DAYS,
     "windowDays": WINDOW_DAYS,
+    "keWindowDays": KE_WINDOW_DAYS,
+    "kenyaBrief": _kenya_brief,
     "translation": {"newsTitles": have_news, "newsTotal": len(news),
                     "socialTitles": have_soc, "socialTotal": len(social),
                     "newsBodies": have_body, "newsBodiesZh": have_body_zh,

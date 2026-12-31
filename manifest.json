@@ -1,7 +1,7 @@
 {
   "name": "China Eyes · 中国全球动态监测台",
   "short_name": "China Eyes",
-  "description": "涉华 / 涉美 / 非洲四国（尼日利亚、尼日尔、马里、加纳）/ 周边八国的每日动态监测：媒体公开报道 + 社交平台公开动态 + 发布主体索引。",
+  "description": "涉华 / 涉美 / 非洲五国（尼日利亚、尼日尔、马里、加纳、肯尼亚）/ 周边八国的每日动态监测：媒体公开报道 + 社交平台公开动态 + 发布主体索引。",
   "lang": "zh-CN",
   "dir": "ltr",
   "id": "./",
@@ -20,7 +20,7 @@
     { "src": "./icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ],
   "shortcuts": [
-    { "name": "非洲四国", "short_name": "非洲四国", "url": "./index.html?view=africa" },
+    { "name": "非洲五国", "short_name": "非洲五国", "url": "./index.html?view=africa" },
     { "name": "涉华动态", "short_name": "涉华动态", "url": "./index.html?view=china" }
   ]
 }

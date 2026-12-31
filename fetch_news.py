@@ -130,7 +130,7 @@ PLAN = [
     # The West-Africa-China angles were the worst case: with WA restricted they
     # returned cn_ml=0, cn_ng=4, cn_ne=2, cn_gh=1 while the unrestricted
     # periphery angles returned 10–12 each. That is the real reason the
-    # 非洲四国 module looked thin — not a lack of coverage in the world, but a
+    # 非洲五国 module looked thin — not a lack of coverage in the world, but a
     # filter that made the API answer "nothing found". Every angle below is now
     # short and unrestricted; build_data's country gate still rejects anything
     # that does not anchor to one of the twelve countries.
@@ -141,6 +141,25 @@ PLAN = [
     ("cn_gh2",  "Chinese miners Ghana", [], 12),
     ("cn_ne",   "China Niger oil", [], 12),
     ("cn_ml",   "China Mali mining", [], 12),
+    # ── 肯尼亚（2026-12-31 新增，非洲五国）──────────────────────────────
+    # 按读者要求分五条线：涉中国人、中国企业、中国项目、索马里青年党、
+    # 其他反政府/武装团伙。角度用肯尼亚媒体写稿时的实际措辞，不用抽象长句。
+    ("cn_ke",    "China Kenya investment", [], 12),
+    ("cn_ke2",   "Chinese company Kenya", [], 12),
+    ("cn_ke3",   "Chinese nationals Kenya arrested", [], 10),
+    ("cn_ke4",   "Kenya China loan SGR", [], 10),
+    ("cn_ke5",   "Kenya China trade tariff", [], 10),
+    ("ke_extra", "Kenya latest news", [], 10),
+    ("gov_ke",   "Kenya government announces", [], 10),
+    ("us_ke",    "US Kenya military", [], 10),
+    # 索马里青年党（肯尼亚境内）与其肯尼亚分支 al-Hijra
+    ("ter_shabaab",  "Al-Shabaab Kenya attack", [], 10),
+    ("ter_shabaab2", "Al-Shabaab Kenya", [], 10),
+    ("ter_shabaab3", "Kenya terror attack police", [], 10),
+    ("ter_shabaab4", "al-Shabaab Somalia Kenya border", [], 10),
+    # 其他武装团伙：北部/裂谷带匪患与盗牛、武装抢劫
+    ("ke_bandit",  "Kenya banditry cattle rustling", [], 10),
+    ("ke_meru",    "Meru Isiolo Samburu bandits", [], 8),
     ("cn_wa",   "Chinese firm West Africa", [], 12),
     ("cn_af",   "Chinese investment Africa", [], 12),
     # ─── Africa four — China RISK events ────────────────────────────────────
@@ -541,6 +560,10 @@ GDELT_PLAN = [
     # the only cost is 30 s of pacing — worth it for the two named beats.
     ("ne_uranium", "uranium AND (Niger OR Arlit OR Imouraren OR Orano)", []),
     ("ml_jnim",    "JNIM AND (Mali OR Bamako OR Gao OR Kidal OR Mopti)", []),
+    # 肯尼亚：GDELT 免费，且它按主题聚合能把 the-star / nation 这类
+    # 云端直连抓不到的本地头条带回来。
+    ("ke_china",   "China AND (Kenya OR Nairobi OR Mombasa)", []),
+    ("ke_shabaab", "\"al-Shabaab\" AND (Kenya OR Garissa OR Lamu OR Mandera)", []),
 ]
 
 gdelt_total = 0
@@ -564,6 +587,13 @@ RSS_FEEDS = [
     ("dailytrust",  "https://dailytrust.com/feed/",                   "dailytrust.com"),
     ("thenation",   "https://thenationonlineng.net/feed/",            "thenationonlineng.net"),
     ("sahara",      "https://saharareporters.com/feeds/latest/feed",  "saharareporters.com"),
+    # ── 肯尼亚（2026-12-31 新增）────────────────────────────────────────
+    # 实测（2026-12-31）：capitalfm / kenyans / peopledaily 可直连并带
+    # 精确 pubDate；the-star 与 nation.africa 对云端出口 IP 返回 000/403，
+    # 留在这里只会每天多两次超时，因此不登记，改由 GDELT/Tavily 补。
+    ("capitalfm",   "https://www.capitalfm.co.ke/news/feed/",         "capitalfm.co.ke"),
+    ("kenyans",     "https://www.kenyans.co.ke/feed",                "kenyans.co.ke"),
+    ("peopledaily", "https://peopledaily.digital/feed",              "peopledaily.digital"),
     ("myjoyonline", "https://www.myjoyonline.com/feed/",              "myjoyonline.com"),
     ("citinews",    "https://citinewsroom.com/feed/",                 "citinewsroom.com"),
     ("ghanaweb",    "https://www.ghanaweb.com/GhanaHomePage/rss/news.xml", "ghanaweb.com"),
@@ -628,7 +658,7 @@ RSS_FEEDS = [
     ("lesahel",     "https://www.lesahel.org/feed/",                  "lesahel.org"),
     ("malijet",     "https://malijet.com/rss",                        "malijet.com"),
     # ── Local languages (added 2026-10-26) ──────────────────────────────────
-    # "新闻、动态不仅英文；还要搜索下法语，非洲四国、周边国家当地语言、比如尼日尔豪萨语".
+    # "新闻、动态不仅英文；还要搜索下法语，非洲五国、周边国家当地语言、比如尼日尔豪萨语".
     # Hausa is the lingua franca of southern Niger and northern Nigeria, and it is
     # where the Nigerien street-level story lands first — the uranium and junta
     # copy that never reaches the English wire. BBC Hausa and RFI Hausa both

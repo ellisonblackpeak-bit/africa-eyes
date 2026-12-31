@@ -16,7 +16,7 @@
  *
  * Bump CACHE when the icon set changes; the old cache is dropped on activate.
  */
-var CACHE = 'ce-shell-v5';
+var CACHE = 'ce-shell-v6';
 var SHELL = [
   './',
   './index.html',

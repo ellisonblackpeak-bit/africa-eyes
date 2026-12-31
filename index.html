@@ -219,6 +219,12 @@ details.ft[open] summary::before{content:'▾ '}
 .ps-space .ps-clear{margin-left:auto;color:var(--ink3);border-bottom:1px dashed var(--line);
   cursor:pointer;white-space:nowrap}
 .ps-space .ps-clear:hover{color:#b3261e;border-color:#b3261e}
+.kb-blk{margin:8px 0 0;padding:8px 0 0;border-top:1px dashed var(--line)}
+.kb-blk:first-of-type{border-top:0;margin-top:2px}
+.kb-t{font-size:12px;font-weight:700;color:var(--accent);letter-spacing:.02em;margin-bottom:2px}
+.kb-blk ul{margin:0;padding-left:17px}
+.kb-blk li{margin:2px 0}
+.kb-asof{font-size:11px;color:var(--ink3);margin:-2px 0 4px}
 .chip em{font-style:normal;font-size:10px;font-weight:700;color:#fff;background:var(--accent2);
   border-radius:4px;padding:1px 4px;margin-right:5px;vertical-align:1px}
 .chip i{font-style:normal;font-size:10px;color:var(--ink3);margin-left:5px}
@@ -359,7 +365,7 @@ body.locked > header,body.locked > .wrap,body.locked > footer{visibility:hidden}
   <div class="inner">
     <div class="brand"><span class="dot"></span>CHINA EYES · 每日更新</div>
     <h1>China Eyes</h1>
-    <div class="sub" id="scope">涉华 · 涉美 · 非洲四国 · 中国周边 ｜ 政治 · 经济 · 安全 · 能源 · 矿产</div>
+    <div class="sub" id="scope">涉华 · 涉美 · 非洲五国 · 中国周边 ｜ 政治 · 经济 · 安全 · 能源 · 矿产</div>
     <div class="stats" id="stats"></div>
   </div>
 </header>
@@ -830,12 +836,19 @@ if("serviceWorker" in navigator){
   function trimAged(obj){
     if(!obj) return obj;
     if(typeof obj.windowDays==='number' && obj.windowDays>0) WDAYS = obj.windowDays;
-    var nowS = Date.now()/1000, cut = nowS - WDAYS*86400;
+    /* 肯尼亚 2026-12-31 新纳入监测，首期需要一个能立住「态势基线」的观察窗，
+       否则 3 天里只剩零散快讯、看不出涉华项目与青年党活动的走向。
+       窗口由构建端给出（keWindowDays，默认 35 天），且只对 country 含 ke 的条目生效；
+       其余四国仍严格 3 天。页面上每条仍按真实发布日期显示「距今 X 天」。 */
+    var KEW = (typeof obj.keWindowDays==='number' && obj.keWindowDays>0) ? obj.keWindowDays : WDAYS;
+    var nowS = Date.now()/1000, cut = nowS - WDAYS*86400, keCut = nowS - KEW*86400;
     ['news','social'].forEach(function(k){
       if(!obj[k] || !obj[k].length) return;
       obj[k] = obj[k].filter(function(it){
         var t = tsOf(it);
-        if(!(t > 0) || t < cut) return false;
+        if(!(t > 0)) return false;
+        var isKe = (it.country||[]).indexOf('ke')>=0;
+        if(t < (isKe ? keCut : cut)) return false;
         it.ageDays = Math.round(Math.max(0, (nowS - t)/86400)*10)/10;
         return true;
       });
@@ -876,7 +889,7 @@ if("serviceWorker" in navigator){
   // reverse-chronological. In every mode items inside a group stay newest-first,
   // so "最新排最前" always holds.
   /* An installed app can be launched straight into a module: the manifest
-     declares shortcuts (long-press the icon → 非洲四国 / 涉华动态) and those
+     declares shortcuts (long-press the icon → 非洲五国 / 涉华动态) and those
      pass ?view=. Unknown values fall back to the overview. */
   var _view0 = (function(){
     var m = /(?:^|[?&])view=([a-z]+)/.exec(location.search || '');
@@ -886,7 +899,7 @@ if("serviceWorker" in navigator){
   var state = {view:_view0, cty:'all', topic:'all', tier:'all', q:'', page:1, sort:'prio'};
   var TOPICS = [['pol','政治'],['eco','经济'],['sec','安全'],['ene','能源'],['min','矿产'],['cor','战略通道']];
   var CNAMES = {
-    ng:'尼日利亚', ne:'尼日尔', ml:'马里', gh:'加纳', wa:'西非区域', af:'非洲',
+    ng:'尼日利亚', ne:'尼日尔', ml:'马里', gh:'加纳', ke:'肯尼亚', wa:'西非区域', af:'非洲',
     kr:'朝鲜/韩国', ph:'菲律宾', mm:'缅甸', ru:'俄罗斯', in:'印度',
     np:'尼泊尔', vn:'越南', la:'老挝', eu:'欧洲'
   };
@@ -913,7 +926,7 @@ if("serviceWorker" in navigator){
   var CTY_ALIAS = [
     ['尼日利亚','ng'], ['尼日尔州','ng'], ['尼日尔三角洲','ng'],
     ['尼日尔','ne'], ['尼日','ne'],
-    ['马里','ml'], ['加纳','gh'],
+    ['马里','ml'], ['加纳','gh'], ['肯尼亚','ke'],
     ['朝鲜','kr'], ['韩国','kr'], ['南韩','kr'], ['北韩','kr'],
     ['菲律宾','ph'], ['缅甸','mm'], ['俄罗斯','ru'],
     ['印度尼西亚',null], ['印度','in'],
@@ -922,6 +935,7 @@ if("serviceWorker" in navigator){
     ['nigeria','ng'], ['nigerian','ng'], ['niger state','ng'],
     ['niger delta','ng'], ['niger','ne'],
     ['indonesia',null], ['mali','ml'], ['ghana','gh'],
+    ['kenya','ke'], ['kenyan','ke'],
     ['north korea','kr'], ['south korea','kr'], ['korea','kr'],
     ['philippines','ph'], ['myanmar','mm'], ['burma','mm'],
     ['russia','ru'], ['india','in'], ['nepal','np'],
@@ -947,11 +961,12 @@ if("serviceWorker" in navigator){
   }
 
   /* Modules: 4 orthogonal axes for the new page structure.
-       africa    — items whose country is one of Nigeria/Niger/Mali/Ghana
+       africa    — items whose country is one of Nigeria/Niger/Mali/Ghana/Kenya
        periphery — items whose country is one of KR/PH/MM/RU/IN/NP/VN/LA
        china     — items matching the China-builders (CN_RX)
        usa          — items matching the US-builders (US_RX)                      */
-  var AFRICA_CTYS = ['ng','ne','ml','gh'];
+  /* ke(肯尼亚) 2026-12-31 加入：非洲四国 → 非洲五国 */
+  var AFRICA_CTYS = ['ng','ne','ml','gh','ke'];
   var PERIPHERY_CTYS = ['kr','ph','mm','ru','in','np','vn','la'];
   /* Europe is ONE code, not twenty. The page is mobile-first and already carries
      twelve country chips; a chip per member state would bury the filter bar, and
@@ -996,7 +1011,7 @@ if("serviceWorker" in navigator){
      "最新排最前" rule is untouched.
 
        china      涉华主体 → 其余
-       us         美国 × 四国互动 → 美国其他活动
+       us         美国 × 五国互动 → 美国其他活动
        africa     涉华 + 美方负面「小动作」 → 其余
        periphery  涉华 / 涉美互动 → 其余
 
@@ -1018,7 +1033,7 @@ if("serviceWorker" in navigator){
   /* 文化／娱乐／体育类不构成「与美国的互动」：即便标题里出现美国，也不该排到
      涉美、周边两个模块的最前面。只降序，不隐藏。 */
   var SOFT_RX = /奖|颁奖|展览|艺术|音乐|电影|影视|演唱会|体育|足球|奥运|赛事|综艺|明星|\baward|\bprize|\bfestival|\bexhibit|\bconcert|\bfilm\b|\bmovie|\balbum|\bsports?\b|\bfootball|\bolympic|\bcelebrity/i;
-  /* 「美国 × 四国的互动」要求美国出现在标题里。仅靠正文或摘要里一句顺带提到
+  /* 「美国 × 五国的互动」要求美国出现在标题里。仅靠正文或摘要里一句顺带提到
      美国，不足以把一条尼日利亚本地新闻抬到模块首位。 */
   var US_TTL_RX = /\bamerican\b|\bamericans\b|\bpentagon\b|\btrump\b|\bbiden\b|\busaid\b|\bafricom\b|\bunited\s+states\b|\bwashington\b|\bstate\s+department\b|\bwhite\s+house\b|\bexxon\b|\bchevron\b|\bmillennium\s+challenge\b/i;
   var US_TTL_ZH_RX = /美国|美方|美军|华盛顿|白宫|五角大楼|特朗普|拜登|美国国务院|非洲司令部|美国国际开发署|世纪挑战/;
@@ -1029,7 +1044,7 @@ if("serviceWorker" in navigator){
   /* Headers shown above each rank group. Keeping them short matters on a phone. */
   var MOD_RANK_LABEL = {
     china:     ['涉华主体：中国人 / 企业 / 项目', '其他涉华相关'],
-    us:        ['美国 × 尼日利亚·尼日尔·马里·加纳', '美国其他活动'],
+    us:        ['美国 × 尼日利亚·尼日尔·马里·加纳·肯尼亚', '美国其他活动'],
     africa:    ['涉华主体 + 美方负面动作', '其他动态'],
     periphery: ['涉华 / 涉美互动', '其他动态'],
     eu:        ['涉华 / 涉美 / 涉周边互动', '其他欧洲相关']
@@ -1132,10 +1147,10 @@ if("serviceWorker" in navigator){
     document.getElementById('stats').innerHTML = st.map(function(x){
       return '<div class="stat"><b>'+counts[x[0]]+'</b><span>'+x[1]+'</span></div>';}).join('');
     document.getElementById('scope').innerHTML =
-      '涉华 · 涉美 · 非洲四国 · 中国周边 · 欧洲　｜　政治 · 经济 · 国防 · 安全 · 能源 · 矿产 · 战略通道'
+      '涉华 · 涉美 · 非洲五国 · 中国周边 · 欧洲　｜　政治 · 经济 · 国防 · 安全 · 能源 · 矿产 · 战略通道'
       + '<br><span class="fresh">'+esc(freshText())+'</span>';
     var TABS=[['overview','概览'],['china','涉华'],['us','涉美'],
-              ['africa','非洲四国'],['periphery','周边国家'],['eu','欧洲'],
+              ['africa','非洲五国'],['periphery','周边国家'],['eu','欧洲'],
               ['people','人员索引'],['sources','信源']];
     document.getElementById('tabs').innerHTML = TABS.map(function(t){
       var n = t[0]==='news'?(D.news||[]).length : t[0]==='social'?(D.social||[]).length
@@ -1206,8 +1221,8 @@ if("serviceWorker" in navigator){
   }
 
     document.getElementById('foot').innerHTML =
-      '<b>China Eyes</b>　·　涉华 / 涉美 / 非洲四国（尼日利亚、尼日尔、马里、加纳）/ 中国周边，每日动态监测，移动端优先。'
-      +'数据来源：四国主流媒体、周边国家媒体、国际通讯社、全球矿业媒体，以及 X / LinkedIn / Facebook / Instagram 公开页面。<br>'
+      '<b>China Eyes</b>　·　涉华 / 涉美 / 非洲五国（尼日利亚、尼日尔、马里、加纳、肯尼亚）/ 中国周边，每日动态监测，移动端优先。'
+      +'数据来源：五国主流媒体、周边国家媒体、国际通讯社、全球矿业媒体，以及 X / LinkedIn / Facebook / Instagram 公开页面。<br>'
       +'<br><b>装到手机</b>：'+installHint()
       +'<div id="installWrap" style="margin-top:9px;display:none">'
       +'<button type="button" id="installBtn" class="listenbtn">'
@@ -1353,7 +1368,7 @@ if("serviceWorker" in navigator){
     var cs={}, ts={};
     items.forEach(function(it){(it.country||[]).forEach(function(c){cs[c]=(cs[c]||0)+1;});
       (it.topic||[]).forEach(function(t){ts[t]=(ts[t]||0)+1;});});
-    var order=['ng','ne','ml','gh','wa'];
+    var order=['ng','ne','ml','gh','ke','wa'];
     var h='<div class="filters"><span class="chip'+(state.cty==='all'?' on':'')+'" data-k="cty" data-v="all">全部国家<span class="c">'+items.length+'</span></span>';
     order.forEach(function(c){ if(!cs[c])return;
       h+='<span class="chip'+(state.cty===c?' on':'')+'" data-k="cty" data-v="'+c+'">'+CNAMES[c]+'<span class="c">'+cs[c]+'</span></span>';});
@@ -1455,6 +1470,24 @@ if("serviceWorker" in navigator){
       +'<a href="'+esc(it.url)+'" target="_blank" rel="noopener">打开原文 →</a></div>'
       +(it.note?'<div class="note grey">'+esc(it.note)+'</div>':'')+'</div>';
   }
+  /* 肯尼亚态势速览 —— 2026-12-31「非洲四国 → 非洲五国」时新增的专题梳理。
+     数据来自 SITE_DATA.kenyaBrief（构建端由 data/kenya_brief.json 读入）。
+     它只做一件事：把肯尼亚涉中国人、中企、中国项目、青年党、其他武装团伙
+     五条线，各用两三句带日期的话说清楚，正文证据在下方卡片里逐条可查。
+     字段缺失时整块不渲染，页面照常工作。 */
+  function kenyaBriefHtml(){
+    var kb=D&&D.kenyaBrief;
+    if(!kb||!(kb.blocks||[]).length) return '';
+    var h='<div class="callout" style="border-left-color:var(--teal)"><h4>'+esc(kb.title||'肯尼亚 · 态势速览')+'</h4>'
+      +(kb.asOf?'<div class="kb-asof">'+esc(kb.asOf)+'</div>':'');
+    (kb.blocks||[]).forEach(function(b){
+      h+='<div class="kb-blk"><div class="kb-t">'+esc(b.k||'')+'</div><ul>';
+      (b.items||[]).forEach(function(t){ h+='<li>'+esc(t)+'</li>'; });
+      h+='</ul></div>';
+    });
+    if(kb.note) h+='<div class="note grey" style="margin-top:8px">'+esc(kb.note)+'</div>';
+    return h+'</div>';
+  }
   function cardSocial(it){
     var pf='pf-'+({x:'x',linkedin:'li',facebook:'fb',instagram:'ig'}[it.platform]||'x');
     return '<div class="card" data-k="'+keyOf(it.url)+'">'
@@ -1535,18 +1568,19 @@ if("serviceWorker" in navigator){
       h+=_o1.map(cardNews).join('')||'<div class="empty">本批近 3 日内没有涉华报道。</div>';
       h+='<div class="sec-title">涉美 · 最新 6 条</div>';
       h+=_o2.map(cardNews).join('')||'<div class="empty">本批近 3 日内没有涉美报道。</div>';
-      h+='<div class="sec-title">非洲四国（尼日利亚·尼日尔·马里·加纳） · 最新 6 条</div>';
-      h+=_o3.map(cardNews).join('')||'<div class="empty">本批近 3 日内没有非洲四国报道。</div>';
+      h+='<div class="sec-title">非洲五国（尼日利亚·尼日尔·马里·加纳·肯尼亚） · 最新 6 条</div>';
+      h+=_o3.map(cardNews).join('')||'<div class="empty">本批近 3 日内没有非洲五国报道。</div>';
       h+='<div class="sec-title">中国周边国家 · 最新 6 条</div>';
       h+=_o4.map(cardNews).join('')||'<div class="empty">本批近 3 日内没有周边国家报道。</div>';
       h+='<div class="sec-title">欧洲国家 · 最新 6 条</div>';
       h+=_o5.map(cardNews).join('')||'<div class="empty">本批近 3 日内没有欧洲相关报道。</div>';
-      h+='<div class="note grey" style="margin-top:12px">完整清单请切换上方 5 个模块标签（涉华 / 涉美 / 非洲四国 / 周边国家 / 欧洲）。每个模块都支持国家、领域、层级筛选与关键词搜索。</div>';
+      h+=(D.kenyaBrief?'<div class="note grey">肯尼亚为新纳入监测国，涉华项目、青年党与武装团伙的基线梳理见「非洲五国」模块顶部「肯尼亚 · 态势速览」。</div>':'');
+      h+='<div class="note grey" style="margin-top:12px">完整清单请切换上方 5 个模块标签（涉华 / 涉美 / 非洲五国 / 周边国家 / 欧洲）。每个模块都支持国家、领域、层级筛选与关键词搜索。</div>';
       V.innerHTML=h;
       bindListen(_ovAll);
       return;
     }
-    /* The four axis modules: 涉华 / 涉美 / 非洲四国 / 周边国家.
+    /* The four axis modules: 涉华 / 涉美 / 非洲五国 / 周边国家.
        Each module is a unified news + social feed filtered by its axis. */
     if(state.view==='china' || state.view==='us' || state.view==='africa' || state.view==='periphery' || state.view==='eu'){
       var mod = state.view;
@@ -1556,10 +1590,11 @@ if("serviceWorker" in navigator){
       var socFiltered  = (D.social||[]).filter(function(it){return inModule(it,mod) && match(it);});
       var newsInMod    = (D.news||[]).filter(function(it){return inModule(it,mod);});
       var socInMod     = (D.social||[]).filter(function(it){return inModule(it,mod);});
-      var moduleLabel  = {'china':'涉华动态','us':'涉美动态','africa':'非洲四国','periphery':'周边国家','eu':'欧洲国家'}[mod];
+      var moduleLabel  = {'china':'涉华动态','us':'涉美动态','africa':'非洲五国','periphery':'周边国家','eu':'欧洲国家'}[mod];
       var moduleNote   = {'china':'涉及中国人、中国企业或中国项目的报道与社交动态，跨全部监测国家。',
                           'us':'涉及美国在监测区域活动的报道与社交动态（政府、军方、企业、援助机构）。',
-                          'africa':'发生在尼日利亚、尼日尔、马里、加纳的报道与社交动态，含各政府、中国、美国、恐怖组织及其他各方。',
+                          'africa':'发生在尼日利亚、尼日尔、马里、加纳、肯尼亚的报道与社交动态，含各政府、中国、美国、恐怖组织及其他各方。'
+                                     +'肯尼亚为新纳入国，另设「态势速览」梳理涉中国人、中国企业、中国项目、索马里青年党及其他武装团伙五条线。',
                           'periphery':'发生在中国周边国家（朝鲜/韩国、菲律宾、缅甸、俄罗斯、印度、尼泊尔、越南、老挝）的报道与社交动态。',
                           'eu':'欧洲国家与欧盟的报道与社交动态，只收四类：涉中国人/中企/中国项目；欧盟及成员国针对中企中国项目的政策与倡议；欧洲与美国的政治经济军事能源矿产互动；欧洲与中国周边国家的互动。'}[mod];
       var unifiedCard = function(it){ return it.platform ? cardSocial(it) : cardNews(it); };
@@ -1569,8 +1604,8 @@ if("serviceWorker" in navigator){
       var prioN  = state.sort==='prio'
         ? merged.filter(function(i){return i._rk===0;}).length : 0;
       var prioHint = {'china':'涉华主体优先：中国人、中国企业、中国项目在前，其他涉华报道在后。',
-                      'us':'美国 × 尼日利亚·尼日尔·马里·加纳的互动在前，美国在其他方向的活动在后。',
-                      'africa':'涉华主体、以及美方在四国可能带来负面影响的「小动作」在前，其余在后。',
+                      'us':'美国 × 尼日利亚·尼日尔·马里·加纳·肯尼亚的互动在前，美国在其他方向的活动在后。',
+                      'africa':'涉华主体、以及美方在五国可能带来负面影响的「小动作」在前，其余在后。',
                       'periphery':'涉华、涉美的互动在前，其余周边动态在后。',
                       'eu':'涉华主体（含欧盟针对中企的政策）在前，涉美与涉周边国家的互动在后。'}[mod];
       var section = '<div class="sec-title">'+moduleLabel+'　·　'+newsFiltered.length+' 条新闻 + '+socFiltered.length+' 条动态'
@@ -1578,13 +1613,16 @@ if("serviceWorker" in navigator){
         + '<div class="note grey">'+moduleNote+'</div>'
         + (state.sort==='prio'
             ? '<div class="note grey" style="color:var(--ink2)"><b>阅读顺序：</b>'+prioHint
-              + '每组内部按发布时间倒序，最新在上；条目自发布起保留 '+(D.windowDays||3)+' 天，超期即被新内容替换。</div>'
+              + '每组内部按发布时间倒序，最新在上；条目自发布起保留 '+(D.windowDays||3)+' 天，超期即被新内容替换。'
+              + (mod==='africa' ? '肯尼亚为新纳入监测国，首期基线窗口 '+(D.keWindowDays||35)+' 日，之后与其余四国同按 '+(D.windowDays||3)+' 日滚动。' : '')
+              + '</div>'
             : '')
         + (merged.length
             ? cardList(merged, unifiedCard)
-            : '<div class="empty">本模块近 '+(D.windowDays||3)+' 日内没有匹配条目。可放宽国家、领域筛选或更换关键词。</div>');
+            : '<div class="empty">本模块'+(mod==='africa' ? ('近 '+(D.windowDays||3)+' 日（肯尼亚 '+(D.keWindowDays||35)+' 日）') : ('近 '+(D.windowDays||3)+' 日'))+'内没有匹配条目。可放宽国家、领域筛选或更换关键词。</div>');
       V.innerHTML = tierBar(newsInMod.concat(socInMod)) + sortBar()
         + filterBar(newsInMod.concat(socInMod))
+        + (mod==='africa' ? kenyaBriefHtml() : '')
         + listenBtnHtml(merged.length) + section
         + '<div class="note">平台可得性：X 可获取帖文正文；LinkedIn / Facebook / Instagram 上游仅返回标题与摘要（约 140 字符），无法取得正文，请点击原帖查看完整内容。</div>';
       bindListen(merged);
