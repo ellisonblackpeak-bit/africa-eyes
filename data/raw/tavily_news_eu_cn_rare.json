@@ -2,13 +2,6 @@
  "success": true,
  "results": [
   {
-   "title": "Europe's Magnet Supply Expires on January 10",
-   "url": "https://www.youtube.com/watch?v=zAIQp-m0xFw",
-   "snippet": "# Europe's Magnet Supply Expires on January 10\nEurope's magnet supply does not literally expire on 10 January. The pause on China's broadest rare earth export controls does. China supplied nearly 94% of the EU's imports of finished rare earth permanent magnets in 2025 (Joint Research Centre, 17 December 2026), while the EU produced roughly 1,000 tonnes a year against about 20,055 tonnes of imports",
-   "published": "Fri, 25 Dec 2026 00:00:00 GMT",
-   "source": "tavily"
-  },
-  {
    "title": "JPMorgan Research Report Interpretation: With U.S.-China chip rules tightening and the trade agreement weakening, the short-term truce is unlikely to reverse the trend of supply chain fragmentation.",
    "url": "https://news.futunn.com/en/post/1008321339/jpmorgan-research-report-interpretation-with-us-china-chip-rules-tightening",
    "snippet": "# MATCH provisions put pressure on Japan and the Netherlands as the connected vehicle bill takes effect.\nIn the rare earth sector, China Rareearth's licensing controls implemented in April 2025 remain in effect, while the broader October 2025 scheme—covering foreign products containing Chinese rare earth materials or technologies and the transfer of magnet manufacturing processes—has been suspende",
@@ -16,10 +9,17 @@
    "source": "tavily"
   },
   {
-   "title": "Europe pays China 29% more per kilo for the magnets in its motors, and buys just as many · WiseWallet Insights",
-   "url": "https://wisewallet.eu/news/eu-neodymium-magnet-imports-china-price-per-kilo-up-29-percent-october-2026",
-   "snippet": "# Europe pays China 29% more per kilo for the magnets in its motors, and buys just as many\nUnsplash\n\nEuropean factories paid Chinese suppliers an average of €46.41 a kilo for neodymium-type magnets in October, 29% more than the €35.95 they paid a year earlier. The quantity hardly changed: 2,231 tonnes, against 2,221. The figures are our calculation from Eurostat's customs database, last updated on",
-   "published": "Mon, 28 Dec 2026 15:10:00 GMT",
+   "title": "JPMorgan Research: US-China Chip Rules Tighten, Trade Agreements Weaken; Short-Term Truce Expected Extended, but Supply…",
+   "url": "https://www.techflowpost.com/en-US/article/36416/jpmorgan-us-china-chip-rules-trade-truce-supply-chain-fragmentation",
+   "snippet": "# China Clutches Rare Earth and Tech Levers, Expected to Replace Embargoes with Delayed Approvals\nThe International Energy Agency estimates that China accounted for 91% of global refined rare earth production for magnets in 2024. Factoring in environmental and compliance costs, US praseodymium-neodymium production costs far exceed China's. EU Commission data also shows that 77% of the EU's gallium",
+   "published": "Fri, 25 Dec 2026 11:30:34 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "Germany's New Magnet Needs No Heavy Rare Earths — China's Grip Is Slipping!",
+   "url": "https://www.youtube.com/watch?v=C1yaUhmTxPk",
+   "snippet": "# Germany's New Magnet Needs No Heavy Rare Earths — China's Grip Is Slipping!\nKey facts:\n• VACODYM 902 TP (launched 9 Sep 2025): Br ≥ 1.40 T, HcJ ≥ 1,190 kA/m, about 386 kJ/m³ (N50M class), no Dy or Tb added\n• VAC: founded 1923 in Hanau; magnet plants in Hanau (~1,000 t/yr), Ulvila, Horná Streda and Sumter\n• China (IEA, 2024 data): ~60% of magnet rare earth mining, 91% of refining, 94% of sintered",
+   "published": "Sat, 26 Dec 2026 00:00:00 GMT",
    "source": "tavily"
   },
   {
@@ -27,27 +27,6 @@
    "url": "https://www.dw.com/en/earth/t-19225765/page-1",
    "snippet": "The worldwide materials transition Raw materials like oil, rare earths, steel, and gold affect landscapes, people, and politics globally. Will space data centres save earth - or destroy it? AI data centers damage the environment, but relocating them to space risks disaster. Sweden eases mining permits to cut China minerals reliance Sweden has declared the mining of critical minerals and rare earth",
    "published": "Thu, 24 Dec 2026 22:00:00 GMT",
-   "source": "tavily"
-  },
-  {
-   "title": "EU Accelerates Critical Minerals Projects to Avert Trade War with China (2026)",
-   "url": "https://custommapposter.com/article/eu-accelerates-critical-minerals-projects-to-avert-trade-war-with-china/16557",
-   "snippet": "The European Union is in a race against time to secure its supply of critical raw materials, a move aimed at averting a looming trade war with China. Industry Commissioner Stéphane Séjourné announced on Friday that the EU is backing 46 new strategic projects to accelerate the production of essential minerals like lithium, gallium, and rare earths by 2030. [...] This push comes as the EU engages in",
-   "published": "Fri, 25 Dec 2026 21:28:56 GMT",
-   "source": "tavily"
-  },
-  {
-   "title": "EU Moves to Cut Reliance on China for Critical Supplies",
-   "url": "https://www.youtube.com/watch?v=uHuvWXlbewM",
-   "snippet": "# EU Moves to Cut Reliance on China for Critical Supplies\n## Transcript\nsharper and broader, he said faster because delay is damage to European producers who lose market share. They may never recover. The European Commission previously estimated that Chinese imports account for 98% of the EU's demand for rare earth magnets. [...] Speaking at Wednesday's press conference in Brussels, European Commi",
-   "published": "Sun, 27 Dec 2026 00:00:00 GMT",
-   "source": "tavily"
-  },
-  {
-   "title": "Local Protests Complicate EU Mining Push to Cut Reliance on China",
-   "url": "https://www.upday.com/uk/local-protests-complicate-eu-mining-push-to-cut-reliance-on-china/s8zj0bv",
-   "snippet": "# Local Protests Complicate EU Mining Push to Cut Reliance on China\nThe analysis was shared with POLITICO, which reported on it. Europe imports more than 90 percent of its magnesium and 98 percent of its rare earth metals from China.\n\nSkip advertisement\n\nBy 2030, the European Commission says, the EU wants to extract at least 10 percent of its annual consumption of critical metals itself, process 4",
-   "published": "Mon, 28 Dec 2026 04:50:31 GMT",
    "source": "tavily"
   },
   {
@@ -65,10 +44,31 @@
    "source": "tavily"
   },
   {
-   "title": "Europa quer travar domínio chinês nas matérias-primas. O problema? Ninguém quer uma mina à porta de casa",
-   "url": "https://executivedigest.sapo.pt/europa-quer-travar-dominio-chines-nas-materias-primas-o-problema-ninguem-quer-uma-mina-a-porta-de-casa",
-   "snippet": "A urgência é evidente: a China assegurou quase 94% das importações europeias de ímanes permanentes em 2025, sendo que os setores vulneráveis a interrupções neste fornecimento representam 21% do valor acrescentado da indústria transformadora europeia, incluindo fabricantes de automóveis, equipamentos eletrónicos e turbinas eólicas.\n\nDo Canadá à Austrália: onde procura a Europa alternativas à China?",
-   "published": "Mon, 28 Dec 2026 10:19:55 GMT",
+   "title": "How China decides who gets its rare earths",
+   "url": "https://www.cadencerecord.com/how-china-decides-who-gets-its-rare-earths",
+   "snippet": "# How China decides who gets its rare earths\nFor one metal, Washington intervenes, Europe has a fast track and Japan gets far less.\n\nRare earths | Export licences\n\nInformation as of 24 December 2026. Follows our opening memo of 1 August 2026, “The Magnet Factory Is American. The Chemistry Is Not.” [...] \n## What three capitals have secured\nWashington wants enough metal for its engine makers and ch",
+   "published": "Thu, 24 Dec 2026 22:36:25 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "China Rare Earth Export Ban on the Table: Stocks at Risk?",
+   "url": "https://admiralmarkets.com/analytics/traders-blog/china-rare-earth-export-ban-stocks",
+   "snippet": "# China Rare Earth Export Ban on the Table: Which Stocks Could Take the Hit?\n## What Reuters Reported on 23 December 2026\n### Why the Tool Clause Matters\nAn ordinary ban would stop shipments that leave China. A rule on foreign machines would reach further, because it could affect equipment assembled in Europe or the United States. That is why China rare earth export curbs are a chip story as well ",
+   "published": "Thu, 24 Dec 2026 10:26:27 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "US–China Trade Truce Leaves Europe Exposed to Renewed Technology Conflict - https://eutoday.net",
+   "url": "https://eutoday.net/us-china-trade-truce-europe-technology-security",
+   "snippet": "# Dependence on Chinese materials\nA Chinese measure restricting access to processed rare earth materials could therefore affect European producers even if it were principally directed against the United States. Conversely, an agreement securing supplies for American companies would not necessarily confer the same protection on European firms.",
+   "published": "Thu, 24 Dec 2026 11:50:00 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "Belfast Rare Earth Magnet Recycling Facility Named EU Strategic Project | Ionic Technologies (2026)",
+   "url": "https://custommapposter.com/article/belfast-rare-earth-magnet-recycling-facility-named-eu-strategic-project-ionic-technologies/17896",
+   "snippet": "# Why Brussels Just Handed a Belfast Recycling Plant the Keys to Europe’s Industrial Future\nWhile Western governments have spent the last decade panicking over China’s near-total stranglehold on rare earth processing, most of their solutions have involved throwing money at traditional mining projects that take fifteen years to permit and build. [...] \n## The Geopolitics of Urban Mining\nWhat many p",
+   "published": "Wed, 30 Dec 2026 00:46:31 GMT",
    "source": "tavily"
   }
  ],

@@ -2,13 +2,6 @@
  "success": true,
  "results": [
   {
-   "title": "After roads and rail, China sets its sights on Nigeria's oil boom - Businessfront",
-   "url": "https://businessfront.com/energy/insights/china-sets-eye-nigerias-oil-boom",
-   "snippet": "Over the years, the relationship between Nigeria and China has evolved around infrastructure financing, manufacturing and commerce.\n\nHowever recently, China is taking a much broader interest in Nigeria’s oil and gas sector.\n\nThe sector, long dominated by Western firms such as Shell and TotalEnergies, is seeing increasing involvement from the Asian country in both its upstream and downstream.\n\nThis",
-   "published": "Tue, 29 Dec 2026 11:59:33 GMT",
-   "source": "tavily"
-  },
-  {
    "title": "Niger's Agadem oil block gets $1.05bn drilling programme for 2027",
    "url": "https://finance.yahoo.com/energy/articles/nigers-agadem-oil-block-gets-112122151.html",
    "snippet": "IntelliNews\n\n# Niger's Agadem oil block gets $1.05bn drilling programme for 2027\n\nProject committees have approved, with reservations, a $1.05bn investment programme for Niger's Agadem oil block in 2027, targeting crude production of more than 110,000 barrels per day (bpd) from 2028 amid an ongoing dispute with Chinese petroleum companies. [...] The programme, submitted by China National Petroleum",
@@ -20,6 +13,13 @@
    "url": "https://www.modernghana.com/news/1556696/guns-oil-and-drones-how-russia-china-and-trkiy.html",
    "snippet": "China: the creditor and builder  \nBeijing has preferred pipelines to parades. China National Petroleum Corporation (CNPC) built Niger’s 1,950-kilometre oil export line to Benin, and Chinese firms mine and build across western Mali. China has also posted a defence attaché to Niger, and Mali has received Chinese short-range air defence systems.\n\nWhen a Niger–Benin border quarrel blocked crude export",
    "published": "Fri, 25 Dec 2026 10:05:00 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "Niger's Agadem oil block gets $1.05bn drilling programme for 2027 - IntelliNews",
+   "url": "https://www.intellinews.com/nigers-agadem-oil-block-gets-1-05bn-drilling-programme-for-2027",
+   "snippet": "Project committees have approved, with reservations, a $1.05bn investment programme for Niger’s Agadem oil block in 2027, targeting crude production of more than 110,000 barrels per day (bpd) from 2028 amid an ongoing dispute with Chinese petroleum companies. [...] The programme, submitted by China National Petroleum Corporation subsidiary CNPC Niger Petroleum (CNPC-NP) and Taiwan’s OPIC Niger, en",
+   "published": "Tue, 29 Dec 2026 10:50:23 GMT",
    "source": "tavily"
   },
   {
@@ -37,13 +37,6 @@
    "source": "tavily"
   },
   {
-   "title": "Pétrole : en plein bras de fer avec les Chinois, le Niger approuve 1 milliard de dollars pour forer - Journal du Niger",
-   "url": "https://www.journalduniger.com/niger-budget-petrolier-agadem-2027-cnpc",
-   "snippet": "# DR © DR 36 forages, 80 puits à relancer\nL’enjeu est aussi de compenser le déclin naturel de la production des puits. Les réserves attachées à l’approbation n’ont pas été détaillées dans les informations disponibles.\n\nPour 2027, les objectifs de production sont également précisés : 16 000 barils par jour pour la SORAZ, 2 000 pour l’IWA et un minimum de 80 000 barils par jour destinés à l’exportat",
-   "published": "Mon, 28 Dec 2026 17:31:08 GMT",
-   "source": "tavily"
-  },
-  {
    "title": "Latest China National Petroleum Corporation (CNPC) News",
    "url": "https://www.distillintelligence.com/news/china-national-petroleum-corporation",
    "snippet": "December 12 South China Morning Post Why Niger is targeting China's CNPC with sanctions in US$5 billion oil stand-off Niger's military rulers now accuse CNPC, refinery operator Societe de Raffinage de Zinder (Soraz) and the West African Oil Pipeline Company (Wapco) of failing to...",
@@ -51,17 +44,17 @@
    "source": "tavily"
   },
   {
-   "title": "CNPC-led consortium plans 36 wells and 80 workovers at Niger's Agadem block - Drilling Contractor",
-   "url": "https://drillingcontractor.org/cnpc-led-consortium-plans-36-wells-and-80-workovers-at-nigers-agadem-block-81586",
-   "snippet": "Global and Regional Markets\n\nNews\n\n# CNPC-led consortium plans 36 wells and 80 workovers at Niger’s Agadem block\n\nThe Secretary General of the Ministry of Petroleum, Mr. Abdoul-Karim Mohamed Ali, the Association and Management Committees met on December 21 and 23, 2026 in Niamey, to examine and approve the work program and the 2027 budget of the Agadem block, presented by the CNPCNP and OPIC Niger",
-   "published": "Tue, 29 Dec 2026 15:31:38 GMT",
-   "source": "tavily"
-  },
-  {
    "title": "Agadem Oil Block: Niger Approves US$1.05bn Programme for 36 New Wells in 2027",
    "url": "https://constructionreviewonline.com/agadem-oil-block-niger-approves-us1-05bn-programme-for-36-new-wells-in-2027",
    "snippet": "CNPC Niger Petroleum (CNPC-NP) and OPIC Niger submitted the programme. Committees approved it with reservations after meetings in Niamey on December 21 and 23, 2026. The Niger Press Agency reported the approval, citing Niger’s Ministry of Petroleum. The development adds to regional crude-export infrastructure, including Nigeria’s US$400 million Otakikpo Onshore Crude Oil Terminal. [...] \n# Agadem ",
    "published": "Tue, 29 Dec 2026 18:28:06 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "Kio Amachree on Facebook: \"LETTERS FROM STOCKHOLM THE MEN WHO BECAME BILLIONAIRES FROM NIGERIA’S OIL WHILE THE NIGER DELTA REMA…\"",
+   "url": "https://www.facebook.com/100093252612708/posts/letters-from-stockholm-the-men-who-became-billionaires-from-nigerias-oil-while-t/1074514179000326",
+   "snippet": "Under General Ibrahim Babangida, the government expanded indigenous participation in petroleum exploration. By the end of 1993, nearly 40 indigenous companies held petroleum licences. By 1999, that number had risen to 46. \n\nEncouraging Nigerian participation in an industry dominated by foreign multinationals was a perfectly legitimate economic objective.\n\nThe fundamental question concerns the sele",
+   "published": "Sat, 26 Dec 2026 07:21:17 GMT",
    "source": "tavily"
   },
   {
@@ -79,10 +72,17 @@
    "source": "tavily"
   },
   {
-   "title": "China-Africa relations: Latest News and Updates | South China Morning Post",
-   "url": "https://www.scmp.com/topics/china-africa-relations",
-   "snippet": "# China-Africa relations\nPhoto: XinhuaThe South Africa China-Africa Research Centre opens at the National School of Government, in Pretoria on October 13. Photo: cass.cnA building in Niamey housing Societe de Raffinage de Zinder (Soraz), a joint venture owned by the China National Petroleum Corporation (CNPC) and the government of Niger. Photo: Facebook/Soraz",
-   "published": "Sun, 27 Dec 2026 08:00:06 GMT",
+   "title": "Energy News Beat Weekly Rig Report: Comparing Baker Hughes, WellDatabase.com and Enverus as WellDatabase.com Reads 612 and Enverus Slips to 650 - Energy News Beat",
+   "url": "https://energynewsbeat.co/weekly-rig-count/energy-news-beat-weekly-rig-report-comparing-baker-hughes-welldatabase-com-and-enverus-as-welldatabase-com-reads-612-and-enverus-slips-to-650",
+   "snippet": "# Oil and Natural Gas Storage and Prices\nOn December 29, Brent settled at $89.37 a barrel and WTI at $78.93, down 0.87% and 1.20%. Henry Hub natural gas settled at $3.080 per MMBtu, up 3.11%.\n\n## Exploration Headlines and OPEC+ Check\n\nOn December 29, Petrovietnam and partners made a new oil discovery offshore Vietnam, and a CNPC led consortium won approval for 36 new wells at Niger’s Agadem block.",
+   "published": "Wed, 30 Dec 2026 15:46:34 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "CNPC on X: \"🧑‍⚕️🩺Health checkups, made easy for the project team. 📋💪Recently, #CNPC Niger and the 25th Chinese M…\"",
+   "url": "https://x.com/official_cnpc/status/2137828471623885306",
+   "snippet": "# CNPC on X: \"🧑‍⚕️🩺Health checkups, made easy for the project team. 📋💪Recently, #CNPC Niger and the 25th Chinese M…\"\n## People\n- @official_cnpc (CNPC) — Welcome to the official page of China National Petroleum Corporation (CNPC), the world's 3rd largest oil company based in China.",
+   "published": "Tue, 29 Dec 2026 08:30:01 GMT",
    "source": "tavily"
   }
  ],

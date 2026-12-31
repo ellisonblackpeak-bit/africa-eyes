@@ -2,6 +2,13 @@
  "success": true,
  "results": [
   {
+   "title": "Traffic Officers Arrested Over Colleague’s Murder in Suspected Bribe Dispute",
+   "url": "https://www.kenyans.co.ke/news/130610-three-traffic-police-officers-arrested-over-alleged-killing-colleague-makueni",
+   "content": "The officers allegedly killed their colleague after a dispute stemming from a bribe, with investigators now probing how the disagreement escalated into a fatal confrontation.",
+   "published_date": "2026-12-31T11:41:50+0300",
+   "score": 0.6
+  },
+  {
    "title": "U.S. Revokes Citizenship of Kenya-Born Former Marine Over Misconduct",
    "url": "https://www.kenyans.co.ke/news/130609-us-court-revokes-citizenship-kenya-born-former-marine-over-alleged-misconduct",
    "content": "ICE records show 1,282 Kenyans facing final deportation orders, placing Kenya among countries represented on America's removal docket.",
@@ -132,13 +139,6 @@
    "url": "https://www.kenyans.co.ke/news/130503-kenya-vehicle-import-rules-taxes-age-limits-and-documents-required",
    "content": "As the year ends and prospective buyers begin planning major purchases for 2027, understanding the importation rules could help Kenyans avoid costly mistakes.",
    "published_date": "2026-12-30T08:32:18+0300",
-   "score": 0.6
-  },
-  {
-   "title": "NTSA Issues Fresh Directive to Motorists on eLogbooks Ahead of Physical Logbook Disposal",
-   "url": "https://www.kenyans.co.ke/news/130588-ntsa-explains-elogbook-requirements-ahead-december-31-deadline",
-   "content": "The directive comes ahead of the December 31 deadline, after which the authority is set to begin disposing of uncollected physical logbooks.",
-   "published_date": "2026-12-29T17:00:53+0300",
    "score": 0.6
   }
  ],
