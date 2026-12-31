@@ -965,7 +965,7 @@ if("serviceWorker" in navigator){
        periphery — items whose country is one of KR/PH/MM/RU/IN/NP/VN/LA
        china     — items matching the China-builders (CN_RX)
        usa          — items matching the US-builders (US_RX)                      */
-  /* ke(肯尼亚) 2026-12-31 加入：非洲四国 → 非洲五国 */
+  /* ke(肯尼亚) 2026-12-31 加入：监测国由四国扩为五国 */
   var AFRICA_CTYS = ['ng','ne','ml','gh','ke'];
   var PERIPHERY_CTYS = ['kr','ph','mm','ru','in','np','vn','la'];
   /* Europe is ONE code, not twenty. The page is mobile-first and already carries
@@ -1470,7 +1470,7 @@ if("serviceWorker" in navigator){
       +'<a href="'+esc(it.url)+'" target="_blank" rel="noopener">打开原文 →</a></div>'
       +(it.note?'<div class="note grey">'+esc(it.note)+'</div>':'')+'</div>';
   }
-  /* 肯尼亚态势速览 —— 2026-12-31「非洲四国 → 非洲五国」时新增的专题梳理。
+  /* 肯尼亚态势速览 —— 2026-12-31 新增肯尼亚监测时引入的专题梳理。
      数据来自 SITE_DATA.kenyaBrief（构建端由 data/kenya_brief.json 读入）。
      它只做一件事：把肯尼亚涉中国人、中企、中国项目、青年党、其他武装团伙
      五条线，各用两三句带日期的话说清楚，正文证据在下方卡片里逐条可查。
