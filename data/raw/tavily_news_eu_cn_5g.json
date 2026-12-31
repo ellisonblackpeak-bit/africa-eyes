@@ -51,13 +51,6 @@
    "source": "tavily"
   },
   {
-   "title": "ZTE Corp-H News Today (0763) - Investing.com",
-   "url": "https://www.investing.com/equities/zte-corp.-news/41",
-   "snippet": "Italy denies it will ban Huawei, ZTE from its 5G plans MILAN (Reuters) - Italy has denied a report it will ban China's Huawei Technologies and ZTE Corp (HK:0763) from playing a...ByReuters•Feb 07, 2019\n\nGermany does not want to exclude Huawei from 5G buildout: Handelsblatt BERLIN (Reuters) - The German government wants to avoid excluding products offered by China's Huawei Technologies from the...B",
-   "published": "Thu, 24 Dec 2026 07:59:59 GMT",
-   "source": "tavily"
-  },
-  {
    "title": "Huawei Technologies: Latest News and Updates | South China Morning Post",
    "url": "https://amp.scmp.com/topics/huawei?amp%3Bpgtype=article",
    "snippet": "# Huawei Technologies\nHuawei Technologies is one of the world's largest smartphone makers and telecommunications equipment providers. The company also sells a range of consumer electronics from smart home devices and appliances to rooftop solar products and electric vehicles. The company's 5G equipment has been banned outright in a number of countries – including the United States, Canada, Austral",
@@ -69,6 +62,13 @@
    "url": "https://environnementsantepolitique.fr/2026/12/29/en-matiere-de-telecoms-le-pays-depend-de-plus-en-plus-dinterets-etrangers-en-particulier-americains",
    "snippet": "Mais l’arrivée de la 5G a changé la donne : sur fond de crainte d’espionnage pour le compte de Pékin ou de coupures des communications en cas de conflit, la France a pris des dispositions pour réduire fortement le poids du géant chinois dans les réseaux. [...] Ces inquiétudes sont largement partagées à Bruxelles, alors que la Commission européenne se montre aujourd’hui déterminée à bannir les équi",
    "published": "Tue, 29 Dec 2026 21:06:09 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "Vodafone Group ADR News Today (VOD) - Investing.com",
+   "url": "https://www.investing.com/equities/vodafone-group-plc-exch-news/84",
+   "snippet": "Exclusive: Portugal telcos won't use Huawei for core 5G networks though no government ban By Sergio Goncalves LISBON (Reuters) - The three companies who dominate Portugal's mobile phone market said they would not use...ByReuters•Jul 30, 2020•3\n\nHuawei says it's working with Telecom Italia despite 5G exclusion: paper MILAN (Reuters) - Huawei Technologies \\[HWT.UL] is working with Telecom Italia (MI",
+   "published": "Mon, 28 Dec 2026 20:59:59 GMT",
    "source": "tavily"
   }
  ],

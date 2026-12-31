@@ -1,6 +1,14 @@
 {
  "success": true,
- "results": [],
+ "results": [
+  {
+   "title": "Acecook Việt Nam nhận giải thưởng tại Vietnam ESG Awards 2026",
+   "url": "https://tuoitre.vn/acecook-viet-nam-nhan-giai-thuong-tai-vietnam-esg-awards-2026-100261231115327779.htm",
+   "content": "Công ty Cổ phần Acecook Việt Nam vừa được trao giải tại Vietnam ESG Awards 2026 ở hạng mục “Doanh nghiệp nổi bật trong đảm bảo an sinh, đồng hành cộng đồng”.",
+   "published_date": "12/31/2026 1:00:00 PM",
+   "score": 0.6
+  }
+ ],
  "engine": "rss",
  "_tag": "rss_tuoitre",
  "_query": "https://tuoitre.vn/rss/tin-moi-nhat.rss",

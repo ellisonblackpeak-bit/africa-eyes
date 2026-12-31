@@ -9,13 +9,6 @@
    "source": "tavily"
   },
   {
-   "title": "Caixin Global on X: \"China has fined two Japanese companies more than $77 million in total for violating its export contr…\"",
-   "url": "https://x.com/caixin/status/2135965583107817878",
-   "snippet": "# Caixin Global on X: \"China has fined two Japanese companies more than $77 million in total for violating its export contr…\"\n\nChina has fined two Japanese companies more than $77 million in total for violating its export controls on #gallium, a critical raw material used in chipmaking and advanced defense technologies. [...] \n- Author: @caixin (Caixin Global)\n- Posted: 2026-12-24T05:07:33+00:00\n-",
-   "published": "Thu, 24 Dec 2026 05:07:33 GMT",
-   "source": "tavily"
-  },
-  {
    "title": "China Fines Two Japanese Subsidiaries About CNY 518.55 Million Over Unlicensed Gallium Exports",
    "url": "https://www.vlsi.kr/en/china-gallium-fines-flash-en",
    "snippet": "# China Fines Two Japanese Subsidiaries About CNY 518.55 Million Over Unlicensed Gallium Exports\n## What MOFCOM announced\n| Company | Fine | Investigation opened | Grade |\n|---|---|---|---|\n| Shin-Etsu (Changting) Technology | About CNY 445 million | June 2026 | MOFCOM statement |\n| Ganzhou Santoku Rare Earth Industries | CNY 73.5518 million | July 2026 | MOFCOM statement |\n| Combined | About CNY ",
@@ -55,6 +48,13 @@
    "url": "https://finance.biggo.com/news/cf550a4e-e2cb-4a81-915d-ae3aa0dc4623",
    "snippet": "# China Customs Doubles Rare Earth Export Crackdowns, Fines Japanese Company ¥13 Million\nChina Customs is sharply intensifying enforcement against violations of export controls on rare earths and rare metals. Over the 11 months from January through the end of November 2026, there were 607 cases of export control violations, roughly double the 317 cases for all of 2025 reported by Chinese media. At",
    "published": "Tue, 29 Dec 2026 12:55:21 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "Two Japanese Companies Fined More Than 500 Million Yuan: What Signal…",
+   "url": "https://chinaonchina.com/article/two-japanese-companies-fined-more-than-500-million-yuan-what-signal-is-china",
+   "snippet": "# Two Japanese Companies Fined More Than 500 Million Yuan: What Signal Is China Sending to Japan?\nTwo Japanese-funded companies in China exported large quantities of gallium metal without authorization and were fined more than RMB500 million combined. When MOFCOM announced the penalties on Dec. 23, it specifically said the two cases would not affect normal China-Japan trade and economic exchanges.",
+   "published": "Fri, 25 Dec 2026 00:42:40 GMT",
    "source": "tavily"
   }
  ],
