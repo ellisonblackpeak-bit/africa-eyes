@@ -1614,7 +1614,7 @@ if("serviceWorker" in navigator){
         + (state.sort==='prio'
             ? '<div class="note grey" style="color:var(--ink2)"><b>阅读顺序：</b>'+prioHint
               + '每组内部按发布时间倒序，最新在上；条目自发布起保留 '+(D.windowDays||3)+' 天，超期即被新内容替换。'
-              + (mod==='africa' ? '肯尼亚为新纳入监测国，首期基线窗口 '+(D.keWindowDays||35)+' 日，之后与其余四国同按 '+(D.windowDays||3)+' 日滚动。' : '')
+              + ((D.keWindowDays&&D.keWindowDays>(D.windowDays||3)) ? '肯尼亚为新纳入监测国，首期基线窗口 '+D.keWindowDays+' 日，其余四国与周边国家仍按 '+(D.windowDays||3)+' 日滚动。' : '')
               + '</div>'
             : '')
         + (merged.length
