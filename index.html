@@ -830,19 +830,12 @@ if("serviceWorker" in navigator){
   function trimAged(obj){
     if(!obj) return obj;
     if(typeof obj.windowDays==='number' && obj.windowDays>0) WDAYS = obj.windowDays;
-    /* 肯尼亚 2026-12-31 新纳入监测，首期需要一个能立住「态势基线」的观察窗，
-       否则 3 天里只剩零散快讯、看不出涉华项目与青年党活动的走向。
-       窗口由构建端给出（keWindowDays，默认 35 天），且只对 country 含 ke 的条目生效；
-       其余四国仍严格 3 天。页面上每条仍按真实发布日期显示「距今 X 天」。 */
-    var KEW = (typeof obj.keWindowDays==='number' && obj.keWindowDays>0) ? obj.keWindowDays : WDAYS;
-    var nowS = Date.now()/1000, cut = nowS - WDAYS*86400, keCut = nowS - KEW*86400;
+    var nowS = Date.now()/1000, cut = nowS - WDAYS*86400;
     ['news','social'].forEach(function(k){
       if(!obj[k] || !obj[k].length) return;
       obj[k] = obj[k].filter(function(it){
         var t = tsOf(it);
-        if(!(t > 0)) return false;
-        var isKe = (it.country||[]).indexOf('ke')>=0;
-        if(t < (isKe ? keCut : cut)) return false;
+        if(!(t > 0) || t < cut) return false;
         it.ageDays = Math.round(Math.max(0, (nowS - t)/86400)*10)/10;
         return true;
       });

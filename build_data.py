@@ -57,10 +57,6 @@ CST = timezone(timedelta(hours=8))
 # aged out at WINDOW_DAYS. Without the pool the page would empty out every run.
 FETCH_DAYS = 3
 WINDOW_DAYS = 3
-# 肯尼亚 2026-12-31 新纳入监测（非洲四国 → 非洲五国）。首期需要一段基线把
-# 涉华项目与青年党活动铺开，3 天只能剩零散快讯；只对 country 含 ke 的条目生效，
-# 其余四国仍严格 WINDOW_DAYS。窗口内的条目按真实发布日期显示「距今 X 天」。
-KE_WINDOW_DAYS = int(os.environ.get("KE_WINDOW_DAYS", "35"))
 # NO exceptions to WINDOW_DAYS (revised 2026-11-04).
 #
 # Two longer windows used to exist here, both added 2026-10-22 so that the rare
@@ -5181,7 +5177,7 @@ with io.open(QUEUE_PATH, "w", encoding="utf-8") as fh:
 # 这 17 条是人工核校过的肯尼亚涉华 / 安全条目，来自 data/kenya_seed.json：
 # 每条都带真实发布日期、原始链接、中文标题与中文摘要。它们绕过上游的抓取、
 # 去重与主题筛选（那些规则是为西非语料调的，会误杀），只在下面的年龄闸门里
-# 按 KE_WINDOW_DAYS 判定；之后仍要走中文闸门与国名归一，和其他条目同一条路。
+# 按 WINDOW_DAYS 判定；之后仍要走中文闸门与国名归一，和其他条目同一条路。
 _KSEED = os.path.join(ROOT, "data", "kenya_seed.json")
 if os.path.exists(_KSEED):
     try:
@@ -5228,10 +5224,7 @@ def _item_ts(x, key):
 _n_keep = []
 for _n in news:
     _t = _item_ts(_n, "_dt")
-    # 肯尼亚走 KE_WINDOW_DAYS，其余国家走 WINDOW_DAYS
     _cut_ts = _age_cut.timestamp()
-    if "ke" in (_n.get("country") or []):
-        _cut_ts = (now_utc - timedelta(days=KE_WINDOW_DAYS)).timestamp()
     if _t is None or _t < _cut_ts:
         _age_drop_n += 1
         continue
@@ -5257,8 +5250,7 @@ if _age_drop_n or _age_drop_s:
     print("age gate (>%dd): dropped %d news, %d social"
           % (WINDOW_DAYS, _age_drop_n, _age_drop_s))
 _over = [x for x in news + social
-         if (x.get("ageDays") or 0) > (KE_WINDOW_DAYS if "ke" in (x.get("country") or [])
-                                        else WINDOW_DAYS)]
+         if (x.get("ageDays") or 0) > WINDOW_DAYS]
 if _over:
     # Should be unreachable. Re-filter instead of asserting: a crash here would
     # leave the whole site on yesterday's snapshot, which is a worse failure than
@@ -5647,7 +5639,6 @@ data = {
     "appName": "China Eyes",
     "window": "近 %d 日" % WINDOW_DAYS,
     "windowDays": WINDOW_DAYS,
-    "keWindowDays": KE_WINDOW_DAYS,
     "translation": {"newsTitles": have_news, "newsTotal": len(news),
                     "socialTitles": have_soc, "socialTotal": len(social),
                     "newsBodies": have_body, "newsBodiesZh": have_body_zh,
