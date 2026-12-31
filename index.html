@@ -219,12 +219,6 @@ details.ft[open] summary::before{content:'▾ '}
 .ps-space .ps-clear{margin-left:auto;color:var(--ink3);border-bottom:1px dashed var(--line);
   cursor:pointer;white-space:nowrap}
 .ps-space .ps-clear:hover{color:#b3261e;border-color:#b3261e}
-.kb-blk{margin:8px 0 0;padding:8px 0 0;border-top:1px dashed var(--line)}
-.kb-blk:first-of-type{border-top:0;margin-top:2px}
-.kb-t{font-size:12px;font-weight:700;color:var(--accent);letter-spacing:.02em;margin-bottom:2px}
-.kb-blk ul{margin:0;padding-left:17px}
-.kb-blk li{margin:2px 0}
-.kb-asof{font-size:11px;color:var(--ink3);margin:-2px 0 4px}
 .chip em{font-style:normal;font-size:10px;font-weight:700;color:#fff;background:var(--accent2);
   border-radius:4px;padding:1px 4px;margin-right:5px;vertical-align:1px}
 .chip i{font-style:normal;font-size:10px;color:var(--ink3);margin-left:5px}
@@ -1470,24 +1464,6 @@ if("serviceWorker" in navigator){
       +'<a href="'+esc(it.url)+'" target="_blank" rel="noopener">打开原文 →</a></div>'
       +(it.note?'<div class="note grey">'+esc(it.note)+'</div>':'')+'</div>';
   }
-  /* 肯尼亚态势速览 —— 2026-12-31 新增肯尼亚监测时引入的专题梳理。
-     数据来自 SITE_DATA.kenyaBrief（构建端由 data/kenya_brief.json 读入）。
-     它只做一件事：把肯尼亚涉中国人、中企、中国项目、青年党、其他武装团伙
-     五条线，各用两三句带日期的话说清楚，正文证据在下方卡片里逐条可查。
-     字段缺失时整块不渲染，页面照常工作。 */
-  function kenyaBriefHtml(){
-    var kb=D&&D.kenyaBrief;
-    if(!kb||!(kb.blocks||[]).length) return '';
-    var h='<div class="callout" style="border-left-color:var(--teal)"><h4>'+esc(kb.title||'肯尼亚 · 态势速览')+'</h4>'
-      +(kb.asOf?'<div class="kb-asof">'+esc(kb.asOf)+'</div>':'');
-    (kb.blocks||[]).forEach(function(b){
-      h+='<div class="kb-blk"><div class="kb-t">'+esc(b.k||'')+'</div><ul>';
-      (b.items||[]).forEach(function(t){ h+='<li>'+esc(t)+'</li>'; });
-      h+='</ul></div>';
-    });
-    if(kb.note) h+='<div class="note grey" style="margin-top:8px">'+esc(kb.note)+'</div>';
-    return h+'</div>';
-  }
   function cardSocial(it){
     var pf='pf-'+({x:'x',linkedin:'li',facebook:'fb',instagram:'ig'}[it.platform]||'x');
     return '<div class="card" data-k="'+keyOf(it.url)+'">'
@@ -1574,7 +1550,6 @@ if("serviceWorker" in navigator){
       h+=_o4.map(cardNews).join('')||'<div class="empty">本批近 3 日内没有周边国家报道。</div>';
       h+='<div class="sec-title">欧洲国家 · 最新 6 条</div>';
       h+=_o5.map(cardNews).join('')||'<div class="empty">本批近 3 日内没有欧洲相关报道。</div>';
-      h+=(D.kenyaBrief?'<div class="note grey">肯尼亚为新纳入监测国，涉华项目、青年党与武装团伙的基线梳理见「非洲五国」模块顶部「肯尼亚 · 态势速览」。</div>':'');
       h+='<div class="note grey" style="margin-top:12px">完整清单请切换上方 5 个模块标签（涉华 / 涉美 / 非洲五国 / 周边国家 / 欧洲）。每个模块都支持国家、领域、层级筛选与关键词搜索。</div>';
       V.innerHTML=h;
       bindListen(_ovAll);
@@ -1593,8 +1568,7 @@ if("serviceWorker" in navigator){
       var moduleLabel  = {'china':'涉华动态','us':'涉美动态','africa':'非洲五国','periphery':'周边国家','eu':'欧洲国家'}[mod];
       var moduleNote   = {'china':'涉及中国人、中国企业或中国项目的报道与社交动态，跨全部监测国家。',
                           'us':'涉及美国在监测区域活动的报道与社交动态（政府、军方、企业、援助机构）。',
-                          'africa':'发生在尼日利亚、尼日尔、马里、加纳、肯尼亚的报道与社交动态，含各政府、中国、美国、恐怖组织及其他各方。'
-                                     +'肯尼亚为新纳入国，另设「态势速览」梳理涉中国人、中国企业、中国项目、索马里青年党及其他武装团伙五条线。',
+                          'africa':'发生在尼日利亚、尼日尔、马里、加纳、肯尼亚的报道与社交动态，含各政府、中国、美国、恐怖组织及其他各方。',
                           'periphery':'发生在中国周边国家（朝鲜/韩国、菲律宾、缅甸、俄罗斯、印度、尼泊尔、越南、老挝）的报道与社交动态。',
                           'eu':'欧洲国家与欧盟的报道与社交动态，只收四类：涉中国人/中企/中国项目；欧盟及成员国针对中企中国项目的政策与倡议；欧洲与美国的政治经济军事能源矿产互动；欧洲与中国周边国家的互动。'}[mod];
       var unifiedCard = function(it){ return it.platform ? cardSocial(it) : cardNews(it); };
@@ -1613,16 +1587,13 @@ if("serviceWorker" in navigator){
         + '<div class="note grey">'+moduleNote+'</div>'
         + (state.sort==='prio'
             ? '<div class="note grey" style="color:var(--ink2)"><b>阅读顺序：</b>'+prioHint
-              + '每组内部按发布时间倒序，最新在上；条目自发布起保留 '+(D.windowDays||3)+' 天，超期即被新内容替换。'
-              + ((D.keWindowDays&&D.keWindowDays>(D.windowDays||3)) ? '肯尼亚为新纳入监测国，首期基线窗口 '+D.keWindowDays+' 日，其余四国与周边国家仍按 '+(D.windowDays||3)+' 日滚动。' : '')
-              + '</div>'
+              + '每组内部按发布时间倒序，最新在上；条目自发布起保留 '+(D.windowDays||3)+' 天，超期即被新内容替换。</div>'
             : '')
         + (merged.length
             ? cardList(merged, unifiedCard)
-            : '<div class="empty">本模块'+(mod==='africa' ? ('近 '+(D.windowDays||3)+' 日（肯尼亚 '+(D.keWindowDays||35)+' 日）') : ('近 '+(D.windowDays||3)+' 日'))+'内没有匹配条目。可放宽国家、领域筛选或更换关键词。</div>');
+            : '<div class="empty">本模块近 '+(D.windowDays||3)+' 日内没有匹配条目。可放宽国家、领域筛选或更换关键词。</div>');
       V.innerHTML = tierBar(newsInMod.concat(socInMod)) + sortBar()
         + filterBar(newsInMod.concat(socInMod))
-        + (mod==='africa' ? kenyaBriefHtml() : '')
         + listenBtnHtml(merged.length) + section
         + '<div class="note">平台可得性：X 可获取帖文正文；LinkedIn / Facebook / Instagram 上游仅返回标题与摘要（约 140 字符），无法取得正文，请点击原帖查看完整内容。</div>';
       bindListen(merged);

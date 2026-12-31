@@ -5178,13 +5178,11 @@ with io.open(QUEUE_PATH, "w", encoding="utf-8") as fh:
 # date there is no way to show the reader the piece is current, and a stale
 # story presented as fresh is worse than a gap.
 # ── 肯尼亚精选条目（2026-12-31 新增，非洲五国） ────────────────────────────
-# 这 19 条是人工核校过的肯尼亚涉华 / 安全条目，来自 data/kenya_seed.json：
+# 这 17 条是人工核校过的肯尼亚涉华 / 安全条目，来自 data/kenya_seed.json：
 # 每条都带真实发布日期、原始链接、中文标题与中文摘要。它们绕过上游的抓取、
 # 去重与主题筛选（那些规则是为西非语料调的，会误杀），只在下面的年龄闸门里
 # 按 KE_WINDOW_DAYS 判定；之后仍要走中文闸门与国名归一，和其他条目同一条路。
-_kenya_brief = None
 _KSEED = os.path.join(ROOT, "data", "kenya_seed.json")
-_KBRIEF = os.path.join(ROOT, "data", "kenya_brief.json")
 if os.path.exists(_KSEED):
     try:
         with io.open(_KSEED, encoding="utf-8") as _fh:
@@ -5206,13 +5204,6 @@ if os.path.exists(_KSEED):
         print("kenya seed: +%d item(s), total news=%d" % (_seed_n, len(news)))
     except Exception as _e:
         print("kenya seed unreadable:", _e)
-if os.path.exists(_KBRIEF):
-    try:
-        with io.open(_KBRIEF, encoding="utf-8") as _fh:
-            _kenya_brief = json.load(_fh)
-    except Exception as _e:
-        print("kenya brief unreadable:", _e)
-
 _age_cut = now_utc - timedelta(days=WINDOW_DAYS)
 _age_drop_n = _age_drop_s = 0
 
@@ -5657,7 +5648,6 @@ data = {
     "window": "近 %d 日" % WINDOW_DAYS,
     "windowDays": WINDOW_DAYS,
     "keWindowDays": KE_WINDOW_DAYS,
-    "kenyaBrief": _kenya_brief,
     "translation": {"newsTitles": have_news, "newsTotal": len(news),
                     "socialTitles": have_soc, "socialTotal": len(social),
                     "newsBodies": have_body, "newsBodiesZh": have_body_zh,
