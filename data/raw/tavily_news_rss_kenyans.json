@@ -2,6 +2,13 @@
  "success": true,
  "results": [
   {
+   "title": "The Evolution of Kenyan Ballot Boxes From Opaque Metal to Transparent Plastic",
+   "url": "https://www.kenyans.co.ke/news/130551-four-generations-ballot-boxes-have-shaped-kenyas-elections",
+   "content": "Ballot boxes form part of the oldest forms of electoral infrastructure and, in Kenya, have played a significant role in shaping the country's democracy.",
+   "published_date": "2027-01-01T16:45:13+0300",
+   "score": 0.6
+  },
+  {
    "title": "Kenyans.co.ke Weekly Quiz: 10 Questions to Test Your News Knowledge",
    "url": "https://www.kenyans.co.ke/news/130627-kenyanscoke-weekly-quiz-10-questions-test-your-news-knowledge",
    "content": "Think you caught all the major stories in 2026? Put your news knowledge to the test with the Kenyans.co.ke end-of-year quiz.",
@@ -132,13 +139,6 @@
    "url": "https://www.kenyans.co.ke/news/130609-us-court-revokes-citizenship-kenya-born-former-marine-over-alleged-misconduct",
    "content": "ICE records show 1,282 Kenyans facing final deportation orders, placing Kenya among countries represented on America's removal docket.",
    "published_date": "2026-12-31T10:42:56+0300",
-   "score": 0.6
-  },
-  {
-   "title": "List of Essential Goods Kenyans Will Pay More for in 2027 - Report",
-   "url": "https://www.kenyans.co.ke/news/130608-matatu-fares-food-items-set-cost-kenyans-more-2027-knbs-report",
-   "content": "The CBK projects inflation will remain around 7.6 per cent in January 2027, suggesting households could continue facing elevated price pressures at the start of the new year.",
-   "published_date": "2026-12-31T10:17:17+0300",
    "score": 0.6
   }
  ],

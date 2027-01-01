@@ -2,6 +2,20 @@
  "success": true,
  "results": [
   {
+   "title": "UN force begins withdrawal from Lebanon",
+   "url": "https://www.rapporteur.com/news/un-force-begins-withdrawal-from-lebanon/",
+   "content": "Peacekeepers start ‘safe and orderly drawdown’",
+   "published_date": "Fri, 01 Jan 2027 16:43:44 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Fragile truce between Ukraine and Russia appears to hold",
+   "url": "https://www.rapporteur.com/news/fragile-truce-between-ukraine-and-russia-appears-to-hold/",
+   "content": "The truce ends late on New Year’s Day and Ukraine has accused Russia of violations",
+   "published_date": "Fri, 01 Jan 2027 15:11:20 +0000",
+   "score": 0.6
+  },
+  {
    "title": "Iran is ‘misbehaving’, warns US",
    "url": "https://www.rapporteur.com/news/iran-is-misbehaving-warns-us/",
    "content": "No ‘imminent’ plans for new military strikes as Gulf braces for fresh conflict",
@@ -195,20 +209,6 @@
    "url": "https://www.rapporteur.com/news/manila-extends-pork-import-ban-in-fresh-blow-to-european-producers/",
    "content": "Prolonged restrictions could cloud free trade negotiations between Philippines and EU",
    "published_date": "Tue, 29 Dec 2026 13:18:58 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Foreign minister says Britain ‘can’t support’ US strikes on Cuba",
-   "url": "https://www.rapporteur.com/news/foreign-minister-says-britain-cant-support-us-strikes-on-cuba/",
-   "content": "'We haven't seen the evidence that would justify this military action in international law'",
-   "published_date": "Tue, 29 Dec 2026 10:22:17 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "China says further US attacks on Cuba would threaten regional peace",
-   "url": "https://www.rapporteur.com/news/china-says-further-us-attacks-on-cuba-would-threaten-regional-peace/",
-   "content": "Washington warns US citizens of potential ‘unrest’ on Caribbean island after air strikes",
-   "published_date": "Tue, 29 Dec 2026 08:45:48 +0000",
    "score": 0.6
   }
  ],

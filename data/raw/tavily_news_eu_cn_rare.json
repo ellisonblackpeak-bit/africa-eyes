@@ -2,13 +2,6 @@
  "success": true,
  "results": [
   {
-   "title": "JPMorgan Research Report Interpretation: With U.S.-China chip rules tightening and the trade agreement weakening, the short-term truce is unlikely to reverse the trend of supply chain fragmentation.",
-   "url": "https://news.futunn.com/en/post/1008321339/jpmorgan-research-report-interpretation-with-us-china-chip-rules-tightening",
-   "snippet": "# MATCH provisions put pressure on Japan and the Netherlands as the connected vehicle bill takes effect.\nIn the rare earth sector, China Rareearth's licensing controls implemented in April 2025 remain in effect, while the broader October 2025 scheme—covering foreign products containing Chinese rare earth materials or technologies and the transfer of magnet manufacturing processes—has been suspende",
-   "published": "Fri, 25 Dec 2026 14:30:53 GMT",
-   "source": "tavily"
-  },
-  {
    "title": "Germany's New Magnet Needs No Heavy Rare Earths — China's Grip Is Slipping!",
    "url": "https://www.youtube.com/watch?v=C1yaUhmTxPk",
    "snippet": "# Germany's New Magnet Needs No Heavy Rare Earths — China's Grip Is Slipping!\nKey facts:\n• VACODYM 902 TP (launched 9 Sep 2025): Br ≥ 1.40 T, HcJ ≥ 1,190 kA/m, about 386 kJ/m³ (N50M class), no Dy or Tb added\n• VAC: founded 1923 in Hanau; magnet plants in Hanau (~1,000 t/yr), Ulvila, Horná Streda and Sumter\n• China (IEA, 2024 data): ~60% of magnet rare earth mining, 91% of refining, 94% of sintered",
@@ -27,6 +20,13 @@
    "url": "https://www.youtube.com/watch?v=I_jENxOs5ys",
    "snippet": "# Europe’s New China Strategy Borrows From Trump’s Playbook\n## Transcript\nBeijing has threatened to cut sales of rare earth elements in which China has a near global monopoly or to impose limits on such sales to get Washington to moderate tariff levels. It has also imposed cutoffs on Japan over different diplomatic issues. Beijing's clear intention to engage in the same behavior in response to Eur",
    "published": "Sun, 27 Dec 2026 00:00:00 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "EU Accelerates Critical Minerals Projects to Avert Trade War with China (2026)",
+   "url": "https://custommapposter.com/article/eu-accelerates-critical-minerals-projects-to-avert-trade-war-with-china/16557",
+   "snippet": "The European Union is in a race against time to secure its supply of critical raw materials, a move aimed at averting a looming trade war with China. Industry Commissioner Stéphane Séjourné announced on Friday that the EU is backing 46 new strategic projects to accelerate the production of essential minerals like lithium, gallium, and rare earths by 2030. [...] This push comes as the EU engages in",
+   "published": "Fri, 25 Dec 2026 21:28:56 GMT",
    "source": "tavily"
   },
   {
@@ -58,17 +58,17 @@
    "source": "tavily"
   },
   {
+   "title": "China Export Controls Leave European Buyers Facing Two Deadlines - The European Post",
+   "url": "https://theeuropeanpost.eu/external-relations/china-export-controls-leave-european-buyers-facing-two-deadlines",
+   "snippet": "Beijing: China export controls will confront European buyers with two deadlines in the opening days of 2027. Ordinary export licences issued for 2026 lapse after 31 December, and a suspension of six rare earth and related measures announced in October 2025 runs out on 10 January unless Beijing extends it again. [...] The second date in the China export controls calendar carries wider consequences.",
+   "published": "Thu, 31 Dec 2026 06:35:00 GMT",
+   "source": "tavily"
+  },
+  {
    "title": "EU Backs Wicheeda Rare Earth Mine Near Prince George | Critical Minerals Supply Chain (2026)",
    "url": "https://custommapposter.com/article/eu-backs-wicheeda-rare-earth-mine-near-prince-george-critical-minerals-supply-chain/15679",
    "snippet": "# Why Brussels Just Bet Big on a Remote Patch of British Columbia Wilderness\n## Breaking the 96 Percent Chokehold\nTo understand why European leaders are suddenly paying attention to a junior mining company called Defense Metals, you have to look at a single, staggering statistic: China currently controls roughly 96 percent of global permanent magnet production. These are not trivial trinkets; perm",
    "published": "Sun, 27 Dec 2026 06:39:52 GMT",
-   "source": "tavily"
-  },
-  {
-   "title": "Rare earth stocks MP and USA Rare Earth jump as China chip bill nears law - Startup Fortune",
-   "url": "https://startupfortune.com/rare-earth-stocks-mp-and-usa-rare-earth-jump-as-china-chip-bill-nears-law",
-   "snippet": "# Two dates to watch\nYttrium costs 100 times more outside China, and chipmakers are paying it\n\nYttrium costs 100 times more outside China, and chipmakers are paying it\n\nArgus puts European yttrium oxide at about $1.15 million a tonne against $9,144 in China, while dysprosium sells abroad at 10 to 20 times Chinese prices. Toolmakers and magnet buyers carry the cost, and non-Chinese miners collect i",
-   "published": "Mon, 28 Dec 2026 16:57:28 GMT",
    "source": "tavily"
   }
  ],
