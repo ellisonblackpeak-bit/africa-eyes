@@ -1,21 +1,6 @@
 {
  "success": true,
- "results": [
-  {
-   "title": "Vietnam Airlines tăng thêm gần 200 chuyến bay dịp Tết Nguyên đán",
-   "url": "https://vnexpress.net/vietnam-airlines-tang-them-gan-200-chuyen-bay-dip-tet-nguyen-dan-5162221.html",
-   "content": "Vietnam Airlines mở thêm bốn đường bay nội địa kết nối Vinh, Hải Phòng với Nha Trang, Buôn Ma Thuột và Cần Thơ, bổ sung thêm gần 200 chuyến bay dịp Tết Nguyên đán.",
-   "published_date": "Thu, 31 Dec 2026 12:00:00 +0700",
-   "score": 0.6
-  },
-  {
-   "title": "Khoảnh khắc trực thăng 'made in Vietnam' lần đầu bay thử",
-   "url": "https://vnexpress.net/khoanh-khac-truc-thang-made-in-vietnam-lan-dau-bay-thu-5162241.html",
-   "content": "VT-H1 - mẫu trực thăng do Trung tâm Công nghệ Hàng không Viettel phát triển, cất cánh thử nghiệm sáng 30/12, đánh dấu bước chuyển từ thử nghiệm mặt đất sang bay thử trên không.",
-   "published_date": "Thu, 31 Dec 2026 11:58:14 +0700",
-   "score": 0.6
-  }
- ],
+ "results": [],
  "engine": "rss",
  "_tag": "rss_vnexpress",
  "_query": "https://vnexpress.net/rss/tin-moi-nhat.rss",

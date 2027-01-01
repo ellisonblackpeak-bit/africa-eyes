@@ -2,20 +2,6 @@
  "success": true,
  "results": [
   {
-   "title": "Installation of Bailong 2 containment starts",
-   "url": "https://www.world-nuclear-news.org/articles/installation-of-bailong-2-containment-starts",
-   "content": "The containment vessel bottom head has been hoisted into place for unit 2 of the Bailong nuclear power plant in the Guangxi Zhuang Autonomous Region of southern China, State Power Investment Corporation announced.",
-   "published_date": "Fri, 18 Dec 2026 10:57:46 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "US data centre developer to evaluate Xe-100 deployment",
-   "url": "https://www.world-nuclear-news.org/articles/us-data-centre-developer-to-evaluate-xe-100-deployment",
-   "content": "Tract, a developer of data centre campuses, has entered into a strategic partnership with X-energy to explore the construction of up to 24 Xe-100 high-temperature gas-cooled reactors at Tract's data centre campuses in the western United States.",
-   "published_date": "Fri, 18 Dec 2026 12:21:23 GMT",
-   "score": 0.6
-  },
-  {
    "title": "Proposals invited for SMR project in Argentina",
    "url": "https://www.world-nuclear-news.org/articles/proposals-invited-for-smr-project-in-argentina",
    "content": "A tender process is being officially launched by Nucleoeléctrica Argentina for the development of a small modular reactor at a site next to Atucha Nuclear Power Plant.",
@@ -135,20 +121,6 @@
    "score": 0.6
   },
   {
-   "title": "Upgraded fuel developed for Akademik Lomonosov",
-   "url": "https://www.world-nuclear-news.org/articles/upgraded-fuel-developed-for-akademik-lomonosov",
-   "content": "A new generation of fuel has been developed which will extend the time between refuellings from three years to four years for the Akademik Lomonosov floating nuclear power plant in Russia.",
-   "published_date": "Fri, 18 Dec 2026 10:11:07 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "TVO, Westinghouse sign long-term ATLAS fuel contract",
-   "url": "https://www.world-nuclear-news.org/articles/tvo-westinghouse-sign-long-term-atlas-fuel-contract",
-   "content": "Following on from the first deployment of Westinghouse's ATLAS fuel in Olkiluoto 3, Finnish power company Teollisuuden Voima Oyj has signed a long-term contract with the company for fuel deliveries for the EPR plant until 2037.",
-   "published_date": "Fri, 18 Dec 2026 12:16:10 GMT",
-   "score": 0.6
-  },
-  {
    "title": "Pre-licence milestones for Orano's US enrichment project",
    "url": "https://www.world-nuclear-news.org/articles/pre-licence-milestones-for-oranos-us-enrichment-project",
    "content": "Orano has taken final ownership of the land in Tennessee where the Project IKE uranium enrichment facility is to be built - and the US nuclear regulator has made its preliminary recommendation that the plant should be licensed.",
@@ -181,13 +153,6 @@
    "url": "https://www.world-nuclear-news.org/articles/in-quotes-what-to-watch-out-for-in-2027",
    "content": "What are the main priorities, the key events and the likely big developments in new nuclear capacity in 2027? Here's an edited transcript of World Nuclear Association Director General Sama Bilbao y León's World Nuclear News podcast interview.",
    "published_date": "Thu, 31 Dec 2026 15:03:03 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Colorado utility considers deploying Xcimer fusion plant",
-   "url": "https://www.world-nuclear-news.org/articles/colorado-utility-considers-deploying-xcimer-fusion-plant",
-   "content": "US laser fusion company Xcimer has signed a memorandum of understanding with community-owned public power utility Platte River Power Authority to assess the potential for a first-of-a-kind commercial laser fusion power plant in northern Colorado.",
-   "published_date": "Fri, 18 Dec 2026 12:03:46 GMT",
    "score": 0.6
   }
  ],

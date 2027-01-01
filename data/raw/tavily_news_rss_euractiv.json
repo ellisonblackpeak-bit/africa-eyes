@@ -2,6 +2,27 @@
  "success": true,
  "results": [
   {
+   "title": "Iran is ‘misbehaving’, warns US",
+   "url": "https://www.rapporteur.com/news/iran-is-misbehaving-warns-us/",
+   "content": "No ‘imminent’ plans for new military strikes as Gulf braces for fresh conflict",
+   "published_date": "Fri, 01 Jan 2027 11:01:29 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "Trump: Castros to ‘leave’ Cuba",
+   "url": "https://www.rapporteur.com/news/trump-castros-to-leave-cuba/",
+   "content": "US president’s comments step up pressure for regime change in Havana",
+   "published_date": "Fri, 01 Jan 2027 08:11:06 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "EU bans Russian LNG as tension with US, Qatar rises",
+   "url": "https://www.rapporteur.com/news/eu-bans-russian-lng-as-tension-with-us-qatar-rises/",
+   "content": "The bloc's winter gas stocks are at their lowest levels in years",
+   "published_date": "Fri, 01 Jan 2027 05:00:11 +0000",
+   "score": 0.6
+  },
+  {
    "title": "The French café filling a public health gap for new parents",
    "url": "https://www.rapporteur.com/news/the-french-cafe-filling-a-public-health-gap-for-new-parents/",
    "content": "One in six mothers in France suffer postnatal depression",
@@ -188,27 +209,6 @@
    "url": "https://www.rapporteur.com/news/china-says-further-us-attacks-on-cuba-would-threaten-regional-peace/",
    "content": "Washington warns US citizens of potential ‘unrest’ on Caribbean island after air strikes",
    "published_date": "Tue, 29 Dec 2026 08:45:48 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Bulgaria to centralise hospital drug buying after cancer medicines scandal [Partner Content]",
-   "url": "https://www.rapporteur.com/news/bulgaria-to-centralise-hospital-drug-buying-after-cancer-medicines-scandal/",
-   "content": "The state health insurer would negotiate prices for hospitals, but questions remain over how to ensure medicines reach patients",
-   "published_date": "Tue, 29 Dec 2026 08:30:26 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "EXCLUSIVE: Lawmakers split on EU data centre sustainability",
-   "url": "https://www.rapporteur.com/news/exclusive-lawmakers-split-on-eu-data-centre-sustainability/",
-   "content": "Europe makes up just 5% of global AI compute capacity",
-   "published_date": "Tue, 29 Dec 2026 08:00:53 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Mining the Moon: A quantum leap too far?",
-   "url": "https://www.rapporteur.com/news/mining-the-moon-a-quantum-leap-too-far/",
-   "content": "Finnish quantum cooling leader Bluefors is betting on lunar helium-3, despite warnings that mining it could be decades away",
-   "published_date": "Tue, 29 Dec 2026 05:00:36 +0000",
    "score": 0.6
   }
  ],

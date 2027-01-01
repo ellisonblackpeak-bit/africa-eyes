@@ -2,6 +2,83 @@
  "success": true,
  "results": [
   {
+   "title": "Kenyans.co.ke Weekly Quiz: 10 Questions to Test Your News Knowledge",
+   "url": "https://www.kenyans.co.ke/news/130627-kenyanscoke-weekly-quiz-10-questions-test-your-news-knowledge",
+   "content": "Think you caught all the major stories in 2026? Put your news knowledge to the test with the Kenyans.co.ke end-of-year quiz.",
+   "published_date": "2027-01-01T15:26:31+0300",
+   "score": 0.6
+  },
+  {
+   "title": "Police Shoot Dead Main Suspect in Murder of Lawyer Beverly Awuor",
+   "url": "https://www.kenyans.co.ke/news/130628-police-shoot-dead-main-suspect-lawyer-beverly-awuor-murder",
+   "content": "Beverly Tracy Awuor, a 28-year-old Advocate of the High Court, was fatally attacked near her family home in Ringa, Homa Bay County, on Christmas Eve 2026.",
+   "published_date": "2027-01-01T14:52:40+0300",
+   "score": 0.6
+  },
+  {
+   "title": "Angry Residents Torch PSV Bus After Two People Die in Highway Crash",
+   "url": "https://www.kenyans.co.ke/news/130626-psv-bus-torched-following-fatal-collision-motorcycle-marsabit",
+   "content": "At least 10 people have died in separate crashes along major highways across the country as Kenyans ushered in the New Year.",
+   "published_date": "2027-01-01T13:41:47+0300",
+   "score": 0.6
+  },
+  {
+   "title": "Fact-Check: Ruto's New Year's Eve Claims on Progress in Key Sectors",
+   "url": "https://www.kenyans.co.ke/news/130625-fact-check-rutos-claims-security-healthcare-and-other-key-sectors",
+   "content": "President Ruto faced tough questions during a tense New Year’s Eve interview, defending his administration’s record on healthcare, security, agriculture and employment.",
+   "published_date": "2027-01-01T12:36:25+0300",
+   "score": 0.6
+  },
+  {
+   "title": "Benni McCarthy Lands New Job Weeks After Harambee Stars Exit",
+   "url": "https://www.kenyans.co.ke/news/130624-benni-mccarthy-lands-al-merrikh-job-after-harambee-stars-exit",
+   "content": "Benni McCarthy was dismissed on December 1, 2026, following disputes with FKF over unpaid dues, camp conditions, and allegations of poor results.",
+   "published_date": "2027-01-01T11:53:07+0300",
+   "score": 0.6
+  },
+  {
+   "title": "Twist as Somalia Protests Trump Order Restricting Money Transfers",
+   "url": "https://www.kenyans.co.ke/news/130623-somalia-urges-us-lift-remittance-restrictions-over-humanitarian-concerns",
+   "content": "President Donald Trump signed an Executive Order on December 30, 2026, banning U.S.-linked money transfers to Somalia over alleged al-Shabaab financing.",
+   "published_date": "2027-01-01T11:15:35+0300",
+   "score": 0.6
+  },
+  {
+   "title": "SHA Announces New Rules for Kenyans Seeking Treatment From January",
+   "url": "https://www.kenyans.co.ke/news/130622-sha-bars-hospitals-without-new-contracts-treating-patients-under-scheme",
+   "content": "The new rules come as Kenyans usher in the new year and amid concerns from some of the patients on SHA authorisations for treatment across many medical facilities.",
+   "published_date": "2027-01-01T10:20:06+0300",
+   "score": 0.6
+  },
+  {
+   "title": "Eight Killed in Multi-Vehicle Crash Involving Matatu and Two Trucks",
+   "url": "https://www.kenyans.co.ke/news/130620-eight-killed-including-three-children-deadly-eldoret-nakuru-highway-crash",
+   "content": "Highway accidents have been attributed to driver negligence, mechanical failures, and poor road design, prompting calls for stricter enforcement and infrastructure improvements.",
+   "published_date": "2027-01-01T09:33:22+0300",
+   "score": 0.6
+  },
+  {
+   "title": "Kenya to Host Historic Global Summit for First Time, Bringing 56 Nations",
+   "url": "https://www.kenyans.co.ke/news/130621-kenya-host-56-commonwealth-nations-2028-summit-ruto-announces",
+   "content": "Kenya will host the high-level global summit for the first time, bringing together leaders from 56 nations to discuss shared international priorities.",
+   "published_date": "2027-01-01T09:20:24+0300",
+   "score": 0.6
+  },
+  {
+   "title": "CBK Licenses 281 Digital Lenders After Receiving Over 900 Applications",
+   "url": "https://www.kenyans.co.ke/news/130385-cbk-licenses-281-digital-lenders-after-receiving-over-900-applications",
+   "content": "CBK continues to warn Kenya not to fall for scammers, with mobile money losses hitting Ksh1.09 billion between January and November 2026.",
+   "published_date": "2027-01-01T08:58:14+0300",
+   "score": 0.6
+  },
+  {
+   "title": "Panic as Fire Erupts at Luxury Hotel During New Year Celebrations",
+   "url": "https://www.kenyans.co.ke/news/130618-panic-massive-fire-erupts-luxury-hotel-diani",
+   "content": "Guests celebrating the New Year could be heard calling for help to extinguish the fire, which threatened to spread to neighbouring businesses.",
+   "published_date": "2027-01-01T08:37:58+0300",
+   "score": 0.6
+  },
+  {
    "title": "CS Ogamba Addresses Fears of Delays in University Funding and Upkeep Disbursements",
    "url": "https://www.kenyans.co.ke/news/130617-cs-ogamba-addresses-fears-over-university-funding-upkeep-disbursement-delays",
    "content": "Concerns have emerged that the transition to the new funding system could delay financial support for continuing students currently relying on the 2023 funding model.",
@@ -62,83 +139,6 @@
    "url": "https://www.kenyans.co.ke/news/130608-matatu-fares-food-items-set-cost-kenyans-more-2027-knbs-report",
    "content": "The CBK projects inflation will remain around 7.6 per cent in January 2027, suggesting households could continue facing elevated price pressures at the start of the new year.",
    "published_date": "2026-12-31T10:17:17+0300",
-   "score": 0.6
-  },
-  {
-   "title": "Trump Officially Signs Order Blocking U.S. Money Transfers to Somalia",
-   "url": "https://www.kenyans.co.ke/news/130607-trump-signs-order-banning-us-money-transfers-somalia",
-   "content": "Tensions between Somalia and the U.S. persist over Al-Shabaab threats, fraud allegations, and claims that Kenya facilitated illicit financial transfers.",
-   "published_date": "2026-12-31T09:44:29+0300",
-   "score": 0.6
-  },
-  {
-   "title": "Major Court Decisions That Defined Kenya's 2026",
-   "url": "https://www.kenyans.co.ke/news/130486-major-court-rulings-2026",
-   "content": "In 2026, Kenyan courts delivered landmark rulings on President Ruto’s Cabinet, the election date and the sentencing of former government officials.",
-   "published_date": "2026-12-31T09:33:48+0300",
-   "score": 0.6
-  },
-  {
-   "title": "Kenya Gets Major Trade Boost After Trump's Fresh AGOA Decision",
-   "url": "https://www.kenyans.co.ke/news/130605-kenya-eyes-us-trade-gains-trump-drops-rwanda-south-africa-agoa",
-   "content": "In Kenya, the decision could benefit the textile and apparel industry, which supports approximately 66,800 direct jobs, with women accounting for about 75 per cent of the workforce.",
-   "published_date": "2026-12-31T08:51:11+0300",
-   "score": 0.6
-  },
-  {
-   "title": "ODM Issues 6-Point Ultimatum to Trump Over Cuba Invasion",
-   "url": "https://www.kenyans.co.ke/news/130604-odm-calls-trump-end-military-aggression-against-cuba",
-   "content": "The U.S. invasion of Cuba has attracted global condemnation, with ODM now joining the league of parties continentally in condemning the attacks.",
-   "published_date": "2026-12-31T08:34:09+0300",
-   "score": 0.6
-  },
-  {
-   "title": "Company Directors Charged in Suspected Land Fraud Deal",
-   "url": "https://www.kenyans.co.ke/news/130603-two-company-directors-charged-after-woman-loses-ksh300000-ruiru-land-deal",
-   "content": "The two company directors have been charged after DCI investigations uncovered a suspected land fraud scheme, amid growing concerns over property scams nationwide.",
-   "published_date": "2026-12-30T16:51:17+0300",
-   "score": 0.6
-  },
-  {
-   "title": "Ministry Releases Grade 10 Revised Placement, Announces January Reporting Dates",
-   "url": "https://www.kenyans.co.ke/news/130601-ministry-education-releases-grade-10-placement-results-issues-january-reporting-dates",
-   "content": "Learners can access their revised placements, download admission letters, and obtain joining instructions through the Ministry's official placement portal.",
-   "published_date": "2026-12-30T15:14:35+0300",
-   "score": 0.6
-  },
-  {
-   "title": "EPRA Closes Some Fuel Stations, Flags Others Selling Adulterated Products",
-   "url": "https://www.kenyans.co.ke/news/130600-epra-closes-fuel-stations-flags-others-selling-adulterated-and-export-bound-products",
-   "content": "Kenya has been grappling with the issue of adulterated fuel, with EPRA now closing several stations and flagging others over illegal petroleum sales.",
-   "published_date": "2026-12-30T14:48:28+0300",
-   "score": 0.6
-  },
-  {
-   "title": "Ruto Announces New Timelines for Ethanol Fuel Blending",
-   "url": "https://www.kenyans.co.ke/news/130599-kenya-begin-ethanol-blending-april-2027-ruto-announces",
-   "content": "President William Ruto says Kenya cannot lag behind countries already blending ethanol with diesel as it seeks to diversify its energy sources.",
-   "published_date": "2026-12-30T13:45:10+0300",
-   "score": 0.6
-  },
-  {
-   "title": "How Much Residents Pay for Water in Different Nairobi Estates",
-   "url": "https://www.kenyans.co.ke/news/130405-how-much-residents-pay-water-different-nairobi-estates",
-   "content": "Apart from water consumption charges, households connected to the sewerage network also pay additional fees calculated using 75 per cent of their monthly water consumption.",
-   "published_date": "2026-12-30T13:15:24+0300",
-   "score": 0.6
-  },
-  {
-   "title": "Former Cabinet Minister, MP Dies After Illness",
-   "url": "https://www.kenyans.co.ke/news/130597-ex-cabinet-minister-marsden-madoka-dies-karen-home",
-   "content": "Former minister Marsden Madoka served in the military, rising to Major before joining politics and later serving in President Daniel arap Moi’s Cabinet.",
-   "published_date": "2026-12-30T12:27:13+0300",
-   "score": 0.6
-  },
-  {
-   "title": "Britam Steps Up Efforts to Help Kenyans Preserve Wealth for Generations",
-   "url": "https://www.kenyans.co.ke/featured/130596-britam-steps-efforts-help-kenyans-preserve-wealth-generations",
-   "content": "As 2026 comes to an end, Britam continues to expand its financial solutions, including new products designed to help families protect wealth and secure future generations.",
-   "published_date": "2026-12-30T11:45:34+0300",
    "score": 0.6
   }
  ],

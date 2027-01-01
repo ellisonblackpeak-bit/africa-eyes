@@ -2,6 +2,48 @@
  "success": true,
  "results": [
   {
+   "title": "Alƙawura 5 da Tinubu ya yi wa ƴan Najeriya a saƙon sabuwar shekara",
+   "url": "https://www.bbc.com/hausa/articles/c9x22r00jerxo?at_medium=RSS&at_campaign=rss",
+   "content": "Tinubu ya kuma yi alƙawarin tallafa wa hukumar zaɓe ta INEC da jami'an tsaro domin tabbatar da gudanar da zaɓe na adalci, gaskiya da lumana.",
+   "published_date": "Fri, 01 Jan 2027 09:20:05 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Sabbin dokokin haraji sun fara aiki a Najeriya",
+   "url": "https://www.bbc.co.uk/hausa/live/ck7vv75mleppt?at_medium=RSS&at_campaign=rss",
+   "content": "Wannan shafi ne na kai tsaye da ke kawo muku labaran abubuwan da ke faruwa a Najeriya da sauran sassan duniya a yau Juma'a 01/01/2027",
+   "published_date": "",
+   "score": 0.6
+  },
+  {
+   "title": "Sharuɗɗan cin zaɓen shugaban ƙasa a Najeriya",
+   "url": "https://www.bbc.com/hausa/articles/cqx22v4v1j7vo?at_medium=RSS&at_campaign=rss",
+   "content": "Sashe na 38(a) na Dokar Zaɓe ta 2026 da sakin layi na 74 na ƙa'idojin INEC sun tabbatar da cewa dole ne a gudanar da zaɓen shugaban ƙasa ko da ɗantakara ɗaya ne kawai.",
+   "published_date": "Fri, 01 Jan 2027 03:56:47 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Arsenal da Chelsea za su yi hamayya kan Scott, Leipzig ta ƙara farashin Nusa",
+   "url": "https://www.bbc.com/hausa/articles/cqkggx3nyd1po?at_medium=RSS&at_campaign=rss",
+   "content": "Arsenal za ta fafata da Chelsea wajen neman Alex Scott, yayin da RB Leipzig ta ƙara farashin da ta lafta ka Antonio Nusa.",
+   "published_date": "Fri, 01 Jan 2027 03:55:45 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Ƴan Najeriyar da aka fi neman bayanansu a Google a 2026",
+   "url": "https://www.bbc.com/hausa/articles/crz6q2zp85e9o?at_medium=RSS&at_campaign=rss",
+   "content": "A ƙasar da ke da yawan masu amfani da intanet sama da miliyoyi, irin wannan rahoto yana nuna abin da ya fi ɗaukar hankalin jama'a da kuma mutanen da suka mamaye tattaunawa a kafafen sada zumunta da gidajen yaɗa labarai.",
+   "published_date": "Fri, 01 Jan 2027 03:56:27 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Yadda Iran ke shirin jiran dawowar yaƙi da Amurka",
+   "url": "https://www.bbc.com/hausa/articles/cmzxx47rwyeqo?at_medium=RSS&at_campaign=rss",
+   "content": "Farashin man fetur ya tashi da fiye da kashi 6 cikin 100, bayan rahotanni sun ce Shugaban Amurka ya tattauna da jami'an gwamnati kan yiwuwar sake kai wa Iran hare-haren soji a wani taro da aka yi a baya baya nan.",
+   "published_date": "Fri, 01 Jan 2027 03:56:10 GMT",
+   "score": 0.6
+  },
+  {
    "title": "Me zai faru idan aka yi zaɓen Najeriya ba a kammala shari'o'in ƴantakara ba?",
    "url": "https://www.bbc.com/hausa/articles/cm788j353y1no?at_medium=RSS&at_campaign=rss",
    "content": "A wasu lokutan, irin waɗannan shari'o'i kan ɗauki lokaci har a gudanar da zaɓe ba tare da an kai ga yanke hukunci na ƙarshe ba.",
@@ -23,24 +65,10 @@
    "score": 0.6
   },
   {
-   "title": "Giɓin tiriliyan 28.35 a kasafin 2027: Me hakan ke nufi ga ƴan Najeriya?",
-   "url": "https://www.bbc.com/hausa/articles/ck1wwd79g24no?at_medium=RSS&at_campaign=rss",
-   "content": "A ranar Talata 29 ga watan Disamban 2026 ne Shugaba Tinubu ya gabatar da kasafin kuɗin na naira tiriliyan 69.38 a gaban zaman haɗin gwiwa na majalisun ƙasar.",
-   "published_date": "Thu, 31 Dec 2026 10:59:12 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Mene ne sabon nau'in man fetur da aka ƙaddamar a Najeriya?",
-   "url": "https://www.bbc.com/hausa/articles/crz99njpgkzzo?at_medium=RSS&at_campaign=rss",
-   "content": "Man fetur na E10 haɗin makamashi ne guda biyu: kashi 10% na sinadarin ethanol (wanda ake sarrafawa daga amfanin gona) sai kuma kashi 90% na man fetur da aka saba amfani da shi.",
-   "published_date": "Thu, 31 Dec 2026 03:13:52 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Yadda bukukuwan ƙarshen shekara za su iya jefa rayuwarku cikin haɗari",
-   "url": "https://www.bbc.com/hausa/articles/creddy193gvdo?at_medium=RSS&at_campaign=rss",
-   "content": "Lokacin bukukuwan Kirsimeti da hutun ƙarshen shekara domin tarbar sabuwar shekara a Gabashin Afirka na zuwa da shagulgula iri-iri waɗanda suka zama al'ada.",
-   "published_date": "Thu, 31 Dec 2026 03:03:49 GMT",
+   "title": "Sauke manhaja",
+   "url": "https://www.bbc.com/hausa/articles/c68xkyvg0n81o?at_medium=RSS&at_campaign=rss",
+   "content": "Mahnajar BBC World News za ta ba ku damar samun labaran duniya da na cikin gida da ɗumi-ɗumi.",
+   "published_date": "Tue, 29 Sep 2026 13:46:57 GMT",
    "score": 0.6
   },
   {
@@ -48,27 +76,6 @@
    "url": "https://www.bbc.com/hausa/articles/cmn88vgq7j22o?at_medium=RSS&at_campaign=rss",
    "content": "Manchester United na shirin fafatawa da Bayern Munich domin ɗaukar ɗan wasan gaba Igor Matanovic, yayin da Borussia Dortmund ke sha'awar ɗaukar Jeremie Frimpong a matsayin aro daga Liverpool.",
    "published_date": "Thu, 31 Dec 2026 03:18:23 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "'Ba zan sake yin aure ba' - Yadda 'uƙubar' gidan tsohon miji ke hana mata sake yin aure",
-   "url": "https://www.bbc.com/hausa/articles/cvlyjd9dl02ro?at_medium=RSS&at_campaign=rss",
-   "content": "Mawuyacin hali da wasu zawarawa suke shiga idan aure ya mutu ga ɗawainiya da ƴa yan da suka haifa a baya, rashin tallafi ya sa yaran ba sa karatu kuma ba sa sana'a.",
-   "published_date": "Thu, 31 Dec 2026 03:17:11 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Me ya sa APC ke zargin Atiku da yin barazana ga wanzuwar Najeriya",
-   "url": "https://www.bbc.com/hausa/articles/c62eew7rwnk2o?at_medium=RSS&at_campaign=rss",
-   "content": "Jam'iyyar APC mai mulkin Najeriya ta zargi tsohon mataimakin shugaban ƙasar, Atiku Abubakar, da wasu shugabannin jam'iyyar ADC da yin kalaman da take ganin suna barazana ga zaman Najeriya a matsayin ƙasa ɗaya.",
-   "published_date": "Wed, 30 Dec 2026 17:20:50 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Sauke manhaja",
-   "url": "https://www.bbc.com/hausa/articles/c68xkyvg0n81o?at_medium=RSS&at_campaign=rss",
-   "content": "Mahnajar BBC World News za ta ba ku damar samun labaran duniya da na cikin gida da ɗumi-ɗumi.",
-   "published_date": "Tue, 29 Sep 2026 13:46:57 GMT",
    "score": 0.6
   },
   {
@@ -104,6 +111,41 @@
    "url": "https://www.bbc.com/hausa/articles/cqzee50115pro?at_medium=RSS&at_campaign=rss",
    "content": "Kasancewar Manchester United a ƙasan teburin a wannan Kirsimeti ba yana nufin komai ya ƙare a gare ta ba.",
    "published_date": "Mon, 21 Dec 2026 09:57:19 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Giɓin tiriliyan 28.35 a kasafin 2027: Me hakan ke nufi ga ƴan Najeriya?",
+   "url": "https://www.bbc.com/hausa/articles/ck1wwd79g24no?at_medium=RSS&at_campaign=rss",
+   "content": "A ranar Talata 29 ga watan Disamban 2026 ne Shugaba Tinubu ya gabatar da kasafin kuɗin na naira tiriliyan 69.38 a gaban zaman haɗin gwiwa na majalisun ƙasar.",
+   "published_date": "Thu, 31 Dec 2026 10:59:12 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Mene ne sabon nau'in man fetur da aka ƙaddamar a Najeriya?",
+   "url": "https://www.bbc.com/hausa/articles/crz99njpgkzzo?at_medium=RSS&at_campaign=rss",
+   "content": "Man fetur na E10 haɗin makamashi ne guda biyu: kashi 10% na sinadarin ethanol (wanda ake sarrafawa daga amfanin gona) sai kuma kashi 90% na man fetur da aka saba amfani da shi.",
+   "published_date": "Thu, 31 Dec 2026 03:13:52 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Yadda bukukuwan ƙarshen shekara za su iya jefa rayuwarku cikin haɗari",
+   "url": "https://www.bbc.com/hausa/articles/creddy193gvdo?at_medium=RSS&at_campaign=rss",
+   "content": "Lokacin bukukuwan Kirsimeti da hutun ƙarshen shekara domin tarbar sabuwar shekara a Gabashin Afirka na zuwa da shagulgula iri-iri waɗanda suka zama al'ada.",
+   "published_date": "Thu, 31 Dec 2026 03:03:49 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Me ya sa APC ke zargin Atiku da yin barazana ga wanzuwar Najeriya",
+   "url": "https://www.bbc.com/hausa/articles/c62eew7rwnk2o?at_medium=RSS&at_campaign=rss",
+   "content": "Jam'iyyar APC mai mulkin Najeriya ta zargi tsohon mataimakin shugaban ƙasar, Atiku Abubakar, da wasu shugabannin jam'iyyar ADC da yin kalaman da take ganin suna barazana ga zaman Najeriya a matsayin ƙasa ɗaya.",
+   "published_date": "Wed, 30 Dec 2026 17:20:50 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "'Ba zan sake yin aure ba' - Yadda 'uƙubar' gidan tsohon miji ke hana mata sake yin aure",
+   "url": "https://www.bbc.com/hausa/articles/cvlyjd9dl02ro?at_medium=RSS&at_campaign=rss",
+   "content": "Mawuyacin hali da wasu zawarawa suke shiga idan aure ya mutu ga ɗawainiya da ƴa yan da suka haifa a baya, rashin tallafi ya sa yaran ba sa karatu kuma ba sa sana'a.",
+   "published_date": "Thu, 31 Dec 2026 03:17:11 GMT",
    "score": 0.6
   },
   {
@@ -167,48 +209,6 @@
    "url": "https://www.bbc.com/hausa/articles/ck9ddex56nxlo?at_medium=RSS&at_campaign=rss",
    "content": "Shugaban Najeriya Bola Ahmed Tinubu na gabatar da daftarin kasafin kudin shekarar 2027 ga zaman haɗin gwiwa na majalisar dokokin ƙasar a yau.",
    "published_date": "Tue, 29 Dec 2026 14:14:32 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Chelsea ta shirya sayar da Fofana, ƙungiyoyi da dama na zawarcin Amad",
-   "url": "https://www.bbc.com/hausa/articles/ck7998r4l9xno?at_medium=RSS&at_campaign=rss",
-   "content": "Chelsea a shirye take ta sayar da Wesley Fofana, yayin da ƙungiyoyi da dama ke rububin ɗaukar Amad Diallo na Manchester United.",
-   "published_date": "Wed, 30 Dec 2026 03:54:52 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Manyan abubuwa 5 da Atiku ya faɗa a Kaduna",
-   "url": "https://www.bbc.com/hausa/articles/c6n44yw98183o?at_medium=RSS&at_campaign=rss",
-   "content": "A yayin yaƙin neman zaɓen, Atiku ya yi alƙawura da dama, tare da tabo batun halin da tsohon gwamnan jihar Kaduna, Malam Nasir El-Rufai, ke ciki.",
-   "published_date": "Tue, 29 Dec 2026 11:35:54 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "An fitar da sunayen mutanen da suka rasu a hatsarin jirgin sama a Najeriya",
-   "url": "https://www.bbc.com/hausa/articles/cwp88v27p86vo?at_medium=RSS&at_campaign=rss",
-   "content": "Jirgin kamfanin XEJet ƙirar Embraer ERJ-145, mai ɗaukar fasinjoji 50, da lambar rajista 5N-BZN ne dai ya yi haɗarin.",
-   "published_date": "Tue, 29 Dec 2026 05:42:58 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Me zai iya faruwa bayan hare-haren Amurka kan Cuba?",
-   "url": "https://www.bbc.com/hausa/articles/cw300m794qjlo?at_medium=RSS&at_campaign=rss",
-   "content": "Amurka ta kai hari kan wani sansanin sojin Cuba, bayan shafe makonni da Shugaba Donald Trump ke hasashen durƙushewar gwamnatin ƙasar. Mun tattauna da masana domin jin abin da wannan hari ka iya haifarwa ga Cuba.",
-   "published_date": "Tue, 29 Dec 2026 13:51:46 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Fitattun ƴan Najeriya da suka rasu a 2026",
-   "url": "https://www.bbc.com/hausa/articles/cq9vwz9dp03go?at_medium=RSS&at_campaign=rss",
-   "content": "BBC ta yi tariyar wasu daga cikin ƴan Najeriya da rasuwarsu ta girgiza ƙasar tare da jefa mutane cikin jimami.",
-   "published_date": "Tue, 29 Dec 2026 04:16:38 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Manyan batutuwan tsaro da suka ɗauki hankalin ƴan Najeriya a 2026",
-   "url": "https://www.bbc.com/hausa/articles/cq788lgj22v2o?at_medium=RSS&at_campaign=rss",
-   "content": "Shekarar 2026 ta kasance ɗaya daga cikin shekarun da Najeriya ta fuskanci manyan ƙalubalen tsaro, sakamakon hare-haren ƙungiyoyin masu ɗauke da makamai a sassa daban-daban na Najeriya",
-   "published_date": "Tue, 29 Dec 2026 04:14:42 GMT",
    "score": 0.6
   }
  ],
