@@ -2,6 +2,27 @@
  "success": true,
  "results": [
   {
+   "title": "US, Israel ju ìyáláyàá bọ́mbù sí Iran nínú ìkọlù tuntun",
+   "url": "https://www.bbc.com/yoruba/articles/cm7887x6yw12o?at_medium=RSS&at_campaign=rss",
+   "content": "Aarẹ Amẹrika, Donald Trump, ninu ọrọ to gbe sori opo X nibi ti ti sọ pe ikọlu ọhun waye pẹlu aṣeyọri nla.",
+   "published_date": "Sat, 02 Jan 2027 07:44:31 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Wo ọjọ́ tí Ramadan yóò bẹ̀rẹ̀, ọjọ́ Àjíǹde, àti àwọn ọjọ́ ìsinmi tí ìjọba yóò kéde ní 2027",
+   "url": "https://www.bbc.com/yoruba/articles/cql5w1ylkvno?at_medium=RSS&at_campaign=rss",
+   "content": "Yatọ si awọn eyi tijọba yoo kede awọn miiran wa to ṣe pe ikede kankan ko ni waye lori wọn sugbọn awọn eeyan yoo ṣami wọn tori pe ọjọ pataki ni fun wọn.",
+   "published_date": "Sat, 02 Jan 2027 06:01:53 GMT",
+   "score": 0.6
+  },
+  {
+   "title": "Ǹjẹ́ ẹ ti gbọ́ nípa ìlú Ugbo nípìnlẹ̀ Ondo, níbi tó ti jẹ́ èèwọ̀ láti fẹ́ obìnrin pupa?",
+   "url": "https://www.bbc.com/yoruba/articles/c51y9wg6xz7o?at_medium=RSS&at_campaign=rss",
+   "content": "Olugbo tilẹ Ugbo, Ọba Akinruntan ni Moremi to dalẹ awọn Ugbo jẹ ọmọ pupa, to si tu asiri wọn fun Ile Ife, idi ree ti awọn Ugbo kii se fẹ obinrin pupa mọ.",
+   "published_date": "Sun, 11 May 2025 04:58:16 GMT",
+   "score": 0.6
+  },
+  {
    "title": "Kókó ọ̀rọ̀ ọdún tuntun tí Tinubu, Obi àti Atiku báwọn ọmọ Naijiria sọ",
    "url": "https://www.bbc.com/yoruba/articles/c62kkqx5qdyko?at_medium=RSS&at_campaign=rss",
    "content": "Aarẹ Bola Tinubu ti ṣeleri fawọn ọmọ Naijiria wi pe eto ọrọ aje yoo gberu si i, ounjẹ yoo pọ, eto aabo yoo si gbopọn si i lọdun 2027.",
@@ -188,27 +209,6 @@
    "url": "https://www.bbc.com/yoruba/articles/cwn88rvpxkleo?at_medium=RSS&at_campaign=rss",
    "content": "Lọsẹ to kọja ni aya aarẹ nu Makinde ni gbolohun lasiko ipolongo ibo ẹgbẹ oṣelu APC niluu Ibadan nipinlẹ Oyo.",
    "published_date": "Tue, 29 Dec 2026 17:05:02 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Kí ni ìdájọ́ ilé ẹjọ́ Kòtẹ́milọ́rùn túmọ̀ sí fún Ladi Adebutu?",
-   "url": "https://www.bbc.com/yoruba/articles/ck0eeg0j123po?at_medium=RSS&at_campaign=rss",
-   "content": "Ile ẹjọ Kotẹmilọrun naa tun gbe idajọ ti Adajọ Peter Lifu ti ile ẹjọ giga naa tun gbe kalẹ lori INEC lọjọ Kẹtala, oṣu Kọkanla ti si ẹgbẹ kan, ti wọn si ni ki INEC ma fi orukọ Ladi Adebutu sara awọn oludije to n di je dupo gomina ni ipinlẹ Ogun.",
-   "published_date": "Wed, 30 Dec 2026 09:33:13 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Ìdí tí UK kò fi sí lẹ́yìn Amẹrika lórí ìkọlù tó ṣe sí Cuba rèé - Olóòtú ìjọba UK",
-   "url": "https://www.bbc.com/yoruba/articles/cm788wg3511xo?at_medium=RSS&at_campaign=rss",
-   "content": "Ọgbẹni Andy Burnham sọrọ yii lẹyin ti akọwe ijọba lori ọrọ ilẹ okeere, Ed Miliband, kede wi pe UK ko tii ri ẹri to daju fun igbesẹ Amẹrika lori ikọlu to ṣe si Cuba.",
-   "published_date": "Tue, 29 Dec 2026 14:03:35 GMT",
-   "score": 0.6
-  },
-  {
-   "title": "Irọ́ ni Makinde ń pa, mi ò ṣèpàdé pẹ̀lú Tinubu rí láti ìgbà tó ti wà nípò ààrẹ - Akintoye",
-   "url": "https://www.bbc.com/yoruba/articles/c6n4488nkq2do?at_medium=RSS&at_campaign=rss",
-   "content": "Ni ọsẹ to kọja ni fidio kan gba ori ayelujara nibi ti Seyi Makinde, ẹni to tun jẹ oludije sipo aarẹ Naijiria lẹgbẹ oṣelu Allied Peoples' Movement, APM ti n fẹsun kan pe Ọjọgbọn Banji Akintoye ṣepade pẹlu Tinubu nigba ti saa ṣẹṣẹ bẹrẹ lọdun 2023.",
-   "published_date": "Tue, 29 Dec 2026 08:19:04 GMT",
    "score": 0.6
   }
  ],

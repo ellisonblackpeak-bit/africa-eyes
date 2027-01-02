@@ -2,6 +2,27 @@
  "success": true,
  "results": [
   {
+   "title": "EU urges restraint as US, Israel launch new Iran strikes",
+   "url": "https://www.rapporteur.com/news/eu-urges-restraint-as-us-israel-launch-new-iran-strikes/",
+   "content": "Tehran retaliates against Gulf countries, Greece sends frigate to Cyprus",
+   "published_date": "Sat, 02 Jan 2027 11:38:04 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "The borders between rare disease patients and their treatment",
+   "url": "https://www.rapporteur.com/news/the-borders-between-rare-disease-patients-and-their-treatment/",
+   "content": "Patients still face upfront costs of tens of thousands of euros and lengthy approval procedures",
+   "published_date": "Sat, 02 Jan 2027 06:00:11 +0000",
+   "score": 0.6
+  },
+  {
+   "title": "US, Israel launch heavy bombardment of Iran",
+   "url": "https://www.rapporteur.com/news/us-israel-launch-heavy-bombardment-of-iran/",
+   "content": "Tehran's military leadership warns of 'heavy consequences'",
+   "published_date": "Sat, 02 Jan 2027 05:34:09 +0000",
+   "score": 0.6
+  },
+  {
    "title": "UN force begins withdrawal from Lebanon",
    "url": "https://www.rapporteur.com/news/un-force-begins-withdrawal-from-lebanon/",
    "content": "Peacekeepers start ‘safe and orderly drawdown’",
@@ -188,27 +209,6 @@
    "url": "https://www.rapporteur.com/news/calls-for-portugal-blood-donation-plan-amid-donor-decline/",
    "content": "Longer opening hours for blood collections and more locations to donate are among advocates' asks",
    "published_date": "Tue, 29 Dec 2026 15:37:14 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Europe’s gas stockpile dwindles as Russian import ban looms",
-   "url": "https://www.rapporteur.com/news/europes-gas-stockpile-dwindles-as-russian-import-ban-looms/",
-   "content": "Kremlin scrambles to find alternative buyers, warns of higher prices for EU",
-   "published_date": "Tue, 29 Dec 2026 14:32:33 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Spain’s Vox backs US strike on Cuba, complicating coalition talks",
-   "url": "https://www.rapporteur.com/news/spains-vox-backs-us-strike-on-cuba-complicating-coalition-talks/",
-   "content": "Vox is pursuing a distinct foreign policy identity",
-   "published_date": "Tue, 29 Dec 2026 13:48:46 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Manila extends pork import ban in fresh blow to European producers",
-   "url": "https://www.rapporteur.com/news/manila-extends-pork-import-ban-in-fresh-blow-to-european-producers/",
-   "content": "Prolonged restrictions could cloud free trade negotiations between Philippines and EU",
-   "published_date": "Tue, 29 Dec 2026 13:18:58 +0000",
    "score": 0.6
   }
  ],
