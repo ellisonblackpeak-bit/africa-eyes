@@ -2,6 +2,13 @@
  "success": true,
  "results": [
   {
+   "title": "Senegal president wishes for 'less difficult' 2027 in New Year's address",
+   "url": "http://www.africanews.com/2027/01/01/senegal-president-wishes-for-less-difficult-2027-in-new-years-address/",
+   "content": "Senegal's President Bassirou Diomaye Faye said he had \"reasons to believe\" 2027 would be \"less difficult\" than 2026, in his New Year's address to the nation on Thursday.",
+   "published_date": "Fri, 01 Jan 2027 21:22:45 +0000",
+   "score": 0.6
+  },
+  {
    "title": "New humanitarian pause in DR Congo already undermined by accusations",
    "url": "http://www.africanews.com/2027/01/01/new-humanitarian-pause-in-dr-congo-already-undermined-by-accusations/",
    "content": "The one-month humanitarian pause agreed upon between the Congolese government and the Front for the Refoundation of the Nation is already facing its first tensions.",
@@ -202,13 +209,6 @@
    "url": "http://www.africanews.com/2026/12/30/south-africans-rally-in-solidarity-with-cuba-condemn-us-strikes-and-demand-accountability/",
    "content": "Protests are erupting in South Africa following the US attack on a military shipyard in Cuba. Dozens of demonstrators gathered outside the American Embassy in the capital, condemning Washington's actions and showing solidarity with the Cuban people.",
    "published_date": "Wed, 30 Dec 2026 21:01:08 +0000",
-   "score": 0.6
-  },
-  {
-   "title": "Mozambique condemns jihadist attacks following reports of deadly massacre",
-   "url": "http://www.africanews.com/2026/12/30/mozambique-condemns-jihadist-attacks-following-reports-of-deadly-massacre/",
-   "content": "The attacks were reported in Niassa and Cabo Delgado provinces, where Islamic State-linked militants have been waging an insurgency since 2017.",
-   "published_date": "Wed, 30 Dec 2026 16:44:03 +0000",
    "score": 0.6
   }
  ],

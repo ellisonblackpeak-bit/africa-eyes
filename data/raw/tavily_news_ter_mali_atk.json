@@ -2,24 +2,10 @@
  "success": true,
  "results": [
   {
-   "title": "Sources put Mali army losses above 100 in September 10 attack · lolwat?",
-   "url": "https://lolwat.net/live/mali-dioura-attack-casualty-report-september-2026",
-   "snippet": "Coverage closed · The live desk\n\n# Sources put Mali army losses above 100 in September 10 attack\n\nThis coverage is closed. Last update [...] \n\n## New estimates indicate heavy losses at the Dioura military camp\nTwo sources told Reuters that more than 100 Malian soldiers were killed in the September 10 attack on the Dioura military camp. A security source estimated 130 deaths and more than 100 soldi",
-   "published": "Fri, 25 Dec 2026 22:12:09 GMT",
-   "source": "tavily"
-  },
-  {
    "title": "Mali : l’armée et l’Africa Corps frappent deux bases terroristes — RT en français",
    "url": "https://rtenfrancais.tv/news/141477-mali-armee-africa-corps-frappent-deux-bases-terroristes",
    "snippet": "# Mali : l’armée et l’Africa Corps frappent deux bases terroristes\nMali : l’armée et l’Africa Corps frappent deux bases terroristes\n\nSelon l’état-major malien, les forces maliennes et russes ont frappé, le 25 décembre, deux bases terroristes, l’une à 65 km au nord-est de Sikasso, l’autre à 30 km à l’est de Nioro du Sahel. La seconde abritait notamment des véhicules armés. Le lendemain, un pick-up ",
    "published": "Sun, 27 Dec 2026 17:03:43 GMT",
-   "source": "tavily"
-  },
-  {
-   "title": "Mali : l'armée annonce des frappes près de Boulkessi, de Kayes et de Talhandak - Malijet",
-   "url": "https://malijet.com/actualte_dans_les_regions_du_mali/313482-mali-larmee-annonce-des-frappes-pres-de-boulkessi-de-kay.html",
-   "snippet": "# Mali : l'armée annonce des frappes près de Boulkessi, de Kayes et de Talhandak\nMalijet\n\nMali : l'armée annonce des frappes près de Boulkessi, de Kayes et de Talhandak\n\nLes Forces armées maliennes (FAMa) affirment avoir frappé trois positions de groupes armés terroristes les 27 et 28 décembre 2026. L'état-major Général des Armées l'a annoncé ce mardi dans un communiqué. [...] Dimanche, l'armée a ",
-   "published": "Tue, 29 Dec 2026 10:47:53 GMT",
    "source": "tavily"
   },
   {
@@ -44,10 +30,24 @@
    "source": "tavily"
   },
   {
+   "title": "Mali: army says it struck two bases near Sikasso and Nioro du Sahel",
+   "url": "https://eng.madar.mr/sahel/mali-army-strikes-bases-sikasso-nioro-du-sahel-near-mauritania-border-kidal-pickup-dougoukoloko-20261227",
+   "snippet": "Madar (Bamako) - Mali's army general staff said in a statement on Sunday 27 December 2026 that its forces had carried out air strikes on two armed-group bases, near Sikasso in the south and near Nioro du Sahel, not far from the Mauritanian border, and destroyed a vehicle in the far north, as part of operation \"Dougoukoloko\". [...] According to the statement, the first strike, on Friday 25 December",
+   "published": "Sun, 27 Dec 2026 12:28:25 GMT",
+   "source": "tavily"
+  },
+  {
    "title": "Mali: army says it struck hideout of drone attackers near Nampala",
    "url": "https://eng.madar.mr/sahel/mali-army-fama-air-strikes-nampala-hideout-drone-attack-kidal-column-pick-up-operation-dougoukoloko-20261231",
-   "snippet": "Madar (Bamako) - Mali's armed forces general staff said it carried out three air strikes on Tuesday 29 and Wednesday 30 December 2026, two near the town of Nampala in the centre of the country and one near Kidal in the north, according to a statement dated 30 December and carried by Malian media. [...] According to the statement, the first strike on Tuesday targeted a hideout 25 km south-east of N",
+   "snippet": "Madar (Bamako) - Mali's armed forces general staff said it carried out three air strikes on Tuesday 29 and Wednesday 30 December 2026, two near the town of Nampala in the centre of the country and one near Kidal in the north, according to a statement dated 30 December and carried by Malian media.",
    "published": "Thu, 31 Dec 2026 10:47:17 GMT",
+   "source": "tavily"
+  },
+  {
+   "title": "Mali : l'armée annonce des frappes près de Sikasso, Nioro du Sahel et Kidal - Malijet",
+   "url": "https://malijet.com/actualte_dans_les_regions_du_mali/313447-mali-larmee-annonce-des-frappes-pres-de-sikasso-nioro-du.html",
+   "snippet": "# Mali : l'armée annonce des frappes près de Sikasso, Nioro du Sahel et Kidal\nMalijet\n\nMali : l'armée annonce des frappes près de Sikasso, Nioro du Sahel et Kidal\n\nDeux bases terroristes ont été frappées et un véhicule a été détruit lors d'interventions les 25 et 26 décembre. Cette annonce a été faite dimanche dans un communiqué de l'état-major général des armées. [...] Vendredi, l'armée a visé un",
+   "published": "Sun, 27 Dec 2026 11:06:01 GMT",
    "source": "tavily"
   },
   {
@@ -58,17 +58,17 @@
    "source": "tavily"
   },
   {
-   "title": "KIDAL: Five civilians killed… – Kidal, Mali | Liveuamap",
-   "url": "https://sahel.liveuamap.com/en/2026/30-december-15-kidal-five-civilians-killed-businesses-destroyed",
-   "snippet": "Kidal: An airstrike carried out by a Malian army Su-24, in coordination with Africa Corps, targeted a nomadic camp near Tinessako this Friday, November 20, 2026. The bombing caused property damage and killed several animals\n\nLoading... [...] in the Sahel more than a year ago, thanks to an intelligence operationTimbuktu Region, Mali Mali: Ten civilians from the same family, including several childr",
-   "published": "Wed, 30 Dec 2026 15:33:00 GMT",
+   "title": "Mali: JNIM accuses army of killing 5 civilians in strike on Talhandak market",
+   "url": "https://eng.madar.mr/sahel/mali-jnim-claims-five-civilians-killed-air-strike-talhandak-market-kidal-army-gathering-point-statement-20261230",
+   "snippet": "Madar (Bamako) - The Group for the Support of Islam and Muslims (JNIM) accused Mali's army and Russian forces of killing 5 civilians and wounding others in an air strike on the market of Talhandak village, in the Kidal region of north-eastern Mali, according to a statement issued by the group on Wednesday, December 30, 2026, a day after the army announced a strike on a gathering point of armed gro",
+   "published": "Wed, 30 Dec 2026 17:46:13 GMT",
    "source": "tavily"
   },
   {
-   "title": "Azawad: Russian-Mal… – Douentza, Région de Mopti | Liveuamap",
-   "url": "https://sahel.liveuamap.com/ee/2026/28-december-11-azawad-russianmalian-convoy-reaches-douentza",
-   "snippet": "Ministry of Defense announces the release of 6 Chinese nationals who had been abducted in Mali by ISIS in the Sahel more than a year ago, thanks to an intelligence operation 1 nädal tagasi Timbuktu Region, Mali Mali: Ten civilians from the same family, including several children, were killed on Saturday, December 19, 2026, in a drone strike attributed to the Malian army near the hamlet of Hassi Ba",
-   "published": "Mon, 28 Dec 2026 11:23:00 GMT",
+   "title": "Sahel live map: Mali, Burkina, Niger today | Liveuamap",
+   "url": "https://sahel.liveuamap.com",
+   "snippet": "Taoudeni: One civilian killed, one injured, and dozens of livestock killed in strikes by the Malian army and Africa Corps in Lougmaiza, Taoudeni region, near the Mauritanian border, on December 11, 2026.\n\nMali: JNIM claims responsibility for attack on Russian forces patrol in Tonka last night [...] Kidal: An airstrike carried out by a Malian army Su-24, in coordination with Africa Corps, targeted ",
+   "published": "Thu, 31 Dec 2026 04:00:00 GMT",
    "source": "tavily"
   }
  ],
